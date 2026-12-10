@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Physio Verdun · Physiothérapie, ergothérapie et médecine à Verdun</title>
+<meta name="description" content="Physio Verdun, clinique de physiothérapie, d’ergothérapie, d’acupuncture et de médecine au 55, rue de l’Église à Verdun. Adultes et clientèle pédiatrique, CNESST et SAAQ. 514 362-8945.">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalClinic",
+  "name": "Physio Verdun",
+  "alternateName": "Clinique de Physiothérapie Médico-Sportive de Verdun",
+  "url": "https://www.physioverdun.com/",
+  "logo": "https://www.physioverdun.com/wp-content/uploads/2022/02/LogoPNG-e1643821036577.png",
+  "telephone": "+1-514-362-8945",
+  "email": "info@physioverdun.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "55, rue de l’Église, 2e étage",
+    "addressLocality": "Verdun",
+    "addressRegion": "QC",
+    "postalCode": "H4G 3E7",
+    "addressCountry": "CA"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday"], "opens": "08:00", "closes": "18:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Friday"], "opens": "08:00", "closes": "16:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "08:00", "closes": "19:00"}
+  ],
+  "medicalSpecialty": ["PhysicalTherapy", "Orthopedic"],
+  "sameAs": ["https://www.facebook.com/physioverdun"]
+}
+</script>
+<style>
+:root{
+  --bg:#fff; --bg-alt:#f5f5f7; --ink:#1d1d1f; --ink-2:#6e6e73; --ink-3:#86868b; --line:#d2d2d7;
+  --accent:#192856; --accent-2:#2b4a9b; --sky:#56afd5; --sky-ink:#1b6f99; --sky-soft:#e8f4fa;
+  --dark:#0d1433; --radius:22px;
+  --f-display:"Outfit", system-ui, sans-serif; --f-text:"Manrope", system-ui, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--f-text);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.display{font-family:var(--f-display);letter-spacing:-.025em;line-height:1.05;font-weight:700}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;letter-spacing:.02em;color:var(--sky-ink);margin-bottom:16px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--sky)}
+.h2{font-size:clamp(36px,5vw,58px)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--ink-2);line-height:1.55;max-width:680px}
+section{padding:110px 0}
+.alt{background:var(--bg-alt)}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;white-space:nowrap;overflow:hidden}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+.dimas a{color:#fff;text-decoration:underline;text-underline-offset:2px;opacity:.85;flex:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav .wrap{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.nav img{height:44px;width:auto}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:600;color:#3a3a3f}
+.nav ul a:hover{color:var(--accent)}
+.nav .actions{display:flex;gap:10px;align-items:center}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:980px;padding:14px 26px;font-weight:700;font-size:16px;font-family:var(--f-text);border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;white-space:nowrap}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent-2);transform:translateY(-2px);box-shadow:0 10px 24px rgba(25,40,86,.25)}
+.btn-ghost{background:#fff;color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--accent)}
+.btn-sm{padding:10px 18px;font-size:14px}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* héros */
+.hero{padding:84px 0 0;text-align:center}
+.hero h1{font-size:clamp(46px,7.4vw,92px);font-weight:800;letter-spacing:-.035em;line-height:1.0;max-width:980px;margin:0 auto}
+.hero h1 em{font-style:normal;color:var(--sky-ink)}
+.hero .lead{margin:24px auto 0;text-align:center}
+.hero .eyebrow{display:inline-block}
+.hero .eyebrow::before{display:inline-block;margin-right:8px;vertical-align:middle;position:relative;top:-1px}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.hero .chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px;font-size:14px;color:var(--ink-2)}
+.chip{display:inline-block;padding:6px 14px;border-radius:980px;background:var(--bg-alt);font-weight:600}
+.chip b{color:var(--accent)}
+.hero-card{position:relative;margin:56px auto 0;max-width:1240px;padding:0 24px}
+.hero-card .frame{border-radius:28px;overflow:hidden;aspect-ratio:1536/600;background:#e9eef2;box-shadow:0 30px 60px -30px rgba(25,40,86,.35)}
+.hero-card .frame img{width:100%;height:118%;object-fit:cover;object-position:center 30%;will-change:transform}
+.float{position:absolute;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:18px;padding:16px 20px;text-align:left;box-shadow:0 12px 30px rgba(0,0,0,.12);font-size:14px;line-height:1.4}
+.float strong{display:block;font-family:var(--f-display);font-size:18px;color:var(--accent);letter-spacing:-.01em}
+.float.f1{left:56px;bottom:36px}
+.float.f2{right:56px;top:36px}
+
+/* infos rapides */
+.quick{padding:64px 0 0}
+.quick .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.qcard{background:var(--bg-alt);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:4px;transition:transform .25s}
+.qcard:hover{transform:translateY(-4px)}
+.qcard small{font-size:13px;font-weight:700;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em}
+.qcard b{font-family:var(--f-display);font-size:20px;color:var(--ink);letter-spacing:-.01em;line-height:1.25}
+.qcard span{font-size:15px;color:var(--ink-2)}
+.qcard a b{color:var(--accent)}
+
+/* bento */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:48px;flex-wrap:wrap}
+.head .lead{max-width:460px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(250px,auto);gap:16px}
+.tile{position:relative;border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04);display:flex;flex-direction:column}
+.tile .ph{overflow:hidden;flex:1;min-height:200px;position:relative}
+.tile .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tile:hover .ph img{transform:scale(1.04)}
+.tile .tx{padding:24px 26px 26px}
+.tile h3{font-size:26px;margin-bottom:8px}
+.tile p{font-size:16px;color:var(--ink-2)}
+.tile .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sky-ink);margin-bottom:8px}
+.t-physio{grid-column:span 4;grid-row:span 2;flex-direction:row}
+.t-physio .ph{flex:1.1}
+.t-physio .tx{flex:1;display:flex;flex-direction:column;justify-content:center;padding:36px}
+.t-physio h3{font-size:36px}
+.t-ergo{grid-column:span 2;grid-row:span 2}
+.t-acu,.t-med,.t-ped{grid-column:span 2}
+.list{list-style:none;margin-top:14px;display:grid;gap:8px}
+.list li{position:relative;padding-left:22px;font-size:15px;color:var(--ink)}
+.list li::before{content:"";position:absolute;left:0;top:9px;width:9px;height:9px;border-radius:3px;background:var(--sky)}
+.mods{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.mods span{font-size:13px;font-weight:600;padding:6px 12px;border-radius:980px;background:var(--sky-soft);color:var(--accent)}
+
+/* motifs */
+.motifs .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.motifs .img{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3.2}
+.motifs .img img{width:100%;height:100%;object-fit:cover;object-position:62% center}
+.reasons{display:grid;gap:12px;margin-top:32px}
+.reason{display:flex;gap:18px;align-items:flex-start;padding:20px 22px;border-radius:18px;border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.reason:hover{border-color:var(--accent);transform:translateX(4px)}
+.reason .n{font-family:var(--f-display);font-weight:800;color:var(--sky);font-size:22px;line-height:1.2;min-width:32px}
+.reason b{display:block;font-family:var(--f-display);font-size:19px;letter-spacing:-.01em}
+.reason span{font-size:15px;color:var(--ink-2)}
+
+/* chiffres */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.stat{background:#fff;border-radius:20px;padding:30px 26px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.stat .v{font-family:var(--f-display);font-size:clamp(44px,5vw,62px);font-weight:800;color:var(--accent);letter-spacing:-.04em;line-height:1}
+.stat .l{margin-top:12px;font-size:15px;color:var(--ink-2)}
+
+/* à propos */
+.about .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.about .photo{border-radius:var(--radius);overflow:hidden;position:relative}
+.about .photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.about .photo figcaption{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(13,20,51,.78);color:#fff;font-size:14px;padding:10px 14px;border-radius:12px;backdrop-filter:blur(8px)}
+.about p+p{margin-top:16px}
+.about .txt p{color:#3a3a3f}
+.adv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:64px}
+.adv div{padding:26px;border-radius:20px;background:var(--bg-alt)}
+.adv b{display:block;font-family:var(--f-display);font-size:20px;letter-spacing:-.01em;margin-bottom:6px}
+.adv span{font-size:15px;color:var(--ink-2)}
+.adv i{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:#fff;color:var(--accent);margin-bottom:14px;font-style:normal}
+.adv i svg{width:20px;height:20px}
+
+/* équipe sombre */
+.team{background:var(--dark);color:#fff}
+.team .eyebrow{color:var(--sky)}
+.team .lead{color:#b8bfd6}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 24px 18px;margin:0 -24px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.person{flex:0 0 230px;scroll-snap-align:start;border-radius:20px;overflow:hidden;background:#161f45}
+.person img{width:100%;aspect-ratio:4/5;object-fit:cover;filter:saturate(.95)}
+.person div{padding:14px 16px 18px}
+.person b{display:block;font-family:var(--f-display);font-size:18px;letter-spacing:-.01em}
+.person span{font-size:14px;color:#9aa6cc}
+.arrows{display:flex;gap:10px}
+.arrows button{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;font-size:20px;cursor:pointer}
+.arrows button:hover{background:#fff;color:var(--dark)}
+.roster{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.roster div{border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:22px 24px}
+.roster h3{font-size:15px;font-family:var(--f-text);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sky);margin-bottom:10px}
+.roster p{font-size:15px;color:#d6dbec;line-height:1.75}
+
+/* étapes */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.step{padding:28px 24px;border-radius:20px;border:1px solid var(--line);background:#fff}
+.step .n{font-family:var(--f-display);font-size:15px;font-weight:700;color:#fff;background:var(--accent);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;margin-bottom:18px}
+.step b{display:block;font-family:var(--f-display);font-size:20px;letter-spacing:-.01em;margin-bottom:6px}
+.step span{font-size:15px;color:var(--ink-2)}
+
+/* FAQ */
+.faq .grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+details{border-bottom:1px solid var(--line);padding:22px 0}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;font-family:var(--f-display);font-weight:600;font-size:20px;letter-spacing:-.01em;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--accent);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:12px;color:var(--ink-2);font-size:16px;max-width:640px}
+
+/* contact */
+.contact .card{display:grid;grid-template-columns:1fr 1.15fr;background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.contact .info{padding:48px;background:var(--accent);color:#fff}
+.contact .info .eyebrow{color:var(--sky)}
+.contact .info h2{font-size:clamp(32px,3.6vw,44px)}
+.contact .info p{color:#c9d1ea;margin-top:14px;font-size:16px}
+.hours{margin-top:28px;width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.hours tr.off td{color:#8f9bc4}
+.contact .lines{display:grid;gap:12px;margin-top:28px}
+.contact .lines a,.contact .lines div{display:flex;gap:12px;align-items:center;font-weight:600}
+.contact .lines svg{width:20px;height:20px;color:var(--sky);flex:none}
+form{padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start}
+form h3{grid-column:1/-1;font-size:28px}
+form .note{grid-column:1/-1;font-size:15px;color:var(--ink-2);margin-top:-6px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700;color:#3a3a3f}
+label.full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:#fbfbfd;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sky);border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+.seg{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.seg label{display:inline-flex;align-items:center;gap:8px;font-weight:600;padding:10px 16px;border:1px solid var(--line);border-radius:980px;cursor:pointer}
+.seg input{width:auto;padding:0;accent-color:var(--accent)}
+form .btn{grid-column:1/-1;justify-self:start}
+.thanks{grid-column:1/-1;display:none;padding:16px 18px;border-radius:14px;background:var(--sky-soft);color:var(--accent);font-weight:700}
+
+footer{padding:56px 0 48px;border-top:1px solid var(--line);font-size:14px;color:var(--ink-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:38px;width:auto}
+footer nav{display:flex;gap:20px;flex-wrap:wrap}
+
+.mbar{display:none}
+
+@media (max-width:1040px){
+  .nav ul{display:none}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .t-physio,.t-ergo,.t-acu,.t-med,.t-ped{grid-column:span 2;grid-row:auto}
+  .t-ergo{grid-column:span 2}
+  .t-acu,.t-med{grid-column:span 1}
+  .t-ped{grid-column:span 2}
+  .stats,.quick .grid,.steps{grid-template-columns:repeat(2,1fr)}
+  .motifs .grid,.about .grid,.faq .grid,.contact .card{grid-template-columns:1fr}
+  .adv,.roster{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  section{padding:76px 0}
+  .wrap{padding:0 20px}
+  .dimas{font-size:11px}
+  .nav .wrap{height:60px}
+  .nav img{height:36px}
+  .nav .actions .btn-ghost{display:none}
+  .hero{padding-top:52px}
+  .hero h1{font-size:46px}
+  .hero .cta .btn{width:100%}
+  .hero-card{padding:0 16px;margin-top:40px}
+  .hero-card .frame{aspect-ratio:4/3.6}
+  .hero-card .frame img{object-position:48% 30%}
+  .float{position:static;margin-top:10px;box-shadow:none;background:var(--bg-alt)}
+  .float.f2{display:none}
+  .quick .grid,.stats,.adv,.roster,.steps{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}
+  .t-physio,.t-ergo,.t-acu,.t-med,.t-ped{grid-column:auto}
+  .t-physio{flex-direction:column}
+  .t-physio .tx{padding:24px 26px 26px}
+  .t-physio h3{font-size:30px}
+  .tile .ph{min-height:220px}
+  .person{flex-basis:200px}
+  form,.contact .info{padding:28px 22px}
+  form{grid-template-columns:1fr}
+  .stat .l,.reason span,.adv span,.step span,.tile p,.qcard span,.list li,.roster p,.person span,details p,.mods span{font-size:16px}
+  footer{padding-bottom:110px}
+  .mbar{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:6px;position:fixed;left:10px;right:10px;bottom:10px;z-index:60;background:rgba(255,255,255,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:8px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+  .mbar a{white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:6px;padding:13px 6px;border-radius:14px;font-weight:700;font-size:15px;background:var(--bg-alt);color:var(--accent)}
+  .mbar a.call{background:var(--accent);color:#fff}
+  .mbar svg{width:18px;height:18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour Physio Verdun · aperçu non officiel</span><a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=physio-verdun-verdun">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" aria-label="Physio Verdun, accueil"><img src="images/logo.png" alt="Physio Verdun, physiothérapie, ergothérapie, médecine" width="223" height="90"></a>
+    <ul>
+      <li><a href="#disciplines">Disciplines</a></li>
+      <li><a href="#clinique">La clinique</a></li>
+      <li><a href="#equipe">Équipe</a></li>
+      <li><a href="#faq">Questions</a></li>
+      <li><a href="#rendez-vous">Contact</a></li>
+    </ul>
+    <div class="actions">
+      <a class="btn btn-ghost btn-sm" href="tel:+15143628945"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+      <a class="btn btn-primary btn-sm" href="#rendez-vous">Rendez-vous</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. Héros -->
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="eyebrow">Physiothérapie · Ergothérapie · Médecine, à Verdun</div>
+    <h1>Vous aider à <em>vivre mieux.</em></h1>
+    <p class="lead">Une gamme complète de services en réadaptation pour les adultes de tous âges et la clientèle pédiatrique, au cœur de Verdun.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="tel:+15143628945"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler le 514 362-8945</a>
+      <a class="btn btn-ghost" href="#rendez-vous">Demander un rendez-vous ›</a>
+    </div>
+    <div class="chips">
+      <span class="chip"><b>CNESST</b> approuvée</span>
+      <span class="chip"><b>SAAQ</b> approuvée</span>
+      <span class="chip">Thérapeutes membres de l’<b>OPPQ</b></span>
+    </div>
+  </div>
+  <div class="hero-card">
+    <div class="frame"><img id="heroimg" src="images/hero.jpg" alt="Physiothérapeute qui traite un patient sur la table de traitement" width="1536" height="572" fetchpriority="high"></div>
+    <div class="float f1"><strong>55, rue de l’Église</strong>2e étage, Verdun · lun. au ven. dès 8 h</div>
+    <div class="float f2"><strong>Ouvert jusqu’à 19 h</strong>le jeudi</div>
+  </div>
+</section>
+
+<!-- 2. Infos rapides -->
+<section class="quick" aria-label="Coordonnées">
+  <div class="wrap grid">
+    <a class="qcard" href="tel:+15143628945"><small>Téléphone</small><b>514 362-8945</b><span>Les rendez-vous se prennent par téléphone</span></a>
+    <a class="qcard" href="mailto:info@physioverdun.com"><small>Courriel</small><b>info@physioverdun.com</b><span>Pour toute question</span></a>
+    <a class="qcard" href="https://www.google.com/maps/search/?api=1&amp;query=55+rue+de+l%27%C3%89glise+Verdun+QC+H4G+3E7"><small>Adresse</small><b>55, rue de l’Église</b><span>2e étage, Verdun H4G 3E7</span></a>
+    <div class="qcard"><small>Heures</small><b>Lun. au ven., 8 h</b><span>Fermeture entre 16 h 30 et 19 h selon le jour</span></div>
+  </div>
+</section>
+
+<!-- 3. Disciplines (bento) -->
+<section id="disciplines">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Nos disciplines</div><h2 class="h2">Quatre disciplines,<br>une seule adresse.</h2></div>
+      <p class="lead">Physiothérapie, ergothérapie, acupuncture et clinique médicale travaillent sous le même toit, avec vos professionnels de la santé et vos assureurs.</p>
+    </div>
+    <div class="bento">
+      <article class="tile t-physio">
+        <div class="ph"><img src="images/physio.jpg" alt="Physiothérapeute qui mobilise le genou d’une patiente" loading="lazy"></div>
+        <div class="tx">
+          <span class="tag">Physiothérapie</span>
+          <h3>Retrouver force, mobilité et fonction.</h3>
+          <p>Nos physiothérapeutes sont des spécialistes de la prévention, de l’évaluation, du diagnostic et du traitement des blessures ou incapacités musculosquelettiques. Ils ont étudié, entre autres, la méthode McKenzie (diagnostic et thérapie mécanique).</p>
+          <div class="mods"><span>Thérapie manuelle</span><span>Exercices thérapeutiques</span><span>Chaleur et glace</span><span>Électrothérapie</span><span>Ultrasons</span><span>Laser</span><span>Traction</span></div>
+        </div>
+      </article>
+      <article class="tile t-ergo">
+        <div class="ph"><img src="images/ergo.jpg" alt="Ergothérapeute qui évalue la préhension d’un patient" loading="lazy"></div>
+        <div class="tx">
+          <span class="tag">Ergothérapie</span>
+          <h3>Reprendre ses activités.</h3>
+          <p>En collaboration avec le Centre de réadaptation Ergo-Médic, dans le même bâtiment.</p>
+          <ul class="list">
+            <li>Services de première et deuxième ligne</li>
+            <li>Évaluations des capacités fonctionnelles (ECF)</li>
+            <li>Programmes de développement des capacités fonctionnelles (DCF)</li>
+            <li>Évaluations ergonomiques au travail</li>
+          </ul>
+        </div>
+      </article>
+      <article class="tile t-acu">
+        <div class="ph"><img src="images/acupuncture.jpg" alt="Aiguilles d’acupuncture posées dans le dos" loading="lazy"></div>
+        <div class="tx"><span class="tag">Acupuncture</span><h3>Médecine traditionnelle chinoise.</h3><p>De fines aiguilles à usage unique, un plan de traitement établi dès la première séance.</p></div>
+      </article>
+      <article class="tile t-med">
+        <div class="ph"><img src="images/medecins.jpg" alt="Équipe médicale" loading="lazy"></div>
+        <div class="tx"><span class="tag">Clinique médicale</span><h3>Orthopédie, CNESST, SAAQ.</h3><p>Diagnostic, traitement et suivi auprès de patients de tous âges et de toutes conditions.</p></div>
+      </article>
+      <article class="tile t-ped">
+        <div class="ph"><img src="images/pediatrie.jpg" alt="Physiothérapie pédiatrique avec un jeune enfant" loading="lazy"></div>
+        <div class="tx"><span class="tag">Pédiatrie</span><h3>Aussi pour les tout-petits.</h3><p>Notre clinique compte d’autres spécialités, comme la physiothérapie pédiatrique.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Motifs de consultation -->
+<section class="alt motifs">
+  <div class="wrap grid">
+    <div class="img"><img src="images/etirement.jpg" alt="Thérapeute qui étire l’épaule d’une patiente allongée" loading="lazy"></div>
+    <div>
+      <div class="eyebrow">Pourquoi consulter</div>
+      <h2 class="h2">Sport, travail, route ou autre : on s’en occupe.</h2>
+      <div class="reasons">
+        <div class="reason"><span class="n">01</span><div><b>Blessures sportives</b><span>Plusieurs années d’expérience auprès des équipes sportives locales et d’athlètes de haut niveau.</span></div></div>
+        <div class="reason"><span class="n">02</span><div><b>Accident de travail (CNESST)</b><span>Clinique approuvée par la CNESST pour soigner les blessures liées au travail.</span></div></div>
+        <div class="reason"><span class="n">03</span><div><b>Accident de la route (SAAQ)</b><span>Clinique approuvée par la SAAQ, avec médecins spécialisés en gestion de la douleur reliée à un accident.</span></div></div>
+        <div class="reason"><span class="n">04</span><div><b>Retour au travail et vivre sans douleur</b><span>Conditions orthopédiques et douleur : l’objectif est de retrouver votre fonction le plus rapidement possible.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Chiffres + à propos -->
+<section id="clinique" class="about">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="eyebrow">La clinique</div>
+        <h2 class="h2">Au service de Verdun depuis plus de 25 ans.</h2>
+        <div class="txt" style="margin-top:24px">
+          <p>La Clinique de Physiothérapie Médico-Sportive de Verdun, connue sous le nom Physio Verdun, sert la communauté de Verdun et ses alentours pour leurs besoins en physiothérapie, pour les garder en forme et en santé.</p>
+          <p>L’équipe réunit des physiothérapeutes et des thérapeutes en réadaptation physique inscrits à l’OPPQ, des médecins, des orthopédistes, des ergothérapeutes et une acupunctrice.</p>
+        </div>
+      </div>
+      <figure class="photo"><img src="images/clinique.jpg" alt="Une partie de l’équipe dans le corridor lumineux de la clinique" loading="lazy"><figcaption>Dans le corridor de la clinique, au 2e étage du 55, rue de l’Église.</figcaption></figure>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="v">25+</div><div class="l">années à servir la communauté de Verdun</div></div>
+      <div class="stat"><div class="v">40+</div><div class="l">ans d’expérience en soins de réadaptation personnalisés</div></div>
+      <div class="stat"><div class="v">4</div><div class="l">disciplines : physio, ergo, acupuncture, médecine</div></div>
+      <div class="stat"><div class="v">2</div><div class="l">approbations : CNESST et SAAQ</div></div>
+    </div>
+    <div class="adv">
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></i><b>Traitement personnalisé</b><span>Chaque traitement est adapté aux besoins et aux buts de la personne.</span></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5"/></svg></i><b>Moderne et lumineuse</b><span>Un espace médical spacieux, avec beaucoup de lumière naturelle.</span></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg></i><b>Thérapeutes certifiés</b><span>Un ou une thérapeute reconnu par un ordre professionnel, avec numéro de permis.</span></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="m8.6 10.7 6.8-3.4M8.6 13.3l6.8 3.4"/></svg></i><b>Réseau de praticiens</b><span>Nous travaillons de près avec vos professionnels de la santé et vos assureurs.</span></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></i><b>Équipe expérimentée</b><span>Formée à une variété de techniques pour trouver la meilleure approche pour vous.</span></div>
+      <div><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></i><b>Buts thérapeutiques</b><span>Vous fixez vos objectifs avec nous pour un dénouement fructueux.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Équipe (section sombre) -->
+<section id="equipe" class="team">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">L’équipe</div><h2 class="h2">Des visages que vous<br>reconnaîtrez à la clinique.</h2></div>
+      <div class="arrows"><button type="button" aria-label="Précédent" data-dir="-1">‹</button><button type="button" aria-label="Suivant" data-dir="1">›</button></div>
+    </div>
+    <div class="rail" id="rail">
+      <div class="person"><img src="images/eq-01.jpg" alt="Steven McElligott" loading="lazy"><div><b>Steven McElligott</b><span>Physiothérapeute</span></div></div>
+      <div class="person"><img src="images/eq-02.jpg" alt="Mathilde Montambault" loading="lazy"><div><b>Mathilde Montambault</b><span>Physiothérapeute</span></div></div>
+      <div class="person"><img src="images/eq-03.jpg" alt="Anh Vo" loading="lazy"><div><b>Anh Vo</b><span>Physiothérapeute</span></div></div>
+      <div class="person"><img src="images/eq-04.jpg" alt="Marie-Blanche Gagné" loading="lazy"><div><b>Marie-Blanche Gagné</b><span>Technologue en physiothérapie</span></div></div>
+      <div class="person"><img src="images/eq-05.jpg" alt="Mélanie Delorme" loading="lazy"><div><b>Mélanie Delorme</b><span>Technologue en physiothérapie</span></div></div>
+      <div class="person"><img src="images/eq-06.jpg" alt="Emma Pressner" loading="lazy"><div><b>Emma Pressner</b><span>Technologue en physiothérapie</span></div></div>
+      <div class="person"><img src="images/eq-07.jpg" alt="Marie-Josée Duchesne" loading="lazy"><div><b>Marie-Josée Duchesne, Ac.</b><span>Acupunctrice</span></div></div>
+      <div class="person"><img src="images/eq-08.jpg" alt="Kristen Poirier" loading="lazy"><div><b>Kristen Poirier</b><span>Ergothérapeute</span></div></div>
+    </div>
+    <div class="roster">
+      <div><h3>Médecins et spécialistes</h3><p>Dr Daniel Emond, médecin<br>Dr Humbertino Damaso, médecin<br>Dre Véronique Godbout, orthopédiste<br>Dre Stéphanie Hinse, orthopédiste<br>Dr Mihiran Karunanayke, plasticien</p></div>
+      <div><h3>Ergothérapeutes</h3><p>Kristen Poirier<br>Stephanie Haynes<br>Talia Weizmann<br>Ashley Boublil<br>Mimi Luong</p></div>
+      <div><h3>À l’accueil et en clinique</h3><p>Samuel Benamron, directeur<br>Sylvie Caron, secrétaire<br>Carole Dubois, secrétaire médicale<br>Nathalie Bouthillier, comptabilité<br>Ainslie MacDonald, Paul Fernandes et Diego Noya, préposés</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Première visite -->
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Votre première visite</div>
+    <h2 class="h2">Simple, du premier appel<br>au retour à vos activités.</h2>
+    <div class="steps">
+      <div class="step"><span class="n">01</span><b>Vous nous joignez</b><span>Par téléphone au 514 362-8945, ou par le formulaire : on vous rappelle pour fixer l’heure.</span></div>
+      <div class="step"><span class="n">02</span><b>Évaluation</b><span>Votre thérapeute évalue votre condition et pose un diagnostic.</span></div>
+      <div class="step"><span class="n">03</span><b>Vos objectifs</b><span>Vous fixez ensemble vos buts et un plan de traitement personnalisé.</span></div>
+      <div class="step"><span class="n">04</span><b>Suivi coordonné</b><span>Nous travaillons de près avec votre médecin, vos autres professionnels et vos assureurs.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. FAQ -->
+<section id="faq" class="faq">
+  <div class="wrap grid">
+    <div><div class="eyebrow">Questions fréquentes</div><h2 class="h2">Avant de prendre rendez-vous.</h2></div>
+    <div>
+      <details open><summary>Comment prendre rendez-vous ?</summary><p>Les rendez-vous en présentiel se prennent par téléphone au 514 362-8945. Vous pouvez aussi nous laisser une demande par le formulaire ou écrire à info@physioverdun.com : notre personnel vous répond dès que possible.</p></details>
+      <details><summary>Traitez-vous les accidents de travail et de la route ?</summary><p>Oui. La clinique est approuvée par la CNESST et la SAAQ, et nos médecins se spécialisent notamment dans les accidents de travail, les accidents d’automobile et la gestion de la douleur reliée à un accident.</p></details>
+      <details><summary>Où se passe l’ergothérapie ?</summary><p>Pour l’ergothérapie, nous travaillons en collaboration avec le Centre de réadaptation Ergo-Médic, qui se trouve dans le même bâtiment que nous.</p></details>
+      <details><summary>Combien de séances d’acupuncture faut-il ?</summary><p>Le nombre et la fréquence varient selon la nature et la chronicité du problème, l’âge et les habitudes de vie. La première séance sert à évaluer votre état et à élaborer le plan de traitement avec votre acupunctrice.</p></details>
+      <details><summary>Y a-t-il un danger d’infection avec les aiguilles ?</summary><p>Non. Les aiguilles sont à usage unique et la peau est désinfectée avant chaque poncture.</p></details>
+      <details><summary>Recevez-vous les enfants ?</summary><p>Oui. Nos services s’adressent aux adultes de tous âges et à la clientèle pédiatrique, y compris la physiothérapie pédiatrique.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Contact + demande -->
+<section id="rendez-vous" class="alt contact">
+  <div class="wrap">
+    <div class="card">
+      <div class="info">
+        <div class="eyebrow">Nous joindre</div>
+        <h2>Parlons de votre condition.</h2>
+        <p>Laissez-nous vos coordonnées, même le soir ou la fin de semaine. Nous vous rappelons pour fixer votre rendez-vous.</p>
+        <div class="lines">
+          <a href="tel:+15143628945"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>514 362-8945</a>
+          <a href="mailto:info@physioverdun.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>info@physioverdun.com</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=55+rue+de+l%27%C3%89glise+Verdun+QC+H4G+3E7"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>55, rue de l’Église, 2e étage, Verdun</a>
+        </div>
+        <table class="hours" aria-label="Heures d’ouverture">
+          <tr><td>Lundi</td><td>8 h à 18 h</td></tr>
+          <tr><td>Mardi</td><td>8 h à 16 h 30</td></tr>
+          <tr><td>Mercredi</td><td>8 h à 18 h</td></tr>
+          <tr><td>Jeudi</td><td>8 h à 19 h</td></tr>
+          <tr><td>Vendredi</td><td>8 h à 16 h 30</td></tr>
+          <tr class="off"><td>Samedi et dimanche</td><td>Fermé</td></tr>
+        </table>
+      </div>
+      <form onsubmit="event.preventDefault();this.querySelector('.thanks').style.display='block';this.querySelector('button').disabled=true;">
+        <h3>Demande de rendez-vous</h3>
+        <p class="note">Nous vous rappelons pendant les heures d’ouverture pour confirmer la date.</p>
+        <label>Nom complet<input name="nom" required autocomplete="name"></label>
+        <label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label>
+        <label class="full">Courriel<input name="courriel" type="email" autocomplete="email"></label>
+        <label>Discipline
+          <select name="discipline">
+            <option>Physiothérapie</option><option>Ergothérapie</option><option>Acupuncture</option><option>Clinique médicale</option><option>Physiothérapie pédiatrique</option><option>Je ne sais pas encore</option>
+          </select>
+        </label>
+        <label>Dossier
+          <select name="dossier">
+            <option>Personnel ou assurance privée</option><option>CNESST (accident de travail)</option><option>SAAQ (accident de la route)</option>
+          </select>
+        </label>
+        <div class="seg" role="group" aria-label="Moment préféré pour le rappel">
+          <label><input type="radio" name="moment" checked> Matin</label>
+          <label><input type="radio" name="moment"> Après-midi</label>
+          <label><input type="radio" name="moment"> Fin de journée</label>
+        </div>
+        <label class="full">Votre condition en quelques mots<textarea name="message" placeholder="Ex. douleur au genou depuis un match de soccer"></textarea></label>
+        <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+        <div class="thanks" role="status">Merci, maquette de démonstration</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="images/logo.png" alt="Physio Verdun" width="223" height="90" loading="lazy">
+    <nav><a href="#disciplines">Disciplines</a><a href="#equipe">Équipe</a><a href="#rendez-vous">Contact</a><a href="https://www.facebook.com/physioverdun">Facebook</a><a href="https://www.physioverdun.com/?lang=en">English</a></nav>
+    <span>© 2026 Physio Verdun · 55, rue de l’Église, Verdun</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="call" href="tel:+15143628945"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="#rendez-vous">Rendez-vous</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=55+rue+de+l%27%C3%89glise+Verdun+QC+H4G+3E7">Itinéraire</a>
+</nav>
+
+<script>
+(function(){
+  var rail=document.getElementById('rail');
+  document.querySelectorAll('.arrows button').forEach(function(b){
+    b.addEventListener('click',function(){rail.scrollBy({left:+b.dataset.dir*260,behavior:'smooth'});});
+  });
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var img=document.getElementById('heroimg'), ticking=false;
+  function par(){var r=img.parentNode.getBoundingClientRect();var p=Math.max(-1,Math.min(1,r.top/window.innerHeight));img.style.transform='translateY('+(p*-6-6)+'%)';ticking=false;}
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(par);ticking=true;}},{passive:true});
+  par();
+})();
+</script>
+</body>
+</html>
