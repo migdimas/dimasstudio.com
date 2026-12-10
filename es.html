@@ -213,6 +213,27 @@
     .form-msg.ok { background: #eaf6ee; color: #1a7f37; }
     .form-msg.ko { background: #fdecea; color: #b3261e; }
     .form-msg.show { display: block; }
+    /* Formulaire accessible de partout : bouton flottant + panneau */
+    .fab { position: fixed; right: 24px; bottom: 24px; z-index: 70; display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; border-radius: 980px;
+      background: var(--ink); color: #fff; font-size: 15px; font-weight: 600; box-shadow: 0 14px 40px -12px rgba(0,0,0,.45);
+      transition: transform .35s var(--ease), opacity .35s var(--ease); }
+    .fab i { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); }
+    .fab:hover { transform: translateY(-2px); }
+    .fab.cache { opacity: 0; transform: translateY(16px); pointer-events: none; }
+    @media (max-width: 760px) { .fab { display: none; } }
+    .ecrire { position: fixed; inset: 0 0 0 auto; margin: 0; width: min(520px, 100vw); max-width: 100vw; height: 100dvh; max-height: 100dvh; border: 0; padding: 56px 40px 32px;
+      background: #fff; color: var(--ink); overflow-y: auto; box-shadow: -20px 0 60px rgba(0,0,0,.18); }
+    .ecrire[open] { animation: ecrireEntre .38s var(--out, ease) both; }
+    @keyframes ecrireEntre { from { transform: translateX(40px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .ecrire::backdrop { background: rgba(10,10,20,.45); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+    .ecrire-x { position: absolute; top: 14px; right: 16px; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: #fff; font-size: 24px; line-height: 1; cursor: pointer; color: var(--ink); }
+    .ecrire-titre { font-size: 30px; font-weight: 600; letter-spacing: -.03em; line-height: 1.1; margin-bottom: 10px; padding-right: 40px; }
+    .ecrire-sub { color: var(--ink-2); font-size: 15.5px; margin-bottom: 24px; }
+    .ecrire form { display: grid; gap: 16px; }
+    .ecrire-alt { margin-top: 22px; font-size: 14px; color: var(--ink-2); }
+    .ecrire-alt a { color: var(--accent); }
+    @media (max-width: 600px) { .ecrire { padding: 56px 20px 28px; } }
+    @media (prefers-reduced-motion: reduce) { .ecrire[open] { animation: none; } .fab { transition: none; } }
 
     .cta-band { padding: 120px 0; text-align: center; }
     .cta-band .headline { max-width: 800px; margin-inline: auto; }
@@ -273,9 +294,9 @@
     /* Les points des titres deviennent le point bleu du logo */
     .pt { position: relative; color: transparent; margin-left: .07em; visibility: hidden; }
     .pt::after { visibility: visible; }
-    .pt::after { content: ""; position: absolute; left: 50%; bottom: .205em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%;
+    .pt::after { content: ""; position: absolute; left: 50%; bottom: .25em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%;
       background: var(--c, var(--accent));
-      transform-origin: 50% 100%; transform: scale(var(--sx, 1), var(--sy, 1));
+      transform-origin: 0 100%; transform: scale(var(--sx, 1), var(--sy, 1));
       transition: transform var(--tt, .11s) cubic-bezier(.3, 1.5, .5, 1), background-color .06s linear; }
 
     /* Exemples : rideau qui s'ouvre, image qui se pose */
@@ -311,7 +332,7 @@
       background: var(--ia); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
       animation: iaFlux 7s linear infinite; }
     @keyframes iaFlux { from { background-position: 0% 50%; } to { background-position: 300% 50%; } }
-    .ia-title .pt { margin-left: .06em; }
+    .ia-title .pt { margin-left: .17em; }
     .ia-voice { display: flex; justify-content: center; align-items: center; height: 40px; margin-bottom: 22px; }
     .curseur { display: block; width: 4px; height: 38px; border-radius: 999px; background: var(--cc, #e9e9f2);
       transition: width .26s cubic-bezier(.3, 1.3, .5, 1), height .26s cubic-bezier(.3, 1.3, .5, 1), background-color .2s linear, opacity .08s linear; }
@@ -623,6 +644,16 @@
 
   </main>
 
+  <a href="#contact" class="fab" id="fab" data-track="cta_fab"><i></i>Escríbenos</a>
+
+  <dialog class="ecrire" id="ecrire" aria-labelledby="ecrire-titre" data-lenis-prevent>
+    <button type="button" class="ecrire-x" id="ecrire-x" aria-label="Cerrar">×</button>
+    <h2 class="ecrire-titre" id="ecrire-titre">Ve tu sitio web antes de pagar.</h2>
+    <p class="ecrire-sub">Cuéntanos en pocas líneas a qué se dedica tu empresa. Te mostramos una primera maqueta en menos de 48 horas.</p>
+    <div id="ecrire-place"></div>
+    <p class="ecrire-alt"><a href="tel:+15148866569" data-track="tel_dlg">514 886-6569</a> · <a href="sms:+15148866569" data-track="sms_dlg">Escríbenos por SMS</a> · <a href="mailto:info@dimasstudio.com" data-track="mail_dlg">info@dimasstudio.com</a></p>
+  </dialog>
+
   <div class="mbar" aria-label="Contacto rápido">
     <a href="tel:+15148866569" data-track="tel_bar">Llamar</a>
     <a href="sms:+15148866569" data-track="sms_bar">SMS</a>
@@ -854,6 +885,32 @@
         });
       }, { passive: true });
     }
+
+    // Formulaire accessible de partout : tout lien « #contact » ouvre le panneau avec le vrai formulaire
+    (function () {
+      var dlg = document.getElementById('ecrire'), place = document.getElementById('ecrire-place');
+      var formEl = document.getElementById('contact-form'), maison = formEl.parentNode, fab = document.getElementById('fab');
+      if (!dlg || typeof dlg.showModal !== 'function') return;   // vieux navigateur : les liens défilent vers la section
+      function ouvrir() {
+        place.appendChild(formEl); dlg.showModal();
+        setTimeout(function () { var n = document.getElementById('name'); if (n) n.focus(); }, 60);
+      }
+      dlg.addEventListener('close', function () { maison.appendChild(formEl); });
+      document.getElementById('ecrire-x').addEventListener('click', function () { dlg.close(); });
+      dlg.addEventListener('click', function (ev) { if (ev.target === dlg) dlg.close(); });
+      document.addEventListener('click', function (ev) {
+        var a = ev.target.closest && ev.target.closest('a[href="#contact"]');
+        if (!a || dlg.open) return;
+        ev.preventDefault(); ev.stopPropagation();
+        var tr = a.getAttribute('data-track'); if (tr) track(tr);
+        var m = document.getElementById('mobile-menu'); if (m) m.classList.remove('open'); var bg = document.querySelector('.burger'); if (bg) bg.setAttribute('aria-expanded', 'false');
+        ouvrir();
+      }, true);
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) { es.forEach(function (e) { fab.classList.toggle('cache', e.isIntersecting); }); }, { threshold: 0.15 })
+          .observe(document.getElementById('contact'));
+      }
+    })();
 
     // Formulaire : envoi réel, confirmation seulement après réponse du serveur
     var form = document.getElementById('contact-form');

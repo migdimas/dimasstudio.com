@@ -9,6 +9,7 @@ export const langs = {
 
 export const t = {
   fr: {
+    fab: 'Écrivez-nous', dlg_close: 'Fermer',
     nav_ai: 'Studio IA', ia_eyebrow: 'Division intelligence artificielle', ia_h2: 'Studio IA.', ia_sub: 'Notre spécialité : brancher l’intelligence artificielle sur votre entreprise. Des outils concrets qui répondent à vos clients, font le suivi à votre place et vous redonnent des heures chaque semaine.', ia1_h: 'Agents IA', ia1_p: 'Un assistant qui répond à vos clients sur votre site, par texto ou par courriel, jour et nuit, avec vos informations à vous.', ia2_h: 'Automatisations', ia2_p: 'Les tâches répétitives se font seules : demandes de soumission, relances, prises de rendez-vous, rapports.', ia3_h: 'Intégration à vos outils', ia3_p: 'L’IA branchée sur ce que vous utilisez déjà : courriel, agenda, CRM, Google, tableurs.', ia4_h: 'Accompagnement', ia4_p: 'Nous regardons avec vous par où commencer, nous installons, puis nous formons votre équipe pour qu’elle s’en serve vraiment.', ia_cta: 'Parler de mon projet IA',
     clock_label: 'Montréal et Miami · heure de l’Est', addr_mtl: '2805, rue Frégault, Montréal (Québec)', addr_mia: 'Miami, Floride',
     title: 'Dimas Studio · Création de sites web à Montréal',
@@ -115,6 +116,7 @@ export const t = {
   },
 
   en: {
+    fab: 'Write to us', dlg_close: 'Close',
     nav_ai: 'AI Studio', ia_eyebrow: 'Artificial intelligence division', ia_h2: 'AI Studio.', ia_sub: 'Our specialty: plugging artificial intelligence into your business. Practical tools that answer your customers, handle follow-ups for you and give you back hours every week.', ia1_h: 'AI agents', ia1_p: 'An assistant that answers your customers on your website, by text or by email, day and night, using your own information.', ia2_h: 'Automations', ia2_p: 'Repetitive tasks run on their own: quote requests, follow-ups, bookings, reports.', ia3_h: 'Integration with your tools', ia3_p: 'AI connected to what you already use: email, calendar, CRM, Google, spreadsheets.', ia4_h: 'Guidance', ia4_p: 'We work out with you where to start, we set it up, then we train your team so they actually use it.', ia_cta: 'Talk about my AI project',
     clock_label: 'Montreal & Miami · Eastern Time', addr_mtl: '2805 Frégault Street, Montreal, Quebec', addr_mia: 'Miami, Florida',
     title: 'Dimas Studio · Website Design in Montreal',
@@ -221,6 +223,7 @@ export const t = {
   },
 
   es: {
+    fab: 'Escríbenos', dlg_close: 'Cerrar',
     nav_ai: 'Estudio IA', ia_eyebrow: 'División de inteligencia artificial', ia_h2: 'Estudio IA.', ia_sub: 'Nuestra especialidad: conectar la inteligencia artificial a tu empresa. Herramientas concretas que responden a tus clientes, hacen el seguimiento por ti y te devuelven horas cada semana.', ia1_h: 'Agentes IA', ia1_p: 'Un asistente que responde a tus clientes en tu sitio, por SMS o por correo, día y noche, con tu propia información.', ia2_h: 'Automatizaciones', ia2_p: 'Las tareas repetitivas se hacen solas: solicitudes de cotización, seguimientos, citas, informes.', ia3_h: 'Integración con tus herramientas', ia3_p: 'La IA conectada a lo que ya usas: correo, agenda, CRM, Google, hojas de cálculo.', ia4_h: 'Acompañamiento', ia4_p: 'Vemos contigo por dónde empezar, lo instalamos y luego formamos a tu equipo para que realmente lo use.', ia_cta: 'Hablar de mi proyecto de IA',
     clock_label: 'Montreal y Miami · hora del Este', addr_mtl: '2805, rue Frégault, Montreal (Quebec)', addr_mia: 'Miami, Florida',
     title: 'Dimas Studio · Diseño de sitios web en Montreal',
