@@ -18,7 +18,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/favicon.png">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Dimas Studio","description":"{{ld_desc}}","areaServed":"{{ld_area}}","telephone":"+1-514-945-2830","email":"info@dimasstudio.com","url":"https://dimasstudio.com/","priceRange":"$$"}
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Dimas Studio","description":"{{ld_desc}}","areaServed":"{{ld_area}}","telephone":"+1-514-886-6569","email":"info@dimasstudio.com","url":"https://dimasstudio.com/"}
   </script>
   <style>
     :root {
@@ -270,11 +270,10 @@
         <a href="#exemples">{{nav_examples}}</a>
         <a href="#services">{{nav_services}}</a>
         <a href="#processus">{{nav_process}}</a>
-        <a href="#tarifs">{{nav_pricing}}</a>
         <a href="#faq">{{nav_faq}}</a>
       </nav>
       <div class="nav-right">
-        <a href="tel:+15149452830" class="nav-tel" data-track="tel_nav">514 945-2830</a>
+        <a href="tel:+15148866569" class="nav-tel" data-track="tel_nav">514 886-6569</a>
         <nav class="lang" aria-label="{{lang_aria}}">{{lang_switch}}</nav>
         <a href="#contact" class="btn btn-primary nav-cta" data-track="cta_nav">{{nav_cta}}</a>
         <button class="burger" id="burger" aria-label="{{burger_open}}" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
@@ -285,10 +284,9 @@
         <a href="#exemples">{{nav_examples}}</a>
         <a href="#services">{{nav_services}}</a>
         <a href="#processus">{{nav_process}}</a>
-        <a href="#tarifs">{{nav_pricing}}</a>
         <a href="#faq">{{nav_faq}}</a>
         <a href="#contact" style="color:var(--accent)">{{nav_cta_mobile}}</a>
-        <a href="tel:+15149452830" data-track="tel_menu">514 945-2830</a>
+        <a href="tel:+15148866569" data-track="tel_menu">514 886-6569</a>
         <a href="mailto:info@dimasstudio.com" data-track="mail_menu">info@dimasstudio.com</a>
         <div class="lang lang-mobile">{{lang_switch}}</div>
       </div>
@@ -305,9 +303,8 @@
         <p class="sub">{{hero_sub}}</p>
         <div class="hero-actions">
           <a href="#contact" class="btn btn-primary" data-track="cta_hero">{{hero_cta}}</a>
-          <a href="#tarifs" class="btn btn-ghost" data-track="cta_hero_tarifs">{{hero_cta2}}</a>
+          <a href="#exemples" class="btn btn-ghost" data-track="cta_hero_exemples">{{hero_cta2}}</a>
         </div>
-        <p class="hero-price">{{hero_price}}</p>
 
         <div class="showcase reveal" id="exemples">
           <a class="shot" href="https://www.indiarosa.com/" target="_blank" rel="noopener" data-track="exemple_restaurant">
@@ -415,78 +412,6 @@
       </div>
     </section>
 
-    <!-- TARIFS -->
-    <section id="tarifs" class="section-alt">
-      <div class="wrap">
-        <div class="section-head center reveal">
-          <p class="eyebrow">{{tf_eyebrow}}</p>
-          <h2 class="headline">{{tf_h2}}</h2>
-          <p class="sub">{{tf_sub}}</p>
-        </div>
-
-        <div class="pricing" style="margin-top:56px">
-          <div class="plan featured reveal">
-            <span class="tag">{{plan_tag}}</span>
-            <p class="name">{{plan1_name}}</p>
-            <p class="desc">{{plan1_desc}}</p>
-            <div class="lines">
-              <div class="line"><div class="l">{{line_create}}<small>{{line_create_sub1}}</small></div><div class="amt">{{p1_price}}</div></div>
-              <div class="line"><div class="l">{{line_host}}<small>{{line_host_sub}}</small></div><div class="amt">{{p1_month}}<small>{{per_month}}</small></div></div>
-            </div>
-            <div class="total"><span>{{first_year}}</span><b>{{p1_total}}</b></div>
-            <div class="pay"><b>{{pay_or}}</b>{{p1_pay0}}<br>{{p1_payyear}}</div>
-            <ul>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p1_f1}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p1_f2}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p1_f3}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p1_f4}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p1_f5}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p1_f6}}</li>
-            </ul>
-            <a href="#contact" class="btn btn-primary" data-track="cta_plan_essentiel">{{p1_cta}}</a>
-          </div>
-
-          <div class="plan reveal">
-            <p class="name">{{plan2_name}}</p>
-            <p class="desc">{{plan2_desc}}</p>
-            <div class="lines">
-              <div class="line"><div class="l">{{line_create}}<small>{{line_create_sub2}}</small></div><div class="amt">{{p2_price}}</div></div>
-              <div class="line"><div class="l">{{line_host}}<small>{{line_host_sub}}</small></div><div class="amt">{{p2_month}}<small>{{per_month}}</small></div></div>
-            </div>
-            <div class="total"><span>{{first_year}}</span><b>{{p2_total}}</b></div>
-            <div class="pay"><b>{{pay_or}}</b>{{p2_pay0}}<br>{{p2_payyear}}</div>
-            <ul>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p2_f1}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p2_f2}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p2_f3}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p2_f4}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p2_f5}}</li>
-            </ul>
-            <a href="#contact" class="btn btn-dark" data-track="cta_plan_pro">{{p2_cta}}</a>
-          </div>
-
-          <div class="plan reveal">
-            <p class="name">{{plan3_name}}</p>
-            <p class="desc">{{plan3_desc}}</p>
-            <div class="lines">
-              <div class="line"><div class="l">{{line_create}}<small>{{line_create_sub2}}</small></div><div class="amt">{{p3_price}}</div></div>
-              <div class="line"><div class="l">{{line_host}}<small>{{line_host_sub}}</small></div><div class="amt">{{p3_month}}<small>{{per_month}}</small></div></div>
-            </div>
-            <div class="total"><span>{{first_year}}</span><b>{{p3_total}}</b></div>
-            <div class="pay"><b>{{pay_or}}</b>{{p3_pay0}}<br>{{p3_payyear}}</div>
-            <ul>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p3_f1}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p3_f2}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p3_f3}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p3_f4}}</li>
-              <li><svg viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></svg>{{p3_f5}}</li>
-            </ul>
-            <a href="#contact" class="btn btn-dark" data-track="cta_plan_commerce">{{p3_cta}}</a>
-          </div>
-        </div>
-        <p class="pricing-note">{{tf_note}}</p>
-      </div>
-    </section>
 
     <!-- FAQ -->
     <section id="faq">
@@ -541,7 +466,7 @@
             <h3>{{ct_h3}}</h3>
             <p class="lead">{{ct_lead}}</p>
             <div class="contact-meta">
-              <div><span class="muted">{{ct_phone}}</span><br><a href="tel:+15149452830" data-track="tel_contact">+1 (514) 945-2830</a> &nbsp;·&nbsp; <a href="sms:+15149452830" data-track="sms_contact">{{ct_sms}}</a></div>
+              <div><span class="muted">{{ct_phone}}</span><br><a href="tel:+15148866569" data-track="tel_contact">+1 (514) 886-6569</a> &nbsp;·&nbsp; <a href="sms:+15148866569" data-track="sms_contact">{{ct_sms}}</a></div>
               <div><span class="muted">{{ct_email}}</span><br><a href="mailto:info@dimasstudio.com" data-track="mail_contact">info@dimasstudio.com</a></div>
               <div><span class="muted">{{ct_based}}</span><br>{{ct_city}}</div>
               <div><span class="muted">{{ct_delay}}</span><br>{{ct_delay_v}}</div>
@@ -594,8 +519,8 @@
   </main>
 
   <div class="mbar" aria-label="{{mbar_aria}}">
-    <a href="tel:+15149452830" data-track="tel_bar">{{mbar_call}}</a>
-    <a href="sms:+15149452830" data-track="sms_bar">{{mbar_text}}</a>
+    <a href="tel:+15148866569" data-track="tel_bar">{{mbar_call}}</a>
+    <a href="sms:+15148866569" data-track="sms_bar">{{mbar_text}}</a>
     <a href="#contact" class="on" data-track="cta_bar">{{mbar_cta}}</a>
   </div>
 
@@ -605,7 +530,6 @@
         <img src="assets/logo-wordmark-sm.png" alt="Dimas Studio" width="600" height="100">
         <div class="foot-links">
           <a href="#exemples">{{ft_examples}}</a>
-          <a href="#tarifs">{{ft_pricing}}</a>
           <a href="#faq">{{ft_faq}}</a>
           <a href="#contact">{{ft_contact}}</a>
           <a href="#confidentialite">{{ft_privacy}}</a>
@@ -628,7 +552,7 @@
           <p>{{tm4}}</p>
         </details>
       </div>
-      <div class="foot-bottom">© <span id="year"></span> {{ft_copy}} &nbsp;·&nbsp; <a href="tel:+15149452830">+1 (514) 945-2830</a> &nbsp;·&nbsp; <a href="mailto:info@dimasstudio.com">info@dimasstudio.com</a></div>
+      <div class="foot-bottom">© <span id="year"></span> {{ft_copy}} &nbsp;·&nbsp; <a href="tel:+15148866569">+1 (514) 886-6569</a> &nbsp;·&nbsp; <a href="mailto:info@dimasstudio.com">info@dimasstudio.com</a></div>
     </div>
   </footer>
 
