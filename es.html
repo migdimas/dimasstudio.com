@@ -24,6 +24,7 @@
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"Dimas Studio","description":"Diseño de sitios web para pequeñas empresas","areaServed":"Montreal, Quebec y Miami, Florida","telephone":"+1-514-886-6569","email":"info@dimasstudio.com","url":"https://dimasstudio.com/","address":{"@type":"PostalAddress","streetAddress":"2805, rue Frégault","addressLocality":"Montréal","addressRegion":"QC","addressCountry":"CA"}}
   </script>
   <style>
+    @property --r { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
     @font-face { font-family: "Overused Grotesk"; src: url("assets/fonts/OverusedGrotesk-VF.ttf") format("truetype"); font-weight: 300 900; font-style: normal; font-display: swap; }
     :root {
       --bg: #ffffff;
@@ -271,7 +272,11 @@
     .showcase { margin-top: 80px; }
     /* Les points des titres deviennent le point bleu du logo */
     .pt { position: relative; color: transparent; margin-left: .07em; }
-    .pt::after { content: ""; position: absolute; left: 50%; bottom: .205em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%; background: var(--accent); }
+    .pt::after { content: ""; position: absolute; left: 50%; bottom: .205em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%;
+      background: conic-gradient(from var(--r), #2f6bff, #6a5cff, #b04dff, #ff5fa8, #ffb35c, #4fd1ff, #2f6bff);
+      transform-origin: 50% 100%; transform: scale(var(--sx, 1), var(--sy, 1)); filter: hue-rotate(var(--h, 0deg));
+      transition: transform var(--tt, .11s) cubic-bezier(.3, 1.5, .5, 1), filter var(--tt, .11s) linear, --r var(--tt, .11s) linear; }
+    .pt.repos::after { background: var(--accent); }
 
     /* Exemples : rideau qui s'ouvre, image qui se pose */
     @keyframes rideau { from { clip-path: inset(100% 0 0 0 round 16px); } to { clip-path: inset(0 0 0 0 round 16px); } }
@@ -287,6 +292,44 @@
     .btn-primary::after, .btn-light::after { content: "→"; display: inline-block; transition: transform .35s var(--out); }
     .btn-primary:hover::after, .btn-light:hover::after { transform: translateX(4px); }
     .nav-cta::after { content: none; }
+
+    /* ===== Studio IA : lettrage aux couleurs changeantes, aura qui respire ===== */
+    :root { --ia: linear-gradient(100deg, #2f6bff 0%, #6a5cff 22%, #b04dff 42%, #ff5fa8 60%, #ffb35c 74%, #4fd1ff 88%, #2f6bff 100%); }
+    .section-ia { position: relative; overflow: hidden; background: #06060b; color: #fff; }
+    .section-ia .sec-meta { color: #a1a1b5; }
+    .section-ia .sec-meta b::before { background: #8a5cff; }
+    .section-ia .sub { color: #b9b9cc; }
+    .ia-aura { position: absolute; inset: 0; pointer-events: none; filter: blur(80px); opacity: .55; }
+    .ia-aura i { position: absolute; width: 46vw; height: 46vw; max-width: 640px; max-height: 640px; border-radius: 50%; }
+    .ia-aura i:nth-child(1) { background: #2f6bff; left: -8%; top: 8%; animation: auraA 14s ease-in-out infinite; }
+    .ia-aura i:nth-child(2) { background: #9b4dff; right: -6%; top: 22%; animation: auraB 17s ease-in-out infinite; }
+    .ia-aura i:nth-child(3) { background: #ff5fa8; left: 32%; bottom: -30%; opacity: .7; animation: auraA 20s ease-in-out infinite reverse; }
+    @keyframes auraA { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(8%,6%) scale(1.15); } }
+    @keyframes auraB { 0%,100% { transform: translate(0,0) scale(1.05); } 50% { transform: translate(-10%,-4%) scale(.9); } }
+    .section-ia .wrap { position: relative; }
+    .ia-title { font-size: clamp(64px, 12vw, 168px); font-weight: 650; letter-spacing: -.055em; line-height: .92; padding-bottom: .06em;
+      background: var(--ia); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
+      animation: iaFlux 7s linear infinite; }
+    @keyframes iaFlux { from { background-position: 0% 50%; } to { background-position: 300% 50%; } }
+    .ia-title .pt { margin-left: .06em; }
+    .ia-voice { display: flex; justify-content: center; margin-bottom: 26px; }
+    .cube { width: 30px; height: 30px; border-radius: 9px; background: conic-gradient(from 0deg, #2f6bff, #8a5cff, #ff5fa8, #ffb35c, #4fd1ff, #2f6bff);
+      animation: cubeTourne 4s linear infinite, cubeParle 1.1s ease-in-out infinite; box-shadow: 0 0 34px rgba(138,92,255,.55); }
+    @keyframes cubeTourne { to { filter: hue-rotate(360deg); } }
+    @keyframes cubeParle { 0%,100% { transform: scale(1) rotate(0deg); border-radius: 9px; } 30% { transform: scale(1.18) rotate(8deg); border-radius: 12px; } 60% { transform: scale(.92) rotate(-6deg); border-radius: 8px; } }
+    .ia-grid { margin-top: 64px; }
+    .ia-card { position: relative; border-radius: var(--radius); padding: 30px 26px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.09);
+      -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: transform .35s var(--ease), border-color .35s var(--ease), background .35s var(--ease); }
+    .ia-card:hover { transform: translateY(-4px); background: rgba(255,255,255,.07); border-color: rgba(176,77,255,.55); }
+    .ia-n { font-size: 12px; font-weight: 700; letter-spacing: .08em; background: var(--ia); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: iaFlux 7s linear infinite; }
+    .ia-card h3 { font-size: 21px; margin: 14px 0 10px; color: #fff; }
+    .ia-card p { color: #b9b9cc; font-size: 15.5px; }
+    .section-ia .hero-actions { margin-top: 56px; }
+    .btn-ia { color: #fff; background: var(--ia); background-size: 300% 100%; animation: iaFlux 7s linear infinite; box-shadow: 0 12px 40px -12px rgba(138,92,255,.7); }
+    .btn-ia::after { content: "→"; display: inline-block; transition: transform .35s var(--out); }
+    .btn-ia:hover::after { transform: translateX(4px); }
+    .nav-links a.nav-ia span { background-image: var(--ia), var(--ia); background-size: 300% 100%, 0 1px; background-position: 0 50%, 0 100%; -webkit-background-clip: text, border-box; background-clip: text, border-box; color: transparent; animation: iaFlux 7s linear infinite; font-weight: 600; }
+    @media (prefers-reduced-motion: reduce) { .ia-title, .ia-n, .btn-ia, .cube, .ia-aura i, .nav-links a.nav-ia span { animation: none !important; } }
 
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; }
@@ -307,6 +350,7 @@
       <nav class="nav-links" aria-label="Navegación principal">
         <a href="#exemples"><span>Ejemplos</span></a>
         <a href="#services"><span>Servicios</span></a>
+        <a href="#ia" class="nav-ia"><span>Estudio IA</span></a>
         <a href="#processus"><span>Proceso</span></a>
         <a href="#faq"><span>Preguntas</span></a>
       </nav>
@@ -321,6 +365,7 @@
       <div class="wrap">
         <a href="#exemples">Ejemplos</a>
         <a href="#services">Servicios</a>
+        <a href="#ia">Estudio IA</a>
         <a href="#processus">Proceso</a>
         <a href="#faq">Preguntas</a>
         <a href="#contact" style="color:var(--accent)">Recibir mi maqueta gratis</a>
@@ -404,10 +449,30 @@
       </div>
     </section>
 
+    <!-- STUDIO IA -->
+    <section id="ia" class="section-ia">
+      <div class="ia-aura" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wrap">
+        <div class="sec-meta"><b>División de inteligencia artificial</b><i>02</i></div>
+        <div class="section-head center reveal">
+          <p class="ia-voice" aria-hidden="true"><span class="cube"></span></p>
+          <h2 class="ia-title">Estudio IA.</h2>
+          <p class="sub">Nuestra especialidad: conectar la inteligencia artificial a tu empresa. Herramientas concretas que responden a tus clientes, hacen el seguimiento por ti y te devuelven horas cada semana.</p>
+        </div>
+        <div class="grid-4 ia-grid">
+          <div class="ia-card reveal"><span class="ia-n">01</span><h3>Agentes IA</h3><p>Un asistente que responde a tus clientes en tu sitio, por SMS o por correo, día y noche, con tu propia información.</p></div>
+          <div class="ia-card reveal"><span class="ia-n">02</span><h3>Automatizaciones</h3><p>Las tareas repetitivas se hacen solas: solicitudes de cotización, seguimientos, citas, informes.</p></div>
+          <div class="ia-card reveal"><span class="ia-n">03</span><h3>Integración con tus herramientas</h3><p>La IA conectada a lo que ya usas: correo, agenda, CRM, Google, hojas de cálculo.</p></div>
+          <div class="ia-card reveal"><span class="ia-n">04</span><h3>Acompañamiento</h3><p>Vemos contigo por dónde empezar, lo instalamos y luego formamos a tu equipo para que realmente lo use.</p></div>
+        </div>
+        <div class="hero-actions reveal"><a href="#contact" class="btn btn-ia" data-track="cta_ia">Hablar de mi proyecto de IA</a></div>
+      </div>
+    </section>
+
     <!-- PROCESSUS -->
     <section id="processus" class="section-dark">
       <div class="wrap">
-        <div class="sec-meta"><b>Proceso</b><i>02</i></div>
+        <div class="sec-meta"><b>Proceso</b><i>03</i></div>
         <div class="section-head center reveal">
           <h2 class="headline">Ves tu sitio web antes de pagar.</h2>
           <p class="sub">No tienes nada que instalar ni que aprender. Nuestro equipo se ocupa de todo.</p>
@@ -436,7 +501,7 @@
     <!-- À PROPOS -->
     <section id="apropos">
       <div class="wrap-narrow">
-        <div class="sec-meta"><b>Nuestro equipo</b><i>03</i></div>
+        <div class="sec-meta"><b>Nuestro equipo</b><i>04</i></div>
         <div class="section-head center reveal">
           <h2 class="headline">Un equipo en Montreal, un solo punto de contacto.</h2>
         </div>
@@ -456,7 +521,7 @@
     <!-- FAQ -->
     <section id="faq">
       <div class="wrap-narrow">
-        <div class="sec-meta"><b>Preguntas frecuentes</b><i>04</i></div>
+        <div class="sec-meta"><b>Preguntas frecuentes</b><i>05</i></div>
         <div class="section-head center reveal">
           <h2 class="headline">Lo que nos preguntan a menudo.</h2>
         </div>
@@ -496,7 +561,7 @@
     <!-- CONTACT -->
     <section id="contact" class="section-alt">
       <div class="wrap">
-        <div class="sec-meta"><b>Maqueta gratis</b><i>05</i></div>
+        <div class="sec-meta"><b>Maqueta gratis</b><i>06</i></div>
         <div class="section-head center reveal">
           <h2 class="headline">Ve tu sitio web antes de pagar.</h2>
           <p class="sub">Cuéntanos en pocas líneas a qué se dedica tu empresa. Te mostramos una primera maqueta en menos de 48 horas.</p>
@@ -677,6 +742,35 @@
       el.classList.add('split');
     }
     document.querySelectorAll('.display, .headline').forEach(calme ? pointsSeuls : decouper);
+    document.querySelectorAll('.ia-title').forEach(pointsSeuls);
+
+    // Points vivants : chacun change de couleur et s'écrase à un rythme imprévisible, comme une voix qu'on enregistre
+    (function () {
+      var pts = document.querySelectorAll('.pt');
+      if (calme) { pts.forEach(function (p) { p.classList.add('repos'); }); return; }
+      var visibles = new Set();
+      if ('IntersectionObserver' in window) {
+        var vo = new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target); }); });
+        pts.forEach(function (p) { vo.observe(p); });
+      } else { pts.forEach(function (p) { visibles.add(p); }); }
+      function r(a, b) { return a + Math.random() * (b - a); }
+      function bouge(p) {
+        var s = p.style, attente;
+        if (document.hidden || !visibles.has(p)) { attente = 400; }
+        else if (Math.random() < 0.16) {          // silence : le point se pose, rond
+          s.setProperty('--sx', 1); s.setProperty('--sy', 1); s.setProperty('--tt', '.28s');
+          attente = r(260, 1100);
+        } else {                                   // parole : écrasé, étiré, tourné, nouvelle couleur
+          var sy = r(0.45, 1.35), sx = Math.max(0.7, Math.min(1.7, 1.55 - sy * 0.55 + r(-0.15, 0.15)));
+          s.setProperty('--sx', sx.toFixed(2)); s.setProperty('--sy', sy.toFixed(2));
+          s.setProperty('--r', Math.round(r(0, 360)) + 'deg'); s.setProperty('--h', Math.round(r(0, 360)) + 'deg');
+          s.setProperty('--tt', r(0.06, 0.16).toFixed(2) + 's');
+          attente = Math.random() < 0.7 ? r(45, 140) : r(140, 380);
+        }
+        setTimeout(function () { bouge(p); }, attente);
+      }
+      pts.forEach(function (p) { setTimeout(function () { bouge(p); }, r(0, 600)); });
+    })();
 
     // Décalage en cascade pour les cartes et les étapes
     document.querySelectorAll('.grid-4, .steps').forEach(function (g) {
