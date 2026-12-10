@@ -9,7 +9,7 @@ export const langs = {
 
 export const t = {
   fr: {
-    clock_label: 'Heure à Montréal',
+    clock_label: 'Montréal et Miami · heure de l’Est', addr_mtl: '2805, rue Frégault, Montréal (Québec)', addr_mia: 'Miami, Floride',
     title: 'Dimas Studio · Création de sites web à Montréal',
     meta_desc: 'Dimas Studio conçoit le site web de votre entreprise. Vous voyez votre maquette gratuite sous 48 h, avant de payer quoi que ce soit.',
     og_title: 'Dimas Studio · Création de sites web',
@@ -114,7 +114,7 @@ export const t = {
   },
 
   en: {
-    clock_label: 'Montreal time',
+    clock_label: 'Montreal & Miami · Eastern Time', addr_mtl: '2805 Frégault Street, Montreal, Quebec', addr_mia: 'Miami, Florida',
     title: 'Dimas Studio · Website Design in Montreal',
     meta_desc: 'Dimas Studio designs your business website. See your free mockup within 48 hours, before you pay anything.',
     og_title: 'Dimas Studio · Website Design',
@@ -219,7 +219,7 @@ export const t = {
   },
 
   es: {
-    clock_label: 'Hora en Montreal',
+    clock_label: 'Montreal y Miami · hora del Este', addr_mtl: '2805, rue Frégault, Montreal (Quebec)', addr_mia: 'Miami, Florida',
     title: 'Dimas Studio · Diseño de sitios web en Montreal',
     meta_desc: 'Dimas Studio diseña el sitio web de tu empresa. Ves tu maqueta gratis en 48 h, antes de pagar nada.',
     og_title: 'Dimas Studio · Diseño de sitios web',
