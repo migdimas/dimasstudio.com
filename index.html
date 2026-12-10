@@ -123,6 +123,12 @@
     .hero { padding: 110px 0 60px; text-align: center; }
     .hero .display { max-width: 900px; margin-inline: auto; }
     .hero .sub { max-width: 660px; margin: 22px auto 0; }
+    .visuel { position: relative; margin: 64px auto 0; max-width: 1180px; border-radius: 28px; overflow: hidden; transform: scale(var(--vs, .94)); transform-origin: 50% 0;
+      box-shadow: 0 40px 90px -40px rgba(0,30,90,.45); will-change: transform; }
+    .visuel img { display: block; width: 100%; height: auto; }
+    .visuel-txt { position: absolute; left: 4.5%; bottom: 6.5%; color: #fff; font-size: clamp(22px, 3.4vw, 46px); font-weight: 600; letter-spacing: -.04em; line-height: 1; text-align: left; text-shadow: 0 2px 24px rgba(0,0,0,.35); }
+    @media (max-width: 600px) { .visuel { margin-top: 44px; border-radius: 18px; } }
+    @media (prefers-reduced-motion: reduce) { .visuel { transform: none; } }
     .hero-actions { display: flex; gap: 18px; justify-content: center; align-items: center; margin-top: 34px; flex-wrap: wrap; }
     .hero-price { margin-top: 18px; font-size: 15px; color: var(--ink-3); }
     .hero-price strong { color: var(--ink); font-weight: 600; }
@@ -411,6 +417,14 @@
           <a href="#contact" class="btn btn-primary" data-track="cta_hero">Voir ma maquette gratuite</a>
           <a href="#exemples" class="btn btn-ghost" data-track="cta_hero_exemples">Voir des exemples</a>
         </div>
+
+        <figure class="visuel" id="visuel">
+          <picture>
+            <source type="image/webp" srcset="assets/accueil-900.webp 900w, assets/accueil-1672.webp 1672w" sizes="(max-width: 1240px) 100vw, 1180px">
+            <img src="assets/accueil-1672.jpg" srcset="assets/accueil-900.jpg 900w, assets/accueil-1672.jpg 1672w" sizes="(max-width: 1240px) 100vw, 1180px" alt="Un portable minimaliste affiche un site web avec le point bleu de Dimas Studio, une main s’en approche" width="1672" height="941" fetchpriority="high">
+          </picture>
+          <figcaption class="visuel-txt">Votre site. Votre IA.</figcaption>
+        </figure>
 
         <div class="showcase" id="exemples">
           <a class="shot" href="https://www.indiarosa.com/" target="_blank" rel="noopener" data-track="exemple_restaurant" style="--i:0">
@@ -773,7 +787,15 @@
       el.classList.add('split');
     }
     document.querySelectorAll('.display, .headline').forEach(calme ? pointsSeuls : decouper);
-    document.querySelectorAll('.ia-title').forEach(pointsSeuls);
+    document.querySelectorAll('.ia-title, .visuel-txt').forEach(pointsSeuls);
+
+    // Image d'accueil : elle s'ouvre en grand à mesure qu'on descend, comme une présentation Apple
+    (function () {
+      var v = document.getElementById('visuel'); if (!v || calme) return;
+      var tic = false;
+      function maj() { tic = false; var r = v.getBoundingClientRect(), h = innerHeight; var k = Math.min(1, Math.max(0, (h - r.top) / (h * 0.9))); v.style.setProperty('--vs', (0.94 + 0.06 * k).toFixed(4)); }
+      addEventListener('scroll', function () { if (!tic) { tic = true; requestAnimationFrame(maj); } }, { passive: true }); maj();
+    })();
 
     // Points vivants : une couleur unie à la fois ; chaque écrasement ou réapparition ramène une nouvelle couleur, à un rythme imprévisible
     var COULEURS = ['#005afc', '#6a5cff', '#a347ff', '#ff4f9a', '#ff7a2f', '#12b5e8', '#18b87a'];
