@@ -124,8 +124,9 @@
     .hero-price strong { color: var(--ink); font-weight: 600; }
 
     /* Showcase (exemples) */
-    .showcase { margin: 72px auto 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
-    @media (max-width: 860px) { .showcase { grid-template-columns: 1fr; } }
+    .showcase { margin: 72px auto 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    @media (max-width: 1100px) { .showcase { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .showcase { grid-template-columns: 1fr; } }
     .shot {
       display: block; border-radius: 16px; overflow: hidden; background: #fff;
       box-shadow: 0 20px 50px -25px rgba(0,0,0,.35); border: 1px solid rgba(0,0,0,.06);
@@ -324,8 +325,12 @@
             <img src="assets/ex-monmondeamoi.gif" loading="lazy" alt="{{ex_clinic_alt}}" width="640" height="400">
             <div class="cap"><div><b>{{ex_clinic}}</b><span>{{ex_clinic_sub}}</span></div><em>{{ex_see}}</em></div>
           </a>
+          <a class="shot" href="https://www.stationlmtl.com/" target="_blank" rel="noopener" data-track="exemple_medispa">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <img src="assets/ex-stationl.gif" loading="lazy" alt="{{ex_spa_alt}}" width="640" height="400">
+            <div class="cap"><div><b>{{ex_spa}}</b><span>{{ex_spa_sub}}</span></div><em>{{ex_see}}</em></div>
+          </a>
         </div>
-        <p class="showcase-note">{{ex_note}}</p>
       </div>
     </section>
 

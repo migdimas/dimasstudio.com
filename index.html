@@ -127,8 +127,9 @@
     .hero-price strong { color: var(--ink); font-weight: 600; }
 
     /* Showcase (exemples) */
-    .showcase { margin: 72px auto 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
-    @media (max-width: 860px) { .showcase { grid-template-columns: 1fr; } }
+    .showcase { margin: 72px auto 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    @media (max-width: 1100px) { .showcase { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .showcase { grid-template-columns: 1fr; } }
     .shot {
       display: block; border-radius: 16px; overflow: hidden; background: #fff;
       box-shadow: 0 20px 50px -25px rgba(0,0,0,.35); border: 1px solid rgba(0,0,0,.06);
@@ -324,11 +325,15 @@
           </a>
           <a class="shot" href="https://monmondeamoi.ca/" target="_blank" rel="noopener" data-track="exemple_clinique">
             <div class="bar"><i></i><i></i><i></i></div>
-            <img src="assets/ex-monmondeamoi.gif" loading="lazy" alt="Site de la clinique Mon Monde à Moi, réalisé par Dimas Studio, défilement de la page d’accueil" width="640" height="400">
+            <img src="assets/ex-monmondeamoi.gif" loading="lazy" alt="Site de la clinique Mon Monde à Moi, défilement de la page d’accueil" width="640" height="400">
             <div class="cap"><div><b>Clinique</b><span>Mon Monde à Moi, Terrebonne</span></div><em>Voir ›</em></div>
           </a>
+          <a class="shot" href="https://www.stationlmtl.com/" target="_blank" rel="noopener" data-track="exemple_medispa">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <img src="assets/ex-stationl.gif" loading="lazy" alt="Site de la clinique Station L Médispa, défilement de la page d’accueil" width="640" height="400">
+            <div class="cap"><div><b>Médispa</b><span>Station L Médispa, Westmount</span></div><em>Voir ›</em></div>
+          </a>
         </div>
-        <p class="showcase-note">Trois sites qui illustrent le niveau visé pour chaque secteur : restaurant, entrepreneur, clinique. Le site de Mon Monde à Moi est une réalisation de notre équipe.</p>
       </div>
     </section>
 
