@@ -238,7 +238,7 @@
     /* Menu numéroté : ¹ Exemples / ² Services / ... */
     .nav-links { counter-reset: nav; gap: 10px; align-items: baseline; }
     .nav-links a { counter-increment: nav; text-transform: uppercase; letter-spacing: .04em; font-size: 12px; position: relative; padding: 4px 0; }
-    .nav-links a::before { content: counter(nav) "."; font-size: 8px; vertical-align: super; margin-right: 4px; color: var(--ink-3); }
+    .nav-links a::before { content: counter(nav); font-size: 9px; font-weight: 700; vertical-align: super; margin-right: 4px; color: var(--accent); }
     .nav-links a:not(:last-child)::after { content: "/"; margin-left: 10px; color: var(--ink-3); }
     .nav-links a span { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .45s var(--out); }
     .nav-links a:hover span { background-size: 100% 1px; }
@@ -267,7 +267,7 @@
     .hero-meta-top { margin: 26px 0 72px; }
     .showcase { margin-top: 80px; }
     /* Les points des titres deviennent le point bleu du logo */
-    .pt { position: relative; color: transparent; }
+    .pt { position: relative; color: transparent; margin-left: .07em; }
     .pt::after { content: ""; position: absolute; left: 50%; bottom: .205em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%; background: var(--accent); }
 
     /* Exemples : rideau qui s'ouvre, image qui se pose */
