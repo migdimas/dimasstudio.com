@@ -257,9 +257,62 @@
     .legal p b { color: var(--ink-2); }
     .foot-bottom { margin-top: 20px; font-size: 12px; }
 
-    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s var(--ease), transform .8s var(--ease); transition-delay: calc(var(--i, 0) * 90ms); }
     .reveal.in { opacity: 1; transform: none; }
-    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+
+    /* ===== Mouvement : défilement doux, titres qui montent mot à mot, lignes qui se tracent, rideaux sur les images ===== */
+    :root { --out: cubic-bezier(.16, 1, .3, 1); }
+    html.lenis, html.lenis body { height: auto; }
+    .lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+    /* Menu numéroté : ¹ Exemples / ² Services / ... */
+    .nav-links { counter-reset: nav; gap: 10px; align-items: baseline; }
+    .nav-links a { counter-increment: nav; text-transform: uppercase; letter-spacing: .04em; font-size: 12px; position: relative; padding: 4px 0; }
+    .nav-links a::before { content: counter(nav) "."; font-size: 8px; vertical-align: super; margin-right: 4px; color: var(--ink-3); }
+    .nav-links a:not(:last-child)::after { content: "/"; margin-left: 10px; color: var(--ink-3); }
+    .nav-links a span { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .45s var(--out); }
+    .nav-links a:hover span { background-size: 100% 1px; }
+
+    /* Titres : chaque mot monte derrière un masque */
+    .split .w { display: inline-block; overflow: hidden; vertical-align: top; padding-bottom: .1em; margin-bottom: -.1em; }
+    .split .wi { display: inline-block; transform: translateY(108%); transition: transform 1.1s var(--out); transition-delay: calc(var(--d, 0) * 60ms); }
+    .split.in .wi { transform: none; }
+
+    /* Rangée d'étiquette de section, avec une ligne qui se trace */
+    .sec-meta { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 13px; color: var(--ink-2); padding-bottom: 16px; margin-bottom: 64px; position: relative; text-align: left; }
+    .sec-meta::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; opacity: .3; transform: scaleX(0); transform-origin: left; transition: transform 1.6s var(--out); }
+    .sec-meta.in::after { transform: scaleX(1); }
+    .sec-meta b { font-weight: 500; }
+    .sec-meta b::before { content: ""; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); margin-right: 10px; vertical-align: middle; }
+    .sec-meta i { font-style: normal; font-size: 11px; font-weight: 600; width: 32px; height: 32px; border: 1px solid currentColor; border-radius: 50%; display: grid; place-items: center; opacity: .75; }
+    .section-dark .sec-meta { color: #a1a1a6; }
+
+    /* Horloge de Montréal sous le héros */
+    .hero-meta { display: flex; justify-content: space-between; gap: 16px; margin-top: 64px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); }
+    .hero-meta span b { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .hero-meta + .showcase { margin-top: 28px; }
+
+    /* Exemples : rideau qui s'ouvre, image qui se pose */
+    @keyframes rideau { from { clip-path: inset(100% 0 0 0 round 16px); } to { clip-path: inset(0 0 0 0 round 16px); } }
+    .showcase:not(.in) .shot { clip-path: inset(100% 0 0 0 round 16px); }
+    .showcase.in .shot { animation: rideau 1.3s var(--out) backwards; animation-delay: calc(var(--i, 0) * 130ms); }
+    .shot img { transform: scale(1.14); transition: transform 1.8s var(--out), filter .45s var(--ease); transition-delay: calc(var(--i, 0) * 130ms), 0s; }
+    .showcase.in .shot img { transform: none; }
+    .showcase.in .shot:hover img { transform: scale(1.04); filter: brightness(.82); transition-delay: 0s; }
+    .shot .cap em { transition: transform .35s var(--out); }
+    .shot:hover .cap em { transform: translateX(4px); }
+
+    /* Boutons : la flèche avance au survol */
+    .btn-primary::after, .btn-light::after { content: "→"; display: inline-block; transition: transform .35s var(--out); }
+    .btn-primary:hover::after, .btn-light:hover::after { transform: translateX(4px); }
+    .nav-cta::after { content: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; }
+      .split .wi, .shot img { transform: none !important; transition: none !important; }
+      .sec-meta::after { transform: none; transition: none; }
+      .showcase .shot { clip-path: none !important; animation: none !important; }
+    }
   </style>
 </head>
 <body>
@@ -270,10 +323,10 @@
         <img src="assets/logo-wordmark-sm.png" alt="Dimas Studio" width="600" height="100">
       </a>
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#exemples">Ejemplos</a>
-        <a href="#services">Servicios</a>
-        <a href="#processus">Proceso</a>
-        <a href="#faq">Preguntas</a>
+        <a href="#exemples"><span>Ejemplos</span></a>
+        <a href="#services"><span>Servicios</span></a>
+        <a href="#processus"><span>Proceso</span></a>
+        <a href="#faq"><span>Preguntas</span></a>
       </nav>
       <div class="nav-right">
         <a href="tel:+15148866569" class="nav-tel" data-track="tel_nav">514 886-6569</a>
@@ -309,23 +362,24 @@
           <a href="#exemples" class="btn btn-ghost" data-track="cta_hero_exemples">Ver ejemplos</a>
         </div>
 
-        <div class="showcase reveal" id="exemples">
-          <a class="shot" href="https://www.indiarosa.com/" target="_blank" rel="noopener" data-track="exemple_restaurant">
+        <div class="hero-meta" aria-hidden="true"><span>Hora en Montreal <b id="clock">--:--:--</b></span><span>Montreal · Miami</span></div>
+        <div class="showcase" id="exemples">
+          <a class="shot" href="https://www.indiarosa.com/" target="_blank" rel="noopener" data-track="exemple_restaurant" style="--i:0">
             <div class="bar"><i></i><i></i><i></i></div>
             <img src="assets/ex-indiarosa.gif" loading="lazy" alt="Sitio web del restaurante India Rosa, recorrido de la página de inicio" width="640" height="400">
             <div class="cap"><div><b>Restaurante</b><span>India Rosa, Montreal y Brossard</span></div><em>Ver ›</em></div>
           </a>
-          <a class="shot" href="https://www.klimbo.co/" target="_blank" rel="noopener" data-track="exemple_entrepreneur">
+          <a class="shot" href="https://www.klimbo.co/" target="_blank" rel="noopener" data-track="exemple_entrepreneur" style="--i:1">
             <div class="bar"><i></i><i></i><i></i></div>
             <img src="assets/ex-klimbo.gif" loading="lazy" alt="Página de presentación Klimbo K01 y K02, recorrido de la página" width="640" height="400">
             <div class="cap"><div><b>Contratista</b><span>Klimbo, escalones retráctiles</span></div><em>Ver ›</em></div>
           </a>
-          <a class="shot" href="https://monmondeamoi.ca/" target="_blank" rel="noopener" data-track="exemple_clinique">
+          <a class="shot" href="https://monmondeamoi.ca/" target="_blank" rel="noopener" data-track="exemple_clinique" style="--i:2">
             <div class="bar"><i></i><i></i><i></i></div>
             <img src="assets/ex-monmondeamoi.gif" loading="lazy" alt="Sitio web de la clínica Mon Monde à Moi, recorrido de la página de inicio" width="640" height="400">
             <div class="cap"><div><b>Clínica</b><span>Mon Monde à Moi, Terrebonne</span></div><em>Ver ›</em></div>
           </a>
-          <a class="shot" href="https://www.stationlmtl.com/" target="_blank" rel="noopener" data-track="exemple_medispa">
+          <a class="shot" href="https://www.stationlmtl.com/" target="_blank" rel="noopener" data-track="exemple_medispa" style="--i:3">
             <div class="bar"><i></i><i></i><i></i></div>
             <img src="assets/ex-stationl.gif" loading="lazy" alt="Sitio web de la clínica Station L Medispa, recorrido de la página de inicio" width="640" height="400">
             <div class="cap"><div><b>Medispa</b><span>Station L Medispa, Westmount</span></div><em>Ver ›</em></div>
@@ -337,8 +391,8 @@
     <!-- SERVICES -->
     <section id="services" class="section-alt">
       <div class="wrap">
+        <div class="sec-meta"><b>Lo que recibes</b><i>01</i></div>
         <div class="section-head center reveal">
-          <p class="eyebrow">Lo que recibes</p>
           <h2 class="headline">Todo lo necesario. Nada de más.</h2>
           <p class="sub">Un sitio claro, rápido, adaptado al teléfono, y alguien que lo cuida después de publicarlo.</p>
         </div>
@@ -370,8 +424,8 @@
     <!-- PROCESSUS -->
     <section id="processus" class="section-dark">
       <div class="wrap">
+        <div class="sec-meta"><b>Proceso</b><i>02</i></div>
         <div class="section-head center reveal">
-          <p class="eyebrow">Proceso</p>
           <h2 class="headline">Ves tu sitio web antes de pagar.</h2>
           <p class="sub">No tienes nada que instalar ni que aprender. Nuestro equipo se ocupa de todo.</p>
         </div>
@@ -399,8 +453,8 @@
     <!-- À PROPOS -->
     <section id="apropos">
       <div class="wrap-narrow">
+        <div class="sec-meta"><b>Nuestro equipo</b><i>03</i></div>
         <div class="section-head center reveal">
-          <p class="eyebrow">Nuestro equipo</p>
           <h2 class="headline">Un equipo en Montreal, un solo punto de contacto.</h2>
         </div>
         <div class="about reveal">
@@ -419,8 +473,8 @@
     <!-- FAQ -->
     <section id="faq">
       <div class="wrap-narrow">
+        <div class="sec-meta"><b>Preguntas frecuentes</b><i>04</i></div>
         <div class="section-head center reveal">
-          <p class="eyebrow">Preguntas frecuentes</p>
           <h2 class="headline">Lo que nos preguntan a menudo.</h2>
         </div>
         <div class="faq reveal">
@@ -459,8 +513,8 @@
     <!-- CONTACT -->
     <section id="contact" class="section-alt">
       <div class="wrap">
+        <div class="sec-meta"><b>Maqueta gratis</b><i>05</i></div>
         <div class="section-head center reveal">
-          <p class="eyebrow">Maqueta gratis</p>
           <h2 class="headline">Ve tu sitio web antes de pagar.</h2>
           <p class="sub">Cuéntanos en pocas líneas a qué se dedica tu empresa. Te mostramos una primera maqueta en menos de 48 horas.</p>
         </div>
@@ -559,6 +613,7 @@
     </div>
   </footer>
 
+  <script src="assets/js/lenis.min.js"></script>
   <script>
     // Adresse qui reçoit les demandes du formulaire (acheminement par FormSubmit, sans serveur).
     // À la première demande, FormSubmit envoie un courriel d'activation à cette adresse : cliquer le lien une seule fois.
@@ -598,15 +653,84 @@
     window.addEventListener('hashchange', openHashDetails);
     openHashDetails();
 
+    var calme = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Titres : découper en mots (les balises <br> et le texte gras sont conservés)
+    function decouper(el) {
+      var n = 0;
+      (function visiter(node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+          if (c.nodeType === 3) {
+            var frag = document.createDocumentFragment();
+            c.textContent.split(/([ \t\n\r]+)/).forEach(function (m) {
+              if (!m) return;
+              if (/^[ \t\n\r]+$/.test(m)) { frag.appendChild(document.createTextNode(m)); return; }
+              var w = document.createElement('span'); w.className = 'w';
+              var wi = document.createElement('span'); wi.className = 'wi'; wi.style.setProperty('--d', n++); wi.textContent = m;
+              w.appendChild(wi); frag.appendChild(w);
+            });
+            node.replaceChild(frag, c);
+          } else if (c.nodeType === 1 && c.tagName !== 'BR') { visiter(c); }
+        });
+      })(el);
+      el.classList.add('split');
+    }
+    if (!calme) document.querySelectorAll('.display, .headline').forEach(decouper);
+
+    // Décalage en cascade pour les cartes et les étapes
+    document.querySelectorAll('.grid-4, .steps').forEach(function (g) {
+      Array.prototype.forEach.call(g.children, function (c, i) { c.style.setProperty('--i', i); });
+    });
+
     // Apparition au défilement
-    var els = document.querySelectorAll('.reveal');
-    if ('IntersectionObserver' in window) {
+    var els = document.querySelectorAll('.reveal, .split, .sec-meta, .showcase');
+    if ('IntersectionObserver' in window && !calme) {
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-      }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
       els.forEach(function (el) { io.observe(el); });
     } else {
       els.forEach(function (el) { el.classList.add('in'); });
+    }
+
+    // Horloge de Montréal
+    var horloge = document.getElementById('clock');
+    if (horloge) {
+      var fmt = function () {
+        try { horloge.textContent = new Date().toLocaleTimeString('en-GB', { timeZone: 'America/Toronto', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false }); } catch (e) {}
+      };
+      fmt(); setInterval(fmt, 1000);
+    }
+
+    // Défilement doux (Lenis) et profondeur du héros
+    if (!calme && window.Lenis) {
+      var lenis = new Lenis({ duration: 1.15, easing: function (t) { return Math.min(1, 1.001 - Math.pow(2, -10 * t)); } });
+      (function boucle(t) { lenis.raf(t); requestAnimationFrame(boucle); })(0);
+      document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        a.addEventListener('click', function (ev) {
+          var id = a.getAttribute('href');
+          var cible = id.length > 1 && document.querySelector(id);
+          if (!cible || cible.tagName === 'DETAILS') return;
+          ev.preventDefault();
+          lenis.scrollTo(cible, { offset: id === '#top' ? 0 : -56 });
+          history.replaceState(null, '', id);
+        });
+      });
+    }
+    var heroTxt = document.querySelectorAll('.hero .eyebrow, .hero .display, .hero .sub, .hero-actions');
+    if (!calme && heroTxt.length) {
+      var enCours = false;
+      window.addEventListener('scroll', function () {
+        if (enCours) return; enCours = true;
+        requestAnimationFrame(function () {
+          var y = Math.min(window.scrollY, 700);
+          heroTxt.forEach(function (el, i) {
+            el.style.transform = 'translate3d(0,' + (y * (0.18 + i * 0.04)) + 'px,0)';
+            el.style.opacity = String(Math.max(0, 1 - y / 520));
+          });
+          enCours = false;
+        });
+      }, { passive: true });
     }
 
     // Formulaire : envoi réel, confirmation seulement après réponse du serveur

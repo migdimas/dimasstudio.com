@@ -9,6 +9,7 @@ export const langs = {
 
 export const t = {
   fr: {
+    clock_label: 'Heure à Montréal',
     title: 'Dimas Studio · Création de sites web à Montréal',
     meta_desc: 'Dimas Studio conçoit le site web de votre entreprise. Vous voyez votre maquette gratuite sous 48 h, avant de payer quoi que ce soit.',
     og_title: 'Dimas Studio · Création de sites web',
@@ -113,6 +114,7 @@ export const t = {
   },
 
   en: {
+    clock_label: 'Montreal time',
     title: 'Dimas Studio · Website Design in Montreal',
     meta_desc: 'Dimas Studio designs your business website. See your free mockup within 48 hours, before you pay anything.',
     og_title: 'Dimas Studio · Website Design',
@@ -217,6 +219,7 @@ export const t = {
   },
 
   es: {
+    clock_label: 'Hora en Montreal',
     title: 'Dimas Studio · Diseño de sitios web en Montreal',
     meta_desc: 'Dimas Studio diseña el sitio web de tu empresa. Ves tu maqueta gratis en 48 h, antes de pagar nada.',
     og_title: 'Dimas Studio · Diseño de sitios web',
