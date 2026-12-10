@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>AMQ Première | Viandes, poissons et fruits de mer d’ici livrés partout au Québec</title>
+<meta name="description" content="AMQ Première, épicerie locale spécialisée en viandes et fruits de mer, surgelés sous vide et livrés partout au Québec. Bœuf, volailles, porc du Québec, gibiers, poissons, fruits de mer. 1-877-217-8101.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GroceryStore",
+  "name": "AMQ Première",
+  "alternateName": "Alimentation Mon Quartier",
+  "description": "Épicerie locale spécialisée en viandes et fruits de mer, livrés partout au Québec.",
+  "url": "https://www.amqpremiere.com/",
+  "logo": "https://www.amqpremiere.com/css/img/amq-premiere-logo.png",
+  "telephone": "+1-877-217-8101",
+  "email": "service@amqpremiere.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "990 route de l’Église, suite 200",
+    "addressLocality": "Québec (Sainte-Foy)",
+    "addressRegion": "QC",
+    "postalCode": "G1V 3V5",
+    "addressCountry": "CA"
+  },
+  "areaServed": { "@type": "State", "name": "Québec" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "09:00", "closes": "17:00" }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/alimentationmonquartier",
+    "https://www.facebook.com/profile.php?id=61573062633352",
+    "https://www.youtube.com/@AlimentationMonQuartier",
+    "https://www.tiktok.com/@amqcestchezvous"
+  ]
+}
+</script>
+<style>
+:root{
+  --paper:#faf8f5; --white:#fff; --cream:#f3eee7;
+  --ink:#161616; --ink-2:#56514c; --ink-3:#8a837c; --line:#e7e1d9;
+  --red:#da1f26; --red-d:#b42126; --dark:#161616;
+  --r:16px;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --text:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font-family:var(--text);font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.02}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 24px;font-weight:600;font-size:16px;border:1.5px solid transparent;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-line{border-color:var(--ink);background:transparent}
+.btn-white{background:#fff;color:var(--ink)}
+.ico{width:18px;height:18px;flex:none}
+
+/* Bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;white-space:nowrap;overflow:hidden}
+.dimas a{text-decoration:underline;opacity:.85}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+
+/* Bandeau livraison */
+.ship{background:var(--red);color:#fff;font-size:14px;font-weight:500}
+.ship .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px;padding:6px 0}
+.ship b{font-weight:700}
+.ship a{font-weight:700;white-space:nowrap}
+
+/* En-tête */
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.9);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.hd{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;height:78px}
+.hd .logo img{height:44px;width:auto}
+.search{display:flex;align-items:center;gap:10px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:0 18px;height:48px;max-width:560px;width:100%;justify-self:center}
+.search input{border:0;background:transparent;outline:0;width:100%;font-size:16px}
+.hd-act{display:flex;align-items:center;gap:10px}
+.hd-act .acc{font-weight:600;font-size:15px;padding:10px 14px}
+.cartbtn{position:relative;display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:12px 20px;font-weight:600;cursor:pointer}
+.cartbtn .n{background:var(--red);border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px;padding:0 6px}
+.catnav{border-top:1px solid var(--line)}
+.catnav ul{list-style:none;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:8px 0}
+.catnav ul::-webkit-scrollbar{display:none}
+.catnav a{display:block;padding:8px 14px;border-radius:999px;font-weight:600;font-size:15px;white-space:nowrap}
+.catnav a:hover{background:var(--cream)}
+.catnav li:last-child a{color:var(--red)}
+
+/* Héros */
+.hero{padding:56px 0 72px}
+.hero-g{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(44px,5.6vw,78px);font-weight:800;margin:16px 0 20px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{font-size:20px;color:var(--ink-2);max-width:34ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 34px}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;max-width:560px}
+.fact{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-weight:600;font-size:15px;line-height:1.3}
+.fact svg{color:var(--red);width:22px;height:22px;flex:none}
+.bento{display:grid;grid-template-columns:1.25fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:600px}
+.bento figure{position:relative;border-radius:var(--r);overflow:hidden;background:#222}
+.bento figure img{width:100%;height:100%;object-fit:cover}
+.bento .b1{grid-row:span 2}
+.bento .b3{background:#fff;border:1px solid var(--line)}
+.bento .b3 img{object-fit:contain;padding:18px 18px 56px}
+.tag{position:absolute;left:14px;bottom:14px;right:14px;background:rgba(22,22,22,.86);color:#fff;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.35}
+.tag b{display:block;font-family:var(--display);font-size:16px;letter-spacing:-.01em}
+.b3 .tag{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.pill-new{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:999px}
+
+/* Sections */
+section{padding:88px 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px;flex-wrap:wrap}
+.sh h2{font-size:clamp(34px,4vw,54px);font-weight:800;margin-top:10px}
+.sh p{color:var(--ink-2);max-width:52ch}
+.white{background:#fff}
+
+/* Catégories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/4.6;background:#1d1d1d;color:#fff;display:block}
+.cat img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.cat:hover img{transform:scale(1.04)}
+.cat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.78))}
+.cat .ct{position:absolute;left:18px;right:18px;bottom:16px;z-index:1}
+.cat h3{font-size:26px;font-weight:800}
+.cat p{font-size:15px;opacity:.9;line-height:1.35;margin-top:4px}
+.cat .go{position:absolute;top:14px;right:14px;z-index:1;width:38px;height:38px;border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center}
+.cat.light{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.cat.light img{object-fit:contain;padding:24px 24px 90px}
+.cat.light::after{display:none}
+
+/* Produits */
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font-weight:600;font-size:15px;cursor:pointer}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.sort{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--ink-2)}
+.sort select{border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;background:#fff;font-weight:600;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(0,0,0,.08)}
+.card .im{position:relative;aspect-ratio:1/1;background:#fff;border-bottom:1px solid var(--line)}
+.card .im img{width:100%;height:100%;object-fit:contain;padding:14px}
+.card .st{position:absolute;top:12px;left:12px;font-size:12px;font-weight:700;letter-spacing:.04em;padding:5px 10px;border-radius:999px;background:var(--cream);color:var(--ink-2)}
+.card .st.new{background:var(--red);color:#fff;text-transform:uppercase}
+.card .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.origin{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red-d);background:#fbeaea;border-radius:6px;padding:4px 8px}
+.card h3{font-family:var(--text);font-size:18px;font-weight:700;letter-spacing:-.01em;line-height:1.25}
+.brand{font-size:14px;color:var(--ink-3)}
+.fmt{font-size:15px;color:var(--ink-2)}
+.card .ft{margin-top:auto;padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px dashed var(--line)}
+.card .ft small{font-size:14px;color:var(--ink-2);font-weight:600}
+.add{border:0;background:var(--red);color:#fff;border-radius:999px;padding:10px 16px;font-weight:700;font-size:15px;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.add:hover{background:var(--red-d)}
+.add.ok{background:var(--ink)}
+.card.hide{display:none}
+
+/* Produit de la semaine */
+.week{background:var(--dark);color:#fff}
+.week-g{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.week .ph{position:relative;background:#fff;border-radius:24px;aspect-ratio:1/1;overflow:hidden}
+.week .ph img{width:100%;height:100%;object-fit:contain;padding:28px}
+.days{display:flex;gap:6px;margin:26px 0 8px;flex-wrap:wrap}
+.days span{border:1px solid rgba(255,255,255,.22);border-radius:10px;padding:10px 0;width:62px;text-align:center;font-weight:600;font-size:15px}
+.days span.on{background:var(--red);border-color:var(--red)}
+.week h2{font-size:clamp(34px,3.8vw,52px);font-weight:800;margin:12px 0 14px}
+.week .meta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.week .meta span{background:rgba(255,255,255,.1);border-radius:999px;padding:6px 12px;font-size:14px;font-weight:600}
+.week p{color:#cfcac4;font-size:18px;max-width:50ch}
+.week .note{font-size:14px;color:#9c968f}
+.week .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.week .btn-line{border-color:rgba(255,255,255,.5);color:#fff}
+
+/* Livraison */
+.liv-g{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}
+.liv-ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/3.2;background:#ddd}
+.liv-ph img{width:100%;height:100%;object-fit:cover}
+.liv h2{font-size:clamp(34px,4vw,54px);font-weight:800;margin:12px 0 16px}
+.liv .lead{color:var(--ink-2);font-size:19px;margin-bottom:26px}
+.rows{display:grid;gap:0;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.row .k{width:44px;height:44px;border-radius:12px;background:#fbeaea;color:var(--red);display:grid;place-items:center}
+.row b{display:block;font-size:17px}
+.row span{color:var(--ink-2);font-size:16px}
+.vac{display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:16px;margin-top:56px}
+.vac figure{border-radius:var(--r);overflow:hidden;aspect-ratio:16/11;background:#ddd;position:relative}
+.vac figure img{width:100%;height:100%;object-fit:cover}
+.vac figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border-radius:8px;padding:6px 10px;font-size:14px;font-weight:600}
+.vac .txt{background:var(--cream);border-radius:var(--r);padding:28px}
+.vac .txt h3{font-size:28px;font-weight:800;margin:8px 0 10px}
+.vac .txt p{color:var(--ink-2);font-size:16px}
+
+/* Étapes */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.step figure{aspect-ratio:16/10;overflow:hidden;background:#ddd}
+.step figure img{width:100%;height:100%;object-fit:cover}
+.step .bd{padding:22px 22px 26px}
+.step .num{font-family:var(--display);font-weight:800;font-size:44px;color:var(--red);line-height:1}
+.step h3{font-size:24px;font-weight:800;margin:10px 0 6px}
+.step p{color:var(--ink-2);font-size:16px}
+.steps-cta{display:flex;justify-content:center;gap:12px;margin-top:34px;flex-wrap:wrap}
+
+/* Avis */
+.revs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:14px}
+.stars{color:var(--red);letter-spacing:3px;font-size:18px}
+.rev q{quotes:none;font-size:16px;line-height:1.5}
+.rev .who{margin-top:auto;font-size:15px}
+.rev .who b{display:block}
+.rev .who span{color:var(--ink-3)}
+.src{margin-top:18px;font-size:14px;color:var(--ink-3)}
+
+/* Contact */
+.ct-g{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:start}
+.ct-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px}
+.ct-card h2{font-size:clamp(32px,3.6vw,46px);font-weight:800;margin:10px 0 18px}
+.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:26px}
+.line{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px}
+.line small{display:block;font-size:13px;color:var(--ink-3);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.line a,.line span{font-weight:700;font-size:16px}
+.shops{display:grid;grid-template-columns:repeat(2,1fr);gap:0 24px}
+.shops h3{grid-column:1/-1;font-size:22px;font-weight:800;margin-bottom:8px}
+.shop{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.shop b{font-weight:600}
+.shop a{color:var(--red-d);font-weight:600;white-space:nowrap}
+.shop em{font-style:normal;color:var(--ink-3)}
+form.ct-card label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+form.ct-card input,form.ct-card select,form.ct-card textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;background:var(--paper)}
+form.ct-card textarea{min-height:110px;resize:vertical}
+form.ct-card .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form.ct-card .btn{width:100%;justify-content:center;margin-top:20px}
+.okmsg{display:none;margin-top:14px;background:#eaf6ec;border-radius:10px;padding:12px 14px;font-weight:600;color:#1e6b33}
+
+/* Pied */
+footer{background:var(--dark);color:#d8d3cd;padding:56px 0 110px;font-size:15px}
+.ft-g{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px}
+footer img{height:46px;width:auto;margin-bottom:16px}
+footer h4{color:#fff;font-family:var(--display);font-size:18px;margin-bottom:12px}
+footer ul{list-style:none;display:grid;gap:8px}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid #2e2e2e;margin-top:40px;padding-top:20px;font-size:14px;color:#8e8882}
+
+/* Panier (non branché) */
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(400px,100%);background:#fff;z-index:60;transform:translateX(100%);transition:transform .3s,visibility .3s;display:flex;flex-direction:column;visibility:hidden}
+.drawer.open{transform:none;visibility:visible;box-shadow:-20px 0 40px rgba(0,0,0,.12)}
+.drawer .dh{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+.drawer .dh h3{font-size:24px}
+.drawer .x{border:0;background:var(--paper);border-radius:50%;width:40px;height:40px;cursor:pointer;font-size:20px}
+.drawer ul{list-style:none;flex:1;overflow:auto;padding:10px 22px}
+.drawer li{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.drawer li img{width:56px;height:56px;object-fit:contain;border:1px solid var(--line);border-radius:8px}
+.drawer .empty{color:var(--ink-3);padding:20px 0}
+.drawer .df{padding:20px 22px;border-top:1px solid var(--line);display:grid;gap:10px}
+.drawer .df p{font-size:14px;color:var(--ink-3)}
+.veil{position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:55;opacity:0;pointer-events:none;transition:opacity .3s}
+.veil.open{opacity:1;pointer-events:auto}
+
+/* Barre mobile */
+.mbar{display:none}
+
+@media (max-width:1080px){
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .revs{grid-template-columns:repeat(2,1fr)}
+  .hero-g,.week-g,.liv-g,.ct-g{grid-template-columns:1fr}
+  .bento{height:480px}
+  .vac{grid-template-columns:1fr 1fr}
+  .vac .txt{grid-column:1/-1}
+  .ft-g{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  body{font-size:17px}
+  .wrap{width:calc(100% - 32px)}
+  .dimas{font-size:11px}
+  .ship .wrap{justify-content:center;text-align:center;font-size:14px}
+  .ship a{display:none}
+  .hd{grid-template-columns:auto 1fr;height:64px;gap:12px}
+  .hd .logo img{height:36px}
+  .search{display:none}
+  .hd-act{justify-self:end}
+  .hd-act .acc{display:none}
+  .cartbtn{padding:10px 14px}
+  .cartbtn .lbl{display:none}
+  .hero{padding:32px 0 56px}
+  .hero .lead{font-size:18px}
+  .hero .ctas .btn{flex:1 1 100%;justify-content:center}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact{font-size:15px;padding:12px}
+  .bento{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:260px 200px}
+  .bento .b1{grid-row:auto;grid-column:1/-1}
+  .bento .b3 img{padding:10px 10px 64px}
+  .tag{font-size:14px}
+  section{padding:64px 0}
+  .cats{grid-template-columns:1fr 1fr;gap:10px}
+  .cat h3{font-size:21px}
+  .cat p{font-size:15px}
+  .grid{grid-template-columns:1fr 1fr;gap:10px}
+  .card .bd{padding:12px}
+  .card h3{font-size:16px}
+  .origin{font-size:11px}
+  .card .ft{flex-direction:column;align-items:stretch}
+  .add{justify-content:center}
+  .sort{display:none}
+  .chips{flex-wrap:nowrap;overflow-x:auto;width:100%;scrollbar-width:none;padding-bottom:4px}
+  .chip{white-space:nowrap}
+  .days span{width:calc((100% - 36px)/7);font-size:14px}
+  .vac{grid-template-columns:1fr}
+  .steps,.revs{grid-template-columns:1fr}
+  .lines,.shops{grid-template-columns:1fr}
+  form.ct-card .two{grid-template-columns:1fr}
+  .ct-card{padding:22px}
+  .ft-g{grid-template-columns:1fr}
+  .mbar{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+  .mbar a,.mbar button{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;padding:13px 8px;font-weight:700;font-size:16px;border:0;cursor:pointer}
+  .mbar .call{background:var(--red);color:#fff}
+  .mbar .cart{background:var(--ink);color:#fff}
+  .mbar .inv{background:var(--cream)}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour AMQ Première · aperçu non officiel</span> · <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=amq-premiere">dimasstudio.com</a></div>
+
+<div class="ship">
+  <div class="wrap">
+    <span><b>Livraison gratuite partout au Québec</b> pour nos membres · du lundi au samedi, à l’heure convenue</span>
+    <a href="tel:+18772178101">Service à la clientèle 1-877-217-8101</a>
+  </div>
+</div>
+
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#" aria-label="AMQ Première, accueil"><img src="images/logo.png" alt="AMQ Première Hugo Girard" width="360" height="124"></a>
+    <label class="search" aria-label="Rechercher">
+      <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" placeholder="Rechercher une coupe, un poisson, une marque">
+    </label>
+    <div class="hd-act">
+      <a class="acc" href="#">Mon compte</a>
+      <button class="cartbtn" type="button" data-open-cart aria-label="Ouvrir le panier">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6"/><circle cx="10" cy="20.5" r="1.3"/><circle cx="17" cy="20.5" r="1.3"/></svg>
+        <span class="lbl">Panier</span><span class="n" data-count>0</span>
+      </button>
+    </div>
+  </div>
+  <nav class="catnav" aria-label="Catégories">
+    <ul class="wrap">
+      <li><a href="#categories">Bœuf</a></li>
+      <li><a href="#categories">Volailles</a></li>
+      <li><a href="#categories">Porc du Québec</a></li>
+      <li><a href="#categories">Gibiers</a></li>
+      <li><a href="#categories">Poissons</a></li>
+      <li><a href="#categories">Fruits de mer</a></li>
+      <li><a href="#categories">Veau &amp; agneau</a></li>
+      <li><a href="#categories">Assaisonnements</a></li>
+      <li><a href="#livraison">La livraison chez vous</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- 1. Héros -->
+<section class="hero">
+  <div class="wrap hero-g">
+    <div>
+      <p class="eyebrow">Boucherie et poissonnerie en ligne</p>
+      <h1>Viandes et poissons d’ici, <em>livrés chez vous.</em></h1>
+      <p class="lead">Viandes, poissons et fruits de mer surgelés à leur fraîcheur optimale, emballés sous vide et livrés à votre porte, partout au Québec.</p>
+      <div class="ctas">
+        <a class="btn btn-red" href="#vedettes">Magasiner les produits
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-line" href="tel:+18772178101">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          Appeler 1-877-217-8101</a>
+      </div>
+      <div class="facts">
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Gel de prix jusqu’à 3 ans</div>
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Garantie 18 mois</div>
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Partout au Québec</div>
+        <div class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Livraison à domicile</div>
+      </div>
+    </div>
+    <div class="bento">
+      <figure class="b1">
+        <img src="images/cat-poisson.jpg" alt="Filet de poisson servi sur légumes" width="800" height="720">
+        <figcaption class="tag"><b>Votre poissonnerie</b>Des produits de la mer sélectionnés avec soin auprès des meilleurs pêcheurs.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/cat-boeuf.jpg" alt="Bœuf grillé sur le barbecue" width="560" height="945">
+        <figcaption class="tag"><b>Votre boucherie</b>Du bœuf d’exception.</figcaption>
+      </figure>
+      <figure class="b3">
+        <span class="pill-new">Nouveau</span>
+        <img src="images/p-cotelette.jpg" alt="Côtelette de longe de porc désossée, marinée Rhum et Ananas" width="640" height="640">
+        <figcaption class="tag"><b>Côtelette de porc Rhum &amp; Ananas</b>12 x 250 g</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Catégories -->
+<section class="white" id="categories">
+  <div class="wrap">
+    <div class="sh">
+      <div><p class="eyebrow">Magasinez par rayon</p><h2>Votre boucherie et votre poissonnerie, à la maison.</h2></div>
+      <p>Chaque pièce de viande et de poisson est soigneusement emballée sous vide, pour une fraîcheur et une texture exceptionnelles après décongélation.</p>
+    </div>
+    <div class="cats">
+      <a class="cat" href="#vedettes"><img src="images/cat-boeuf.jpg" alt="Bœuf" loading="lazy" width="560" height="945"><span class="go">›</span><div class="ct"><h3>Le bœuf</h3><p>Du goût, de la qualité, du bœuf d’exception.</p></div></a>
+      <a class="cat" href="#vedettes"><img src="images/cat-volailles.jpg" alt="Volailles" loading="lazy" width="560" height="945"><span class="go">›</span><div class="ct"><h3>Les volailles</h3><p>Tendre, savoureux, il sait faire l’unanimité.</p></div></a>
+      <a class="cat" href="#vedettes"><img src="images/cat-porc.jpg" alt="Porc du Québec" loading="lazy" width="560" height="945"><span class="go">›</span><div class="ct"><h3>Le porc du Québec</h3><p>Délicat, juteux, le porc sous toutes ses formes.</p></div></a>
+      <a class="cat" href="#vedettes"><img src="images/cat-gibiers.jpg" alt="Gibiers" loading="lazy" width="560" height="945"><span class="go">›</span><div class="ct"><h3>Les gibiers</h3><p>Sauvage et raffiné, pour les palais audacieux.</p></div></a>
+      <a class="cat" href="#vedettes"><img src="images/cat-poisson.jpg" alt="Poisson" loading="lazy" width="800" height="720"><span class="go">›</span><div class="ct"><h3>Le poisson</h3><p>Fraîcheur garantie, saveurs marines au rendez-vous.</p></div></a>
+      <a class="cat" href="#vedettes"><img src="images/cat-fruitsdemer.jpg" alt="Fruits de mer" loading="lazy" width="800" height="720"><span class="go">›</span><div class="ct"><h3>Les fruits de mer</h3><p>Un goût d’océan, une fraîcheur incomparable.</p></div></a>
+      <a class="cat light" href="#vedettes"><img src="images/p-bavette-veau.jpg" alt="Bifteck bavette de veau" loading="lazy" width="640" height="640"><span class="go" style="background:var(--ink);color:#fff">›</span><div class="ct"><h3>Veau &amp; agneau</h3><p style="color:var(--ink-2)">Nos spécialités.</p></div></a>
+      <a class="cat light" href="#vedettes"><img src="images/p-huile.jpg" alt="Huile d’olive verte La Belle Excuse" loading="lazy" width="640" height="640"><span class="go" style="background:var(--ink);color:#fff">›</span><div class="ct"><h3>Assaisonnements</h3><p style="color:var(--ink-2)">Huiles, vinaigres, épices et condiments.</p></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Produits vedettes -->
+<section id="vedettes">
+  <div class="wrap">
+    <div class="sh">
+      <div><p class="eyebrow">Catalogue</p><h2>Produits en vedette</h2></div>
+      <p>Des fournisseurs d’ici, producteurs et transformateurs locaux et canadiens, qui partagent nos standards de qualité et de fraîcheur.</p>
+    </div>
+    <div class="toolbar">
+      <div class="chips" role="tablist">
+        <button class="chip on" data-f="tout">Tout</button>
+        <button class="chip" data-f="boeuf">Bœuf</button>
+        <button class="chip" data-f="porc">Porc</button>
+        <button class="chip" data-f="specialites">Spécialités</button>
+        <button class="chip" data-f="assaisonnements">Assaisonnements</button>
+      </div>
+      <label class="sort">Trier :
+        <select><option>Plus récent</option><option>De A à Z</option><option>De Z à A</option></select>
+      </label>
+    </div>
+    <div class="grid">
+      <article class="card" data-c="porc">
+        <div class="im"><span class="st new">Nouveau</span><img src="images/p-cotelette.jpg" alt="Côtelette de longe de porc désossée, marinée Rhum et Ananas" loading="lazy" width="640" height="640"></div>
+        <div class="bd"><span class="origin">Porc</span><h3>Côtelette de longe de porc désossée, marinée Rhum &amp; Ananas</h3><span class="brand">Marque AMQ</span><span class="fmt">12 x 250 g</span>
+          <div class="ft"><small>Prix à la boîte</small><button class="add" data-add="Côtelette de longe de porc, Rhum &amp; Ananas" data-img="images/p-cotelette.jpg">+ Ajouter</button></div></div>
+      </article>
+      <article class="card" data-c="boeuf">
+        <div class="im"><span class="st">Disponible en succursale</span><img src="images/p-macreuse.jpg" alt="Bifteck de macreuse AAA+ 7 oz" loading="lazy" width="640" height="640"></div>
+        <div class="bd"><span class="origin">Bœuf de l’Ouest canadien</span><h3>Bift Macreuse AAA+ 7 oz</h3><span class="brand">Bœuf Angus Certifié · Produit canadien</span><span class="fmt">12 x 200 g</span>
+          <div class="ft"><small>Prix à la boîte</small><button class="add" data-add="Bift Macreuse AAA+ 7 oz" data-img="images/p-macreuse.jpg">+ Ajouter</button></div></div>
+      </article>
+      <article class="card" data-c="porc">
+        <div class="im"><span class="st">Disponible en succursale</span><img src="images/p-ossobuco.jpg" alt="Osso buco de porc à l’italienne" loading="lazy" width="640" height="640"></div>
+        <div class="bd"><span class="origin">Jeune porc du Canada</span><h3>Osso buco de porc à l’italienne</h3><span class="brand">Véritable</span><span class="fmt">Caisse</span>
+          <div class="ft"><small>Prêt à réchauffer</small><button class="add" data-add="Osso buco de porc à l’italienne" data-img="images/p-ossobuco.jpg">+ Ajouter</button></div></div>
+      </article>
+      <article class="card" data-c="specialites">
+        <div class="im"><span class="st">Disponible en succursale</span><img src="images/p-bavette-veau.jpg" alt="Bifteck bavette de veau" loading="lazy" width="640" height="640"></div>
+        <div class="bd"><span class="origin">Veau &amp; agneau</span><h3>Bifteck Bavette de veau</h3><span class="brand">Marque AMQ</span><span class="fmt">Caisse</span>
+          <div class="ft"><small>Spécialité</small><button class="add" data-add="Bifteck Bavette de veau" data-img="images/p-bavette-veau.jpg">+ Ajouter</button></div></div>
+      </article>
+      <article class="card" data-c="porc">
+        <div class="im"><span class="st">Disponible en succursale</span><img src="images/p-burger.jpg" alt="Burger Bacon Gaspor" loading="lazy" width="640" height="640"></div>
+        <div class="bd"><span class="origin">Porc</span><h3>Burger Bacon Gaspor</h3><span class="brand">Gaspor · 50 % de bacon dans la boulette</span><span class="fmt">10 x (2 x 170 g)</span>
+          <div class="ft"><small>Prix à la boîte</small><button class="add" data-add="Burger Bacon Gaspor" data-img="images/p-burger.jpg">+ Ajouter</button></div></div>
+      </article>
+      <article class="card" data-c="assaisonnements">
+        <div class="im"><span class="st">Disponible en succursale</span><img src="images/p-huile.jpg" alt="Huile d’olive verte La Belle Excuse" loading="lazy" width="640" height="640"></div>
+        <div class="bd"><span class="origin">Huiles &amp; vinaigres</span><h3>Huile d’olive verte</h3><span class="brand">La Belle Excuse</span><span class="fmt">250 ml</span>
+          <div class="ft"><small>Prix à l’unité</small><button class="add" data-add="Huile d’olive verte" data-img="images/p-huile.jpg">+ Ajouter</button></div></div>
+      </article>
+      <article class="card" data-c="assaisonnements">
+        <div class="im"><span class="st">Disponible en succursale</span><img src="images/p-vinaigre.jpg" alt="Vinaigre de feu Apothicari" loading="lazy" width="640" height="640"></div>
+        <div class="bd"><span class="origin">Épices &amp; condiments</span><h3>Vinaigre de feu</h3><span class="brand">Apothicari</span><span class="fmt">237 ml</span>
+          <div class="ft"><small>Prix à l’unité</small><button class="add" data-add="Vinaigre de feu" data-img="images/p-vinaigre.jpg">+ Ajouter</button></div></div>
+      </article>
+      <article class="card" data-c="assaisonnements">
+        <div class="im"><span class="st">Disponible en succursale</span><img src="images/p-catnip.jpg" alt="Sauce BBQ à l’érable et à la bière Catnip, Sandra Foodie" loading="lazy" width="640" height="640"></div>
+        <div class="bd"><span class="origin">Épices &amp; condiments</span><h3>Sauce BBQ à l’érable et à la bière Catnip</h3><span class="brand">Sandra Foodie</span><span class="fmt">350 ml</span>
+          <div class="ft"><small>Prix à l’unité</small><button class="add" data-add="Sauce BBQ érable et bière Catnip" data-img="images/p-catnip.jpg">+ Ajouter</button></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Produit de la semaine -->
+<section class="week">
+  <div class="wrap week-g">
+    <div class="ph"><span class="pill-new">Nouveau</span><img src="images/p-cotelette.jpg" alt="Côtelette de longe de porc désossée, marinée Rhum et Ananas, servie" loading="lazy" width="640" height="640"></div>
+    <div>
+      <p class="eyebrow">Produit de la semaine</p>
+      <h2>Côtelette de longe de porc désossée, marinée Rhum &amp; Ananas</h2>
+      <div class="meta"><span>12 x 250 g</span><span>Marque AMQ</span><span>Prix à la boîte</span></div>
+      <p>Chaque semaine, du jeudi au mercredi, un produit est offert à un prix exclusif, réservé aux membres AMQ Première dans toutes nos succursales à travers le Québec.</p>
+      <div class="days" aria-label="Semaine du jeudi au mercredi"><span class="on">Jeu</span><span class="on">Ven</span><span class="on">Sam</span><span class="on">Dim</span><span class="on">Lun</span><span class="on">Mar</span><span class="on">Mer</span></div>
+      <p class="note">Une nouvelle vedette chaque jeudi.</p>
+      <div class="ctas">
+        <button class="btn btn-red" data-add="Côtelette de longe de porc, Rhum &amp; Ananas" data-img="images/p-cotelette.jpg">Ajouter au panier</button>
+        <a class="btn btn-line" href="#invitation">Devenir membre</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Livraison -->
+<section class="liv white" id="livraison">
+  <div class="wrap">
+    <div class="liv-g">
+      <figure class="liv-ph"><img src="images/camion.jpg" alt="Camion de livraison réfrigéré AMQ Première" loading="lazy" width="1200" height="874"><figcaption class="tag"><b>De chez nous, à chez vous</b>Nos chauffeurs sillonnent les routes de la province.</figcaption></figure>
+      <div>
+        <p class="eyebrow">La livraison chez vous</p>
+        <h2>Livrée partout au Québec, à l’heure que vous avez convenue.</h2>
+        <p class="lead">Peu importe où vous êtes, vos produits arrivent directement à votre porte. Un service fiable, rapide et pratique, conçu pour vous simplifier la vie.</p>
+        <div class="rows">
+          <div class="row"><span class="k"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>Partout au Québec</b><span>Offerte à tous nos membres, peu importe la région.</span></div></div>
+          <div class="row"><span class="k"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7H8a2.5 2.5 0 1 1 0-5c3 0 4 5 4 5zm0 0h4a2.5 2.5 0 1 0 0-5c-3 0-4 5-4 5z"/></svg></span><div><b>Gratuite pour les membres</b><span>Minimum de deux livraisons incluses par an.</span></div></div>
+          <div class="row"><span class="k"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><div><b>Du lundi au samedi</b><span>Des horaires flexibles, selon vos besoins.</span></div></div>
+          <div class="row"><span class="k"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20M5 5l14 14M19 5 5 19"/></svg></span><div><b>Surgelé, emballé sous vide</b><span>Pour préserver toutes leurs qualités gustatives et nutritives.</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="vac">
+      <figure><img src="images/boite.jpg" alt="Boîte de livraison AMQ Première sur un comptoir de cuisine" loading="lazy" width="1200" height="708"><figcaption>Livré directement chez vous</figcaption></figure>
+      <figure><img src="images/sousvide.jpg" alt="Congélateurs remplis de produits sous vide en succursale" loading="lazy" width="1200" height="674"><figcaption>Plus de 70 produits exclusifs</figcaption></figure>
+      <div class="txt">
+        <p class="eyebrow">Sous vide &amp; surgelés</p>
+        <h3>Comme avoir votre boucherie à la maison.</h3>
+        <p>Viandes, poissons et fruits de mer surgelés, méticuleusement choisis et emballés sous vide pour préserver toutes leurs qualités gustatives et nutritives. Vos produits et leurs emballages sont garantis 18 mois.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Comment ça marche -->
+<section id="invitation">
+  <div class="wrap">
+    <div class="sh">
+      <div><p class="eyebrow">Comment ça marche ?</p><h2>Votre plan alimentaire en 3 étapes faciles.</h2></div>
+      <p>Dégustation offerte gratuitement et plan alimentaire personnalisé inclus. Lors de votre visite VIP, vous êtes accueilli comme un invité privilégié.</p>
+    </div>
+    <div class="steps">
+      <article class="step"><figure><img src="images/invitation.jpg" alt="Carte d’invitation VIP AMQ Première" loading="lazy" width="900" height="624"></figure><div class="bd"><span class="num">01</span><h3>Recevez votre invitation</h3><p>Votre rendez-vous est 100 % gratuit et sans engagement.</p></div></article>
+      <article class="step"><figure><img src="images/hugo.jpg" alt="Accueil en succursale AMQ Première" loading="lazy" width="1000" height="561"></figure><div class="bd"><span class="num">02</span><h3>Dégustez des produits d’ici</h3><p>Un conseiller vous fait découvrir nos produits préparés par un chef et vous explique en détail notre service.</p></div></article>
+      <article class="step"><figure><img src="images/conseillere.jpg" alt="Conseillère AMQ Première en succursale" loading="lazy" width="900" height="504"></figure><div class="bd"><span class="num">03</span><h3>Créez votre plan alimentaire</h3><p>Votre plan est personnalisé selon vos habitudes et votre budget, puis livré directement chez vous.</p></div></article>
+    </div>
+    <div class="steps-cta"><a class="btn btn-red" href="#contact">Je veux mon invitation</a><a class="btn btn-line" href="tel:+18772178101">Appeler 1-877-217-8101</a></div>
+  </div>
+</section>
+
+<!-- 7. Avis -->
+<section class="white">
+  <div class="wrap">
+    <div class="sh"><div><p class="eyebrow">Avis de clients</p><h2>Des milliers de familles à travers le Québec.</h2></div></div>
+    <div class="revs">
+      <figure class="rev"><span class="stars" aria-label="5 sur 5">★★★★★</span><q>J’ai reçu ma 1re livraison aujourd’hui et je n’en reviens toujours pas. Produits de bonne qualité. Je recommande vivement.</q><figcaption class="who"><b>Agnes Ngono</b><span>Lévis</span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 sur 5">★★★★★</span><q>Excellent produit avec un très bon rapport qualité-prix, le personnel est souriant et de bon conseil sur les produits, je recommande !</q><figcaption class="who"><b>Nicolas Dumas</b><span>Trois-Rivières</span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 sur 5">★★★★★</span><q>Un gros WoW pour le concept ! Dégustation de produits fantastiques, accueil chaleureux. Explications claires et faciles à comprendre.</q><figcaption class="who"><b>Christine Lachance</b><span>Boucherville</span></figcaption></figure>
+      <figure class="rev"><span class="stars" aria-label="5 sur 5">★★★★★</span><q>Bel endroit, très bonne dégustation, pas de pression pour acheter.</q><figcaption class="who"><b>Louise Laferrière</b><span>Mirabel</span></figcaption></figure>
+    </div>
+    <p class="src">Avis publiés sur amqpremiere.com, extraits.</p>
+  </div>
+</section>
+
+<!-- 8. Contact et succursales -->
+<section id="contact">
+  <div class="wrap ct-g">
+    <div class="ct-card">
+      <p class="eyebrow">Nous joindre</p>
+      <h2>Une question, une envie gourmande ?</h2>
+      <div class="lines">
+        <div class="line"><small>Téléphone</small><a href="tel:+18772178101">1-877-217-8101</a></div>
+        <div class="line"><small>Texto</small><a href="sms:+15818919001">1-581-891-9001</a></div>
+        <div class="line"><small>Heures</small><span>Lun. au ven., 9 h à 17 h</span></div>
+      </div>
+      <div class="shops">
+        <h3>17 succursales pour vous servir</h3>
+        <div class="shop"><span><b>Ste-Foy, QG</b> <em>990 route de l’Église</em></span><a href="tel:+14185218238">418-521-8238</a></div>
+        <div class="shop"><span><b>Québec</b> <em>Quatre-Bourgeois</em></span><a href="tel:+14186506148">418-650-6148</a></div>
+        <div class="shop"><span><b>Boucherville</b></span><a href="tel:+14506665930">450-666-5930</a></div>
+        <div class="shop"><span><b>Chicoutimi</b></span><a href="tel:+14185218240">418-521-8240</a></div>
+        <div class="shop"><span><b>Gatineau</b></span><a href="tel:+18193472686">819-347-2686</a></div>
+        <div class="shop"><span><b>Laval</b></span><a href="tel:+14506665933">450-666-5933</a></div>
+        <div class="shop"><span><b>Lévis</b></span><a href="tel:+14185218239">418-521-8239</a></div>
+        <div class="shop"><span><b>Longueuil</b></span><a href="tel:+14504428940">450-442-8940</a></div>
+        <div class="shop"><span><b>Mirabel</b></span><a href="tel:+14506665931">450-666-5931</a></div>
+        <div class="shop"><span><b>Montréal</b></span><a href="tel:+15142573730">514-257-3730</a></div>
+        <div class="shop"><span><b>Repentigny</b></span><a href="tel:+15142575246">514-257-5246</a></div>
+        <div class="shop"><span><b>Rouyn-Noranda</b></span><a href="tel:+18195699607">819-569-9607</a></div>
+        <div class="shop"><span><b>Saint-Sauveur</b></span><a href="tel:+14506665932">450-666-5932</a></div>
+        <div class="shop"><span><b>Sherbrooke</b></span><a href="tel:+18193472687">819-347-2687</a></div>
+        <div class="shop"><span><b>Trois-Rivières</b></span><a href="tel:+14185218253">418-521-8253</a></div>
+        <div class="shop"><span><b>Vaudreuil</b></span><a href="tel:+14504428941">450-442-8941</a></div>
+        <div class="shop"><span><b>Mascouche</b></span><em>Prochainement</em></div>
+      </div>
+    </div>
+    <form class="ct-card" onsubmit="event.preventDefault();this.querySelector('.okmsg').style.display='block';">
+      <p class="eyebrow">Invitation ou question</p>
+      <h2 style="font-size:clamp(28px,3vw,38px)">Réservez votre dégustation.</h2>
+      <p style="color:var(--ink-2)">Gratuite et sans engagement. Ou écrivez-nous au sujet de nos produits, de vos livraisons ou de votre expérience.</p>
+      <div class="two"><div><label for="f-nom">Nom *</label><input id="f-nom" required></div><div><label for="f-tel">Téléphone</label><input id="f-tel" type="tel"></div></div>
+      <label for="f-mail">Courriel *</label><input id="f-mail" type="email" required>
+      <label for="f-suj">Sujet *</label>
+      <select id="f-suj"><option>Je veux mon invitation</option><option>Question sur un produit</option><option>Mes prochaines livraisons</option><option>Autre</option></select>
+      <label for="f-msg">Message</label><textarea id="f-msg"></textarea>
+      <button class="btn btn-red" type="submit">Envoyer</button>
+      <p class="okmsg">Merci, maquette de démonstration</p>
+      <p style="margin-top:14px;font-size:15px;color:var(--ink-3)">Service à la clientèle : <a href="mailto:service@amqpremiere.com" style="color:var(--red-d);font-weight:600">service@amqpremiere.com</a></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft-g">
+      <div><img src="images/logo-blanc.png" alt="AMQ Première" width="360" height="124" loading="lazy"><p>Épicerie locale spécialisée en viandes et fruits de mer, livrés partout au Québec. Par des gens d’ici, pour des gens d’ici.</p></div>
+      <div><h4>Magasiner</h4><ul><li><a href="#categories">Votre boucherie</a></li><li><a href="#categories">Votre poissonnerie</a></li><li><a href="#vedettes">Produits en vedette</a></li><li><a href="#livraison">La livraison chez vous</a></li></ul></div>
+      <div><h4>AMQ Première</h4><ul><li><a href="#invitation">L’expérience</a></li><li><a href="#invitation">Les avantages d’être membre</a></li><li><a href="#contact">Succursales</a></li><li><a href="#contact">Nous joindre</a></li></ul></div>
+      <div><h4>Suivez-nous</h4><ul><li><a href="https://www.instagram.com/alimentationmonquartier">Instagram</a></li><li><a href="https://www.facebook.com/profile.php?id=61573062633352">Facebook</a></li><li><a href="https://www.youtube.com/@AlimentationMonQuartier">YouTube</a></li><li><a href="https://www.tiktok.com/@amqcestchezvous">TikTok</a></li></ul></div>
+    </div>
+    <p class="copy">Tous droits réservés © 2026 AMQ Première</p>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="call" href="tel:+18772178101"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Appeler</a>
+  <button class="cart" type="button" data-open-cart>Panier <span data-count>0</span></button>
+  <a class="inv" href="#contact">Invitation</a>
+</div>
+
+<div class="veil" data-close></div>
+<aside class="drawer" aria-label="Panier">
+  <div class="dh"><h3>Votre panier</h3><button class="x" type="button" data-close aria-label="Fermer">×</button></div>
+  <ul data-list><li class="empty" style="display:block;border:0">Votre panier est vide.</li></ul>
+  <div class="df"><p>Panier de démonstration : la commande n’est pas branchée dans cette maquette.</p><a class="btn btn-red" style="justify-content:center" href="#contact">Passer la commande</a></div>
+</aside>
+
+<script>
+(function(){
+  var items=[], list=document.querySelector('[data-list]'), drawer=document.querySelector('.drawer'), veil=document.querySelector('.veil');
+  function open(){drawer.classList.add('open');veil.classList.add('open');}
+  function close(){drawer.classList.remove('open');veil.classList.remove('open');}
+  function render(){
+    document.querySelectorAll('[data-count]').forEach(function(n){n.textContent=items.length;});
+    list.innerHTML = items.length ? items.map(function(i){return '<li><img src="'+i.img+'" alt=""><span>'+i.name+'</span></li>';}).join('') : '<li class="empty" style="display:block;border:0">Votre panier est vide.</li>';
+  }
+  document.querySelectorAll('[data-add]').forEach(function(b){
+    b.addEventListener('click',function(){
+      items.push({name:b.getAttribute('data-add'),img:b.getAttribute('data-img')});
+      render(); b.classList.add('ok'); open();
+    });
+  });
+  document.querySelectorAll('[data-open-cart]').forEach(function(b){b.addEventListener('click',open);});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close);});
+  document.querySelectorAll('.chip').forEach(function(c){
+    c.addEventListener('click',function(){
+      document.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on');}); c.classList.add('on');
+      var f=c.getAttribute('data-f');
+      document.querySelectorAll('.card').forEach(function(k){k.classList.toggle('hide', f!=='tout' && k.getAttribute('data-c')!==f);});
+    });
+  });
+})();
+</script>
+</body>
+</html>

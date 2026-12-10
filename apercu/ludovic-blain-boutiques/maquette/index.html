@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Votre marque · Produits promotionnels et vêtements corporatifs B2B (maquette de concept)</title>
+<meta name="description" content="Maquette de concept : site principal et plateforme de boutiques d’entreprise pour une entreprise québécoise de produits promotionnels et de vêtements corporatifs B2B.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f1b33'/%3E%3Crect x='18' y='18' width='28' height='28' rx='6' fill='none' stroke='%23e0703f' stroke-width='5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --bg-alt:#f4f5f8; --ink:#101828; --ink-2:#5b6474; --ink-3:#8a92a1; --line:#dde1e8;
+  --navy:#0f1b33; --navy-2:#1a2a4d; --navy-3:#2a3d66;
+  --accent:#c4552b; --accent-soft:#fbeee8; --accent-hi:#e0703f;
+  --ok:#1f8a5b; --ok-soft:#e5f4ec;
+  --radius:22px; --r-sm:12px;
+  --display:'Sora',system-ui,sans-serif; --text:'Inter Tight',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--text);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+h1,h2,h3,h4{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;font-weight:600}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:18px;height:2px;background:currentColor;border-radius:2px}
+.lead{font-size:20px;color:var(--ink-2);max-width:640px}
+.sec{padding:76px 0}
+.sec-alt{background:var(--bg-alt)}
+.sec-head{max-width:760px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(34px,4.6vw,54px);margin:14px 0 16px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.center .lead{margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:980px;padding:14px 26px;font-weight:600;font-size:16px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(196,85,43,.28)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.ph{display:inline-flex;align-items:center;gap:8px;border:1.5px dashed var(--accent);color:var(--navy);border-radius:10px;padding:5px 11px;font-family:var(--display);font-weight:700;font-size:16px;letter-spacing:-.01em}
+.ph i{width:18px;height:18px;border-radius:5px;border:3px solid var(--accent);display:block}
+.ph small{font-family:var(--text);font-weight:500;font-size:11px;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;white-space:nowrap;overflow:hidden}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+.dimas a{text-decoration:underline;text-underline-offset:2px;flex-shrink:0}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;color:var(--ink-2)}
+.nav ul a:hover{color:var(--ink)}
+.nav .acts{display:flex;gap:10px}
+.nav .btn{padding:10px 18px;font-size:14px}
+
+/* héros */
+.hero{padding:72px 0 0;text-align:center;background:radial-gradient(1000px 420px at 50% 0,#eef1f7,transparent 70%)}
+.hero h1{font-size:clamp(42px,6.6vw,78px);max-width:980px;margin:18px auto 22px;font-weight:700;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{margin:0 auto 34px}
+.hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero .note{margin-top:18px;font-size:14px;color:var(--ink-3)}
+.stage{margin:52px auto 0;max-width:1080px;position:relative;padding:0 28px}
+.stage-card{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 70%,#24365e 100%);border-radius:28px;padding:44px 44px 0;overflow:hidden;position:relative}
+.stage-card::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(224,112,63,.35),transparent 65%);right:-120px;top:-140px}
+.stage-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;position:relative;z-index:1}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+
+/* fenêtres d'interface */
+.win{background:#fff;border-radius:16px;box-shadow:0 30px 60px rgba(8,15,35,.22),0 2px 6px rgba(8,15,35,.08);overflow:hidden;text-align:left;border:1px solid rgba(15,27,51,.08)}
+.win-bar{display:flex;align-items:center;gap:10px;height:38px;padding:0 14px;background:#f3f4f7;border-bottom:1px solid var(--line)}
+.dots{display:flex;gap:6px}.dots b{width:10px;height:10px;border-radius:50%;background:#d6d9e0}
+.url{flex:1;min-width:0;height:24px;border-radius:8px;background:#fff;border:1px solid var(--line);font-size:12px;color:var(--ink-3);display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.win-body{padding:20px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:980px;padding:4px 10px;background:var(--bg-alt);color:var(--ink-2);white-space:nowrap}
+.tag.ex{background:var(--accent-soft);color:var(--accent)}
+.tag.ok{background:var(--ok-soft);color:var(--ok)}
+.tag.nv{background:#e8ecf5;color:var(--navy-3)}
+.abc{width:38px;height:38px;border-radius:10px;background:#1b6e66;color:#fff;font-family:var(--display);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0;letter-spacing:.02em}
+.abc.lg{width:58px;height:58px;border-radius:16px;font-size:18px}
+
+/* mini boutique du héros */
+.mini-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:16px}
+.mini-head .who{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
+.mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.mini-item{border:1px solid var(--line);border-radius:12px;padding:10px}
+.mini-item .pic{background:#eef4f3;border-radius:9px;height:92px;display:flex;align-items:center;justify-content:center}
+.mini-item .pic svg{height:70px}
+.mini-item p{font-size:13px;font-weight:600;margin-top:8px}
+.mini-item small{font-size:12px;color:var(--ink-3)}
+.side-stack{display:flex;flex-direction:column;gap:22px}
+.stat-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:20px;color:#fff;text-align:left}
+.stat-card h4{font-size:16px;margin-bottom:12px;font-weight:600}
+.stat-card li{list-style:none;display:flex;align-items:center;gap:10px;font-size:15px;color:#d5dbea;padding:7px 0;border-top:1px solid rgba(255,255,255,.08)}
+.stat-card li:first-child{border-top:0}
+.chk{width:20px;height:20px;border-radius:6px;background:var(--accent-hi);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.chk svg{width:12px;height:12px}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,27,51,.08)}
+.svc .ico{width:56px;height:56px;border-radius:16px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.svc .ico svg{width:30px;height:30px}
+.svc h3{font-size:24px;margin-bottom:12px}
+.svc p{color:var(--ink-2)}
+.svc ul{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:8px;font-size:15px;color:var(--ink)}
+.svc ul li{display:flex;gap:10px;align-items:flex-start}
+.svc ul li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:9px;flex-shrink:0}
+.svc.feat{background:var(--navy);color:#fff;border-color:var(--navy)}
+.svc.feat .ico{background:var(--accent)}
+.svc.feat p{color:#c6cee0}
+.svc.feat ul{color:#e7ebf5}
+
+/* étapes (section sombre) */
+.dark{background:var(--navy);color:#fff}
+.dark .eyebrow{color:var(--accent-hi)}
+.dark .lead{color:#b9c2d6}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+.step{border-top:1px solid rgba(255,255,255,.16);padding-top:26px}
+.step .n{font-family:var(--display);font-size:56px;font-weight:600;color:var(--accent-hi);letter-spacing:-.04em;line-height:1}
+.step h3{font-size:22px;margin:18px 0 10px}
+.step p{color:#b9c2d6;font-size:16px}
+
+/* aperçu plateforme */
+.demo-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.legend{display:flex;gap:8px;flex-wrap:wrap}
+.legend a{font-size:14px;font-weight:600;border:1px solid var(--line);background:#fff;border-radius:980px;padding:8px 14px;color:var(--ink-2)}
+.legend a b{color:var(--accent);margin-right:4px}
+.screen{margin-bottom:44px}
+.screen-cap{display:flex;align-items:baseline;gap:14px;margin-bottom:16px}
+.screen-cap .k{font-family:var(--display);font-weight:700;color:#fff;background:var(--accent);width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:15px;align-self:center}
+.screen-cap h3{font-size:24px}
+.screen-cap p{color:var(--ink-2);font-size:16px}
+.screen-cap div{min-width:0}
+
+/* (a) connexion */
+.login-wrap{display:grid;grid-template-columns:1fr 1fr;min-height:0}
+.login-brand{background:linear-gradient(150deg,#1b6e66,#13514b);color:#fff;padding:40px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.login-brand .abc{background:#fff;color:#1b6e66}
+.login-brand h4{font-size:30px;margin:18px 0 10px;letter-spacing:-.02em}
+.login-brand p{color:#cfe6e2;font-size:16px}
+.login-form{padding:34px 44px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.login-form h4{font-size:24px}
+.login-form .sub{color:var(--ink-2);font-size:15px;margin-top:-8px}
+.fld label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.fld .in{height:46px;border:1px solid var(--line);border-radius:11px;padding:0 14px;display:flex;align-items:center;color:var(--ink-3);font-size:15px;background:#fff}
+.fld .in.on{border-color:#1b6e66;box-shadow:0 0 0 3px rgba(27,110,102,.14);color:var(--ink)}
+.login-form .row{display:flex;justify-content:space-between;font-size:14px;color:var(--ink-2);gap:10px;flex-wrap:wrap}
+.login-form .row a{color:#1b6e66;font-weight:600}
+.btn-abc{background:#1b6e66;color:#fff;border-radius:11px;height:48px;display:flex;align-items:center;justify-content:center;font-weight:600}
+
+/* (b) boutique */
+.shop-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.shop-top .who{display:flex;align-items:center;gap:12px}
+.shop-top .who b{display:block;font-size:16px}
+.shop-top .who small{color:var(--ink-3);font-size:13px}
+.shop-top .right{display:flex;align-items:center;gap:10px}
+.cart-pill{display:flex;align-items:center;gap:8px;background:var(--navy);color:#fff;border-radius:980px;padding:8px 14px;font-size:14px;font-weight:600}
+.cart-pill em{font-style:normal;background:var(--accent-hi);border-radius:980px;padding:0 8px;font-size:12px}
+.shop-banner{margin:20px 22px 0;border-radius:14px;background:#eef4f3;padding:18px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.shop-banner b{font-family:var(--display);font-size:18px;color:#13514b}
+.shop-banner span{font-size:14px;color:#3f6b66}
+.shop-filters{display:flex;gap:8px;padding:18px 22px 0;flex-wrap:wrap}
+.shop-filters span{font-size:14px;border:1px solid var(--line);border-radius:980px;padding:6px 14px;color:var(--ink-2)}
+.shop-filters span.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 22px 24px}
+.prod{border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.prod:hover{box-shadow:0 12px 28px rgba(15,27,51,.08);transform:translateY(-2px)}
+.prod .pic{background:#f1f5f4;height:150px;display:flex;align-items:center;justify-content:center;position:relative}
+.prod .pic svg{height:96px;width:auto;margin-top:22px}
+@media (min-width:1100px){.shop-grid{grid-template-columns:repeat(6,1fr);gap:14px}.prod .foot{flex-direction:column;align-items:stretch}.prod .add{text-align:center}.prod .info{padding:12px 13px 14px}.prod h5{font-size:16px}}
+.prod .pic .tag{position:absolute;left:12px;top:12px;background:#fff}
+.prod .info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.prod h5{font-family:var(--display);font-size:17px;font-weight:600;letter-spacing:-.01em}
+.prod .meta{font-size:14px;color:var(--ink-2)}
+.sizes{display:flex;gap:6px;flex-wrap:wrap}
+.sizes i{font-style:normal;font-size:12px;border:1px solid var(--line);border-radius:7px;padding:2px 8px;color:var(--ink-2)}
+.prod .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px}
+.price{font-size:14px;font-weight:600;color:var(--ink)}
+.price small{display:block;font-size:12px;font-weight:500;color:var(--ink-3)}
+.add{background:#1b6e66;color:#fff;border-radius:980px;padding:8px 14px;font-size:14px;font-weight:600;white-space:nowrap}
+
+/* (c) panier groupé + (d) admin */
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);font-weight:600;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl td{padding:13px 12px;border-bottom:1px solid #eef0f4;vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.person{display:flex;align-items:center;gap:10px;font-weight:600}
+.av{width:30px;height:30px;border-radius:50%;background:#e8ecf5;color:var(--navy-3);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.muted{color:var(--ink-3)}
+.grp-layout{display:grid;grid-template-columns:1fr 300px;gap:0}
+.grp-main{padding:20px 22px;min-width:0}
+.grp-main h4,.grp-side h4{font-size:18px;margin-bottom:4px}
+.grp-main .sub{font-size:14px;color:var(--ink-2);margin-bottom:14px}
+.grp-side{background:#f7f8fb;border-left:1px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:14px}
+.sumrow{display:flex;justify-content:space-between;font-size:15px;gap:10px;padding:6px 0;border-bottom:1px dashed var(--line)}
+.sumrow b{font-weight:600}
+.timeline{list-style:none;display:flex;flex-direction:column;gap:10px;font-size:14px}
+.timeline li{display:flex;gap:10px;align-items:center;color:var(--ink-2)}
+.timeline li i{width:12px;height:12px;border-radius:50%;border:2px solid var(--line);flex-shrink:0}
+.timeline li.done{color:var(--ink)}
+.timeline li.done i{background:var(--ok);border-color:var(--ok)}
+.timeline li.now i{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px var(--accent-soft)}
+
+.admin{display:grid;grid-template-columns:220px 1fr;min-height:520px}
+.admin-nav{background:var(--navy);color:#cdd4e4;padding:20px 14px;display:flex;flex-direction:column;gap:4px;font-size:15px}
+.admin-nav .ph{border-color:var(--accent-hi);color:#fff;margin:0 6px 18px;font-size:14px}
+.admin-nav .ph i{border-color:var(--accent-hi);width:14px;height:14px;border-width:2px}
+.admin-nav a{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:10px}
+.admin-nav a.on{background:rgba(255,255,255,.1);color:#fff;font-weight:600}
+.admin-nav a svg{width:18px;height:18px;flex-shrink:0}
+.admin-main{padding:22px;min-width:0;background:#fbfbfd}
+.admin-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.admin-head h4{font-size:22px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.kpi small{font-size:13px;color:var(--ink-2)}
+.kpi b{display:block;font-family:var(--display);font-size:28px;font-weight:600;margin-top:4px;color:var(--ink-3)}
+.panel{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.panel-h{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);gap:10px;flex-wrap:wrap}
+.panel-h b{font-family:var(--display);font-size:16px;font-weight:600}
+.admin-two{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:16px}
+.toggle{width:36px;height:20px;border-radius:980px;background:#1b6e66;position:relative;flex-shrink:0;display:inline-block;vertical-align:middle}
+.toggle::after{content:"";position:absolute;width:16px;height:16px;border-radius:50%;background:#fff;top:2px;right:2px}
+.toggle.off{background:#cfd4dd}.toggle.off::after{right:auto;left:2px}
+.mini-shop{display:flex;align-items:center;gap:10px}
+.mini-shop .abc{width:30px;height:30px;font-size:11px;border-radius:8px}
+
+/* contrôle admin */
+.ctrl{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.ctrl-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ctrl-list li{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 18px;display:flex;gap:14px;align-items:flex-start}
+.ctrl-list li .chk{width:26px;height:26px;border-radius:8px;background:var(--accent);margin-top:2px}
+.ctrl-list li .chk svg{width:14px;height:14px}
+.ctrl-list b{display:block;font-size:17px;margin-bottom:4px}
+.ctrl-list span{font-size:15px;color:var(--ink-2)}
+.quote{margin-top:30px;border-left:3px solid var(--accent);padding:6px 0 6px 20px;color:var(--ink-2);font-size:17px}
+.quote b{display:block;color:var(--ink);font-size:14px;margin-top:8px;font-weight:600}
+
+/* grandir */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px;overflow:hidden;position:relative}
+.tile h3{font-size:24px;margin-bottom:10px}
+.tile p{color:var(--ink-2)}
+.s4{grid-column:span 4}.s2{grid-column:span 2}.s3{grid-column:span 3}
+.tile.navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tile.navy p{color:#b9c2d6}
+.shops-row{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.shops-row .sc{border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;background:#fbfbfd}
+.shops-row .sc .abc{width:30px;height:30px;font-size:11px;border-radius:8px}
+.shops-row .sc.new{border-style:dashed;border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.clicks{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.clicks div{display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 14px;font-size:15px;color:#e3e8f3}
+.clicks div b{font-family:var(--display);color:var(--accent-hi);font-size:14px;width:22px}
+.tech{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:var(--display);font-size:20px;font-weight:600;letter-spacing:-.015em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--text);font-weight:400;font-size:28px;color:var(--accent);flex-shrink:0;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--ink-2);margin-top:12px;max-width:720px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 20px 50px rgba(15,27,51,.06)}
+.contact-info{background:var(--navy);color:#fff;padding:48px 42px;display:flex;flex-direction:column;gap:22px}
+.contact-info h2{font-size:clamp(30px,3.6vw,42px)}
+.contact-info p{color:#b9c2d6}
+.contact-info ul{list-style:none;display:flex;flex-direction:column;gap:12px;font-size:16px;color:#e3e8f3}
+.contact-info ul li{display:flex;gap:12px;align-items:flex-start}
+.contact-form{padding:44px 42px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-form .full{grid-column:1/-1}
+.contact-form label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;background:#fff}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-form input:focus,.contact-form select:focus,.contact-form textarea:focus{outline:0;border-color:var(--navy);box-shadow:0 0 0 3px rgba(15,27,51,.1)}
+.opts{display:flex;gap:8px;flex-wrap:wrap}
+.opts label{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:980px;padding:8px 14px;font-weight:500;font-size:15px;margin:0;cursor:pointer}
+.opts input{width:auto}
+.merci{display:none;grid-column:1/-1;background:var(--ok-soft);color:var(--ok);border-radius:12px;padding:14px 16px;font-weight:600}
+
+footer{padding:44px 0 60px;color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+
+.reveal{opacity:1}
+
+/* responsive */
+@media (max-width:1020px){
+  .nav ul{display:none}
+  .stage-grid{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:34px 20px}
+  .shop-grid{grid-template-columns:1fr 1fr}
+  .grp-layout{grid-template-columns:1fr}
+  .grp-side{border-left:0;border-top:1px solid var(--line)}
+  .admin{grid-template-columns:1fr}
+  .admin-nav{flex-direction:row;overflow-x:auto;padding:12px;gap:4px}
+  .admin-nav .ph{display:none}
+  .admin-nav a{white-space:nowrap}
+  .admin-two{grid-template-columns:1fr}
+  .ctrl{grid-template-columns:1fr;gap:36px}
+  .s4,.s2,.s3{grid-column:span 6}
+  .contact{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .dimas{height:auto;min-height:32px;white-space:normal;flex-wrap:wrap;text-align:center;gap:2px 10px;padding:6px 12px;line-height:1.35}
+  .hero .eyebrow::before{display:none}
+  .sec{padding:76px 0}
+  .lead{font-size:18px}
+  .nav .acts .btn-ghost{display:none}
+  .hero{padding-top:64px}
+  .stage{padding:0 14px;margin-top:44px}
+  .stage-card{padding:18px 14px 0;border-radius:22px}
+  .mini-grid{grid-template-columns:1fr 1fr}
+  .mini-grid .mini-item:nth-child(n+5){display:none}
+  .steps{grid-template-columns:1fr}
+  .login-wrap{grid-template-columns:1fr;min-height:0}
+  .login-brand{padding:26px}
+  .login-form{padding:26px}
+  .shop-grid{grid-template-columns:1fr 1fr;gap:12px;padding:16px}
+  .prod .pic{height:130px}
+  .prod .pic svg{height:92px}
+  .prod .info{padding:12px}
+  .prod .foot{flex-direction:column;align-items:flex-start}
+  .shop-banner,.shop-filters{margin-left:16px;margin-right:16px;padding-left:0;padding-right:0}
+  .shop-banner{padding:14px 16px}
+  .tbl{font-size:14px}
+  .tbl th,.tbl td{padding:10px 6px}
+  .hide-m{display:none}
+  .kpis{grid-template-columns:1fr 1fr}
+  .admin-main,.grp-main{padding:16px}
+  .ctrl-list{grid-template-columns:1fr}
+  .tile{padding:24px}
+  .contact-info,.contact-form{padding:30px 22px}
+  .contact-form{grid-template-columns:1fr}
+  .screen-cap h3{font-size:21px}
+  .faq summary{font-size:18px}
+  .demo-intro{margin-bottom:30px}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette de concept préparée par Dimas Studio pour Ludovic Blain · nom et marque à venir</span><a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=ludovic-blain-boutiques">dimasstudio.com</a></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 12 12"><path d="M2.5 6.2l2.3 2.3 4.7-5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="tshirt" viewBox="0 0 120 120"><path d="M42 18 26 26 10 46l16 10 7-9v55h54V47l7 9 16-10-16-20-16-8c-3 8-10 12-18 12s-15-4-18-12z" fill="var(--c,#2a3d66)"/><path d="M42 18c3 8 10 12 18 12s15-4 18-12" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="3"/></symbol>
+    <symbol id="polo" viewBox="0 0 120 120"><path d="M44 17 26 25 10 45l16 10 7-9v56h54V46l7 9 16-10-16-20-18-8-8 14h-8z" fill="var(--c,#f4f6f9)" stroke="rgba(15,27,51,.25)" stroke-width="2"/><path d="M44 17l8 16 8-8 8 8 8-16" fill="none" stroke="rgba(15,27,51,.35)" stroke-width="2.5" stroke-linejoin="round"/><circle cx="60" cy="36" r="1.8" fill="rgba(15,27,51,.4)"/><circle cx="60" cy="44" r="1.8" fill="rgba(15,27,51,.4)"/></symbol>
+    <symbol id="cap" viewBox="0 0 120 120"><path d="M18 74c0-26 18-42 42-42s42 16 42 42z" fill="var(--c,#0f1b33)"/><path d="M14 74h92c4 0 6 3 6 6v2c0 3-3 5-6 5H50c-14 0-28-4-36-13z" fill="rgba(0,0,0,.28)"/><path d="M60 32v42M38 38c-4 10-6 22-6 36M82 38c4 10 6 22 6 36" stroke="rgba(255,255,255,.14)" stroke-width="2" fill="none"/><circle cx="60" cy="32" r="3" fill="rgba(255,255,255,.3)"/></symbol>
+    <symbol id="bottle" viewBox="0 0 120 120"><rect x="48" y="10" width="24" height="14" rx="4" fill="#24365e"/><path d="M44 30c0-4 3-6 6-6h20c3 0 6 2 6 6l4 8v68c0 5-4 8-8 8H48c-4 0-8-3-8-8V38z" fill="var(--c,#c9d3df)"/><rect x="40" y="48" width="40" height="40" fill="rgba(255,255,255,.35)"/></symbol>
+    <symbol id="hoodie" viewBox="0 0 120 120"><path d="M42 20c2-8 10-12 18-12s16 4 18 12l16 6 14 50-14 4-8-30v60H34V50l-8 30-14-4 14-50z" fill="var(--c,#3b4a63)"/><path d="M42 20c2 12 9 18 18 18s16-6 18-18" fill="rgba(0,0,0,.2)"/><path d="M44 80h32v14H44z" fill="rgba(0,0,0,.14)"/><path d="M55 38v14M65 38v14" stroke="rgba(255,255,255,.5)" stroke-width="2"/></symbol>
+    <symbol id="bag" viewBox="0 0 120 120"><path d="M42 40c0-16 8-26 18-26s18 10 18 26" fill="none" stroke="#9a8a6c" stroke-width="5"/><path d="M26 40h68l-4 68H30z" fill="var(--c,#e6dcc8)"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3 4 5 1.5 9l3 2L6 9.5V21h12V9.5l1.5 1.5 3-2L20 5l-4-2c-.7 1.6-2.2 2.5-4 2.5S8.7 4.6 8 3z" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2" fill="none" stroke="#fff" stroke-width="1.7"/><path d="M3 13h18M12 9v12M12 9c-1-3-4.5-4.5-6-3s1 3 6 3c5 0 7.5-1.5 6-3s-5 0-6 3" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3M10 20v-5h4v5" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7.5" height="7.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5zM3 7.5 12 12l9-4.5M12 12v9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7.5" cy="8.5" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h11l2-8H6.3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="9" cy="19.5" r="1.5" fill="currentColor"/><circle cx="17" cy="19.5" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.8a3.3 3.3 0 010 6.4M18 14.8c2 .7 3.2 2.4 3.6 5.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="ph" aria-label="Votre marque, espace réservé"><i></i>Votre marque <small>à venir</small></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#fonctionnement">Boutiques d’entreprise</a></li>
+      <li><a href="#plateforme">Plateforme</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="acts">
+      <a href="#plateforme" class="btn btn-ghost">Accès boutique</a>
+      <a href="#contact" class="btn btn-primary">Soumission</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. Héros -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Produits promotionnels et vêtements corporatifs B2B · Québec</span>
+    <h1>Vos couleurs, portées par <em>toute votre équipe.</em></h1>
+    <p class="lead">Vêtements à votre image, articles promotionnels et une boutique en ligne réservée à vos employés : chacun commande ce qu’il lui faut, on regroupe et on livre.</p>
+    <div class="ctas">
+      <a href="#contact" class="btn btn-primary">Demander une soumission</a>
+      <a href="#plateforme" class="btn btn-ghost">Accès boutique d’entreprise ›</a>
+    </div>
+    <p class="note">Une seule adresse pour habiller l’équipe, équiper vos événements et gérer les commandes.</p>
+  </div>
+
+  <div class="stage">
+    <div class="stage-card">
+      <div class="stage-grid">
+        <div class="win">
+          <div class="win-bar"><div class="dots"><b></b><b></b><b></b></div><div class="url">votremarque.ca/boutique/entreprise-abc</div></div>
+          <div class="win-body">
+            <div class="mini-head">
+              <div class="who"><div class="abc">ABC</div>Boutique Entreprise ABC</div>
+              <span class="tag ex">Exemple</span>
+            </div>
+            <div class="mini-grid">
+              <div class="mini-item"><div class="pic"><svg viewBox="0 0 120 120" style="--c:#1b6e66"><use href="#tshirt"/></svg></div><p>T-shirt</p><small>Prix du client</small></div>
+              <div class="mini-item"><div class="pic"><svg viewBox="0 0 120 120"><use href="#polo"/></svg></div><p>Polo</p><small>Prix du client</small></div>
+              <div class="mini-item"><div class="pic"><svg viewBox="0 0 120 120"><use href="#cap"/></svg></div><p>Casquette</p><small>Prix du client</small></div>
+              <div class="mini-item"><div class="pic"><svg viewBox="0 0 120 120"><use href="#bottle"/></svg></div><p>Gourde</p><small>Prix du client</small></div>
+              <div class="mini-item"><div class="pic"><svg viewBox="0 0 120 120"><use href="#hoodie"/></svg></div><p>Coton ouaté</p><small>Prix du client</small></div>
+              <div class="mini-item"><div class="pic"><svg viewBox="0 0 120 120"><use href="#bag"/></svg></div><p>Sac</p><small>Prix du client</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="side-stack">
+          <div class="stat-card">
+            <h4>Ce que vit l’employé</h4>
+            <ul>
+              <li><span class="chk"><svg><use href="#i-check"/></svg></span>Il se connecte à la boutique de son entreprise</li>
+              <li><span class="chk"><svg><use href="#i-check"/></svg></span>Il voit seulement les articles prévus pour lui</li>
+              <li><span class="chk"><svg><use href="#i-check"/></svg></span>Il choisit sa taille, sa couleur et commande</li>
+            </ul>
+          </div>
+          <div class="stat-card">
+            <h4>Ce que vit le gestionnaire</h4>
+            <ul>
+              <li><span class="chk"><svg><use href="#i-check"/></svg></span>Toutes les commandes en un seul envoi</li>
+              <li><span class="chk"><svg><use href="#i-check"/></svg></span>Un suivi clair, du choix à la livraison</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Services -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Services</span>
+      <h2>Trois façons de faire rayonner votre entreprise.</h2>
+      <p class="lead">Du chandail de l’équipe au cadeau client, nous vous accompagnons du choix des articles à la livraison.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc">
+        <div class="ico"><svg><use href="#i-shirt"/></svg></div>
+        <h3>Vêtements corporatifs</h3>
+        <p>Des vêtements de travail et d’équipe à votre image, pour le bureau, le chantier ou le comptoir.</p>
+        <ul><li>T-shirts, polos, cotons ouatés, casquettes</li><li>Broderie ou impression de votre logo</li><li>Tailles et coupes pour toute l’équipe</li></ul>
+      </article>
+      <article class="svc">
+        <div class="ico"><svg><use href="#i-gift"/></svg></div>
+        <h3>Produits promotionnels</h3>
+        <p>Des articles utiles qui gardent votre nom sous les yeux de vos clients et partenaires.</p>
+        <ul><li>Gourdes, sacs, articles de bureau</li><li>Trousses de bienvenue et cadeaux corporatifs</li><li>Matériel pour salons et événements</li></ul>
+      </article>
+      <article class="svc feat">
+        <div class="ico"><svg><use href="#i-store"/></svg></div>
+        <h3>Boutiques d’entreprise en ligne</h3>
+        <p>Une boutique privée pour chaque entreprise cliente, avec sa sélection, ses prix et ses options.</p>
+        <ul><li>Connexion par identifiant pour chaque employé</li><li>Commandes regroupées pour le gestionnaire</li><li>Aucun inventaire à gérer de votre côté</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Fonctionnement -->
+<section class="sec dark" id="fonctionnement">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Boutique d’entreprise</span>
+      <h2>Comment fonctionne une boutique d’entreprise.</h2>
+      <p class="lead">Fini les tableaux de tailles par courriel et les commandes éparpillées. Tout passe par un seul endroit.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>On crée votre boutique</h3><p>Votre logo, vos couleurs, la sélection d’articles choisie avec vous et les prix convenus pour votre entreprise.</p></div>
+      <div class="step"><div class="n">02</div><h3>Vos employés se connectent</h3><p>Chacun reçoit son identifiant et accède seulement à la boutique de son entreprise.</p></div>
+      <div class="step"><div class="n">03</div><h3>Ils commandent</h3><p>Taille, couleur, quantité : chaque employé fait ses choix en quelques minutes, depuis son téléphone ou son ordinateur.</p></div>
+      <div class="step"><div class="n">04</div><h3>On regroupe et on livre</h3><p>Les commandes sont réunies en une seule, validée par votre gestionnaire, puis produites et livrées ensemble.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Aperçu de la plateforme -->
+<section class="sec sec-alt" id="plateforme">
+  <div class="wrap">
+    <div class="demo-intro">
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow">Aperçu de la plateforme</span>
+        <h2>Quatre écrans, un seul système.</h2>
+        <p class="lead">Écrans de concept dessinés pour illustrer la plateforme. L’entreprise cliente et les noms sont des exemples.</p>
+      </div>
+      <nav class="legend" aria-label="Écrans">
+        <a href="#ecran-a"><b>A</b>Connexion</a>
+        <a href="#ecran-b"><b>B</b>Boutique</a>
+        <a href="#ecran-c"><b>C</b>Panier groupé</a>
+        <a href="#ecran-d"><b>D</b>Administration</a>
+      </nav>
+    </div>
+
+    <!-- A connexion -->
+    <div class="screen" id="ecran-a">
+      <div class="screen-cap"><span class="k">A</span><div><h3>Connexion employé</h3><p>Chaque entreprise a son entrée, à ses couleurs.</p></div></div>
+      <div class="win">
+        <div class="win-bar"><div class="dots"><b></b><b></b><b></b></div><div class="url">votremarque.ca/boutique/entreprise-abc/connexion</div></div>
+        <div class="login-wrap">
+          <div class="login-brand">
+            <div>
+              <span class="tag" style="background:rgba(255,255,255,.16);color:#fff">Exemple : Entreprise ABC</span>
+              <h4>Boutique des employés d’Entreprise ABC</h4>
+              <p>Vêtements et articles aux couleurs de l’entreprise, réservés à l’équipe.</p>
+            </div>
+            <div class="abc lg">ABC</div>
+          </div>
+          <div class="login-form">
+            <h4>Bonjour.</h4>
+            <p class="sub">Connectez-vous avec l’identifiant fourni par votre employeur.</p>
+            <div class="fld"><label>Nom d’utilisateur</label><div class="in on">prenom.nom</div></div>
+            <div class="fld"><label>Mot de passe</label><div class="in">••••••••••</div></div>
+            <div class="row"><span>Se souvenir de moi</span><a href="#ecran-a">Mot de passe oublié ?</a></div>
+            <div class="btn-abc">Entrer dans la boutique</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- B boutique -->
+    <div class="screen" id="ecran-b">
+      <div class="screen-cap"><span class="k">B</span><div><h3>La boutique de l’entreprise</h3><p>Seulement les articles, prix et options prévus pour ce client.</p></div></div>
+      <div class="win">
+        <div class="win-bar"><div class="dots"><b></b><b></b><b></b></div><div class="url">votremarque.ca/boutique/entreprise-abc</div></div>
+        <div class="shop-top">
+          <div class="who"><div class="abc">ABC</div><div><b>Entreprise ABC</b><small>Exemple de boutique client</small></div></div>
+          <div class="right"><span class="tag ex">Exemple</span><span class="cart-pill"><svg width="16" height="16"><use href="#i-cart"/></svg>Panier <em>3</em></span></div>
+        </div>
+        <div class="shop-banner"><div><b>Collection de l’équipe</b><br><span>Logo ABC brodé ou imprimé sur chaque article.</span></div><span class="tag ok">Boutique ouverte</span></div>
+        <div class="shop-filters"><span class="on">Tout</span><span>Vêtements</span><span>Accessoires</span><span>Événements</span></div>
+        <div class="shop-grid">
+          <article class="prod"><div class="pic"><span class="tag">Logo poitrine</span><svg viewBox="0 0 120 120" style="--c:#1b6e66"><use href="#tshirt"/></svg></div><div class="info"><h5>T-shirt de l’équipe</h5><div class="meta">Coton, logo imprimé</div><div class="sizes"><i>P</i><i>M</i><i>G</i><i>TG</i></div><div class="foot"><span class="price">Prix du client<small>fixé par l’administrateur</small></span><span class="add">Ajouter</span></div></div></article>
+          <article class="prod"><div class="pic"><span class="tag">Brodé</span><svg viewBox="0 0 120 120"><use href="#polo"/></svg></div><div class="info"><h5>Polo</h5><div class="meta">Logo brodé, deux couleurs</div><div class="sizes"><i>P</i><i>M</i><i>G</i><i>TG</i></div><div class="foot"><span class="price">Prix du client<small>fixé par l’administrateur</small></span><span class="add">Ajouter</span></div></div></article>
+          <article class="prod"><div class="pic"><span class="tag">Brodé</span><svg viewBox="0 0 120 120"><use href="#cap"/></svg></div><div class="info"><h5>Casquette</h5><div class="meta">Ajustable, logo avant</div><div class="sizes"><i>Taille unique</i></div><div class="foot"><span class="price">Prix du client<small>fixé par l’administrateur</small></span><span class="add">Ajouter</span></div></div></article>
+          <article class="prod"><div class="pic"><span class="tag">Gravé</span><svg viewBox="0 0 120 120"><use href="#bottle"/></svg></div><div class="info"><h5>Gourde</h5><div class="meta">Réutilisable, logo gravé</div><div class="sizes"><i>Argent</i><i>Marine</i></div><div class="foot"><span class="price">Prix du client<small>fixé par l’administrateur</small></span><span class="add">Ajouter</span></div></div></article>
+          <article class="prod"><div class="pic"><span class="tag">Logo dos</span><svg viewBox="0 0 120 120"><use href="#hoodie"/></svg></div><div class="info"><h5>Coton ouaté</h5><div class="meta">Capuchon, logo au dos</div><div class="sizes"><i>P</i><i>M</i><i>G</i><i>TG</i></div><div class="foot"><span class="price">Prix du client<small>fixé par l’administrateur</small></span><span class="add">Ajouter</span></div></div></article>
+          <article class="prod"><div class="pic"><span class="tag">Imprimé</span><svg viewBox="0 0 120 120"><use href="#bag"/></svg></div><div class="info"><h5>Sac fourre-tout</h5><div class="meta">Toile, logo imprimé</div><div class="sizes"><i>Naturel</i></div><div class="foot"><span class="price">Prix du client<small>fixé par l’administrateur</small></span><span class="add">Ajouter</span></div></div></article>
+        </div>
+      </div>
+    </div>
+
+    <!-- C panier groupé -->
+    <div class="screen" id="ecran-c">
+      <div class="screen-cap"><span class="k">C</span><div><h3>Le panier groupé du gestionnaire</h3><p>Les commandes des employés réunies, prêtes à valider en un envoi.</p></div></div>
+      <div class="win">
+        <div class="win-bar"><div class="dots"><b></b><b></b><b></b></div><div class="url">votremarque.ca/boutique/entreprise-abc/commande-groupee</div></div>
+        <div class="grp-layout">
+          <div class="grp-main">
+            <h4>Commande groupée · Entreprise ABC</h4>
+            <p class="sub">Exemple de commandes d’employés en attente de validation</p>
+            <table class="tbl">
+              <thead><tr><th>Employé</th><th>Article</th><th class="hide-m">Option</th><th>Qté</th><th class="hide-m">Prix</th></tr></thead>
+              <tbody>
+                <tr><td><span class="person"><span class="av">E1</span>Employé 1</span></td><td>Polo</td><td class="hide-m">M · Marine</td><td>2</td><td class="hide-m muted">Prix du client</td></tr>
+                <tr><td><span class="person"><span class="av">E1</span>Employé 1</span></td><td>Casquette</td><td class="hide-m">Unique</td><td>1</td><td class="hide-m muted">Prix du client</td></tr>
+                <tr><td><span class="person"><span class="av">E2</span>Employé 2</span></td><td>Coton ouaté</td><td class="hide-m">G · Gris</td><td>1</td><td class="hide-m muted">Prix du client</td></tr>
+                <tr><td><span class="person"><span class="av">E3</span>Employé 3</span></td><td>T-shirt</td><td class="hide-m">P · Vert</td><td>3</td><td class="hide-m muted">Prix du client</td></tr>
+                <tr><td><span class="person"><span class="av">E4</span>Employé 4</span></td><td>Gourde</td><td class="hide-m">Argent</td><td>1</td><td class="hide-m muted">Prix du client</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <aside class="grp-side">
+            <h4>Résumé</h4>
+            <div class="sumrow"><span>Employés ayant commandé</span><b>4</b></div>
+            <div class="sumrow"><span>Articles</span><b>8</b></div>
+            <div class="sumrow"><span>Total</span><b>–</b></div>
+            <div class="sumrow"><span>Livraison</span><b>Un seul envoi</b></div>
+            <ul class="timeline">
+              <li class="done"><i></i>Commandes des employés reçues</li>
+              <li class="now"><i></i>Validation par le gestionnaire</li>
+              <li><i></i>Production</li>
+              <li><i></i>Livraison groupée</li>
+            </ul>
+            <span class="btn btn-navy" style="border-radius:12px">Valider la commande groupée</span>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <!-- D administration -->
+    <div class="screen" id="ecran-d" style="margin-bottom:0">
+      <div class="screen-cap"><span class="k">D</span><div><h3>Le tableau de bord administrateur</h3><p>Boutiques, produits, prix par client et commandes, au même endroit.</p></div></div>
+      <div class="win">
+        <div class="win-bar"><div class="dots"><b></b><b></b><b></b></div><div class="url">votremarque.ca/admin</div></div>
+        <div class="admin">
+          <nav class="admin-nav">
+            <span class="ph"><i></i>Votre marque</span>
+            <a class="on"><svg><use href="#i-grid"/></svg>Boutiques</a>
+            <a><svg><use href="#i-box"/></svg>Produits</a>
+            <a><svg><use href="#i-tag"/></svg>Prix par client</a>
+            <a><svg><use href="#i-cart"/></svg>Commandes</a>
+            <a><svg><use href="#i-users"/></svg>Utilisateurs</a>
+            <a><svg><use href="#i-gear"/></svg>Paramètres</a>
+          </nav>
+          <div class="admin-main">
+            <div class="admin-head"><h4>Boutiques clientes</h4><span class="btn btn-primary" style="padding:10px 18px;font-size:14px">+ Nouvelle boutique</span></div>
+            <div class="kpis">
+              <div class="kpi"><small>Boutiques actives</small><b>–</b></div>
+              <div class="kpi"><small>Commandes à regrouper</small><b>–</b></div>
+              <div class="kpi"><small>Produits au catalogue</small><b>–</b></div>
+              <div class="kpi"><small>Employés inscrits</small><b>–</b></div>
+            </div>
+            <div class="panel">
+              <div class="panel-h"><b>Toutes les boutiques</b><span class="tag ex">Données d’exemple</span></div>
+              <table class="tbl">
+                <thead><tr><th>Boutique</th><th class="hide-m">Articles</th><th class="hide-m">Grille de prix</th><th>Statut</th><th>Visible</th></tr></thead>
+                <tbody>
+                  <tr><td><span class="mini-shop"><span class="abc">ABC</span>Entreprise ABC</span></td><td class="hide-m">6</td><td class="hide-m">Prix propres au client</td><td><span class="tag ok">Ouverte</span></td><td><span class="toggle"></span></td></tr>
+                  <tr><td><span class="mini-shop"><span class="abc" style="background:#7a4fb5">B</span>Client B</span></td><td class="hide-m">–</td><td class="hide-m">Prix propres au client</td><td><span class="tag nv">En préparation</span></td><td><span class="toggle off"></span></td></tr>
+                  <tr><td><span class="mini-shop"><span class="abc" style="background:#c4552b">C</span>Client C</span></td><td class="hide-m">–</td><td class="hide-m">Prix propres au client</td><td><span class="tag">Saisonnière</span></td><td><span class="toggle off"></span></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="admin-two">
+              <div class="panel">
+                <div class="panel-h"><b>Prix par client · Polo</b><span class="tag">Produit</span></div>
+                <table class="tbl">
+                  <thead><tr><th>Client</th><th>Prix</th><th class="hide-m">Options</th></tr></thead>
+                  <tbody>
+                    <tr><td>Entreprise ABC</td><td class="muted">–</td><td class="hide-m">Brodé, 2 couleurs</td></tr>
+                    <tr><td>Client B</td><td class="muted">–</td><td class="hide-m">Imprimé, 1 couleur</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="panel">
+                <div class="panel-h"><b>Commandes récentes</b></div>
+                <table class="tbl">
+                  <tbody>
+                    <tr><td>Entreprise ABC</td><td><span class="tag nv">À valider</span></td></tr>
+                    <tr><td>Client C</td><td><span class="tag ok">Livrée</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Contrôle de l'administrateur -->
+<section class="sec" id="controle">
+  <div class="wrap ctrl">
+    <div>
+      <span class="eyebrow">Autonomie</span>
+      <h2 style="font-size:clamp(34px,4.6vw,54px);margin:14px 0 16px">Vous gérez tout, sans attendre un développeur.</h2>
+      <p class="lead">Le panneau d’administration est conçu pour le propriétaire de l’entreprise, pas pour un programmeur.</p>
+      <p class="quote">« Je peux administrer les différentes boutiques et modifier les produits, prix, quantités et autres paramètres sans devoir passer constamment par le développeur. »<b>Tiré de votre demande</b></p>
+    </div>
+    <ul class="ctrl-list">
+      <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b>Créer une boutique</b><span>Pour chaque nouvelle entreprise cliente.</span></div></li>
+      <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b>Choisir les produits</b><span>Une sélection différente d’un client à l’autre.</span></div></li>
+      <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b>Fixer les prix par client</b><span>Chaque boutique a ses propres prix.</span></div></li>
+      <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b>Régler les options</b><span>Tailles, couleurs, type de marquage.</span></div></li>
+      <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b>Gérer les quantités</b><span>Disponibilités et limites par article.</span></div></li>
+      <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b>Gérer les employés</b><span>Identifiants, accès, ajouts et retraits.</span></div></li>
+      <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b>Suivre les commandes</b><span>Regroupées par entreprise, de la validation à la livraison.</span></div></li>
+      <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b>Modifier le site principal</b><span>Textes, produits vedettes et pages de services.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 6. Pensé pour grandir -->
+<section class="sec sec-alt" id="croissance">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Pensé pour grandir</span>
+      <h2>Une boutique aujourd’hui. Beaucoup plus demain.</h2>
+      <p class="lead">La plateforme est prévue dès le départ pour accueillir de nouveaux clients au rythme de votre croissance, sans tout reconstruire.</p>
+    </div>
+    <div class="bento">
+      <div class="tile s4">
+        <h3>Chaque client, sa boutique</h3>
+        <p>Les boutiques partagent le même catalogue de base, mais chacune garde sa sélection, ses prix, son logo et ses employés.</p>
+        <div class="shops-row">
+          <span class="sc"><span class="abc">ABC</span>Entreprise ABC</span>
+          <span class="sc"><span class="abc" style="background:#7a4fb5">B</span>Client B</span>
+          <span class="sc"><span class="abc" style="background:#c4552b">C</span>Client C</span>
+          <span class="sc new">+ Nouvelle boutique</span>
+        </div>
+      </div>
+      <div class="tile s2 navy">
+        <h3>En quelques clics</h3>
+        <p>Ajouter un client devient une tâche d’administration.</p>
+        <div class="clicks">
+          <div><b>1</b>Nommer la boutique</div>
+          <div><b>2</b>Ajouter le logo</div>
+          <div><b>3</b>Choisir les articles et les prix</div>
+          <div><b>4</b>Inviter les employés</div>
+        </div>
+      </div>
+      <div class="tile s3">
+        <h3>Prête pour les fournisseurs</h3>
+        <p>L’architecture laisse la porte ouverte à des liens futurs avec vos fournisseurs, vos outils de gestion ou des catalogues de produits promotionnels, selon vos besoins.</p>
+      </div>
+      <div class="tile s3">
+        <h3>Un partenaire sur la durée</h3>
+        <p>Le projet commence par une première mise en ligne, puis évolue avec vous : nouvelles fonctions, nouveaux types de clients, nouvelles façons de commander.</p>
+        <div class="tech"><span class="tag nv">Site principal optimisé SEO</span><span class="tag nv">Adapté au mobile</span><span class="tag nv">Accès sécurisés</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. FAQ -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Questions fréquentes</span>
+      <h2>Ce qu’on nous demande souvent.</h2>
+    </div>
+    <div class="faq">
+      <details open>
+        <summary>À qui appartiennent le site et les données ?</summary>
+        <p>L’objectif est que vous restiez propriétaire de votre site, de votre contenu et des données de vos clients. Les modalités précises sont écrites noir sur blanc dans l’entente, avant le début du projet.</p>
+      </details>
+      <details>
+        <summary>Pourrai-je vraiment tout gérer moi-même ?</summary>
+        <p>C’est l’intention de la plateforme : boutiques, produits, prix, quantités, utilisateurs et commandes se gèrent depuis le panneau d’administration. Une courte formation est prévue pour bien démarrer.</p>
+      </details>
+      <details>
+        <summary>Peut-on ajouter des fonctionnalités plus tard ?</summary>
+        <p>Oui. La plateforme est pensée pour évoluer par étapes. Chaque ajout est discuté avec vous, estimé à l’avance et réalisé quand il devient utile à votre entreprise.</p>
+      </details>
+      <details>
+        <summary>Et si mon nom d’entreprise n’est pas encore choisi ?</summary>
+        <p>Aucun problème. La structure du site et de la plateforme peut avancer pendant que la marque se précise ; le nom, le logo et les couleurs s’intègrent ensuite.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Contact -->
+<section class="sec sec-alt" id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-info">
+        <span class="eyebrow">Soumission</span>
+        <h2>Parlons de votre prochaine commande.</h2>
+        <p>Vêtements pour l’équipe, articles pour un événement ou boutique pour vos employés : décrivez votre besoin, on vous revient avec une proposition.</p>
+        <ul>
+          <li><span class="chk"><svg><use href="#i-check"/></svg></span>Réponse personnalisée à chaque demande</li>
+          <li><span class="chk"><svg><use href="#i-check"/></svg></span>Accompagnement du choix des articles à la livraison</li>
+          <li><span class="chk"><svg><use href="#i-check"/></svg></span>Service aux entreprises du Québec</li>
+        </ul>
+      </div>
+      <form class="contact-form" onsubmit="event.preventDefault();this.querySelector('.merci').style.display='block';">
+        <div><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+        <div><label for="f-ent">Entreprise</label><input id="f-ent" name="entreprise" autocomplete="organization"></div>
+        <div><label for="f-courriel">Courriel</label><input id="f-courriel" type="email" name="courriel" autocomplete="email" required></div>
+        <div><label for="f-tel">Téléphone</label><input id="f-tel" type="tel" name="tel" autocomplete="tel"></div>
+        <div class="full">
+          <label>Ce qui vous intéresse</label>
+          <div class="opts">
+            <label><input type="checkbox" name="besoin" value="vetements"> Vêtements corporatifs</label>
+            <label><input type="checkbox" name="besoin" value="promo"> Produits promotionnels</label>
+            <label><input type="checkbox" name="besoin" value="boutique"> Boutique d’entreprise</label>
+          </div>
+        </div>
+        <div class="full"><label for="f-msg">Votre projet</label><textarea id="f-msg" name="message" placeholder="Articles souhaités, nombre d’employés, échéance…"></textarea></div>
+        <div class="full"><button class="btn btn-primary" type="submit">Envoyer ma demande</button></div>
+        <div class="merci" role="status">Merci, maquette de démonstration</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="ph"><i></i>Votre marque <small>à venir</small></span>
+    <span>Produits promotionnels et vêtements corporatifs B2B · Québec</span>
+    <span>Maquette de concept · <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=ludovic-blain-boutiques" style="text-decoration:underline">Dimas Studio</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

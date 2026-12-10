@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Groupe HELIOS · Gestion, exploitation et maintenance d’infrastructures</title>
+<meta name="description" content="Depuis 1981, le Groupe HELIOS gère, exploite et entretient des infrastructures dans les secteurs de l’eau, du bâtiment, récréatif et industriel. Service 24 heures sur 24, 365 jours par an.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Groupe HELIOS",
+  "url": "https://www.groupehelios.com/",
+  "logo": "https://www.groupehelios.com/skins/theme1/media/images/logo-fr.png",
+  "image": "https://www.groupehelios.com/userfiles/images/slide2.jpg",
+  "description": "Gestion, exploitation et maintenance d’infrastructures dans les secteurs de l’eau, du bâtiment, récréatif et industriel.",
+  "telephone": "+1-514-982-6774",
+  "email": "montreal@groupehelios.com",
+  "foundingDate": "1981",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "4750, avenue Henri-Julien, bureau RC-050",
+    "addressLocality": "Montréal",
+    "addressRegion": "QC",
+    "postalCode": "H2T 2C8",
+    "addressCountry": "CA"
+  },
+  "areaServed": "Canada",
+  "knowsAbout": ["Eau potable", "Eaux usées", "Eaux de procédés", "Gestion de bâtiments", "Infrastructures récréatives", "Industriel et énergie", "GMAO"]
+}
+</script>
+<style>
+:root{
+  --paper:#f4f5f3; --white:#fff; --ink:#14202e; --ink-2:#4a5563; --ink-3:#77818d;
+  --line:#d5d9dd; --line-2:#e6e9ec;
+  --navy:#0f2d55; --navy-2:#0a1f3c; --blue:#1863dc; --orange:#f08137; --orange-ink:#b4500d;
+  --g-eau:#1863dc; --g-bat:#2e8b47; --g-rec:#f08137; --g-ind:#6b7480;
+  --wrap:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Source Sans 3",system-ui,Arial,sans-serif;font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4,.f-arch{font-family:Archivo,"Arial Narrow",Arial,sans-serif;letter-spacing:-.015em}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 32px}
+.eyebrow{font-family:Archivo,sans-serif;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--orange-ink);display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--orange)}
+.idx{font-family:Archivo,sans-serif;font-weight:600;font-size:12px;letter-spacing:.12em;color:var(--ink-3);font-variant-numeric:tabular-nums}
+
+/* Bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;white-space:nowrap;overflow:hidden}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+.dimas a{color:#fff;opacity:.8;text-decoration:underline;text-underline-offset:2px}
+
+/* En-tête */
+header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:52px;width:auto}
+.top nav{display:flex;gap:22px;margin-left:auto}
+.top nav a{text-decoration:none;font-weight:600;font-size:15px;color:var(--ink-2);padding:6px 0;border-bottom:2px solid transparent}
+.top nav a:hover{color:var(--navy);border-color:var(--orange)}
+.top .acts{display:flex;align-items:center;gap:10px}
+.lang{font-size:14px;font-weight:600;color:var(--ink-3);text-decoration:none;border:1px solid var(--line);padding:7px 10px;border-radius:3px}
+.lang:hover{color:var(--navy);border-color:var(--navy)}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:Archivo,sans-serif;font-weight:700;font-size:15px;text-decoration:none;padding:13px 20px;border-radius:3px;border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-o{background:var(--orange-ink);color:#fff}
+.btn-o:hover{background:#94400a}
+.btn-n{background:var(--navy);color:#fff}
+.btn-n:hover{background:var(--navy-2)}
+.btn-l{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-l:hover{background:var(--ink);color:#fff}
+.btn-sm{padding:10px 15px;font-size:14px}
+
+/* Héros à grille */
+.hero{background:var(--white);border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:repeat(12,1fr);border-left:1px solid var(--line-2);border-right:1px solid var(--line-2)}
+.hero-txt{grid-column:1/7;padding:64px 48px 56px 0;border-right:1px solid var(--line-2)}
+.hero-txt .meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:44px;padding-left:32px}
+.hero-txt>*:not(.meta){margin-left:32px}
+.hero h1{font-size:clamp(38px,4vw,58px);line-height:.98;font-weight:800;letter-spacing:-.03em;text-transform:uppercase;color:var(--navy)}
+.hero h1 em{font-style:normal;color:var(--orange)}
+.hero .lead{font-size:20px;color:var(--ink-2);max-width:520px;margin-top:26px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero .chips{display:grid;grid-template-columns:repeat(4,1fr);margin-top:52px;border-top:1px solid var(--line)}
+.hero .chips div{padding:14px 12px 0 0;font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:8px}
+.hero .chips i{width:9px;height:9px;flex:none}
+.hero-fig{grid-column:7/13;display:grid;grid-template-rows:1fr auto}
+.hero-fig .ph{position:relative;overflow:hidden;min-height:420px}
+.hero-fig .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cap{display:flex;justify-content:space-between;gap:16px;padding:12px 18px;font-size:14px;color:var(--ink-2);border-top:1px solid var(--line-2);background:var(--white)}
+.cap b{font-family:Archivo,sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
+.hero-fig .sub{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line-2)}
+.hero-fig .sub figure{position:relative;height:170px;overflow:hidden;border-right:1px solid var(--line-2)}
+.hero-fig .sub figure:last-child{border-right:0}
+.hero-fig .sub img{width:100%;height:100%;object-fit:cover}
+.hero-fig .sub figcaption{position:absolute;left:0;bottom:0;background:var(--white);font-size:13px;font-weight:600;padding:6px 12px;border-top-right-radius:2px}
+
+/* Bande de faits */
+.facts{background:var(--navy);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.fact{padding:38px 24px 36px;border-left:1px solid rgba(255,255,255,.16)}
+.fact:last-child{border-right:1px solid rgba(255,255,255,.16)}
+.fact .n{font-family:Archivo,sans-serif;font-weight:800;font-size:44px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.fact .n small{font-size:20px;font-weight:700;color:var(--orange);margin-left:4px}
+.fact p{margin-top:12px;font-size:15px;color:rgba(255,255,255,.78);line-height:1.4}
+
+/* Sections */
+section{padding:104px 0}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;align-items:end;padding-bottom:36px;border-bottom:1px solid var(--line);margin-bottom:0}
+.sec-head .l{grid-column:1/7}
+.sec-head .r{grid-column:8/13;color:var(--ink-2);font-size:18px}
+.sec-head h2{font-size:clamp(34px,4vw,54px);line-height:1.02;font-weight:800;letter-spacing:-.03em;color:var(--navy);margin-top:16px}
+
+/* Secteurs */
+.sect-grid{display:grid;grid-template-columns:repeat(2,1fr);border-left:1px solid var(--line)}
+.sect{display:grid;grid-template-columns:44% 56%;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--white)}
+.sect figure{position:relative;overflow:hidden;border-right:1px solid var(--line)}
+.sect figure img{width:100%;height:100%;object-fit:cover;min-height:320px;transition:transform .6s ease}
+.sect:hover figure img{transform:scale(1.04)}
+.sect figure figcaption{position:absolute;left:0;top:0;background:var(--white);padding:7px 12px;font-family:Archivo,sans-serif;font-weight:700;font-size:12px;letter-spacing:.12em}
+.sect .body{padding:28px 28px 26px;display:flex;flex-direction:column}
+.sect .tag{display:inline-block;width:28px;height:4px;margin-bottom:16px}
+.sect h3{font-size:26px;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;color:var(--navy);line-height:1.05}
+.sect p{margin-top:12px;font-size:16px;color:var(--ink-2)}
+.sect .exp{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;gap:6px}
+.sect .exp span{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line);padding:5px 8px;color:var(--ink-2)}
+.industries{display:grid;grid-template-columns:200px 1fr;border:1px solid var(--line);border-top:0;background:var(--white)}
+.industries h4{padding:20px 24px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;border-right:1px solid var(--line);color:var(--navy);display:flex;align-items:center}
+.industries ul{list-style:none;display:flex;flex-wrap:wrap}
+.industries li{padding:20px 22px;border-right:1px solid var(--line-2);font-weight:600;color:var(--ink-2)}
+
+/* Savoir-faire */
+#savoir-faire{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.mission{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;padding:48px 0;border-bottom:1px solid var(--line)}
+.mission blockquote{grid-column:1/8;font-family:Archivo,sans-serif;font-weight:600;font-size:clamp(24px,2.4vw,32px);line-height:1.22;letter-spacing:-.02em;color:var(--navy)}
+.mission blockquote mark{background:linear-gradient(transparent 62%,rgba(240,129,55,.35) 62%);color:inherit}
+.mission .side{grid-column:9/13;font-size:16px;color:var(--ink-2)}
+.mission .side p+p{margin-top:14px}
+.sf-grid{display:grid;grid-template-columns:repeat(4,1fr);border-left:1px solid var(--line)}
+.sf{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:28px 24px 30px}
+.sf h3{font-size:20px;font-weight:800;text-transform:uppercase;color:var(--navy);margin:14px 0 16px;line-height:1.1}
+.sf ul{list-style:none}
+.sf li{padding:10px 0;border-top:1px solid var(--line-2);font-size:16px;display:flex;gap:10px}
+.sf li::before{content:"";width:7px;height:7px;background:var(--orange);margin-top:9px;flex:none}
+.quality{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px;margin-top:0;border:1px solid var(--line);border-top:0}
+.quality .q1{grid-column:1/4;padding:26px 24px;background:var(--paper);border-right:1px solid var(--line)}
+.quality .q1 h3{font-size:18px;text-transform:uppercase;color:var(--navy);margin-top:10px}
+.quality .q2{grid-column:4/13;padding:26px 24px 26px 0;color:var(--ink-2)}
+.quality .q2 p+p{margin-top:10px}
+
+/* Exploitation : bande sombre */
+.ops{background:var(--navy-2);color:#fff;padding:0}
+.ops-grid{display:grid;grid-template-columns:repeat(12,1fr)}
+.ops figure{grid-column:1/7;position:relative;min-height:520px;overflow:hidden}
+.ops figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ops figure figcaption{position:absolute;left:0;bottom:0;background:var(--navy-2);padding:10px 16px;font-size:14px;color:rgba(255,255,255,.8)}
+.ops .txt{grid-column:7/13;padding:80px 48px 72px}
+.ops .eyebrow{color:var(--orange)}
+.ops h2{font-size:clamp(32px,3.6vw,48px);line-height:1.04;font-weight:800;letter-spacing:-.03em;margin-top:16px}
+.ops p{color:rgba(255,255,255,.8);margin-top:18px;font-size:18px}
+.ops ol{list-style:none;margin-top:34px;border-top:1px solid rgba(255,255,255,.18)}
+.ops li{display:grid;grid-template-columns:52px 1fr;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:17px}
+.ops li span{font-family:Archivo,sans-serif;font-weight:700;color:var(--orange);font-size:14px;letter-spacing:.08em;padding-top:2px}
+
+/* Valeurs */
+.val-grid{display:grid;grid-template-columns:repeat(12,1fr);border-left:1px solid var(--line)}
+.val{grid-column:span 4;background:var(--white);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 26px}
+.val h3{font-size:20px;font-weight:800;text-transform:uppercase;color:var(--navy);margin:12px 0 12px;line-height:1.12}
+.val p{font-size:16px;color:var(--ink-2)}
+.val ul{list-style:none;margin-top:14px}
+.val li{font-size:15px;padding:8px 0;border-top:1px solid var(--line-2);color:var(--ink)}
+.je{grid-column:1/13;display:grid;grid-template-columns:200px 1fr;background:var(--white);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.je figure{border-right:1px solid var(--line);padding:20px;display:flex;justify-content:center;background:var(--paper)}
+.je figure img{height:300px;width:auto}
+.je .t{padding:34px 36px}
+.je h3{font-size:28px;font-weight:800;color:var(--navy);text-transform:uppercase;margin:12px 0 14px}
+.je p{color:var(--ink-2);max-width:760px}
+.je p+p{margin-top:10px}
+.je .words{display:flex;flex-wrap:wrap;gap:0;margin-top:22px;border-top:1px solid var(--line-2)}
+.je .words span{font-family:Archivo,sans-serif;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);padding:12px 18px 0 0}
+
+/* Carrière */
+#carriere{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.car{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px}
+.car .l{grid-column:1/6}
+.car .l h2{font-size:clamp(40px,5vw,68px);line-height:.98;font-weight:800;letter-spacing:-.03em;color:var(--navy);text-transform:uppercase;margin-top:16px}
+.car .l h2 em{font-style:normal;color:var(--orange)}
+.car .l p{margin-top:20px;color:var(--ink-2);font-size:18px}
+.car .l .btn{margin-top:28px}
+.car .r{grid-column:7/13}
+.jobs{list-style:none;border-top:2px solid var(--navy)}
+.jobs li a{display:grid;grid-template-columns:46px 1fr auto;align-items:center;gap:12px;padding:20px 4px;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s,padding .2s}
+.jobs li a:hover{background:var(--paper);padding-left:12px}
+.jobs .n{font-family:Archivo,sans-serif;font-size:13px;font-weight:600;color:var(--ink-3)}
+.jobs .t{font-family:Archivo,sans-serif;font-weight:700;font-size:19px;color:var(--ink);line-height:1.2}
+.jobs .go{font-size:14px;font-weight:700;color:var(--orange-ink);white-space:nowrap}
+.jobs-note{font-size:14px;color:var(--ink-3);margin-top:14px}
+
+/* Demande de service */
+.req{display:grid;grid-template-columns:repeat(12,1fr);border:1px solid var(--line);background:var(--white)}
+.req .info{grid-column:1/5;background:var(--navy);color:#fff;padding:40px 34px;display:flex;flex-direction:column}
+.req .info .eyebrow{color:var(--orange)}
+.req .info h2{font-size:34px;line-height:1.05;font-weight:800;letter-spacing:-.02em;margin-top:14px}
+.req .info>p{color:rgba(255,255,255,.78);margin-top:14px}
+.req dl{margin-top:30px;border-top:1px solid rgba(255,255,255,.2)}
+.req dl div{padding:15px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.req dt{font-family:Archivo,sans-serif;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.req dd{margin-top:4px;font-size:17px}
+.req dd a{color:#fff;text-decoration:none;font-weight:600}
+.req dd a.tel{font-family:Archivo,sans-serif;font-size:26px;font-weight:800;letter-spacing:-.01em}
+.req .info .btn{margin-top:26px;align-self:flex-start}
+.req form{grid-column:5/13;padding:40px 40px 38px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;align-content:start}
+.req form h3{grid-column:1/3;font-size:22px;font-weight:800;color:var(--navy)}
+.req form .full{grid-column:1/3}
+.req label{display:block;font-size:14px;font-weight:700;margin-bottom:6px;color:var(--ink)}
+.req input,.req select,.req textarea{width:100%;font:inherit;font-size:16px;padding:12px 13px;border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink)}
+.req input:focus,.req select:focus,.req textarea:focus{outline:2px solid var(--blue);outline-offset:1px;background:#fff}
+.req textarea{min-height:120px;resize:vertical}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:3px;overflow:hidden}
+.seg label{margin:0;display:flex;align-items:center;justify-content:center;gap:7px;padding:12px 6px;border-right:1px solid var(--line);font-size:14px;font-weight:700;cursor:pointer;background:var(--paper)}
+.seg label:last-child{border-right:0}
+.seg input{width:auto;accent-color:var(--orange-ink)}
+.req .send{grid-column:1/3;display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding-top:6px}
+.req .send small{color:var(--ink-3);font-size:14px}
+.merci{grid-column:1/3;display:none;background:#eef6ee;border:1px solid #b9dcb9;padding:14px 16px;font-weight:700;color:#1f5d2b}
+.merci.on{display:block}
+
+/* Pied */
+footer{background:var(--ink);color:rgba(255,255,255,.75);padding:56px 0 28px;font-size:15px}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:32px;border-bottom:1px solid rgba(255,255,255,.14);padding-bottom:36px}
+.ft img{background:#fff;padding:8px;height:66px;width:auto;border-radius:2px}
+.ft p{margin-top:14px;max-width:340px}
+.ft h4{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:12px}
+.ft ul{list-style:none}
+.ft li{padding:4px 0}
+.ft a{text-decoration:none}
+.ft a:hover{color:#fff}
+.legal{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:22px;font-size:13px;color:rgba(255,255,255,.55)}
+
+/* Barre mobile */
+.mbar{display:none}
+
+@media (max-width:1100px){
+  .top nav{display:none}
+  .facts .wrap{grid-template-columns:repeat(3,1fr)}
+  .fact:nth-child(4),.fact:nth-child(5){border-top:1px solid rgba(255,255,255,.16)}
+  .sect-grid{grid-template-columns:1fr}
+  .sf-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:820px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  .top .wrap{height:64px;gap:12px}
+  .brand img{height:42px}
+  .top .acts .btn{display:none}
+  .top .acts{margin-left:auto}
+  .hero-grid{grid-template-columns:1fr;border:0}
+  .hero-txt{grid-column:1;padding:40px 0 36px;border-right:0}
+  .hero-txt .meta{padding-left:0;margin-bottom:28px}
+  .hero-txt .meta .idx{display:none}
+  .hero h1{font-size:44px}
+  .hero-txt>*:not(.meta){margin-left:0}
+  .hero .lead{font-size:18px}
+  .hero .chips{grid-template-columns:repeat(2,1fr);gap:4px 0}
+  .hero .chips div{padding-top:12px}
+  .hero-fig{grid-column:1;margin:0 -20px}
+  .hero-fig .ph{min-height:260px}
+  .hero-fig .sub figure{height:130px}
+  .cap{font-size:13px;flex-direction:column;gap:2px}
+  .facts .wrap{grid-template-columns:1fr 1fr;padding:0}
+  .fact{padding:26px 20px;border-left:0;border-right:0 !important;border-top:1px solid rgba(255,255,255,.16)}
+  .fact:nth-child(odd){border-right:1px solid rgba(255,255,255,.16) !important}
+  .fact:last-child{grid-column:1/3}
+  .fact .n{font-size:36px}
+  section{padding:72px 0}
+  .sec-head{grid-template-columns:1fr;gap:14px}
+  .sec-head .l,.sec-head .r{grid-column:1}
+  .sec-head .r{font-size:17px}
+  .sect{grid-template-columns:1fr}
+  .sect figure{border-right:0;border-bottom:1px solid var(--line)}
+  .sect figure img{min-height:0;height:220px}
+  .industries{grid-template-columns:1fr}
+  .industries h4{border-right:0;border-bottom:1px solid var(--line)}
+  .industries li{padding:12px 16px;border-bottom:1px solid var(--line-2)}
+  .mission{grid-template-columns:1fr;gap:20px}
+  .mission blockquote,.mission .side{grid-column:1}
+  .sf-grid{grid-template-columns:1fr}
+  .quality{grid-template-columns:1fr}
+  .quality .q1,.quality .q2{grid-column:1;padding:22px 20px}
+  .quality .q1{border-right:0;border-bottom:1px solid var(--line)}
+  .ops-grid{grid-template-columns:1fr}
+  .ops figure{grid-column:1;min-height:260px}
+  .ops .txt{grid-column:1;padding:48px 20px 56px}
+  .val{grid-column:1/13}
+  .je{grid-template-columns:1fr}
+  .je figure{border-right:0;border-bottom:1px solid var(--line)}
+  .je figure img{height:230px}
+  .je .t{padding:26px 20px}
+  .car{grid-template-columns:1fr;gap:36px}
+  .car .l,.car .r{grid-column:1}
+  .jobs li a{grid-template-columns:34px 1fr}
+  .jobs .go{grid-column:2}
+  .jobs .t{font-size:18px}
+  .req{grid-template-columns:1fr}
+  .req .info,.req form{grid-column:1}
+  .req .info{padding:32px 20px}
+  .req form{grid-template-columns:1fr;padding:30px 20px}
+  .req form h3,.req form .full,.req .send,.merci{grid-column:1}
+  .seg{grid-template-columns:1fr 1fr}
+  .seg label:nth-child(2){border-right:0}
+  .seg label:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .ft{grid-template-columns:1fr 1fr}
+  .ft>div:first-child{grid-column:1/3}
+  .mbar{display:grid;grid-template-columns:1.2fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--white);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;height:60px;text-decoration:none;font-family:Archivo,sans-serif;font-weight:700;font-size:15px;color:var(--navy);border-right:1px solid var(--line)}
+  .mbar a:last-child{border-right:0}
+  .mbar a.call{background:var(--orange-ink);color:#fff}
+  .mbar svg{width:18px;height:18px}
+}
+@media (max-width:420px){
+  .dimas{font-size:10px;gap:5px;letter-spacing:-.01em;padding:0 6px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+</style>
+</head>
+<body>
+
+<div class="dimas" role="note"><span>Maquette préparée par Dimas Studio pour Groupe HELIOS · aperçu non officiel</span><a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=groupe-helios">dimasstudio.com</a></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Groupe HELIOS, accueil"><img src="images/logo.png" alt="Logo du Groupe HELIOS" width="107" height="70"></a>
+    <nav aria-label="Navigation principale">
+      <a href="#secteurs">Secteurs</a>
+      <a href="#savoir-faire">Mission</a>
+      <a href="#valeurs">Valeurs</a>
+      <a href="#carriere">Carrière</a>
+      <a href="#demande">Contact</a>
+    </nav>
+    <div class="acts">
+      <a class="lang" href="https://www.groupehelios.com/en/home/" hreflang="en" lang="en">English</a>
+      <a class="btn btn-l btn-sm" href="tel:+15149826774"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+      <a class="btn btn-o btn-sm" href="#demande">Demande de service</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. Héros -->
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-txt">
+        <div class="meta"><span class="eyebrow">Gestion · Exploitation · Maintenance</span><span class="idx">DEPUIS 1981</span></div>
+        <h1>Gestionnaire de vos infra&shy;structures<em>.</em></h1>
+        <p class="lead">Depuis bientôt 40 ans, le Groupe HELIOS offre un savoir-faire unique et innovant dans la gestion, l’exploitation et la maintenance d’infrastructures dans les secteurs de l’eau, du bâtiment, récréatif et industriel.</p>
+        <div class="ctas">
+          <a class="btn btn-o" href="#demande">Demander un service <span aria-hidden="true">→</span></a>
+          <a class="btn btn-l" href="tel:+15149826774"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>(514) 982-6774</a>
+        </div>
+        <div class="chips" aria-label="Secteurs">
+          <div><i style="background:var(--g-eau)"></i>Eau</div>
+          <div><i style="background:var(--g-bat)"></i>Bâtiments</div>
+          <div><i style="background:var(--g-rec)"></i>Récréatif</div>
+          <div><i style="background:var(--g-ind)"></i>Industriel</div>
+        </div>
+      </div>
+      <div class="hero-fig">
+        <figure class="ph"><img src="images/traitement-eau.jpg" alt="Bassins circulaires d’une station de traitement des eaux vus du ciel" width="1440" height="600"></figure>
+        <div class="cap"><b>Fig. 01 · Secteur Eau</b><span>Eau potable, eaux usées et eaux de procédés</span></div>
+        <div class="sub">
+          <figure><img src="images/exploitation.jpg" alt="Technicien en casque de sécurité qui consigne des relevés près d’une chaudière" width="1440" height="600" loading="lazy"><figcaption>Fig. 02 · Exploitation</figcaption></figure>
+          <figure><img src="images/aquatique.jpg" alt="Moniteur au bord d’une piscine avec un groupe d’enfants en cours de natation" width="1440" height="600" loading="lazy"><figcaption>Fig. 03 · Récréatif</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. Bande de faits -->
+<div class="facts" aria-label="Repères">
+  <div class="wrap">
+    <div class="fact"><div class="n">1981</div><p>Savoir-faire développé et aptitudes acquises depuis 1981</p></div>
+    <div class="fact"><div class="n">24<small>h/24</small></div><p>Des équipes dédiées, 365 jours par an</p></div>
+    <div class="fact"><div class="n">4</div><p>Secteurs : eau, bâtiments, récréatif, industriel et énergie</p></div>
+    <div class="fact"><div class="n">4</div><p>Métiers : gestion, exploitation, études et gestion de projets, maintenance</p></div>
+    <div class="fact"><div class="n">GMAO</div><p>Incluse dans l’ensemble des contrats Eau et Bâtiments</p></div>
+  </div>
+</div>
+
+<!-- 3. Secteurs -->
+<section id="secteurs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="l"><span class="eyebrow">Nos secteurs d’activités</span><h2>Quatre secteurs, une même rigueur.</h2></div>
+      <p class="r">Groupe HELIOS répond aux besoins spécifiques de sa clientèle en lui proposant des services adaptés et flexibles ainsi que la riche expertise de ses équipes dédiées à fournir des services hors pair 24 heures sur 24, 365 jours par an.</p>
+    </div>
+    <div class="sect-grid">
+      <article class="sect">
+        <figure><img src="images/secteur-eau.jpg" alt="Bassins de décantation d’une usine de traitement d’eau" width="720" height="700" loading="lazy"><figcaption>01 · EAU</figcaption></figure>
+        <div class="body">
+          <span class="tag" style="background:var(--g-eau)"></span>
+          <h3>Eau</h3>
+          <p>Groupe HELIOS est un chef de file en matière de gestion de services d’eau potable et d’assainissement d’eaux usées au Canada. Notre expérience couvre toutes les différentes gammes de procédés, avec la même rigueur et les mêmes services tant en région que dans les zones urbaines.</p>
+          <p>Exploitation et maintenance d’ouvrages de traitement d’eau potable, d’eaux usées et d’eaux de procédés, avec des garanties de rendement, de pérennité et de disponibilité des ouvrages gérés.</p>
+          <div class="exp"><span>Gestion</span><span>Exploitation</span><span>Entretien des équipements</span><span>Études et gestion de projets</span></div>
+        </div>
+      </article>
+      <article class="sect">
+        <figure><img src="images/secteur-batiments.jpg" alt="Tours de bureaux vues en contre-plongée sur un ciel bleu" width="720" height="700" loading="lazy"><figcaption>02 · BÂTIMENTS</figcaption></figure>
+        <div class="body">
+          <span class="tag" style="background:var(--g-bat)"></span>
+          <h3>Bâtiments</h3>
+          <p>Une solide expérience dans la gestion d’installations techniques de bâtiments et de services de soutien, que ce soit dans le secteur institutionnel, commercial, municipal ou industriel, pour une gestion efficiente à des coûts compétitifs.</p>
+          <p>Des techniques et des outils de pointe dans la gestion, l’exploitation et l’entretien des équipements, pour que nos clients se concentrent sur leur métier principal, l’esprit tranquille.</p>
+          <div class="exp"><span>Gestion et soutien</span><span>Exploitation</span><span>Entretien des équipements</span></div>
+        </div>
+      </article>
+      <article class="sect">
+        <figure><img src="images/secteur-recreatif.jpg" alt="Piscine intérieure à couloirs sous une grande verrière" width="720" height="700" loading="lazy"><figcaption>03 · RÉCRÉATIF</figcaption></figure>
+        <div class="body">
+          <span class="tag" style="background:var(--g-rec)"></span>
+          <h3>Récréatif</h3>
+          <p>Une grande expertise en gestion globale d’infrastructures récréatives : un « guichet unique » pour les propriétaires d’infrastructures municipales, institutionnelles et privées, avec une équipe multidisciplinaire de gestionnaires, de techniciens et de professionnels.</p>
+          <p>De la gestion des centres aquatiques en passant par la gestion d’arénas jusqu’à la mise en place de camps de jour, ainsi que des programmes récréatifs, sportifs, récréotouristiques et évènementiels.</p>
+          <div class="exp"><span>Gestion</span><span>Exploitation</span></div>
+        </div>
+      </article>
+      <article class="sect">
+        <figure><img src="images/secteur-industriel.jpg" alt="Deux techniciens avec casques et protecteurs auditifs devant une installation de tuyauterie industrielle" width="720" height="700" loading="lazy"><figcaption>04 · INDUSTRIEL · ÉNERGIE</figcaption></figure>
+        <div class="body">
+          <span class="tag" style="background:var(--g-ind)"></span>
+          <h3>Industriel · Énergie</h3>
+          <p>Exploitation et maintenance des infrastructures d’eau, d’énergie, de production de vapeur et de camps, pour que nos clients industriels se concentrent sur leur métier de production, avec des garanties de performance de rendement et de disponibilité.</p>
+          <p>Une expertise considérable en traitement d’eaux de procédés industriels, en planification et en maintenance, pour une parfaite maîtrise des arrêts planifiés et non planifiés.</p>
+          <div class="exp"><span>Gestion</span><span>Exploitation</span><span>Entretien des équipements</span><span>Études et gestion de projets</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="industries">
+      <h4>Industries servies</h4>
+      <ul>
+        <li>Mines</li><li>Agroalimentaire</li><li>Transformation</li><li>Transport</li><li>Pharmaceutique</li><li>Énergie</li><li>Manufacturier</li><li>Agricole</li><li>Forestier</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Mission et savoir-faire -->
+<section id="savoir-faire">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="l"><span class="eyebrow">Mission · Savoir-faire</span><h2>De la mise en service jusqu’à la disposition.</h2></div>
+      <p class="r">Des services d’études techniques en complément de notre métier de base, pour offrir une solution unique à la gestion de vos infrastructures.</p>
+    </div>
+    <div class="mission">
+      <blockquote>« Nous ciblons les besoins de nos clients et veillons à <mark>dépasser les résultats attendus</mark>. »</blockquote>
+      <div class="side">
+        <p>Le savoir-faire développé et les aptitudes acquises depuis 1981 nous permettent de cibler diverses clientèles issues de nombreux secteurs d’activités.</p>
+        <p>Notre capacité à offrir des services flexibles et adaptés, à un prix compétitif, nous permet d’entretenir des relations de partenariat axées sur le long terme.</p>
+      </div>
+    </div>
+    <div class="sf-grid">
+      <div class="sf"><span class="idx">01</span><h3>Gestion</h3><ul><li>Procédures</li><li>Formation</li><li>Gestion de contrats</li><li>Analyse de mitigation des risques</li></ul></div>
+      <div class="sf"><span class="idx">02</span><h3>Exploitation</h3><ul><li>Prise en charge de l’exploitation</li><li>Service 24 h/24</li><li>Garanties de performance</li><li>Équipe multidisciplinaire</li></ul></div>
+      <div class="sf"><span class="idx">03</span><h3>Études et gestion de projets</h3><ul><li>Gestion de projets</li><li>Diagnostic, optimisation, modernisation</li><li>Plan de renouvellement des équipements</li><li>Études écoénergétiques</li><li>Gestion de construction</li></ul></div>
+      <div class="sf"><span class="idx">04</span><h3>Maintenance</h3><ul><li>Entretien préventif et correctif</li><li>GMAO, planification</li><li>Arrêts planifiés et non planifiés</li><li>Optimisation de la performance</li></ul></div>
+    </div>
+    <div class="quality">
+      <div class="q1"><span class="idx">05</span><h3>Système qualité</h3></div>
+      <div class="q2">
+        <p>Les actions quotidiennes du Groupe HELIOS sont encadrées et effectuées selon des processus de qualité uniformes pour l’ensemble de nos métiers.</p>
+        <p>L’ensemble de notre personnel est formé afin que les processus qualité fassent partie intégrante de son quotidien, sur l’intégralité de nos métiers, d’une manière homogène.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Exploitation 24/7 -->
+<section class="ops" aria-labelledby="ops-t">
+  <div class="ops-grid">
+    <figure><img src="images/exploitation.jpg" alt="Technicien qui vérifie les manomètres d’une installation de chauffe" width="1440" height="600" loading="lazy"><figcaption>Fig. 04 · Exploitation et maintenance des équipements</figcaption></figure>
+    <div class="txt">
+      <span class="eyebrow">Service 24 heures sur 24, 365 jours par an</span>
+      <h2 id="ops-t">Vous vous concentrez sur votre métier. Nous, sur vos installations.</h2>
+      <p>L’ensemble de nos contrats inclut la maîtrise de la gestion de la maintenance assistée par ordinateur (GMAO) ainsi que des logiciels d’acquisition de données, afin de permettre à nos clients de se concentrer sur leur métier principal, l’esprit tranquille.</p>
+      <ol>
+        <li><span>01</span>Prise en charge de l’exploitation</li>
+        <li><span>02</span>Garanties de rendement, de pérennité et de disponibilité</li>
+        <li><span>03</span>Entretien préventif et correctif, planifié par GMAO</li>
+        <li><span>04</span>Maîtrise des arrêts planifiés et non planifiés</li>
+      </ol>
+      <a class="btn btn-o" href="tel:+15149826774" style="margin-top:32px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler le (514) 982-6774</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Valeurs -->
+<section id="valeurs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="l"><span class="eyebrow">Valeurs</span><h2>La santé et la sécurité d’abord.</h2></div>
+      <p class="r">Groupe HELIOS favorise un environnement sain et sécuritaire tant pour ses employés que pour l’ensemble des intervenants de ses projets.</p>
+    </div>
+    <div class="val-grid">
+      <div class="val">
+        <span class="idx">01</span><h3>Santé et sécurité &amp; environnement</h3>
+        <p>L’objectif prioritaire du Groupe HELIOS, qui fait partie de la culture de l’entreprise. Cet engagement passe par :</p>
+        <ul><li>Des formations réglementaires et le respect des réglementations en vigueur</li><li>Des formations ciblées et permanentes à l’ensemble des équipes</li><li>Les équipements nécessaires au travail des équipes</li><li>Des analyses de risques systématiques sur les projets</li></ul>
+      </div>
+      <div class="val">
+        <span class="idx">02</span><h3>Éthique</h3>
+        <p>La conduite des affaires du Groupe HELIOS respecte les plus hauts standards d’éthique. L’ensemble du personnel est engagé dans l’intégrité, dans la défense des intérêts de nos clients, dans un environnement inclusif et transparent.</p>
+      </div>
+      <div class="val">
+        <span class="idx">03</span><h3>Développement durable</h3>
+        <p>Des pratiques proactives en matière de défense de l’environnement, d’économies d’énergie et de recyclage dans chacune de nos activités, tout en assurant le développement dans les communautés où nous œuvrons.</p>
+      </div>
+      <div class="je">
+        <figure><img src="images/programme-je.png" alt="Affiche du Programme JE : Je m’engage. Santé, sécurité, environnement, éthique, qualité, communauté" width="241" height="609" loading="lazy"></figure>
+        <div class="t">
+          <span class="idx">04</span>
+          <h3>Programme « JE »</h3>
+          <p>Le Programme « JE » vise à mettre les valeurs de la compagnie en lumière. Chaque membre de la compagnie doit adhérer à ces valeurs.</p>
+          <p>C’est un cadre participatif au sein duquel chaque employé est responsable de la qualité de son travail, de la sécurité, de la minimisation des risques environnementaux, de la vie dans les communautés et d’agir dans un environnement éthique, tout en contribuant à l’amélioration de nos pratiques.</p>
+          <div class="words"><span>Santé</span><span>Sécurité</span><span>Environnement</span><span>Éthique</span><span>Qualité</span><span>Communauté</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Carrière -->
+<section id="carriere">
+  <div class="wrap car">
+    <div class="l">
+      <span class="eyebrow">Carrière</span>
+      <h2>Nous recru&shy;tons<em>.</em></h2>
+      <p>Une équipe multidisciplinaire de gestionnaires, de techniciens et de professionnels, formée en continu et engagée dans le Programme « JE ». Consultez les postes ouverts et postulez en ligne.</p>
+      <a class="btn btn-n" href="https://careers.smartrecruiters.com/GroupeHelios/groupe-helios" target="_blank" rel="noopener">Voir toutes les offres <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="r">
+      <ul class="jobs">
+        <li><a href="https://careers.smartrecruiters.com/GroupeHelios/groupe-helios" target="_blank" rel="noopener"><span class="n">01</span><span class="t">Administrateur systèmes</span><span class="go">Postuler ↗</span></a></li>
+        <li><a href="https://careers.smartrecruiters.com/GroupeHelios/groupe-helios" target="_blank" rel="noopener"><span class="n">02</span><span class="t">Spécialiste Power BI</span><span class="go">Postuler ↗</span></a></li>
+        <li><a href="https://careers.smartrecruiters.com/GroupeHelios/groupe-helios" target="_blank" rel="noopener"><span class="n">03</span><span class="t">Technicien(ne) à la rédaction d’appels d’offres</span><span class="go">Postuler ↗</span></a></li>
+        <li><a href="https://careers.smartrecruiters.com/GroupeHelios/groupe-helios" target="_blank" rel="noopener"><span class="n">04</span><span class="t">Parajuriste</span><span class="go">Postuler ↗</span></a></li>
+        <li><a href="https://careers.smartrecruiters.com/GroupeHelios/groupe-helios" target="_blank" rel="noopener"><span class="n">05</span><span class="t">Vice-président(e), Services d’eaux hors Québec</span><span class="go">Postuler ↗</span></a></li>
+      </ul>
+      <p class="jobs-note">Offres affichées sur la page carrières SmartRecruiters du Groupe HELIOS le 10 décembre 2026.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Demande de service -->
+<section id="demande">
+  <div class="wrap">
+    <div class="req">
+      <div class="info">
+        <span class="eyebrow">Contact</span>
+        <h2>Nous sommes là pour répondre à vos questions.</h2>
+        <p>Notre équipe de spécialistes se tient à votre disposition pour répondre à toutes vos questions. Les services varient selon la région.</p>
+        <dl>
+          <div><dt>Téléphone</dt><dd><a class="tel" href="tel:+15149826774">(514) 982-6774</a></dd></div>
+          <div><dt>Courriel</dt><dd><a href="mailto:montreal@groupehelios.com">montreal@groupehelios.com</a></dd></div>
+          <div><dt>Bureau de Montréal</dt><dd>4750, avenue Henri-Julien<br>Bureau RC-050<br>Montréal (Québec) H2T 2C8</dd></div>
+        </dl>
+        <a class="btn btn-o" href="tel:+15149826774"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler maintenant</a>
+      </div>
+      <form onsubmit="event.preventDefault();document.getElementById('merci').classList.add('on');this.querySelector('button').disabled=true;">
+        <h3>Demande de service</h3>
+        <div><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+        <div><label for="f-org">Organisation</label><input id="f-org" name="organisation" autocomplete="organization" placeholder="Municipalité, entreprise, institution"></div>
+        <div><label for="f-mail">Courriel</label><input id="f-mail" name="courriel" type="email" autocomplete="email" required></div>
+        <div><label for="f-tel">Téléphone</label><input id="f-tel" name="telephone" type="tel" autocomplete="tel"></div>
+        <div class="full"><label id="l-sect">Secteur</label>
+          <div class="seg" role="radiogroup" aria-labelledby="l-sect">
+            <label><input type="radio" name="secteur" value="eau" checked>Eau</label>
+            <label><input type="radio" name="secteur" value="batiments">Bâtiments</label>
+            <label><input type="radio" name="secteur" value="recreatif">Récréatif</label>
+            <label><input type="radio" name="secteur" value="industriel">Industriel</label>
+          </div>
+        </div>
+        <div class="full"><label for="f-besoin">Besoin</label>
+          <select id="f-besoin" name="besoin">
+            <option>Gestion</option><option>Exploitation</option><option>Études et gestion de projets</option><option>Maintenance</option><option>Autre question</option>
+          </select>
+        </div>
+        <div class="full"><label for="f-msg">Votre installation et votre demande</label><textarea id="f-msg" name="message" placeholder="Type d’ouvrage, région, échéance…"></textarea></div>
+        <div class="send"><button class="btn btn-o" type="submit">Envoyer la demande <span aria-hidden="true">→</span></button><small>Réponse par un membre de l’équipe.</small></div>
+        <p class="merci" id="merci" role="status">Merci, maquette de démonstration.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="ft">
+      <div><img src="images/logo.png" alt="Groupe HELIOS" width="107" height="70"><p>Gestion, exploitation et maintenance d’infrastructures dans les secteurs de l’eau, du bâtiment, récréatif et industriel.</p></div>
+      <div><h4>Explorez</h4><ul><li><a href="#savoir-faire">Mission</a></li><li><a href="#secteurs">Activités</a></li><li><a href="#valeurs">Valeurs</a></li><li><a href="#carriere">Carrière</a></li></ul></div>
+      <div><h4>Secteurs</h4><ul><li><a href="#secteurs">Eau</a></li><li><a href="#secteurs">Bâtiments</a></li><li><a href="#secteurs">Récréatif</a></li><li><a href="#secteurs">Industriel · Énergie</a></li></ul></div>
+      <div><h4>Montréal</h4><ul><li><a href="tel:+15149826774">(514) 982-6774</a></li><li><a href="mailto:montreal@groupehelios.com">montreal@groupehelios.com</a></li><li>4750, avenue Henri-Julien, bureau RC-050</li><li>Montréal (Québec) H2T 2C8</li><li><a href="https://www.groupehelios.com/en/home/" lang="en">English</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© 2026 Groupe HELIOS. Tous droits réservés.</span><span>Plan du site · Politique de confidentialité · Termes et conditions</span></div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="call" href="tel:+15149826774"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="#demande">Demande</a>
+  <a href="mailto:montreal@groupehelios.com">Courriel</a>
+</nav>
+
+</body>
+</html>
