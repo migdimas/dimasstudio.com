@@ -21,6 +21,7 @@
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"Dimas Studio","description":"{{ld_desc}}","areaServed":"{{ld_area}}","telephone":"+1-514-886-6569","email":"info@dimasstudio.com","url":"https://dimasstudio.com/"}
   </script>
   <style>
+    @font-face { font-family: "Overused Grotesk"; src: url("assets/fonts/OverusedGrotesk-VF.ttf") format("truetype"); font-weight: 300 900; font-style: normal; font-display: swap; }
     :root {
       --bg: #ffffff;
       --bg-alt: #f5f5f7;
@@ -37,7 +38,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      font-family: "Overused Grotesk", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
       color: var(--ink); background: var(--bg);
       -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
       line-height: 1.47; letter-spacing: -.011em;
@@ -49,8 +50,8 @@
     :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
 
     h1, h2, h3 { font-weight: 600; letter-spacing: -.02em; line-height: 1.08; }
-    .display { font-size: clamp(44px, 7vw, 80px); font-weight: 700; letter-spacing: -.03em; line-height: 1.02; }
-    .headline { font-size: clamp(34px, 5vw, 56px); }
+    .display { font-size: clamp(42px, 6.4vw, 84px); font-weight: 600; letter-spacing: -.045em; line-height: .98; }
+    .headline { font-size: clamp(36px, 5.2vw, 64px); font-weight: 600; letter-spacing: -.04em; line-height: 1; }
     .sub { font-size: clamp(19px, 2.2vw, 26px); color: var(--ink-2); font-weight: 400; letter-spacing: -.012em; line-height: 1.35; }
     .eyebrow { font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--accent); margin-bottom: 14px; }
     .muted { color: var(--ink-2); }
@@ -179,34 +180,6 @@
     .about p { font-size: 18px; color: var(--ink-2); margin-bottom: 12px; }
     .about p:last-child { margin-bottom: 0; }
 
-    /* Pricing */
-    .launch { margin: 56px auto 0; max-width: 760px; background: var(--ink); color: #fff; border-radius: 16px; padding: 18px 24px; display: flex; gap: 16px; align-items: center; justify-content: center; text-align: center; flex-wrap: wrap; font-size: 16px; }
-    .launch b { font-weight: 600; }
-    .launch span { background: var(--accent); padding: 4px 10px; border-radius: 980px; font-size: 13px; font-weight: 600; letter-spacing: .04em; }
-    .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; align-items: stretch; }
-    @media (max-width: 1000px) { .pricing { grid-template-columns: 1fr; max-width: 560px; margin-inline: auto; } }
-    .pay { margin-top: 14px; font-size: 13px; color: var(--ink-2); line-height: 1.5; }
-    .pay b { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--ink-3); margin-bottom: 4px; }
-    .plan { background: #fff; border-radius: 24px; padding: 36px 28px; border: 1px solid var(--line); display: flex; flex-direction: column; position: relative; }
-    @media (max-width: 560px) { .plan { padding: 32px 24px; } }
-    .plan.featured { border-color: transparent; box-shadow: 0 30px 70px -30px rgba(0,0,0,.25); }
-    .plan .tag { position: absolute; top: 20px; right: 20px; font-size: 12px; font-weight: 600; letter-spacing: .04em; background: var(--accent); color: #fff; padding: 5px 11px; border-radius: 980px; }
-    .plan .name { font-size: 15px; font-weight: 600; color: var(--ink-2); text-transform: uppercase; letter-spacing: .1em; }
-    .plan .desc { margin-top: 10px; color: var(--ink-2); font-size: 16px; }
-    .lines { margin-top: 26px; display: grid; gap: 14px; }
-    .line { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; border-bottom: 1px solid var(--line); padding-bottom: 14px; }
-    .line .l { font-size: 17px; }
-    .line .l small { display: block; color: var(--ink-3); font-size: 13px; margin-top: 2px; }
-    .line .amt { font-size: 30px; font-weight: 700; letter-spacing: -.03em; white-space: nowrap; }
-    .line .amt small { font-size: 15px; font-weight: 400; color: var(--ink-2); letter-spacing: 0; }
-    .total { display: flex; justify-content: space-between; margin-top: 14px; font-size: 14px; color: var(--ink-3); }
-    .total b { color: var(--ink); font-weight: 600; }
-    .plan ul { list-style: none; margin: 28px 0 32px; display: grid; gap: 12px; }
-    .plan li { display: flex; gap: 12px; align-items: flex-start; font-size: 16px; }
-    .plan li svg { width: 18px; height: 18px; flex: none; margin-top: 3px; stroke: var(--accent); fill: none; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
-    .plan .btn { margin-top: auto; }
-    .pricing-note { text-align: center; margin-top: 28px; font-size: 14px; color: var(--ink-3); max-width: 640px; margin-inline: auto; }
-
     /* FAQ */
     .faq { margin-top: 56px; border-top: 1px solid var(--line); }
     .faq details { border-bottom: 1px solid var(--line); }
@@ -287,7 +260,15 @@
     /* Horloge de Montréal sous le héros */
     .hero-meta { display: flex; justify-content: space-between; gap: 16px; margin-top: 64px; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-2); }
     .hero-meta span b { font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
-    .hero-meta + .showcase { margin-top: 28px; }
+    .hero { padding-top: 64px; }
+    .hero-logo { overflow: hidden; }
+    .hero-logo img { width: min(100%, 980px); height: auto; margin-inline: auto; animation: logoMonte 1.4s var(--out) .1s backwards; }
+    @keyframes logoMonte { from { transform: translateY(105%); } to { transform: none; } }
+    .hero-meta-top { margin: 26px 0 72px; }
+    .showcase { margin-top: 80px; }
+    /* Les points des titres deviennent le point bleu du logo */
+    .pt { position: relative; color: transparent; }
+    .pt::after { content: ""; position: absolute; left: 50%; bottom: .205em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%; background: var(--accent); }
 
     /* Exemples : rideau qui s'ouvre, image qui se pose */
     @keyframes rideau { from { clip-path: inset(100% 0 0 0 round 16px); } to { clip-path: inset(0 0 0 0 round 16px); } }
@@ -309,6 +290,7 @@
       .split .wi, .shot img { transform: none !important; transition: none !important; }
       .sec-meta::after { transform: none; transition: none; }
       .showcase .shot { clip-path: none !important; animation: none !important; }
+      .hero-logo img { animation: none; }
     }
   </style>
 </head>
@@ -351,6 +333,8 @@
     <!-- HERO -->
     <section class="hero">
       <div class="wrap">
+        <div class="hero-logo"><img src="assets/logo-wordmark.png" alt="Dimas Studio" width="1933" height="323" fetchpriority="high"></div>
+        <div class="hero-meta hero-meta-top" aria-hidden="true"><span>{{clock_label}} <b id="clock">--:--:--</b></span><span>{{ct_city}}</span></div>
         <p class="eyebrow">{{hero_eyebrow}}</p>
         <h1 class="display">{{hero_h1}}</h1>
         <p class="sub">{{hero_sub}}</p>
@@ -359,7 +343,6 @@
           <a href="#exemples" class="btn btn-ghost" data-track="cta_hero_exemples">{{hero_cta2}}</a>
         </div>
 
-        <div class="hero-meta" aria-hidden="true"><span>{{clock_label}} <b id="clock">--:--:--</b></span><span>{{ct_city}}</span></div>
         <div class="showcase" id="exemples">
           <a class="shot" href="https://www.indiarosa.com/" target="_blank" rel="noopener" data-track="exemple_restaurant" style="--i:0">
             <div class="bar"><i></i><i></i><i></i></div>
@@ -652,6 +635,23 @@
 
     var calme = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    // Le point final d'un mot devient le point bleu du logo
+    function remplir(cible, m) {
+      if (/\.$/.test(m)) {
+        cible.appendChild(document.createTextNode(m.slice(0, -1)));
+        var pt = document.createElement('span'); pt.className = 'pt'; pt.textContent = '.'; cible.appendChild(pt);
+      } else { cible.appendChild(document.createTextNode(m)); }
+    }
+    function pointsSeuls(el) {
+      Array.prototype.slice.call(el.childNodes).forEach(function (c) {
+        if (c.nodeType === 1 && c.tagName !== 'BR') return pointsSeuls(c);
+        if (c.nodeType !== 3 || c.textContent.indexOf('.') < 0) return;
+        var frag = document.createDocumentFragment();
+        c.textContent.split(/([ \t\n\r]+)/).forEach(function (m) { if (m) remplir(frag, m); });
+        el.replaceChild(frag, c);
+      });
+    }
+
     // Titres : découper en mots (les balises <br> et le texte gras sont conservés)
     function decouper(el) {
       var n = 0;
@@ -663,7 +663,8 @@
               if (!m) return;
               if (/^[ \t\n\r]+$/.test(m)) { frag.appendChild(document.createTextNode(m)); return; }
               var w = document.createElement('span'); w.className = 'w';
-              var wi = document.createElement('span'); wi.className = 'wi'; wi.style.setProperty('--d', n++); wi.textContent = m;
+              var wi = document.createElement('span'); wi.className = 'wi'; wi.style.setProperty('--d', n++);
+              remplir(wi, m);
               w.appendChild(wi); frag.appendChild(w);
             });
             node.replaceChild(frag, c);
@@ -672,7 +673,7 @@
       })(el);
       el.classList.add('split');
     }
-    if (!calme) document.querySelectorAll('.display, .headline').forEach(decouper);
+    document.querySelectorAll('.display, .headline').forEach(calme ? pointsSeuls : decouper);
 
     // Décalage en cascade pour les cartes et les étapes
     document.querySelectorAll('.grid-4, .steps').forEach(function (g) {
@@ -714,7 +715,7 @@
         });
       });
     }
-    var heroTxt = document.querySelectorAll('.hero .eyebrow, .hero .display, .hero .sub, .hero-actions');
+    var heroTxt = document.querySelectorAll('.hero-logo, .hero .eyebrow, .hero .display, .hero .sub, .hero-actions');
     if (!calme && heroTxt.length) {
       var enCours = false;
       window.addEventListener('scroll', function () {
