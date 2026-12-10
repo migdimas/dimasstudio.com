@@ -268,7 +268,8 @@
     .hero-meta-top { margin: 26px 0 72px; }
     .showcase { margin-top: 80px; }
     /* Les points des titres deviennent le point bleu du logo */
-    .pt { position: relative; color: transparent; margin-left: .07em; }
+    .pt { position: relative; color: transparent; margin-left: .07em; visibility: hidden; }
+    .pt::after { visibility: visible; }
     .pt::after { content: ""; position: absolute; left: 50%; bottom: .205em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%;
       background: var(--c, var(--accent));
       transform-origin: 50% 100%; transform: scale(var(--sx, 1), var(--sy, 1));
