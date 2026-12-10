@@ -24,7 +24,6 @@
   {"@context":"https://schema.org","@type":"ProfessionalService","name":"Dimas Studio","description":"Website design for small businesses","areaServed":"Montreal, Quebec and Miami, Florida","telephone":"+1-514-886-6569","email":"info@dimasstudio.com","url":"https://dimasstudio.com/","address":{"@type":"PostalAddress","streetAddress":"2805, rue Frégault","addressLocality":"Montréal","addressRegion":"QC","addressCountry":"CA"}}
   </script>
   <style>
-    @property --r { syntax: "<angle>"; inherits: true; initial-value: 0deg; }
     @font-face { font-family: "Overused Grotesk"; src: url("assets/fonts/OverusedGrotesk-VF.ttf") format("truetype"); font-weight: 300 900; font-style: normal; font-display: swap; }
     :root {
       --bg: #ffffff;
@@ -273,10 +272,9 @@
     /* Les points des titres deviennent le point bleu du logo */
     .pt { position: relative; color: transparent; margin-left: .07em; }
     .pt::after { content: ""; position: absolute; left: 50%; bottom: .205em; width: .2em; height: .2em; margin-left: -.1em; border-radius: 50%;
-      background: conic-gradient(from var(--r), #2f6bff, #6a5cff, #b04dff, #ff5fa8, #ffb35c, #4fd1ff, #2f6bff);
-      transform-origin: 50% 100%; transform: scale(var(--sx, 1), var(--sy, 1)); filter: hue-rotate(var(--h, 0deg));
-      transition: transform var(--tt, .11s) cubic-bezier(.3, 1.5, .5, 1), filter var(--tt, .11s) linear, --r var(--tt, .11s) linear; }
-    .pt.repos::after { background: var(--accent); }
+      background: var(--c, var(--accent));
+      transform-origin: 50% 100%; transform: scale(var(--sx, 1), var(--sy, 1));
+      transition: transform var(--tt, .11s) cubic-bezier(.3, 1.5, .5, 1), background-color .06s linear; }
 
     /* Exemples : rideau qui s'ouvre, image qui se pose */
     @keyframes rideau { from { clip-path: inset(100% 0 0 0 round 16px); } to { clip-path: inset(0 0 0 0 round 16px); } }
@@ -312,11 +310,11 @@
       animation: iaFlux 7s linear infinite; }
     @keyframes iaFlux { from { background-position: 0% 50%; } to { background-position: 300% 50%; } }
     .ia-title .pt { margin-left: .06em; }
-    .ia-voice { display: flex; justify-content: center; margin-bottom: 26px; }
-    .cube { width: 30px; height: 30px; border-radius: 9px; background: conic-gradient(from 0deg, #2f6bff, #8a5cff, #ff5fa8, #ffb35c, #4fd1ff, #2f6bff);
-      animation: cubeTourne 4s linear infinite, cubeParle 1.1s ease-in-out infinite; box-shadow: 0 0 34px rgba(138,92,255,.55); }
-    @keyframes cubeTourne { to { filter: hue-rotate(360deg); } }
-    @keyframes cubeParle { 0%,100% { transform: scale(1) rotate(0deg); border-radius: 9px; } 30% { transform: scale(1.18) rotate(8deg); border-radius: 12px; } 60% { transform: scale(.92) rotate(-6deg); border-radius: 8px; } }
+    .ia-voice { display: flex; justify-content: center; align-items: center; height: 40px; margin-bottom: 22px; }
+    .curseur { display: block; width: 4px; height: 38px; border-radius: 3px; background: var(--cc, #e9e9f2);
+      transition: width .34s cubic-bezier(.3, 1.45, .5, 1), height .34s cubic-bezier(.3, 1.45, .5, 1), border-radius .34s ease, background-color .2s linear, opacity .08s linear; }
+    .curseur.rond { width: 30px; height: 30px; border-radius: 50%; box-shadow: 0 0 30px var(--cc); }
+    .curseur.eteint { opacity: 0; }
     .ia-grid { margin-top: 64px; }
     .ia-card { position: relative; border-radius: var(--radius); padding: 30px 26px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.09);
       -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: transform .35s var(--ease), border-color .35s var(--ease), background .35s var(--ease); }
@@ -329,7 +327,7 @@
     .btn-ia::after { content: "→"; display: inline-block; transition: transform .35s var(--out); }
     .btn-ia:hover::after { transform: translateX(4px); }
     .nav-links a.nav-ia span { background-image: var(--ia), var(--ia); background-size: 300% 100%, 0 1px; background-position: 0 50%, 0 100%; -webkit-background-clip: text, border-box; background-clip: text, border-box; color: transparent; animation: iaFlux 7s linear infinite; font-weight: 600; }
-    @media (prefers-reduced-motion: reduce) { .ia-title, .ia-n, .btn-ia, .cube, .ia-aura i, .nav-links a.nav-ia span { animation: none !important; } }
+    @media (prefers-reduced-motion: reduce) { .ia-title, .ia-n, .btn-ia, .ia-aura i, .nav-links a.nav-ia span { animation: none !important; } }
 
     @media (prefers-reduced-motion: reduce) {
       .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; }
@@ -455,7 +453,7 @@
       <div class="wrap">
         <div class="sec-meta"><b>Artificial intelligence division</b><i>02</i></div>
         <div class="section-head center reveal">
-          <p class="ia-voice" aria-hidden="true"><span class="cube"></span></p>
+          <p class="ia-voice" aria-hidden="true"><span class="curseur" id="curseur"></span></p>
           <h2 class="ia-title">AI Studio.</h2>
           <p class="sub">Our specialty: plugging artificial intelligence into your business. Practical tools that answer your customers, handle follow-ups for you and give you back hours every week.</p>
         </div>
@@ -744,32 +742,64 @@
     document.querySelectorAll('.display, .headline').forEach(calme ? pointsSeuls : decouper);
     document.querySelectorAll('.ia-title').forEach(pointsSeuls);
 
-    // Points vivants : chacun change de couleur et s'écrase à un rythme imprévisible, comme une voix qu'on enregistre
+    // Points vivants : une couleur unie à la fois ; chaque écrasement ou réapparition ramène une nouvelle couleur, à un rythme imprévisible
+    var COULEURS = ['#005afc', '#6a5cff', '#a347ff', '#ff4f9a', '#ff7a2f', '#12b5e8', '#18b87a'];
+    function hasard(a, b) { return a + Math.random() * (b - a); }
+    function autreCouleur(c) { var n; do { n = COULEURS[Math.floor(Math.random() * COULEURS.length)]; } while (n === c); return n; }
     (function () {
       var pts = document.querySelectorAll('.pt');
-      if (calme) { pts.forEach(function (p) { p.classList.add('repos'); }); return; }
+      if (calme) return;
       var visibles = new Set();
       if ('IntersectionObserver' in window) {
         var vo = new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target); }); });
         pts.forEach(function (p) { vo.observe(p); });
       } else { pts.forEach(function (p) { visibles.add(p); }); }
-      function r(a, b) { return a + Math.random() * (b - a); }
-      function bouge(p) {
-        var s = p.style, attente;
-        if (document.hidden || !visibles.has(p)) { attente = 400; }
-        else if (Math.random() < 0.16) {          // silence : le point se pose, rond
-          s.setProperty('--sx', 1); s.setProperty('--sy', 1); s.setProperty('--tt', '.28s');
-          attente = r(260, 1100);
-        } else {                                   // parole : écrasé, étiré, tourné, nouvelle couleur
-          var sy = r(0.45, 1.35), sx = Math.max(0.7, Math.min(1.7, 1.55 - sy * 0.55 + r(-0.15, 0.15)));
-          s.setProperty('--sx', sx.toFixed(2)); s.setProperty('--sy', sy.toFixed(2));
-          s.setProperty('--r', Math.round(r(0, 360)) + 'deg'); s.setProperty('--h', Math.round(r(0, 360)) + 'deg');
-          s.setProperty('--tt', r(0.06, 0.16).toFixed(2) + 's');
-          attente = Math.random() < 0.7 ? r(45, 140) : r(140, 380);
+      function forme(p, sx, sy, tt) { p.style.setProperty('--sx', sx); p.style.setProperty('--sy', sy); p.style.setProperty('--tt', tt + 's'); }
+      function couleur(p) { p._c = autreCouleur(p._c); p.style.setProperty('--c', p._c); }
+      function cycle(p) {
+        if (document.hidden || !visibles.has(p)) return setTimeout(function () { cycle(p); }, 500);
+        var x = Math.random();
+        if (x < 0.22) {                       // disparaît, revient rond d'une autre couleur
+          forme(p, 0, 0, 0.1);
+          setTimeout(function () { couleur(p); forme(p, 1, 1, 0.22); setTimeout(function () { cycle(p); }, hasard(250, 1300)); }, hasard(70, 260));
+        } else if (x < 0.82) {                // rafale : s'écrase et remonte, nouvelle couleur à chaque remontée
+          var coups = Math.floor(hasard(1, 6)), k = 0;
+          (function coup() {
+            var sy = hasard(0.3, 0.8);
+            forme(p, Math.min(1.75, 1.6 - sy * 0.5 + hasard(-0.1, 0.15)).toFixed(2), sy.toFixed(2), hasard(0.05, 0.11).toFixed(2));
+            setTimeout(function () {
+              couleur(p);
+              Math.random() < 0.25 ? forme(p, 0.8, 1.3, 0.09) : forme(p, 1, 1, hasard(0.08, 0.16).toFixed(2));
+              if (++k < coups) setTimeout(coup, hasard(50, 170)); else setTimeout(function () { forme(p, 1, 1, 0.18); cycle(p); }, hasard(200, 1400));
+            }, hasard(55, 140));
+          })();
+        } else {                              // silence, rond et immobile
+          forme(p, 1, 1, 0.2); setTimeout(function () { cycle(p); }, hasard(600, 2200));
         }
-        setTimeout(function () { bouge(p); }, attente);
       }
-      pts.forEach(function (p) { setTimeout(function () { bouge(p); }, r(0, 600)); });
+      pts.forEach(function (p) { p._c = '#005afc'; setTimeout(function () { cycle(p); }, hasard(0, 1500)); });
+    })();
+
+    // Curseur du Studio IA : une barre d'écriture qui clignote, devient un cercle d'une couleur, redevient une barre, puis un cercle d'une autre couleur
+    (function () {
+      var cu = document.getElementById('curseur');
+      if (!cu) return;
+      if (calme) { cu.classList.add('rond'); cu.style.setProperty('--cc', '#005afc'); return; }
+      var c = null;
+      function barre() {
+        cu.classList.remove('rond'); cu.style.setProperty('--cc', '#e9e9f2');
+        var clignements = Math.floor(hasard(2, 5)), k = 0;
+        (function clignote() {
+          cu.classList.toggle('eteint');
+          if (++k < clignements * 2) setTimeout(clignote, hasard(380, 560));
+          else { cu.classList.remove('eteint'); setTimeout(rond, hasard(120, 300)); }
+        })();
+      }
+      function rond() {
+        c = autreCouleur(c); cu.style.setProperty('--cc', c); cu.classList.add('rond');
+        setTimeout(barre, hasard(900, 2000));
+      }
+      setTimeout(barre, 600);
     })();
 
     // Décalage en cascade pour les cartes et les étapes
