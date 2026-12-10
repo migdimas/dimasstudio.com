@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Signature Dimas Studio</title>
+<style>
+  :root { --bg:#f5f5f7; --card:#fff; --ink:#1d1d1f; --mute:#6e6e73; --blue:#005AFC; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Helvetica,Arial,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:48px 16px 64px; }
+  h1 { font-size:32px; letter-spacing:-.03em; margin:0 0 6px; }
+  p.lead { color:var(--mute); margin:0 0 32px; }
+  .card { background:var(--card); border-radius:20px; padding:28px; margin-bottom:20px; box-shadow:0 1px 3px rgba(0,0,0,.05); }
+  .card h2 { font-size:15px; font-weight:600; color:var(--mute); margin:0 0 18px; text-transform:uppercase; letter-spacing:.06em; }
+  .sig { overflow-x:auto; padding:18px 0; border-top:1px solid #eee; border-bottom:1px solid #eee; }
+  button { margin-top:18px; background:var(--blue); color:#fff; border:0; border-radius:980px; padding:11px 22px; font:600 15px inherit; font-family:inherit; cursor:pointer; }
+  button.ok { background:#1f9d55; }
+  ol { color:var(--mute); line-height:1.7; padding-left:20px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Signature courriel</h1>
+  <p class="lead">Pour info@dimasstudio.com (Outlook, Microsoft 365). Cliquer « Copier », puis coller dans Outlook.</p>
+
+  <section class="card">
+    <h2>Équipe (par défaut)</h2>
+    <div class="sig" id="sig-equipe"><!-- SIGNATURE: equipe --></div>
+    <button data-target="sig-equipe">Copier la signature</button>
+  </section>
+
+  <section class="card">
+    <h2>Miguel</h2>
+    <div class="sig" id="sig-miguel"></div>
+    <button data-target="sig-miguel">Copier la signature</button>
+  </section>
+
+  <section class="card">
+    <h2>Diego</h2>
+    <div class="sig" id="sig-diego"></div>
+    <button data-target="sig-diego">Copier la signature</button>
+  </section>
+
+  <section class="card">
+    <h2>Poser dans Outlook</h2>
+    <ol>
+      <li>Outlook Web : Paramètres (roue) &rsaquo; Courrier &rsaquo; Composer et répondre.</li>
+      <li>Signature électronique &rsaquo; Nouvelle signature, nommer « Dimas Studio ».</li>
+      <li>Coller (Ctrl+V) dans la zone, puis Enregistrer.</li>
+      <li>Choisir « Dimas Studio » pour les nouveaux messages et les réponses.</li>
+    </ol>
+  </section>
+</main>
+
+<script>
+  // Une seule source pour les trois variantes : tableaux et styles en ligne, seuls lus par Outlook et Gmail.
+  const LOGO = 'https://dimasstudio.com/assets/logo-wordmark-sm.png';
+  const F = "font-family:Helvetica,Arial,sans-serif;";
+  function signature(nom, role, tel = ['+15149452830', '514 945-2830']) {
+    const tete = nom
+      ? `<div style="${F}font-size:16px;font-weight:700;color:#1d1d1f;letter-spacing:-.2px;margin:0 0 2px;">${nom}</div>
+         <div style="${F}font-size:13px;color:#6e6e73;margin:0 0 12px;">${role}</div>`
+      : `<div style="${F}font-size:16px;font-weight:700;color:#1d1d1f;letter-spacing:-.2px;margin:0 0 12px;">L’équipe Dimas Studio</div>`;
+    return `
+<table cellpadding="0" cellspacing="0" border="0" style="border-collapse:collapse;${F}">
+  <tr>
+    <td style="padding:0 18px 0 0;vertical-align:top;border-right:3px solid #005AFC;">
+      <a href="https://dimasstudio.com" style="text-decoration:none;">
+        <img src="${LOGO}" width="168" height="28" alt="Dimas Studio" style="display:block;border:0;width:168px;height:28px;">
+      </a>
+      <div style="${F}font-size:12px;color:#6e6e73;margin:10px 0 0;line-height:1.45;">Votre site web.<br>Simple. Beau. Prêt.</div>
+    </td>
+    <td style="padding:0 0 0 18px;vertical-align:top;">
+      ${tete}
+      <div style="${F}font-size:13px;line-height:1.7;color:#1d1d1f;">
+        <a href="tel:${tel[0]}" style="color:#1d1d1f;text-decoration:none;">${tel[1]}</a><br>
+        <a href="mailto:info@dimasstudio.com" style="color:#1d1d1f;text-decoration:none;">info@dimasstudio.com</a><br>
+        <a href="https://dimasstudio.com" style="color:#005AFC;text-decoration:none;font-weight:700;">dimasstudio.com</a>
+        <span style="color:#a1a1a6;">&nbsp;·&nbsp;Montréal · Miami</span>
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" style="padding:14px 0 0 0;">
+      <div style="${F}font-size:12px;color:#005AFC;font-weight:700;">Votre maquette gratuite en 48 h, avant tout paiement.</div>
+    </td>
+  </tr>
+</table>`;
+  }
+  document.getElementById('sig-equipe').innerHTML = signature();
+  document.getElementById('sig-miguel').innerHTML = signature('Miguel Dimas', 'Associé', ['+15148866569', 'Cell. 514 886-6569']);
+  document.getElementById('sig-diego').innerHTML = signature('Diego Dimas', 'Associé');
+
+  document.querySelectorAll('button[data-target]').forEach(b => b.addEventListener('click', async () => {
+    const el = document.getElementById(b.dataset.target);
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([el.innerHTML], { type: 'text/html' }),
+        'text/plain': new Blob([el.innerText], { type: 'text/plain' })
+      })]);
+    } catch (e) {
+      // Repli : sélection du rendu puis copie classique.
+      const r = document.createRange(); r.selectNodeContents(el);
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      document.execCommand('copy'); s.removeAllRanges();
+    }
+    b.textContent = 'Copiée'; b.classList.add('ok');
+    setTimeout(() => { b.textContent = 'Copier la signature'; b.classList.remove('ok'); }, 1800);
+  }));
+</script>
+</body>
+</html>
