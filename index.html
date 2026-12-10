@@ -126,7 +126,6 @@
     .visuel { position: relative; margin: 64px auto 0; max-width: 1180px; border-radius: 28px; overflow: hidden; transform: scale(var(--vs, .94)); transform-origin: 50% 0;
       box-shadow: 0 40px 90px -40px rgba(0,30,90,.45); will-change: transform; }
     .visuel img { display: block; width: 100%; height: auto; }
-    .visuel-txt { position: absolute; left: 4.5%; bottom: 6.5%; color: #fff; font-size: clamp(22px, 3.4vw, 46px); font-weight: 600; letter-spacing: -.04em; line-height: 1; text-align: left; text-shadow: 0 2px 24px rgba(0,0,0,.35); }
     @media (max-width: 600px) { .visuel { margin-top: 44px; border-radius: 18px; } }
     @media (prefers-reduced-motion: reduce) { .visuel { transform: none; } }
     .hero-actions { display: flex; gap: 18px; justify-content: center; align-items: center; margin-top: 34px; flex-wrap: wrap; }
@@ -423,7 +422,6 @@
             <source type="image/webp" srcset="assets/accueil-900.webp 900w, assets/accueil-1672.webp 1672w" sizes="(max-width: 1240px) 100vw, 1180px">
             <img src="assets/accueil-1672.jpg" srcset="assets/accueil-900.jpg 900w, assets/accueil-1672.jpg 1672w" sizes="(max-width: 1240px) 100vw, 1180px" alt="Un portable minimaliste affiche un site web avec le point bleu de Dimas Studio, une main s’en approche" width="1672" height="941" fetchpriority="high">
           </picture>
-          <figcaption class="visuel-txt">Votre site. Votre IA.</figcaption>
         </figure>
 
         <div class="showcase" id="exemples">
@@ -787,7 +785,7 @@
       el.classList.add('split');
     }
     document.querySelectorAll('.display, .headline').forEach(calme ? pointsSeuls : decouper);
-    document.querySelectorAll('.ia-title, .visuel-txt').forEach(pointsSeuls);
+    document.querySelectorAll('.ia-title').forEach(pointsSeuls);
 
     // Image d'accueil : elle s'ouvre en grand à mesure qu'on descend, comme une présentation Apple
     (function () {
