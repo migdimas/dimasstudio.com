@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Crew Collective &amp; Café · Café, espace de travail et salles d’événements, Vieux-Montréal</title>
+<meta name="description" content="Café, coworking et salles d’événements dans l’ancien siège de la Banque Royale, 360, rue Saint-Jacques, Montréal. Brunch tous les jours de 9 h à 15 h, café Traffic Coffee, visite gratuite des espaces.">
+<link rel="icon" href="images/sigle.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Young+Serif&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CafeOrCoffeeShop",
+  "name": "Crew Collective & Café",
+  "url": "https://crewcollectivecafe.com/",
+  "email": "info@crewcollectivecafe.com",
+  "image": "https://crewcollectivecafe.com/wp-content/uploads/2025/09/0506-Crew-710-Edit-scaled.jpg",
+  "description": "Café et espace de travail dans l’ancien siège social de la Banque Royale du Canada, au cœur du Vieux-Montréal. Ouvert à tous.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "360, rue Saint-Jacques",
+    "addressLocality": "Montréal",
+    "addressRegion": "QC",
+    "addressCountry": "CA"
+  },
+  "servesCuisine": ["Café", "Brunch"],
+  "hasMenu": "https://order.koomi.com/crew-collective-cafe-8erOozBrrP/fr",
+  "acceptsReservations": true
+}
+</script>
+<style>
+:root{
+  --vert:#1c2e2b; --vert-2:#14211f; --vert-3:#2b4440;
+  --papier:#f6f2ea; --papier-2:#ede6d8; --blanc:#fffdf8;
+  --laiton:#b48a4f; --laiton-f:#8c6733; --brique:#9b4a2f;
+  --encre:#1a1d1c; --encre-2:#4f5754; --filet:#d9cfbd;
+  --r:4px; --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Geist",system-ui,sans-serif;font-size:17px;line-height:1.6;color:var(--encre);background:var(--papier);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--laiton-f)}
+.num{font-variant-numeric:tabular-nums}
+
+/* Bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dimas a{color:#fff;font-weight:600}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(246,242,234,.9);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--filet)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+.nav .logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:"Young Serif",serif;font-size:20px;color:var(--vert)}
+.nav .logo img{width:40px;height:40px;border-radius:50%}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--encre-2)}
+.nav ul a:hover{color:var(--vert)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 15px/1 "Geist",sans-serif;padding:15px 22px;border-radius:var(--r);text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-laiton{background:var(--laiton);color:var(--vert-2)}
+.btn-laiton:hover{background:#c79c5e}
+.btn-vert{background:var(--vert);color:var(--papier)}
+.btn-vert:hover{background:var(--vert-3)}
+.btn-ligne{border-color:rgba(243,237,225,.45);color:var(--papier)}
+.btn-ligne:hover{background:rgba(243,237,225,.08)}
+.nav .btn{padding:11px 18px;font-size:14px}
+
+/* Héros bandeau */
+.heros{background:var(--vert);color:var(--papier);position:relative;overflow:hidden}
+.heros::after{content:"";position:absolute;inset:auto 0 0 0;height:6px;background:linear-gradient(90deg,var(--laiton),var(--brique))}
+.heros .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:84px}
+.heros .logo-h{height:22px;width:auto;margin-bottom:34px;opacity:.95}
+.heros .eyebrow{color:var(--laiton)}
+.heros h1{font-size:clamp(40px,5.2vw,66px);margin:16px 0 22px}
+.heros h1 em{font-style:normal;color:var(--laiton)}
+.heros p.lead{font-size:19px;color:rgba(243,237,225,.82);max-width:34em}
+.heros .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.heros .infos{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:34px;padding-top:22px;border-top:1px solid rgba(243,237,225,.18);font-size:15px;color:rgba(243,237,225,.78)}
+.heros .infos b{color:var(--papier);font-weight:600}
+.fig-h{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.fig-h img{width:100%;height:100%;object-fit:cover}
+.etiquette{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(20,33,31,.9);color:var(--papier);padding:14px 16px;border-radius:var(--r);font-size:14px;line-height:1.45;border-left:3px solid var(--laiton)}
+.etiquette b{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:17px;margin-bottom:2px}
+
+/* Preuves */
+.preuves{background:var(--vert-2);color:var(--papier)}
+.preuves .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.preuve{padding:30px 20px;border-left:1px solid rgba(243,237,225,.12)}
+.preuve:first-child{border-left:0}
+.preuve .v{white-space:nowrap;font-family:"Young Serif",serif;font-size:36px;color:var(--laiton);line-height:1}
+.preuve .l{font-size:14.5px;color:rgba(243,237,225,.75);margin-top:10px;line-height:1.4}
+
+/* Sections */
+section.s{padding:96px 0}
+.s-tete{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:48px}
+.s-tete h2{font-size:clamp(32px,3.8vw,48px);margin-top:12px}
+.s-tete p{color:var(--encre-2);font-size:17.5px}
+.alt{background:var(--blanc);border-top:1px solid var(--filet);border-bottom:1px solid var(--filet)}
+
+/* Trois portes */
+.portes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.porte{background:var(--blanc);border:1px solid var(--filet);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.porte .ph{aspect-ratio:4/3;overflow:hidden}
+.porte .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.porte:hover .ph img{transform:scale(1.04)}
+.porte .c{padding:24px 24px 26px;display:flex;flex-direction:column;flex:1}
+.porte .n{font-size:13px;font-weight:600;color:var(--laiton-f);letter-spacing:.14em}
+.porte h3{font-size:28px;margin:8px 0 4px}
+.porte .sous{font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--encre-2);margin-bottom:12px}
+.porte p{color:var(--encre-2);flex:1}
+.porte a.lien{margin-top:18px;font-weight:600;color:var(--vert);text-decoration:none;border-bottom:1px solid var(--laiton);align-self:flex-start;padding-bottom:2px}
+
+/* Fiches espaces */
+.fiches{display:grid;grid-template-columns:1.25fr 1fr;gap:28px}
+.fiche-g{background:var(--vert);color:var(--papier);border-radius:var(--r);overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.fiche-g .ph{aspect-ratio:16/10;overflow:hidden}
+.fiche-g .ph img{width:100%;height:100%;object-fit:cover}
+.fiche-g .c{padding:30px}
+.badge{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;padding:5px 9px;border-radius:var(--r);background:var(--laiton);color:var(--vert-2)}
+.fiche-g h3{font-size:34px;margin:14px 0 10px}
+.fiche-g p{color:rgba(243,237,225,.82)}
+.reperes{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px}
+.reperes th,.reperes td{text-align:left;padding:10px 0;border-top:1px solid rgba(243,237,225,.18);vertical-align:top}
+.reperes th{font-weight:500;color:var(--laiton);width:38%;padding-right:12px}
+.liste-esp{display:flex;flex-direction:column;gap:14px}
+.esp{background:var(--blanc);border:1px solid var(--filet);border-radius:var(--r);padding:20px 22px;display:grid;grid-template-columns:40px 1fr;gap:4px 16px}
+.esp>*{grid-column:2}
+.esp .k{grid-column:1;grid-row:1/span 3;font-family:"Young Serif",serif;color:var(--laiton-f);font-size:22px;line-height:1.2}
+.esp h3{font-size:21px}
+.esp p{color:var(--encre-2);font-size:15.5px}
+.esp .tag{font-size:13px;color:var(--vert);font-weight:600;margin-top:6px}
+.types{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px;align-items:center}
+.types span.t{border:1px solid var(--filet);background:var(--blanc);padding:9px 14px;border-radius:var(--r);font-size:15px}
+.types b{margin-right:6px;font-weight:600}
+.zen{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:28px}
+.fig{position:relative;border-radius:var(--r);overflow:hidden;background:var(--papier-2)}
+.fig img{width:100%;height:100%;object-fit:cover}
+.fig figcaption{font-size:14px;color:var(--encre-2);padding:10px 2px 0}
+.fig-c{border-radius:var(--r);overflow:hidden}
+.fig-c img{aspect-ratio:3/2;height:auto;width:100%;object-fit:cover;border-radius:var(--r)}
+.fig-c figcaption{font-size:14px;color:var(--encre-2);padding-top:10px}
+.fig-c figcaption b{color:var(--encre);font-weight:600}
+
+/* Travailler : tableau */
+.travail{display:grid;grid-template-columns:1fr 1.35fr;gap:40px;align-items:start}
+.travail .photos{display:grid;gap:16px}
+.tableau{width:100%;border-collapse:collapse;background:var(--blanc);border:1px solid var(--filet);border-radius:var(--r);overflow:hidden;font-size:15.5px}
+.tableau th,.tableau td{padding:15px 18px;text-align:left;border-bottom:1px solid var(--filet);vertical-align:top}
+.tableau thead th{background:var(--vert);color:var(--papier);font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.tableau tbody th{font-family:"Young Serif",serif;font-weight:400;font-size:18px;white-space:nowrap}
+.tableau td{color:var(--encre-2)}
+.tableau tr:last-child th,.tableau tr:last-child td{border-bottom:0}
+.puces{list-style:none;margin-top:22px;display:grid;gap:10px}
+.puces li{padding-left:22px;position:relative}
+.puces li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;background:var(--laiton)}
+
+/* Café */
+.cafe{background:var(--papier-2)}
+.cafe-grille{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.cafe-photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cafe-photos{grid-template-rows:250px 250px}
+.cafe-photos .fig:first-child{grid-row:span 2}
+.cafe-photos .fig img{height:100%}
+.coups{list-style:none;border-top:1px solid var(--filet);margin-top:28px}
+.coups li{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--filet)}
+.coups .i{font-size:14px;color:var(--laiton-f);font-weight:600}
+.coups .p{font-family:"Young Serif",serif;font-size:19px}
+.coups .cat{font-size:14px;color:var(--encre-2)}
+.note{font-size:14.5px;color:var(--encre-2);margin-top:14px}
+
+/* Patrimoine */
+.patrimoine{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.patrimoine .fig:nth-child(1){grid-column:span 7}
+.patrimoine .fig:nth-child(2){grid-column:span 5}
+.patrimoine .fig:nth-child(3){grid-column:span 4}
+.patrimoine .fig:nth-child(4){grid-column:span 4}
+.patrimoine .fig:nth-child(5){grid-column:span 4}
+.patrimoine .fig{background:none}
+.patrimoine .fig img{height:340px;border-radius:var(--r)}
+.patrimoine .fig:nth-child(n+3) img{height:300px}
+.citation{margin-top:56px;padding:34px 36px;border-left:4px solid var(--laiton);background:var(--blanc);border-radius:var(--r);font-family:"Young Serif",serif;font-size:clamp(22px,2.4vw,30px);line-height:1.3;color:var(--vert)}
+.citation small{display:block;font-family:"Geist",sans-serif;font-size:14px;color:var(--encre-2);margin-top:14px}
+
+/* FAQ */
+.faq{max-width:860px}
+.faq details{border-bottom:1px solid var(--filet);padding:6px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:16px 0;font-family:"Young Serif",serif;font-size:21px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"Geist",sans-serif;color:var(--laiton-f);font-size:26px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{color:var(--encre-2);padding:0 0 18px;max-width:46em}
+
+/* Contact */
+.contact{background:var(--vert);color:var(--papier);padding:96px 0}
+.contact .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:56px}
+.contact .eyebrow{color:var(--laiton)}
+.contact h2{font-size:clamp(32px,3.8vw,48px);margin:12px 0 18px}
+.contact p{color:rgba(243,237,225,.82)}
+.coches{list-style:none;margin:26px 0;display:grid;gap:12px}
+.coches li{padding-left:30px;position:relative}
+.coches li::before{content:"";position:absolute;left:2px;top:.35em;width:14px;height:8px;border-left:2px solid var(--laiton);border-bottom:2px solid var(--laiton);transform:rotate(-45deg)}
+.coord{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px;padding-top:24px;border-top:1px solid rgba(243,237,225,.18)}
+.coord div{font-size:15.5px}
+.coord span{display:block;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--laiton);margin-bottom:4px}
+.coord a{color:var(--papier)}
+form.demande{background:var(--blanc);color:var(--encre);border-radius:var(--r);padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form.demande h3{grid-column:1/-1;font-size:26px}
+form.demande .plein{grid-column:1/-1}
+form.demande label{display:block;font-size:14px;font-weight:500;color:var(--encre-2);margin-bottom:6px}
+form.demande input,form.demande select,form.demande textarea{width:100%;font:16px "Geist",sans-serif;padding:13px 14px;border:1px solid var(--filet);border-radius:var(--r);background:#fff;color:var(--encre)}
+form.demande input:focus,form.demande select:focus,form.demande textarea:focus{outline:2px solid var(--laiton);outline-offset:1px}
+form.demande textarea{min-height:110px;resize:vertical}
+form.demande .btn{width:100%}
+.merci{grid-column:1/-1;display:none;background:var(--vert);color:var(--papier);padding:14px 16px;border-radius:var(--r);font-weight:500}
+.mini{grid-column:1/-1;font-size:13px;color:var(--encre-2)}
+
+footer{background:var(--vert-2);color:rgba(243,237,225,.7);font-size:14.5px;padding:36px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:15px;width:auto}
+
+/* Barre mobile */
+.mbar{display:none}
+
+@media (max-width:980px){
+  .nav ul{display:none}
+  .heros .wrap,.s-tete,.fiches,.travail,.cafe-grille,.contact .wrap,.zen{grid-template-columns:1fr}
+  .heros .wrap{gap:40px;padding-top:48px;padding-bottom:60px}
+  .preuves .wrap{grid-template-columns:repeat(2,1fr)}
+  .preuve{border-left:0;border-top:1px solid rgba(243,237,225,.12)}
+  .preuve:last-child{grid-column:1/-1}
+  .portes{grid-template-columns:1fr}
+  .s-tete{gap:14px;margin-bottom:34px}
+}
+@media (max-width:640px){
+  body{font-size:17px;padding-bottom:68px}
+  .wrap{padding:0 20px}
+  section.s,.contact{padding:68px 0}
+  .dimas{font-size:11.5px;justify-content:flex-start}
+  .nav .btn{display:none}
+  .fig-h{aspect-ratio:4/4.4}
+  .nav .logo{font-size:18px}
+  .cafe-photos{grid-template-rows:190px 190px}
+  .heros p.lead{font-size:18px}
+  .heros .actions .btn{flex:1 1 100%}
+  .preuve .v{font-size:32px}
+  .tableau{font-size:16px}
+  .tableau thead{display:none}
+  .tableau tr{display:block;padding:14px 16px;border-bottom:1px solid var(--filet)}
+  .tableau tbody th,.tableau td{display:block;padding:2px 0;border:0;white-space:normal}
+  .patrimoine{grid-template-columns:1fr 1fr}
+  .patrimoine .fig{grid-column:span 1 !important}
+  .patrimoine .fig:first-child{grid-column:1/-1 !important}
+  .patrimoine .fig img,.patrimoine .fig:nth-child(n+3) img{height:200px}
+  .patrimoine .fig:first-child img{height:240px}
+  .patrimoine figcaption{font-size:14px}
+  form.demande{grid-template-columns:1fr;padding:24px}
+  .coord{grid-template-columns:1fr}
+  .coups li{grid-template-columns:36px 1fr}
+  .coups .cat{grid-column:2}
+  .citation{padding:24px 22px}
+  .fiche-g .c{padding:24px}
+  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--vert-2);border-top:1px solid rgba(243,237,225,.15)}
+  .mbar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:11px 4px 12px;color:var(--papier);text-decoration:none;font-size:13.5px;font-weight:600}
+  .mbar a:first-child{background:var(--laiton);color:var(--vert-2)}
+  .mbar svg{width:20px;height:20px}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour Crew Collective &amp; Café · aperçu non officiel</span> · <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=crew-collective-cafe">dimasstudio.com</a></div>
+
+<nav class="nav" aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="logo" href="#haut" aria-label="Crew Collective &amp; Café, accueil"><img src="images/sigle.png" alt="" width="40" height="40"><span>Crew Collective &amp; Café</span></a>
+    <ul>
+      <li><a href="#evenements">Événements</a></li>
+      <li><a href="#travailler">Travailler</a></li>
+      <li><a href="#cafe">Café</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul>
+    <a class="btn btn-vert" href="#demande">Nous écrire</a>
+  </div>
+</nav>
+
+<header class="heros" id="haut">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">360, rue Saint-Jacques · Vieux-Montréal</div>
+      <h1>Café, coworking et salles d’événements dans l’ancienne <em>Banque Royale</em>.</h1>
+      <p class="lead">Situé dans un édifice patrimonial qui était autrefois le siège de la Banque Royale du Canada, Crew Collective &amp; Café est ouvert à tous : on y vient pour un café, pour travailler une journée ou pour privatiser une salle.</p>
+      <div class="actions">
+        <a class="btn btn-laiton" href="#demande">Planifier une visite gratuite</a>
+        <a class="btn btn-ligne" href="https://order.koomi.com/crew-collective-cafe-8erOozBrrP/fr">Commander en ligne</a>
+      </div>
+      <div class="infos">
+        <div><b>Brunch</b> tous les jours, 9 h à 15 h</div>
+        <div><b>Café</b> ouvert 7 jours sur 7</div>
+        <div><b>Courriel</b> info@crewcollectivecafe.com</div>
+      </div>
+    </div>
+    <figure class="fig-h">
+      <img src="images/salle-brunch.jpg" alt="Clients attablés pour le brunch sous les arches et le plafond peint de l’ancienne Banque Royale" width="1200" height="1797">
+      <figcaption class="etiquette"><b>Le brunch, sous les voûtes de 1926</b>Servi tous les jours, de 9 h à 15 h, au cœur du Vieux-Montréal.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="preuves" aria-label="Repères">
+  <div class="wrap">
+    <div class="preuve"><div class="v num">1926</div><div class="l">construction de l’ancien siège social de la Banque Royale</div></div>
+    <div class="preuve"><div class="v num">7/7</div><div class="l">le café est ouvert tous les jours</div></div>
+    <div class="preuve"><div class="v num">9 h à 15 h</div><div class="l">brunch servi chaque jour</div></div>
+    <div class="preuve"><div class="v num">15 min</div><div class="l">d’attente maximum au comptoir</div></div>
+    <div class="preuve"><div class="v num">114</div><div class="l">membres actifs au Collectif</div></div>
+  </div>
+</section>
+
+<section class="s" id="choisir">
+  <div class="wrap">
+    <div class="s-tete">
+      <div>
+        <div class="eyebrow">Bienvenue au CC&amp;C</div>
+        <h2>Trois façons de vivre le lieu.</h2>
+      </div>
+      <p>Nous croyons en la valeur de la communauté, de la maîtrise de soi et de l’échange. Choisissez votre porte d’entrée : un événement, une place pour travailler ou simplement un bon café.</p>
+    </div>
+    <div class="portes">
+      <article class="porte">
+        <div class="ph"><img src="images/voute-bureaux.jpg" alt="Grand hall voûté avec ses lustres et les bureaux vitrés à l’étage" loading="lazy" width="1200" height="801"></div>
+        <div class="c">
+          <div class="n">01 · CREW</div>
+          <h3>Réserver</h3>
+          <div class="sous">Événements privés</div>
+          <p>Privatisez un espace de grande architecture : galas, cocktails, 5 à 7, réunions d’affaires, fêtes de fin d’année, mariages et tournages.</p>
+          <a class="lien" href="#evenements">Voir les espaces</a>
+        </div>
+      </article>
+      <article class="porte">
+        <div class="ph"><img src="images/bureaux-vitres.jpg" alt="Couloir de bureaux vitrés aux cadres en laiton" loading="lazy" width="800" height="1198"></div>
+        <div class="c">
+          <div class="n">02 · COLLECTIVE</div>
+          <h3>Louer</h3>
+          <div class="sous">Banquettes et espaces de travail</div>
+          <p>Devenez membre d’une forte communauté d’entrepreneurs, ou passez une seule journée avec la passe journalière.</p>
+          <a class="lien" href="#travailler">Comparer les formules</a>
+        </div>
+      </article>
+      <article class="porte">
+        <div class="ph"><img src="images/comptoir-patisseries.jpg" alt="Comptoir vitré rempli de viennoiseries et de biscuits maison" loading="lazy" width="900" height="600"></div>
+        <div class="c">
+          <div class="n">03 · CAFÉ</div>
+          <h3>Menu</h3>
+          <div class="sous">Boissons et spécialités maison</div>
+          <p>Notre sélection de délicieuses boissons et de spécialités maison de saison, à commander sur place ou en ligne.</p>
+          <a class="lien" href="#cafe">Nos coups de cœur</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="s alt" id="evenements">
+  <div class="wrap">
+    <div class="s-tete">
+      <div>
+        <div class="eyebrow">Privatisez le CC&amp;C</div>
+        <h2>Un événement dans un édifice patrimonial.</h2>
+      </div>
+      <p>Des ateliers créatifs et petits dîners aux tournages de films et aux mariages, chaque salle a son caractère. Réservez une visite gratuite avant de choisir.</p>
+    </div>
+    <div class="fiches">
+      <article class="fiche-g">
+        <div class="ph"><img src="images/plafond.jpg" alt="Plafond à caissons en plâtre peint et doré de la salle principale" loading="lazy" width="1200" height="801"></div>
+        <div class="c">
+          <span class="badge">Salle principale</span>
+          <h3>Le cœur de l’ancienne banque</h3>
+          <p>Autrefois siège social de la Banque Royale, cet espace a été construit en 1926. Le sol en marbre incrusté, le plafond en plâtre peint orné et les luminaires en laiton sur mesure ont tous été conservés et restaurés.</p>
+          <table class="reperes">
+            <tr><th>Idéal pour</th><td>Galas, cocktails, mariages, grands événements corporatifs</td></tr>
+            <tr><th>Matériaux d’origine</th><td>Marbre incrusté, plâtre peint, laiton sur mesure</td></tr>
+            <tr><th>Avant de réserver</th><td>Visite gratuite sur rendez-vous</td></tr>
+          </table>
+        </div>
+      </article>
+      <div class="liste-esp">
+        <div class="esp"><div class="k">E</div><h3>Aile Est</h3><p>Au rez-de-chaussée, juste à côté d’une fenêtre de trente pieds.</p><div class="tag">Cocktails, présentations, séances photo, tournages</div></div>
+        <div class="esp"><div class="k">O</div><h3>Aile Ouest</h3><p>La portion la plus intime du rez-de-chaussée, derrière les banquettes privées, loin de l’espace des membres.</p><div class="tag">Banquet privé, 5 à 7 entre collègues</div></div>
+        <div class="esp"><div class="k">B</div><h3>Balcons Est et Ouest</h3><p>Des paliers sur le grand escalier, entourés d’une balustrade en marbre, fermés par une porte vitrée verrouillable.</p></div>
+        <div class="esp"><div class="k">S</div><h3>Salle Sud</h3><p>Un espace ouvert pour les plus grands rassemblements, éclairé par les immenses fenêtres du flanc Sud.</p></div>
+        <div class="esp"><div class="k">C</div><h3>Salles de conférence</h3><p>En mezzanine, exposées sud, face à un mur de fenêtres, chacune fermée par une porte vitrée verrouillable.</p></div>
+      </div>
+    </div>
+    <div class="zen">
+      <figure class="fig-c"><img src="images/salle-zen.jpg" alt="Salle Zen aux boiseries sombres, canapés et grande fenêtre" loading="lazy" width="900" height="601"><figcaption><b>Salle Zen.</b> L’ancien bureau du président de la banque : boiseries sombres et puits de lumière.</figcaption></figure>
+      <figure class="fig-c"><img src="images/salle-conference.jpg" alt="Salle de réunion avec grande table en bois et chaises de bureau" loading="lazy" width="800" height="1198"><figcaption><b>Réunions.</b> Des salles fermées pour travailler et collaborer en équipe.</figcaption></figure>
+    </div>
+    <div class="types"><b>Types d’événements :</b><span class="t">Événement corporatif</span><span class="t">Mariage</span><span class="t">Production cinématographique</span><span class="t">Séance photo</span><span class="t">Autre</span></div>
+  </div>
+</section>
+
+<section class="s" id="travailler">
+  <div class="wrap">
+    <div class="s-tete">
+      <div>
+        <div class="eyebrow">Travailler au CC&amp;C</div>
+        <h2>En invité ou en membre, en un coup d’œil.</h2>
+      </div>
+      <p>Coworking ouvert, salles de réunion et de conférence modernes, bureaux privés : accomplissez plus en une journée dans l’un des espaces de travail les plus confortables du Vieux-Montréal.</p>
+    </div>
+    <div class="travail">
+      <div class="photos">
+        <figure class="fig-c"><img style="aspect-ratio:4/3;object-position:center 30%" src="images/fenetre-arquee.jpg" alt="Grande fenêtre arquée à petits carreaux, vue de l’intérieur" loading="lazy" width="700" height="1048"><figcaption><b>La lumière des grandes fenêtres</b>, au-dessus de la salle principale.</figcaption></figure>
+        <ul class="puces">
+          <li>Ouvert à tous, sans adhésion obligatoire</li>
+          <li>Membres 24/7 : une variété de commodités</li>
+          <li>Adresse prestigieuse au cœur du Vieux-Montréal</li>
+        </ul>
+      </div>
+      <table class="tableau">
+        <thead><tr><th>Formule</th><th>Pour qui, pour quoi</th></tr></thead>
+        <tbody>
+          <tr><th>Passe journalière</th><td>Une journée de travail dans le lieu, sans engagement.</td></tr>
+          <tr><th>Banquette</th><td>Havre semi-privé pour une réunion de 3 à 6 personnes.</td></tr>
+          <tr><th>Salle de réunion</th><td>Une pièce fermée, propice à la création et à la collaboration.</td></tr>
+          <tr><th>Suite Crew</th><td>Un environnement de travail stimulant, propice à la création et à la collaboration.</td></tr>
+          <tr><th>Salle de conférence</th><td>Trois salles privées, juste au-dessus du plafond voûté.</td></tr>
+          <tr><th>Bureau virtuel</th><td>Établir votre entreprise à une adresse du Vieux-Montréal, où que vous soyez.</td></tr>
+          <tr><th>Bureau flottant</th><td>Adhésion au Collectif, sans poste attitré.</td></tr>
+          <tr><th>Bureau dédié</th><td>Adhésion avec votre poste attitré.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="s cafe" id="cafe">
+  <div class="wrap cafe-grille">
+    <div class="cafe-photos">
+      <figure class="fig"><img src="images/barista.jpg" alt="Barista qui verse le lait dans un latté" loading="lazy" width="700" height="1048"></figure>
+      <figure class="fig"><img src="images/latte.jpg" alt="Latté avec dessin de cœur sur une colonne de marbre" loading="lazy" width="700" height="1048"></figure>
+      <figure class="fig"><img src="images/focaccia.jpg" alt="Sandwich focaccia servi à côté d’un ordinateur portable" loading="lazy" width="700" height="1048"></figure>
+    </div>
+    <div>
+      <div class="eyebrow">Le fameux café</div>
+      <h2 style="font-size:clamp(32px,3.8vw,48px);margin:12px 0 18px">La crème de la crème, avec Traffic Coffee.</h2>
+      <p style="color:var(--encre-2)">Nos baristas qualifiés travaillent avec le torréfacteur montréalais Traffic Coffee pour servir des boissons classiques à base d’espresso, chaudes et froides, et un mélange personnalisé de café filtre.</p>
+      <ul class="coups">
+        <li><span class="i num">01</span><span class="p">Latté Dulce de Leche</span><span class="cat">À base d’espresso</span></li>
+        <li><span class="i num">02</span><span class="p">Cappuccino</span><span class="cat">À base d’espresso</span></li>
+        <li><span class="i num">03</span><span class="p">Matcha latté</span><span class="cat">Breuvage maison</span></li>
+        <li><span class="i num">04</span><span class="p">Sandwich focaccia</span><span class="cat">Côté cuisine</span></li>
+        <li><span class="i num">05</span><span class="p">Bagel au saumon fumé</span><span class="cat">Côté cuisine</span></li>
+        <li><span class="i num">06</span><span class="p">Pain banane et chocolat</span><span class="cat">Pâtisserie</span></li>
+      </ul>
+      <p class="note">Notre boisson signature, le Latté Dulce de Leche : un latté double espresso préparé avec notre sirop Dulce de Leche.</p>
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-vert" href="https://order.koomi.com/crew-collective-cafe-8erOozBrrP/fr">Commander en ligne</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s" id="patrimoine">
+  <div class="wrap">
+    <div class="s-tete">
+      <div>
+        <div class="eyebrow">Plus qu’une architecture et un café</div>
+        <h2>Les détails d’origine, conservés et restaurés.</h2>
+      </div>
+      <p>Venez visiter le CC&amp;C et laissez-vous charmer par l’architecture et les détails ornés qui rendent l’espace unique en son genre.</p>
+    </div>
+    <div class="patrimoine">
+      <figure class="fig"><img src="images/voute-bureaux.jpg" alt="Voûtes, lustres et bureaux vitrés du grand hall" loading="lazy" width="1200" height="801"><figcaption>Les voûtes et les lustres du grand hall.</figcaption></figure>
+      <figure class="fig"><img src="images/porte-laiton.jpg" alt="Grille décorative en laiton ouvragé" loading="lazy" width="600" height="898"><figcaption>Le laiton ouvragé d’origine.</figcaption></figure>
+      <figure class="fig"><img src="images/detail-colonne.jpg" alt="Détail d’une vitrine en laiton et marbre" loading="lazy" width="700" height="1048"><figcaption>Marbre et laiton.</figcaption></figure>
+      <figure class="fig"><img src="images/espresso.jpg" alt="Espresso qui coule de la machine dans une tasse" loading="lazy" width="900" height="601"><figcaption>Le comptoir du café.</figcaption></figure>
+      <figure class="fig"><img src="images/plafond.jpg" alt="Caissons peints et dorés du plafond" loading="lazy" width="1200" height="801"><figcaption>Le plafond en plâtre peint.</figcaption></figure>
+    </div>
+    <blockquote class="citation">En allant de l’avant, viendra un moment où l’harmonie liera le progrès et les classiques desquels il est issu.<small>La devise de Crew Collective &amp; Café</small></blockquote>
+  </div>
+</section>
+
+<section class="s alt" id="faq">
+  <div class="wrap">
+    <div class="s-tete">
+      <div>
+        <div class="eyebrow">Questions fréquentes</div>
+        <h2>Avant de venir.</h2>
+      </div>
+      <p>Les réponses aux questions qu’on nous pose le plus souvent. Pour le reste, écrivez-nous.</p>
+    </div>
+    <div class="faq">
+      <details open><summary>Faut-il être membre pour entrer ?</summary><p>Non. Crew Collective &amp; Café est ouvert à tous : vous pouvez venir prendre un café, bruncher ou travailler avec une passe journalière.</p></details>
+      <details><summary>À quelle heure est servi le brunch ?</summary><p>Le brunch est servi tous les jours, de 9 h à 15 h, au 360, rue Saint-Jacques.</p></details>
+      <details><summary>Peut-on visiter les salles avant de réserver un événement ?</summary><p>Oui. La visite des espaces est gratuite : remplissez le formulaire plus bas et choisissez « Visite » comme moyen de contact.</p></details>
+      <details><summary>Quels événements peut-on organiser ?</summary><p>Événements corporatifs, galas, cocktails et 5 à 7, réunions d’affaires, fêtes de fin d’année, mariages, productions cinématographiques et séances photo.</p></details>
+      <details><summary>Combien de personnes dans une banquette ?</summary><p>Les banquettes, semi-privées, conviennent aux groupes de 3 à 6 personnes.</p></details>
+      <details><summary>Peut-on commander à l’avance ?</summary><p>Oui, toutes nos boissons et spécialités se commandent par notre application de commande en ligne.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="demande">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Planifiez une visite</div>
+      <h2>Un événement, une salle, une adhésion ? Écrivez-nous.</h2>
+      <p>Vous cherchez à louer notre espace ? Vous vous demandez même ce que cela signifie ? Laissez-nous vos coordonnées, nous vous recontactons pour une visite gratuite.</p>
+      <ul class="coches">
+        <li>Visite gratuite de toutes les salles</li>
+        <li>Réponse en français ou en anglais</li>
+        <li>Événements corporatifs, mariages, tournages, séances photo</li>
+      </ul>
+      <div class="coord">
+        <div><span>Adresse</span>360, rue Saint-Jacques<br>Montréal (Québec)</div>
+        <div><span>Courriel</span><a href="mailto:info@crewcollectivecafe.com">info@crewcollectivecafe.com</a></div>
+        <div><span>Brunch</span>Tous les jours, 9 h à 15 h</div>
+        <div><span>Itinéraire</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Crew+Collective+%26+Caf%C3%A9+360+rue+Saint-Jacques+Montr%C3%A9al">Ouvrir dans Google Maps</a></div>
+      </div>
+    </div>
+    <form class="demande" onsubmit="event.preventDefault();this.querySelector('.merci').style.display='block';return false;">
+      <h3>Demande de visite ou d’événement</h3>
+      <div><label for="prenom">Prénom</label><input id="prenom" name="prenom" required autocomplete="given-name"></div>
+      <div><label for="nom">Nom</label><input id="nom" name="nom" required autocomplete="family-name"></div>
+      <div><label for="courriel">Courriel</label><input id="courriel" name="courriel" type="email" required autocomplete="email"></div>
+      <div><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div><label for="type">Type de demande</label><select id="type" name="type"><option>Événement corporatif</option><option>Mariage</option><option>Production (cinéma, etc.)</option><option>Séance photo</option><option>Adhésion ou bureau</option><option>Autre</option></select></div>
+      <div><label for="contact-pref">Moyen de contact</label><select id="contact-pref" name="contact-pref"><option>Visite</option><option>Appel téléphonique</option><option>Courriel</option></select></div>
+      <div class="plein"><label for="message">Votre projet (date, nombre d’invités, budget)</label><textarea id="message" name="message"></textarea></div>
+      <div class="plein"><button class="btn btn-laiton" type="submit">Envoyer ma demande</button></div>
+      <div class="merci" role="status">Merci, maquette de démonstration.</div>
+      <p class="mini">Formulaire de démonstration : aucune donnée n’est transmise.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span style="font-family:Young Serif,serif;font-size:19px;color:var(--papier)">Crew Collective &amp; Café</span>
+    <div>360, rue Saint-Jacques, Montréal · <a href="mailto:info@crewcollectivecafe.com">info@crewcollectivecafe.com</a></div>
+    <div>2026 © CC&amp;C. Tous droits réservés.</div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a href="#demande"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>Nous écrire</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Crew+Collective+%26+Caf%C3%A9+360+rue+Saint-Jacques+Montr%C3%A9al"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Itinéraire</a>
+  <a href="https://order.koomi.com/crew-collective-cafe-8erOozBrrP/fr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/></svg>Commander</a>
+</nav>
+
+</body>
+</html>

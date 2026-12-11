@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Café Campus | Discothèque et salle de spectacle à Montréal depuis 1967</title>
+<meta name="description" content="Café Campus et Petit Campus, rue Prince-Arthur à Montréal : discothèque du mardi au samedi, près de 300 spectacles par année et deux salles à louer (jusqu’à 550 personnes). 18 ans et plus.">
+<link rel="icon" href="images/logo.png">
+<meta property="og:title" content="Café Campus | Depuis 1967">
+<meta property="og:description" content="Discothèque, salle de spectacle et coop de travail sur Prince-Arthur, à Montréal.">
+<meta property="og:image" content="images/hero-foule.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["NightClub", "MusicVenue"],
+  "name": "Café Campus",
+  "description": "Bar, discothèque, salle de spectacle et coop de travail fondé en 1967, avec deux salles : le Café Campus et le Petit Campus. Événements réservés aux 18 ans et plus.",
+  "foundingDate": "1967",
+  "url": "https://www.cafecampus.com/",
+  "logo": "https://cafecampus.com/images/logo-cafe-campus.png",
+  "image": "https://cafecampus.com/images/footer_bg.jpg",
+  "telephone": "+1-514-844-1010",
+  "email": "info@cafecampus.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "57 rue Prince-Arthur Est",
+    "addressLocality": "Montréal",
+    "addressRegion": "QC",
+    "postalCode": "H2X 1B4",
+    "addressCountry": "CA"
+  },
+  "maximumAttendeeCapacity": 550,
+  "sameAs": [
+    "https://www.facebook.com/petitcampus/",
+    "https://www.instagram.com/petitcampus/",
+    "https://twitter.com/CafeCampus"
+  ]
+}
+</script>
+<style>
+:root{
+  --red:#d91f26; --red-dk:#b3141b; --pink:#e5177e; --yellow:#ffd23f;
+  --ink:#111114; --ink-2:#55555c; --ink-3:#86868b; --line:#e2e2e6;
+  --bg:#ffffff; --bg-alt:#f4f3f1; --dark:#0d0d10;
+  --r:22px; --wrap:1200px;
+  --display:"Bricolage Grotesque", "Arial Narrow", Arial, sans-serif;
+  --text:"Instrument Sans", -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--text);font-size:17px;line-height:1.6;color:var(--ink);background:var(--bg);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--display);font-stretch:75%;font-weight:800;letter-spacing:-.02em;line-height:.95;text-transform:uppercase}
+h2{font-size:clamp(44px,7vw,96px)}
+h3{font-size:clamp(26px,3vw,36px);line-height:1}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--ink-2);max-width:620px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:980px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dk)}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-line{border-color:currentColor;color:inherit}
+.btn svg{width:18px;height:18px}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;white-space:nowrap;overflow:hidden;position:relative;z-index:60}
+.dimas a{color:#fff;opacity:.85}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.nav img{height:44px;width:auto}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{color:var(--red)}
+.nav .act{display:flex;gap:10px;align-items:center}
+.nav .btn{padding:10px 18px;font-size:15px}
+.lang{font-size:14px;font-weight:600;text-decoration:none;color:var(--ink-2)}
+
+/* héros plein cadre */
+.hero{position:relative;min-height:calc(100vh - 100px);min-height:calc(100svh - 100px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#000}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;transform:scale(1.04)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.05) 35%,rgba(10,0,4,.82) 100%),linear-gradient(90deg,rgba(217,31,38,.35),transparent 60%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:72px;padding-top:120px}
+.hero .tag{display:inline-flex;gap:10px;align-items:center;background:var(--red);color:#fff;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:8px 14px;border-radius:980px}
+.hero h1{font-size:clamp(64px,13vw,190px);margin:18px 0 18px;max-width:1100px}
+.hero h1 span{display:block;font-size:.34em;letter-spacing:0;line-height:1.05;margin-top:10px;font-stretch:90%;font-weight:600;text-transform:none}
+.hero p{font-size:clamp(18px,1.8vw,22px);max-width:560px;opacity:.92}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .meta{position:absolute;right:28px;top:110px;z-index:2;text-align:right;font-size:14px;line-height:1.5;opacity:.9}
+.hero .meta b{display:block;font-family:var(--display);font-stretch:75%;font-size:56px;line-height:1;letter-spacing:-.02em}
+
+/* chiffres */
+.facts{background:var(--bg);padding:56px 0;border-bottom:1px solid var(--line)}
+.facts .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.fact{background:var(--bg-alt);border-radius:var(--r);padding:24px 22px}
+.fact b{display:block;font-family:var(--display);font-stretch:75%;font-weight:800;font-size:clamp(40px,4.4vw,60px);line-height:1;letter-spacing:-.02em}
+.fact b small{font-size:.5em}
+.fact span{font-size:15px;color:var(--ink-2)}
+
+/* soirées : rail */
+.sec{padding:110px 0}
+.sec-alt{background:var(--bg-alt)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{margin-top:10px}
+.arrows{display:flex;gap:10px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;font-size:20px;cursor:pointer}
+.arrows button:hover{background:var(--ink);color:#fff}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 28px 18px;margin:0 -28px;scrollbar-width:thin}
+.card{flex:0 0 340px;scroll-snap-align:start;background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.05);transition:transform .25s,box-shadow .25s;text-decoration:none;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(0,0,0,.12)}
+.card .im{aspect-ratio:1;overflow:hidden}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .im img{transform:scale(1.04)}
+.card .tx{padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.day{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.card h3{font-size:30px}
+.card p{font-size:16px;color:var(--ink-2)}
+.card .px{margin-top:auto;padding-top:12px;border-top:1px solid var(--line);font-size:15px;display:flex;justify-content:space-between;gap:10px}
+.note{margin-top:22px;font-size:15px;color:var(--ink-3)}
+
+/* spectacles à venir */
+.shows{border-top:2px solid var(--ink)}
+.show{display:grid;grid-template-columns:150px 1fr 170px 190px;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.show .d{font-family:var(--display);font-stretch:75%;font-weight:800;font-size:46px;line-height:.9;text-transform:uppercase}
+.show .d small{display:block;font-size:16px;font-weight:600;letter-spacing:.08em;color:var(--red);margin-top:6px}
+.show h3{font-size:clamp(22px,2.2vw,30px);text-transform:none;font-stretch:85%;letter-spacing:-.01em;line-height:1.1}
+.show .where{font-size:15px;color:var(--ink-2)}
+.show .where b{display:block;color:var(--ink);font-size:16px}
+.show .btn{justify-self:end;padding:12px 20px;font-size:15px}
+.show.feat{background:linear-gradient(90deg,#fff1f2,transparent 70%);margin:0 -20px;padding-left:20px;padding-right:20px;border-radius:14px;border-bottom-color:transparent}
+.badge{display:inline-block;background:var(--pink);color:#fff;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:980px;margin-bottom:8px}
+
+/* séries */
+.series{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.serie{background:#fff;border-radius:18px;overflow:hidden}
+.serie img{aspect-ratio:1;object-fit:cover;width:100%}
+.serie div{padding:16px 16px 18px}
+.serie h3{font-size:24px}
+.serie p{font-size:15px;color:var(--ink-2);margin-top:6px;line-height:1.45}
+
+/* deux salles : alternance */
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:64px;align-items:center}
+.split+.split{margin-top:110px}
+.split.rev .media{order:2}
+.media{position:relative}
+.media .main{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover}
+.media .inset{position:absolute;width:44%;right:-24px;bottom:-40px;border-radius:16px;border:6px solid #fff;box-shadow:0 18px 40px rgba(0,0,0,.18);aspect-ratio:4/3;object-fit:cover}
+.split.rev .media .inset{right:auto;left:-24px}
+.cap{display:inline-block;margin-top:14px;font-size:14px;color:var(--ink-3)}
+.split h2{font-size:clamp(48px,6vw,84px)}
+.split .lead{margin:18px 0 26px}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:28px}
+.specs div{border:1.5px solid var(--line);border-radius:16px;padding:16px 18px}
+.specs b{display:block;font-family:var(--display);font-stretch:75%;font-size:42px;line-height:1;font-weight:800}
+.specs span{font-size:14px;color:var(--ink-2)}
+
+/* location : section sombre */
+.dark{background:var(--dark);color:#fff;position:relative;overflow:hidden}
+.dark .bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18}
+.dark .wrap{position:relative}
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.dark .lead{color:rgba(255,255,255,.75)}
+.steps{list-style:none;margin-top:34px;display:grid;gap:14px}
+.steps li{display:grid;grid-template-columns:56px 1fr;gap:14px;align-items:start;padding:18px 0;border-top:1px solid rgba(255,255,255,.14)}
+.steps .n{font-family:var(--display);font-stretch:75%;font-weight:800;font-size:34px;line-height:1;color:var(--red)}
+.steps b{display:block;font-size:18px;margin-bottom:2px}
+.steps span{color:rgba(255,255,255,.72);font-size:16px}
+form{background:#fff;color:var(--ink);border-radius:var(--r);padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form h3{grid-column:1/-1;font-size:34px}
+form .full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;font-weight:400;padding:13px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--red)}
+textarea{min-height:110px;resize:vertical}
+form .btn{justify-content:center;border:0;cursor:pointer;font-family:inherit}
+.ok{grid-column:1/-1;display:none;background:#ecfdf3;color:#0f5132;border-radius:12px;padding:14px;font-weight:600}
+.small{font-size:13px;color:var(--ink-3)}
+
+/* infos + faq */
+.info{display:grid;grid-template-columns:1fr 1.1fr;gap:56px}
+.contact-card{background:#fff;border-radius:var(--r);padding:34px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.contact-card dl{display:grid;gap:18px;margin:24px 0 28px}
+.contact-card dt{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.contact-card dd{font-size:18px}
+.contact-card dd a{text-decoration:none;font-weight:600}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+details:first-of-type{border-top:2px solid var(--ink)}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--red)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--ink-2)}
+
+/* pied */
+footer{background:#000;color:#fff;padding:70px 0 40px}
+footer .top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer img{width:250px;height:auto}
+footer h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px;font-size:16px}
+footer a{text-decoration:none;color:#fff}
+footer a:hover{color:var(--red)}
+footer .bot{margin-top:56px;padding-top:24px;border-top:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:14px;color:rgba(255,255,255,.6)}
+
+/* consentement Loi 25 */
+.consent{position:fixed;right:20px;bottom:20px;z-index:70;max-width:330px;background:#fff;color:var(--ink);border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);padding:16px 18px;font-size:14px;line-height:1.45}
+.consent p{margin-bottom:12px}
+.consent .row{display:flex;gap:8px}
+.consent button{font:inherit;font-size:14px;font-weight:600;padding:9px 16px;border-radius:980px;border:1.5px solid var(--ink);background:#fff;cursor:pointer}
+.consent button.yes{background:var(--ink);color:#fff}
+
+/* barre mobile */
+.mbar{display:none}
+
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .facts .grid{grid-template-columns:repeat(2,1fr)}
+  .facts .grid .fact:last-child{grid-column:1/-1}
+  .series{grid-template-columns:repeat(2,1fr)}
+  .split,.loc,.info{grid-template-columns:1fr;gap:40px}
+  .split.rev .media{order:0}
+  .media .inset{right:12px;bottom:-30px;width:42%}
+  .split.rev .media .inset{left:12px}
+  .show{grid-template-columns:110px 1fr;gap:10px 18px}
+  .show .where{grid-column:2}
+  .show .btn{grid-column:2;justify-self:start}
+  footer .top{grid-template-columns:1fr 1fr}
+  .hero .meta{display:none}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .wrap{padding:0 20px}
+  .sec{padding:76px 0}
+  .dimas span.long{display:none}
+  .nav .wrap{height:60px}
+  .nav img{height:36px}
+  .nav .btn-red{display:none}
+  .hero{min-height:calc(100svh - 92px)}
+  .hero .wrap{padding-bottom:48px}
+  .hero h1{font-size:clamp(58px,17vw,84px)}
+  .rail{padding:4px 20px 18px;margin:0 -20px}
+  .card{flex-basis:78vw}
+  .arrows{display:none}
+  .show .d{font-size:36px}
+  .show{grid-template-columns:84px 1fr}
+  .series{grid-template-columns:1fr 1fr;gap:12px}
+  .serie h3{font-size:20px}
+  .specs b{font-size:34px}
+  form{grid-template-columns:1fr;padding:24px}
+  footer .top{grid-template-columns:1fr}
+  .consent{left:8px;right:8px;bottom:72px;max-width:none;padding:8px 10px 8px 14px;font-size:13px;display:flex;align-items:center;gap:10px;border-radius:12px}
+  .consent p{margin:0;flex:1}
+  .consent button{padding:7px 12px;font-size:13px}
+  .hero .wrap{padding-bottom:150px}
+  .hero .tag{font-size:11px;letter-spacing:.06em}
+  .hero .ctas .btn-line{display:none}
+  .dimas{font-size:11px;letter-spacing:-.01em;gap:4px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:65;background:#0b0b0f;padding:8px;gap:8px}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:6px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:12px 6px;border-radius:12px}
+  .mbar a.call{background:var(--red)}
+  .mbar svg{width:17px;height:17px}
+  footer{padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas">Maquette préparée par Dimas Studio pour Café Campus<span class="long">&nbsp;· aperçu non officiel</span> · <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=cafe-campus-montreal">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" aria-label="Café Campus, accueil"><img src="images/logo.png" alt="Café Campus, depuis 1967" width="72" height="44"></a>
+    <ul>
+      <li><a href="#soirees">Les soirées</a></li>
+      <li><a href="#spectacles">Spectacles</a></li>
+      <li><a href="#salles">Nos salles</a></li>
+      <li><a href="#location">Louer une salle</a></li>
+      <li><a href="#infos">Infos</a></li>
+    </ul>
+    <div class="act">
+      <a class="lang" href="https://cafecampus.com/en" lang="en">EN</a>
+      <a class="btn btn-red" href="tel:+15148441010"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Appeler</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. Héros plein cadre -->
+<section class="hero">
+  <img src="images/hero-foule.jpg" alt="La foule, bras levés, devant la scène du Café Campus" fetchpriority="high">
+  <div class="wrap">
+    <span class="tag">Prince-Arthur · Montréal · depuis 1967</span>
+    <h1>Viens danser.<span>Café Campus, discothèque et salle de spectacle depuis 1967</span></h1>
+    <p>La piste de danse est ouverte du mardi au samedi. Et le reste du temps, près de 300 spectacles par année dans nos deux salles.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="#soirees">Voir les soirées</a>
+      <a class="btn btn-white" href="#spectacles">Spectacles à venir</a>
+      <a class="btn btn-line" href="tel:+15148441010"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>514 844-1010</a>
+    </div>
+  </div>
+  <div class="meta"><b>21 h 30</b>du mardi au samedi</div>
+</section>
+
+<!-- 2. Chiffres vrais -->
+<section class="facts" aria-label="Le Café Campus en bref">
+  <div class="wrap grid">
+    <div class="fact"><b>1967</b><span>fondé, et toujours une coop de travail</span></div>
+    <div class="fact"><b>2</b><span>salles : le Café Campus et le Petit Campus</span></div>
+    <div class="fact"><b><small>près de </small>300</b><span>spectacles diffusés chaque année</span></div>
+    <div class="fact"><b>550</b><span>personnes au maximum au Café Campus</span></div>
+    <div class="fact"><b>18+</b><span>tous nos événements sont réservés aux 18 ans et plus</span></div>
+  </div>
+</section>
+
+<!-- 3. Soirées récurrentes : rail -->
+<section class="sec sec-alt" id="soirees">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">Les soirées</span>
+        <h2>Quatre soirs<br>par semaine.</h2>
+      </div>
+      <div class="arrows" aria-hidden="true">
+        <button type="button" data-rail="r1" data-dir="-1">‹</button>
+        <button type="button" data-rail="r1" data-dir="1">›</button>
+      </div>
+    </div>
+    <div class="rail" id="r1">
+      <a class="card" href="https://cafecampus.com/soiree/mardis-retro">
+        <div class="im"><img src="images/soiree-mardis.jpg" alt="Affiche des Mardis rétro" loading="lazy"></div>
+        <div class="tx"><span class="day">Tous les mardis · 21 h 30</span><h3>Les mardis rétro</h3><p>La meilleure musique des années ’50 jusqu’à ’99.</p><div class="px"><span>10 $ à l’avance</span><span>15 $ à la porte</span></div></div>
+      </a>
+      <a class="card" href="https://cafecampus.com/soiree/jeudis-2000">
+        <div class="im"><img src="images/soiree-jeudis.jpg" alt="Affiche des Jeudis 2000" loading="lazy"></div>
+        <div class="tx"><span class="day">Tous les jeudis · 21 h 30</span><h3>Les jeudis 2000</h3><p>Les meilleurs « throwback hits ».</p><div class="px"><span>De 16,25 $ à 20 $</span><span>taxes et frais inclus</span></div></div>
+      </a>
+      <a class="card" href="https://cafecampus.com/soiree/vendredis-x-large">
+        <div class="im"><img src="images/soiree-vendredis.jpg" alt="Affiche des Vendredis X-Large" loading="lazy"></div>
+        <div class="tx"><span class="day">Tous les vendredis · 21 h 30</span><h3>Les vendredis X-Large</h3><p>La musique d’aujourd’hui : Top 40, EDM, urbain, latin.</p><div class="px"><span>De 16,25 $ à 20 $</span><span>taxes et frais inclus</span></div></div>
+      </a>
+      <a class="card" href="https://cafecampus.com/soiree/samedis-x-large">
+        <div class="im"><img src="images/soiree-samedis.jpg" alt="Affiche des Samedis X-Large" loading="lazy"></div>
+        <div class="tx"><span class="day">Tous les samedis · 21 h 30</span><h3>Les samedis X-Large</h3><p>La musique d’aujourd’hui : Top 40, EDM, urbain, latin.</p><div class="px"><span>De 16,25 $ à 20 $</span><span>taxes et frais inclus</span></div></div>
+      </a>
+    </div>
+    <p class="note">Billets en ligne ou à la porte. Événements réservés aux 18 ans et plus.</p>
+  </div>
+</section>
+
+<!-- 4. Spectacles à venir (programmation réelle) -->
+<section class="sec" id="spectacles">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">À l’affiche</span>
+        <h2>Spectacles<br>à venir.</h2>
+      </div>
+      <a class="btn btn-line" href="https://spectacles.cafecampus.com/evenements">Toute la programmation ›</a>
+    </div>
+    <div class="shows">
+      <div class="show">
+        <div class="d">11 déc.<small>Vendredi · 19 h 30</small></div>
+        <h3>Sudden Waves : l’orange Noël<br><span class="where">avec Peer Pressure, Cross Check, Fake Friends, Midlife</span></h3>
+        <div class="where"><b>Petit Campus</b>27,35 $ · 30 $ à la porte</div>
+        <a class="btn btn-red" href="https://lepointdevente.com/billets/261211-sudden-waves-lorange-noel-11-decembre-petit-campus">Billets</a>
+      </div>
+      <div class="show">
+        <div class="d">12 déc.<small>Samedi · 19 h 30</small></div>
+        <h3>Inner Turmoil<br><span class="where">avec Daedalean Complex, Suicide Nation, Divine Bloodline</span></h3>
+        <div class="where"><b>Petit Campus</b>20 $ · 25 $ à la porte</div>
+        <a class="btn btn-red" href="https://lepointdevente.com/billets/261212-inner-turmoil-daedalean-complex-guests-montreal">Billets</a>
+      </div>
+      <div class="show">
+        <div class="d">14 déc.<small>Lundi · 20 h</small></div>
+        <h3>CIA, Coalition des improvisateurs anonymes</h3>
+        <div class="where"><b>Petit Campus</b>7 $ · 10 $ à la porte</div>
+        <a class="btn btn-red" href="https://lepointdevente.com/billets/improcia">Billets</a>
+      </div>
+      <div class="show">
+        <div class="d">17 déc.<small>Jeudi · 20 h</small></div>
+        <h3>Zach Scott<br><span class="where">avec T.H.A. Lord, Abach</span></h3>
+        <div class="where"><b>Petit Campus</b>20 $ · 25 $ à la porte</div>
+        <a class="btn btn-red" href="https://thepointofsale.com/tickets/261217-zach-scott-en-spectacle-petit-campus-17-dec-2026">Billets</a>
+      </div>
+      <div class="show feat">
+        <div class="d">31 déc.<small>Jeudi · 20 h 30</small></div>
+        <h3><span class="badge">Nouvel An</span><br>Bye2K, le party du Nouvel An au Café Campus</h3>
+        <div class="where"><b>Café Campus</b>40 $ · 50 $ à la porte</div>
+        <a class="btn btn-red" href="https://spectacles.cafecampus.com/evenements">Détails</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Séries -->
+<section class="sec sec-alt" id="series">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">Nos séries</span>
+        <h2>Toute l’année,<br>sur nos scènes.</h2>
+      </div>
+      <p class="lead">Le Café Campus présente des séries d’événements récurrents à l’année : impro, musique improvisée, folk et plus.</p>
+    </div>
+    <div class="series">
+      <article class="serie"><img src="images/serie-cia.jpg" alt="Affiche de la CIA" loading="lazy"><div><h3>La CIA</h3><p>Impro les lundis d’octobre à avril, avec les comédiens les plus prometteurs de la relève.</p></div></article>
+      <article class="serie"><img src="images/serie-wonder.jpg" alt="Affiche des Wonder-trois-quatre" loading="lazy"><div><h3>Wonder-trois-quatre</h3><p>Un spectacle musical entièrement improvisé : vous inventez les titres des chansons.</p></div></article>
+      <article class="serie"><img src="images/serie-kalmunity.jpg" alt="Affiche de Kalmunity" loading="lazy"><div><h3>Kalmunity</h3><p>Les mardis au Petit Campus.</p></div></article>
+      <article class="serie"><img src="images/serie-limm.jpg" alt="Logo de la LIMM" loading="lazy"><div><h3>LIMM</h3><p>Ligue d’improvisation musicale de Montréal.</p></div></article>
+      <article class="serie"><img src="images/serie-folk.jpg" alt="Banjo, série Folk" loading="lazy"><div><h3>Folk</h3><p>Avec Hello Darlin’ Productions, la série Wintergreen de septembre à avril.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Deux salles : sections alternées -->
+<section class="sec" id="salles">
+  <div class="wrap">
+    <div class="split">
+      <div class="media">
+        <img class="main" src="images/salle-cafe-scene.jpg" alt="La scène du Café Campus sous les projecteurs" loading="lazy">
+        <img class="inset" src="images/salle-cafe-bar.jpg" alt="Le bar du Café Campus" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">La grande salle</span>
+        <h2>Le Café<br>Campus.</h2>
+        <p class="lead">La salle des soirées X-Large, des mardis rétro et des grands spectacles. Une grande piste, une vraie scène et un bar pour la foule.</p>
+        <div class="specs">
+          <div><b>550</b><span>personnes au maximum</span></div>
+          <div><b>250</b><span>assises en formule cabaret</span></div>
+        </div>
+        <a class="btn btn-red" href="#location">Demander les disponibilités</a>
+      </div>
+    </div>
+    <div class="split rev">
+      <div class="media">
+        <img class="main" src="images/salle-petit-scene.jpg" alt="Le Petit Campus, scène et tables hautes" loading="lazy">
+        <img class="inset" src="images/salle-petit-cabaret.jpg" alt="Le Petit Campus en formule cabaret" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">La salle intime</span>
+        <h2>Le Petit<br>Campus.</h2>
+        <p class="lead">La scène de l’impro, des séries et de nombreux concerts. Plus intime, avec tables hautes et formule cabaret.</p>
+        <div class="specs">
+          <div><b>300</b><span>personnes au maximum</span></div>
+          <div><b>150</b><span>assises en formule cabaret</span></div>
+        </div>
+        <a class="btn btn-red" href="#location">Demander les disponibilités</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Location de salle + formulaire -->
+<section class="sec dark" id="location">
+  <img class="bgimg" src="images/salle-cafe-piste.jpg" alt="" loading="lazy">
+  <div class="wrap loc">
+    <div>
+      <span class="eyebrow">Booking · location de salle</span>
+      <h2>Louez la salle.<br>Gardez la billetterie.</h2>
+      <p class="lead" style="margin-top:20px">Vous avez un band, un spectacle, un tournage ? Louez le Café Campus ou le Petit Campus et gardez tous les profits de la billetterie. Le prix varie selon la salle et le soir de la semaine.</p>
+      <ul class="steps">
+        <li><span class="n">01</span><div><b>Services techniques inclus</b><span>Son, éclairage et micros fournis. Apportez vos instruments ou votre kit de DJ.</span></div></li>
+        <li><span class="n">02</span><div><b>Personnel inclus</b><span>Bar, sécurité et vestiaire (en saison).</span></div></li>
+        <li><span class="n">03</span><div><b>Tournages bienvenus</b><span>Vidéo, télé, cinéma : demandez les tarifs et disponibilités.</span></div></li>
+        <li><span class="n">04</span><div><b>Fiches techniques</b><span><a href="https://spectacles.cafecampus.com/fiches-techniques" style="color:#fff">Téléchargez-les ici</a> pour tout le détail de l’équipement.</span></div></li>
+      </ul>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.querySelector('button[type=submit]').disabled=true;">
+      <h3>Demande de location</h3>
+      <label>Nom<input name="nom" required autocomplete="name"></label>
+      <label>Courriel<input type="email" name="courriel" required autocomplete="email"></label>
+      <label>Téléphone<input type="tel" name="tel" autocomplete="tel"></label>
+      <label>Salle souhaitée<select name="salle"><option>Café Campus (550)</option><option>Petit Campus (300)</option><option>Je ne sais pas encore</option></select></label>
+      <label>Date souhaitée<input type="date" name="date"></label>
+      <label>Type d’événement<select name="type"><option>Spectacle ou concert</option><option>Tournage vidéo, télé ou cinéma</option><option>Autre événement</option></select></label>
+      <label class="full">Votre projet<textarea name="msg" placeholder="Artistes ou groupes, liens pour écouter, nombre de personnes attendues…"></textarea></label>
+      <button class="btn btn-red full" type="submit">Envoyer la demande</button>
+      <p class="ok" role="status">Merci, maquette de démonstration : aucune donnée n’a été envoyée.</p>
+      <p class="small full">Ou écrivez à <a href="mailto:booking@cafecampus.com">booking@cafecampus.com</a></p>
+    </form>
+  </div>
+</section>
+
+<!-- 8. Infos pratiques + FAQ -->
+<section class="sec sec-alt" id="infos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="eyebrow">Nous trouver</span>
+        <h2>Sur Prince-Arthur,<br>à deux pas du métro.</h2>
+      </div>
+    </div>
+    <div class="info">
+      <div class="contact-card">
+        <h3>Café Campus</h3>
+        <dl>
+          <div><dt>Adresse</dt><dd>57, rue Prince-Arthur Est<br>Montréal (Québec) H2X 1B4</dd></div>
+          <div><dt>Téléphone</dt><dd><a href="tel:+15148441010">514 844-1010</a></dd></div>
+          <div><dt>Courriel</dt><dd><a href="mailto:info@cafecampus.com">info@cafecampus.com</a><br><a href="mailto:booking@cafecampus.com">booking@cafecampus.com</a> (location)</dd></div>
+          <div><dt>Bureau et billetterie</dt><dd>Lundi au vendredi, 10 h à 17 h</dd></div>
+          <div><dt>Accès</dt><dd>Métro Sherbrooke (ligne orange) ou Saint-Laurent (ligne verte), bus 24 et 55.</dd></div>
+        </dl>
+        <div class="pills">
+          <a class="btn btn-red" href="tel:+15148441010">Appeler</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=57+rue+Prince-Arthur+Est+Montr%C3%A9al">Itinéraire</a>
+        </div>
+      </div>
+      <div>
+        <details open><summary>Est-ce que les mineurs sont admis ?</summary><p>Non. Tous nos événements sont réservés aux 18 ans et plus, même accompagnés d’un adulte.</p></details>
+        <details><summary>Où acheter des billets ?</summary><p>En ligne pour la plupart des spectacles, avec notre partenaire lepointdevente.com. Sans prévente, présentez-vous simplement à la porte le soir même.</p></details>
+        <details><summary>La salle est-elle accessible ?</summary><p>Nos salles sont à l’étage, accessibles par un ascenseur au rez-de-chaussée : demandez l’aide d’un employé. Nous n’avons pas de toilettes adaptées.</p></details>
+        <details><summary>Y a-t-il des places assises ?</summary><p>La configuration dépend de l’artiste ou du promoteur. Besoin d’une chaise pour une raison médicale ? Demandez à un employé.</p></details>
+        <details><summary>Y a-t-il un stationnement ?</summary><p>Non. Stationnez dans les rues voisines en surveillant les zones réservées aux résidents du Plateau-Mont-Royal.</p></details>
+        <details><summary>Servez-vous de la nourriture ?</summary><p>Non, mais il y a plusieurs restaurants autour.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <img src="images/logo-deux-salles.png" alt="Café Campus et Petit Campus" loading="lazy" width="250" height="80">
+        <p style="margin-top:18px;color:rgba(255,255,255,.7);font-size:15px;max-width:320px">Bar, discothèque, salle de spectacle et coop de travail depuis 1967.</p>
+      </div>
+      <div><h4>Soirées</h4><ul><li><a href="#soirees">Mardis rétro</a></li><li><a href="#soirees">Jeudis 2000</a></li><li><a href="#soirees">Vendredis X-Large</a></li><li><a href="#soirees">Samedis X-Large</a></li></ul></div>
+      <div><h4>Le Campus</h4><ul><li><a href="#spectacles">Spectacles</a></li><li><a href="#salles">Nos salles</a></li><li><a href="#location">Louer une salle</a></li><li><a href="#infos">Infos pratiques</a></li></ul></div>
+      <div><h4>Suivez-nous</h4><ul><li><a href="https://www.facebook.com/petitcampus/">Facebook</a></li><li><a href="https://www.instagram.com/petitcampus/">Instagram</a></li><li><a href="https://twitter.com/CafeCampus">X (Twitter)</a></li><li><a href="tel:+15148441010">514 844-1010</a></li></ul></div>
+    </div>
+    <div class="bot"><span>© 2026 Café Campus. Tous droits réservés.</span><a href="#" onclick="document.getElementById('consent').style.display='block';return false">Gérer mes témoins</a></div>
+  </div>
+</footer>
+
+<div class="consent" id="consent" role="dialog" aria-label="Témoins de mesure">
+  <p>Témoins de mesure seulement avec votre accord (Loi 25).</p>
+  <div class="row"><button class="yes" type="button" data-c="1">Accepter</button><button type="button" data-c="0">Refuser</button></div>
+</div>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="call" href="tel:+15148441010"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Appeler</a>
+  <a href="#spectacles">Billets</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=57+rue+Prince-Arthur+Est+Montr%C3%A9al">Itinéraire</a>
+</nav>
+
+<script>
+document.querySelectorAll('.arrows button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var r=document.getElementById(b.dataset.rail);
+    r.scrollBy({left:360*Number(b.dataset.dir),behavior:'smooth'});
+  });
+});
+document.querySelectorAll('#consent button').forEach(function(b){
+  b.addEventListener('click',function(){
+    try{localStorage.setItem('cc-consent',b.dataset.c)}catch(e){}
+    document.getElementById('consent').style.display='none';
+  });
+});
+try{if(localStorage.getItem('cc-consent')!==null)document.getElementById('consent').style.display='none'}catch(e){}
+</script>
+</body>
+</html>
