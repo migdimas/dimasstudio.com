@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="fr-CA" data-lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Concept Corpo · Articles et vêtements corporatifs (maquette de concept)</title>
+<meta name="description" content="Maquette de concept : site conceptcorpo.ca, boutique et plateformes privées pour chaque entreprise partenaire.">
+<link rel="icon" href="logo-icone.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fff; --bg-alt:#f4f5f8; --ink:#101828; --ink-2:#5b6474; --ink-3:#8a92a1; --line:#dde1e8;
+  --navy:#0f1b33; --navy-2:#1a2a4d; --navy-3:#2a3d66;
+  --accent:#c4552b; --accent-soft:#fbeee8; --accent-hi:#e0703f;
+  --ok:#1f8a5b; --ok-soft:#e5f4ec;
+  --radius:22px;
+  --display:'Sora',system-ui,sans-serif; --text:'Inter Tight',system-ui,sans-serif;
+  --b1:#0f1b33; --b2:#c4552b; --bsoft:#f1f3f8; --bink:#fff;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--text);color:var(--ink);background:var(--bg);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+html[data-lang=fr] .en, html[data-lang=en] .fr{display:none!important}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+h1,h2,h3,h4,h5{font-family:var(--display);letter-spacing:-.025em;line-height:1.08;font-weight:600}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:18px;height:2px;background:currentColor;border-radius:2px}
+.lead{font-size:20px;color:var(--ink-2);max-width:660px}
+.sec{padding:84px 0}
+.sec-alt{background:var(--bg-alt)}
+.sec-head{max-width:780px;margin-bottom:42px}
+.sec-head h2{font-size:clamp(34px,4.6vw,54px);margin:14px 0 16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:980px;padding:14px 26px;font-weight:600;font-size:16px;border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(196,85,43,.28)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.tag{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;border-radius:980px;padding:4px 10px;background:var(--bg-alt);color:var(--ink-2);white-space:nowrap}
+.tag.ex{background:var(--accent-soft);color:var(--accent)}
+.tag.ok{background:var(--ok-soft);color:var(--ok)}
+
+/* bandeau Dimas */
+.dimas{min-height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:10px;padding:6px 12px;text-align:center;flex-wrap:wrap}
+.dimas a{text-decoration:underline;text-underline-offset:2px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.brand img{height:44px;width:auto}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px;color:var(--ink-2)}
+.nav ul a:hover{color:var(--ink)}
+.nav .acts{display:flex;gap:10px;align-items:center}
+.nav .btn{padding:10px 18px;font-size:14px}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:980px;overflow:hidden;font-size:13px;font-weight:700}
+.lang button{padding:7px 11px;color:var(--ink-3)}
+.lang button.on{background:var(--navy);color:#fff}
+
+/* héros */
+.hero{padding:76px 0 0;text-align:center;background:radial-gradient(1000px 420px at 50% 0,#eef1f7,transparent 70%)}
+.hero h1{font-size:clamp(40px,6.4vw,76px);max-width:1000px;margin:18px auto 22px;font-weight:700;letter-spacing:-.035em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{margin:0 auto 34px}
+.hero .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero .note{margin-top:18px;font-size:14px;color:var(--ink-3)}
+.stage{margin:54px auto 0;max-width:1100px;padding:0 28px}
+.stage-card{background:linear-gradient(160deg,var(--navy) 0%,var(--navy-2) 70%,#24365e 100%);border-radius:28px 28px 0 0;padding:40px 40px 44px;overflow:hidden;position:relative;text-align:left}
+.stage-card::after{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(224,112,63,.35),transparent 65%);right:-120px;top:-150px}
+.stage-in{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:center}
+.stage-in h3{color:#fff;font-size:28px;margin:12px 0}
+.stage-in p{color:#b9c2d6}
+.stage-in .eyebrow{color:var(--accent-hi)}
+.stage-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.st{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px;display:flex;align-items:center;gap:10px;color:#fff;font-weight:600;font-size:14px;cursor:pointer;transition:background .2s,transform .2s}
+.st:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+
+/* monogramme client */
+.mono{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:15px;color:#fff;flex-shrink:0;letter-spacing:.01em}
+.mono.lg{width:72px;height:72px;border-radius:20px;font-size:24px}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;transition:transform .25s,box-shadow .25s}
+.svc:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,27,51,.08)}
+.svc .ico{width:56px;height:56px;border-radius:16px;background:var(--navy);display:flex;align-items:center;justify-content:center;margin-bottom:24px}
+.svc .ico svg{width:30px;height:30px}
+.svc h3{font-size:24px;margin-bottom:12px}
+.svc p{color:var(--ink-2)}
+.svc ul{list-style:none;margin-top:18px;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.svc ul li{display:flex;gap:10px}
+.svc ul li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);margin-top:9px;flex-shrink:0}
+.svc.feat{background:var(--navy);color:#fff;border-color:var(--navy)}
+.svc.feat .ico{background:var(--accent)}
+.svc.feat p{color:#c6cee0}
+
+/* boutique standard */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{font-size:14px;border:1px solid var(--line);border-radius:980px;padding:7px 15px;color:var(--ink-2);background:#fff}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.prod{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.prod:hover{box-shadow:0 14px 30px rgba(15,27,51,.09);transform:translateY(-3px)}
+.prod .pic{background:var(--bsoft);height:190px;display:flex;align-items:center;justify-content:center;position:relative}
+.prod .pic svg{height:130px;width:auto}
+.prod .pic .tag{position:absolute;left:12px;top:12px;background:#fff}
+.prod .info{padding:15px 16px 17px;display:flex;flex-direction:column;gap:7px;flex:1}
+.prod h5{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.prod .meta{font-size:14px;color:var(--ink-2)}
+.sizes{display:flex;gap:6px;flex-wrap:wrap}
+.sizes i{font-style:normal;font-size:12px;border:1px solid var(--line);border-radius:7px;padding:2px 8px;color:var(--ink-2)}
+.prod .foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:8px}
+.price{font-weight:700;font-size:16px}
+.price small{display:block;font-size:12px;font-weight:500;color:var(--ink-3)}
+.add{background:var(--b1);color:var(--bink);border-radius:980px;padding:8px 15px;font-size:14px;font-weight:600;white-space:nowrap;transition:transform .15s}
+.add:active{transform:scale(.95)}
+.add.done{background:var(--ok);color:#fff}
+
+/* partenaires */
+.part-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 18px;display:flex;flex-direction:column;gap:16px;cursor:pointer;text-align:left;position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;min-height:190px}
+.tile::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--tc)}
+.tile:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(15,27,51,.10);border-color:transparent}
+.tile b{font-family:var(--display);font-size:17px;letter-spacing:-.01em;line-height:1.2}
+.tile small{color:var(--ink-3);font-size:13px;display:flex;align-items:center;gap:6px;margin-top:auto}
+.tile small svg{width:14px;height:14px}
+.tile.new{border:1.5px dashed var(--accent);background:var(--accent-soft);color:var(--accent)}
+.tile.new .mono{background:#fff;color:var(--accent);border:1.5px dashed var(--accent)}
+.disc{margin-top:20px;font-size:13px;color:var(--ink-3)}
+
+/* étapes */
+.dark{background:var(--navy);color:#fff}
+.dark .eyebrow{color:var(--accent-hi)}
+.dark .lead{color:#b9c2d6}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border-top:1px solid rgba(255,255,255,.16);padding-top:26px}
+.step .n{font-family:var(--display);font-size:56px;font-weight:600;color:var(--accent-hi);letter-spacing:-.04em;line-height:1}
+.step h3{font-size:22px;margin:18px 0 10px}
+.step p{color:#b9c2d6;font-size:16px}
+
+/* administration */
+.adm{display:grid;grid-template-columns:.9fr 1.1fr;gap:50px;align-items:center}
+.adm ul{list-style:none;display:flex;flex-direction:column;gap:14px;margin-top:26px}
+.adm li{display:flex;gap:14px;align-items:flex-start}
+.chk{width:26px;height:26px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.chk svg{width:14px;height:14px}
+.adm li b{display:block}
+.adm li span{color:var(--ink-2);font-size:15px}
+.win{background:#fff;border-radius:16px;box-shadow:0 30px 60px rgba(8,15,35,.16),0 2px 6px rgba(8,15,35,.06);overflow:hidden;border:1px solid rgba(15,27,51,.08)}
+.win-bar{display:flex;align-items:center;gap:10px;height:38px;padding:0 14px;background:#f3f4f7;border-bottom:1px solid var(--line)}
+.dots{display:flex;gap:6px}.dots b{width:10px;height:10px;border-radius:50%;background:#d6d9e0}
+.url{flex:1;min-width:0;height:24px;border-radius:8px;background:#fff;border:1px solid var(--line);font-size:12px;color:var(--ink-3);display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);font-weight:600;padding:10px 14px;border-bottom:1px solid var(--line)}
+.tbl td{padding:11px 14px;border-bottom:1px solid #eef0f4}
+.tbl tr:last-child td{border-bottom:0}
+.cell{display:flex;align-items:center;gap:10px;font-weight:600}
+.cell .mono{width:28px;height:28px;font-size:10px;border-radius:8px}
+.bar{height:6px;border-radius:9px;background:#eef0f4;overflow:hidden;width:90px}
+.bar i{display:block;height:100%;background:var(--accent)}
+
+/* contact */
+.contact{display:grid;grid-template-columns:.85fr 1.15fr;background:#fff;border:1px solid var(--line);border-radius:28px;overflow:hidden;box-shadow:0 20px 50px rgba(15,27,51,.06)}
+.contact-info{background:var(--navy);color:#fff;padding:48px 42px;display:flex;flex-direction:column;gap:22px}
+.contact-info h2{font-size:clamp(30px,3.6vw,42px)}
+.contact-info p{color:#b9c2d6}
+.person{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px}
+.person .av{width:52px;height:52px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-weight:700;font-size:18px}
+.person b{display:block;font-size:17px}
+.person span{font-size:14px;color:#b9c2d6}
+.contact-info ul{list-style:none;display:flex;flex-direction:column;gap:12px;font-size:16px;color:#e3e8f3}
+.contact-info ul li{display:flex;gap:12px;align-items:center}
+.contact-info ul svg{width:20px;height:20px;flex-shrink:0}
+.contact-form{padding:44px 42px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.contact-form .full{grid-column:1/-1}
+.contact-form label{display:block;font-size:14px;font-weight:600;margin-bottom:6px}
+.contact-form input,.contact-form select,.contact-form textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:13px 14px;font-size:16px;background:#fff}
+.contact-form textarea{min-height:110px;resize:vertical}
+.merci{display:none;grid-column:1/-1;background:var(--ok-soft);color:var(--ok);border-radius:12px;padding:14px 16px;font-weight:600}
+footer{padding:44px 0 60px;color:var(--ink-3);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:34px}
+
+/* modale mot de passe */
+.modal{position:fixed;inset:0;background:rgba(10,16,30,.55);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.modal.on{display:flex}
+.gate{background:#fff;border-radius:24px;width:100%;max-width:820px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.3);animation:pop .25s ease}
+@keyframes pop{from{transform:translateY(14px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.gate-brand{background:linear-gradient(150deg,var(--gc),var(--gc2));color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:space-between;gap:30px}
+.gate-brand .mono{background:#fff;color:var(--gc)}
+.gate-brand h4{font-size:28px;margin:16px 0 8px}
+.gate-brand p{opacity:.85;font-size:15px}
+.gate-brand .pw{font-size:12px;opacity:.85;display:flex;align-items:center;gap:8px}
+.gate-form{padding:34px 36px;display:flex;flex-direction:column;gap:14px;justify-content:center;position:relative}
+.gate-form h4{font-size:24px}
+.gate-form .sub{color:var(--ink-2);font-size:15px;margin-top:-6px}
+.gate-form label{font-size:14px;font-weight:600;margin-bottom:-8px}
+.gate-form input{height:48px;border:1px solid var(--line);border-radius:12px;padding:0 14px;font-size:16px}
+.gate-form input:focus{outline:0;border-color:var(--gc);box-shadow:0 0 0 3px color-mix(in srgb,var(--gc) 18%,transparent)}
+.gate-form .go{background:var(--gc);color:#fff;height:50px;border-radius:12px;font-weight:600;font-size:16px}
+.gate-form .err{color:#c0392b;font-size:14px;display:none}
+.gate-form .err.on{display:block}
+.gate-form .hint{font-size:13px;color:var(--ink-3);background:var(--bg-alt);border-radius:10px;padding:9px 12px}
+.gate-form .hint code{font-weight:700;color:var(--ink)}
+.x{position:absolute;right:14px;top:12px;width:36px;height:36px;border-radius:50%;font-size:22px;color:var(--ink-3)}
+.x:hover{background:var(--bg-alt)}
+.shake{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-6px)}50%{transform:translateX(6px)}75%{transform:translateX(-3px)}}
+
+/* vue boutique partenaire */
+#vue-partenaire{display:none}
+body.in-shop #vue-accueil{display:none}
+body.in-shop #vue-partenaire{display:block}
+.ps-top{background:var(--b1);color:var(--bink)}
+.ps-top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.ps-who{display:flex;align-items:center;gap:14px}
+.ps-who .mono{background:var(--bink);color:var(--b1)}
+.ps-who b{display:block;font-family:var(--display);font-size:18px;letter-spacing:-.01em}
+.ps-who small{opacity:.75;font-size:13px}
+.ps-right{display:flex;gap:10px;align-items:center}
+.wallet{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.14);border-radius:980px;padding:8px 14px;font-size:14px;font-weight:600}
+.cartbtn{display:flex;align-items:center;gap:8px;background:var(--b2);color:#fff;border-radius:980px;padding:9px 15px;font-size:14px;font-weight:600}
+.cartbtn em{font-style:normal;background:rgba(0,0,0,.25);border-radius:980px;padding:0 8px;font-size:12px}
+.out{color:inherit;opacity:.8;font-size:14px;font-weight:600;border:1px solid currentColor;border-radius:980px;padding:8px 14px}
+.ps-hero{background:linear-gradient(135deg,var(--b1),color-mix(in srgb,var(--b1) 70%,#000));color:var(--bink);padding:56px 0 60px;position:relative;overflow:hidden}
+.ps-hero::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--b2) 55%,transparent),transparent 65%);right:-140px;top:-200px}
+.ps-hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr .7fr;gap:30px;align-items:center}
+.ps-hero h1{font-size:clamp(34px,5vw,56px);font-weight:700;margin:12px 0 14px}
+.ps-hero p{opacity:.85;font-size:18px;max-width:560px}
+.ps-hero .eyebrow{color:var(--bink);opacity:.85}
+.budget{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:22px;backdrop-filter:blur(6px)}
+.budget small{opacity:.8;font-size:13px}
+.budget b{display:block;font-family:var(--display);font-size:42px;letter-spacing:-.03em;margin:4px 0 10px}
+.budget .bar{width:100%;height:8px;background:rgba(255,255,255,.2)}
+.budget .bar i{background:var(--bink);transition:width .4s}
+.budget p{font-size:13px;margin-top:10px;opacity:.8}
+.ps-body{padding:44px 0 80px;background:var(--bg-alt)}
+.ps-body .grid{grid-template-columns:repeat(3,1fr)}
+.ps-note{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:22px}
+.ps-note h2{font-size:28px}
+.powered{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--ink-3);justify-content:center;padding:26px 0;background:#fff;border-top:1px solid var(--line)}
+.powered img{height:28px}
+
+/* panier latéral */
+.drawer{position:fixed;top:0;right:0;bottom:0;width:400px;max-width:100%;background:#fff;z-index:90;box-shadow:-20px 0 60px rgba(0,0,0,.2);transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer-h{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+.drawer-h h4{font-size:20px}
+.drawer-b{flex:1;overflow:auto;padding:12px 22px}
+.line{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #eef0f4}
+.line .th{width:54px;height:54px;border-radius:10px;background:var(--bsoft);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.line .th svg{height:42px}
+.line div{flex:1;font-size:14px}
+.line div b{display:block;font-size:15px}
+.line button{color:var(--ink-3);font-size:20px}
+.drawer-f{padding:20px 22px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.row{display:flex;justify-content:space-between;font-size:15px}
+.row.tot{font-weight:700;font-size:17px}
+.drawer-f .go{background:var(--b1);color:var(--bink);border-radius:12px;height:50px;font-weight:600}
+.drawer-f .go[disabled]{opacity:.4;cursor:not-allowed}
+.empty{color:var(--ink-3);text-align:center;padding:40px 0;font-size:15px}
+.done-box{display:none;text-align:center;padding:40px 10px}
+.done-box .big{width:64px;height:64px;border-radius:50%;background:var(--ok);margin:0 auto 16px;display:flex;align-items:center;justify-content:center}
+.done-box .big svg{width:30px;height:30px}
+.done-box h4{font-size:22px;margin-bottom:8px}
+.done-box p{color:var(--ink-2);font-size:15px}
+.veil{position:fixed;inset:0;background:rgba(10,16,30,.35);z-index:80;display:none}
+.veil.on{display:block}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(30px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-size:15px;opacity:0;transition:.3s;z-index:120;pointer-events:none}
+.toast.on{opacity:1;transform:translateX(-50%)}
+
+@media (max-width:1100px){.part-grid{grid-template-columns:repeat(3,1fr)}.grid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:1020px){
+  .nav ul{display:none}
+  .stage-in,.svc-grid,.adm,.contact,.ps-hero .wrap{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:34px 20px}
+  .ps-body .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 18px}
+  .sec{padding:64px 0}
+  .lead{font-size:18px}
+  .brand img{height:34px}
+  .nav .acts .btn-ghost{display:none}
+  .nav .btn{padding:9px 13px;font-size:13px}
+  .stage{padding:0 12px}
+  .stage-card{padding:26px 18px 30px}
+  .stage-tiles{grid-template-columns:1fr 1fr}
+  .part-grid,.grid,.ps-body .grid{grid-template-columns:1fr 1fr;gap:12px}
+  .tile{min-height:160px;padding:18px 14px}
+  .prod .pic{height:140px}.prod .pic svg{height:96px}
+  .prod .foot{flex-direction:column;align-items:stretch;text-align:left}
+  .add{text-align:center}
+  .steps{grid-template-columns:1fr}
+  .gate{grid-template-columns:1fr}
+  .gate-brand{padding:24px}
+  .gate-form{padding:24px}
+  .contact-info,.contact-form{padding:30px 22px}
+  .contact-form{grid-template-columns:1fr}
+  .hide-m{display:none}
+  .ps-top .wrap{height:auto;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+  .wallet{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span class="fr">Maquette de concept préparée par Dimas Studio pour Ludovic Blain, Concept Corpo · noms de clients donnés en exemple</span><span class="en">Concept mockup prepared by Dimas Studio for Ludovic Blain, Concept Corpo · client names shown as examples</span><a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=concept-corpo">dimasstudio.com</a></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 12 12"><path d="M2.5 6.2l2.3 2.3 4.7-5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 11V8a4 4 0 018 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h11l2-8H6.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="9" cy="19.5" r="1.5" fill="currentColor"/><circle cx="17" cy="19.5" r="1.5" fill="currentColor"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 6l8.5 7 8.5-7" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3 4 5 1.5 9l3 2L6 9.5V21h12V9.5l1.5 1.5 3-2L20 5l-4-2c-.7 1.6-2.2 2.5-4 2.5S8.7 4.6 8 3z" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="12" rx="2" fill="none" stroke="#fff" stroke-width="1.7"/><path d="M3 13h18M12 9v12M12 9c-1-3-4.5-4.5-6-3s1 3 6 3c5 0 7.5-1.5 6-3s-5 0-6 3" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9v11h18V9M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3M10 20v-5h4v5" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===================== ACCUEIL conceptcorpo.ca ===================== -->
+<div id="vue-accueil">
+<header class="nav">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Concept Corpo"><img src="logo.png" alt="Concept Corpo"></a>
+    <ul>
+      <li><a href="#boutique"><span class="fr">Boutique</span><span class="en">Shop</span></a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#partenaires"><span class="fr">Partenaires</span><span class="en">Partners</span></a></li>
+      <li><a href="#fonctionnement"><span class="fr">Comment ça marche</span><span class="en">How it works</span></a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="acts">
+      <div class="lang" role="group" aria-label="Langue"><button data-l="fr" class="on">FR</button><button data-l="en">EN</button></div>
+      <a href="#partenaires" class="btn btn-ghost"><svg width="16" height="16"><use href="#i-lock"/></svg><span class="fr">Espace partenaire</span><span class="en">Partner login</span></a>
+      <a href="#contact" class="btn btn-primary"><span class="fr">Soumission</span><span class="en">Get a quote</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow"><span class="fr">Articles et vêtements corporatifs · Québec</span><span class="en">Corporate apparel and promotional products · Québec</span></span>
+    <h1><span class="fr">Votre marque, portée par <em>toute votre équipe.</em></span><span class="en">Your brand, worn by <em>your whole team.</em></span></h1>
+    <p class="lead"><span class="fr">Concept Corpo personnalise vos vêtements et vos articles promotionnels, et ouvre à chaque entreprise partenaire sa propre boutique privée : vos employés s’y connectent et dépensent leur allocation sur la collection à vos couleurs.</span><span class="en">Concept Corpo customizes your apparel and promotional products, and gives every partner company its own private store: your employees log in and spend their allowance on a collection in your colours.</span></p>
+    <div class="ctas">
+      <a href="#partenaires" class="btn btn-primary"><span class="fr">Accéder à ma boutique d’entreprise</span><span class="en">Go to my company store</span></a>
+      <a href="#boutique" class="btn btn-ghost"><span class="fr">Magasiner le catalogue ›</span><span class="en">Browse the catalogue ›</span></a>
+    </div>
+    <p class="note"><span class="fr">Broderie, impression et gravure · commandes regroupées · livraison partout au Québec</span><span class="en">Embroidery, printing and engraving · grouped orders · delivery across Québec</span></p>
+  </div>
+  <div class="stage">
+    <div class="stage-card">
+      <div class="stage-in">
+        <div>
+          <span class="eyebrow"><span class="fr">Espace partenaire</span><span class="en">Partner area</span></span>
+          <h3><span class="fr">Une plateforme par client, sous un seul toit.</span><span class="en">One platform per client, under one roof.</span></h3>
+          <p><span class="fr">Cliquez sur une tuile : mot de passe, puis la boutique à l’image de l’entreprise.</span><span class="en">Click a tile: password, then the store in the company’s own look.</span></p>
+        </div>
+        <div class="stage-tiles" id="stage-tiles"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Services</span>
+      <h2><span class="fr">Tout ce qui porte votre nom.</span><span class="en">Everything that carries your name.</span></h2>
+      <p class="lead"><span class="fr">Du polo de l’équipe au cadeau client, Concept Corpo vous accompagne du choix des articles à la livraison.</span><span class="en">From the team polo to the client gift, Concept Corpo guides you from product selection to delivery.</span></p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc"><div class="ico"><svg><use href="#i-shirt"/></svg></div><h3><span class="fr">Vêtements corporatifs</span><span class="en">Corporate apparel</span></h3><p><span class="fr">Des vêtements de travail et d’équipe à votre image, pour le bureau, le chantier ou le comptoir.</span><span class="en">Work and team apparel in your image, for the office, the job site or the counter.</span></p><ul><li><span class="fr">Polos, t-shirts, cotons ouatés, vestes</span><span class="en">Polos, t-shirts, hoodies, jackets</span></li><li><span class="fr">Broderie ou impression du logo</span><span class="en">Embroidered or printed logo</span></li><li><span class="fr">Tailles et coupes pour toute l’équipe</span><span class="en">Sizes and fits for the whole team</span></li></ul></article>
+      <article class="svc"><div class="ico"><svg><use href="#i-gift"/></svg></div><h3><span class="fr">Articles promotionnels</span><span class="en">Promotional products</span></h3><p><span class="fr">Des objets utiles qui gardent votre nom sous les yeux de vos clients et partenaires.</span><span class="en">Useful items that keep your name in front of clients and partners.</span></p><ul><li><span class="fr">Gourdes, tasses, sacs, casquettes</span><span class="en">Bottles, mugs, bags, caps</span></li><li><span class="fr">Trousses de bienvenue, cadeaux</span><span class="en">Welcome kits, corporate gifts</span></li><li><span class="fr">Salons et événements</span><span class="en">Trade shows and events</span></li></ul></article>
+      <article class="svc feat"><div class="ico"><svg><use href="#i-store"/></svg></div><h3><span class="fr">Plateformes d’entreprise</span><span class="en">Company platforms</span></h3><p><span class="fr">Une boutique privée par client, avec sa collection, ses prix et l’allocation de chaque employé.</span><span class="en">A private store for each client, with its own collection, prices and an allowance for every employee.</span></p><ul><li><span class="fr">Accès par mot de passe</span><span class="en">Password-protected access</span></li><li><span class="fr">Budget par employé</span><span class="en">Budget per employee</span></li><li><span class="fr">Commandes regroupées</span><span class="en">Grouped orders</span></li></ul></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="boutique">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="fr">Boutique</span><span class="en">Shop</span></span>
+      <h2><span class="fr">Le catalogue Concept Corpo.</span><span class="en">The Concept Corpo catalogue.</span></h2>
+      <p class="lead"><span class="fr">La boutique ouverte à tous : choisissez l’article, ajoutez votre logo, on vous revient avec l’épreuve.</span><span class="en">The store open to everyone: pick the item, add your logo, we come back to you with a proof.</span></p>
+    </div>
+    <div class="filters" id="filtres"></div>
+    <div class="grid" id="catalogue"></div>
+  </div>
+</section>
+
+<section class="sec" id="partenaires">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="fr">Partenaires</span><span class="en">Partners</span></span>
+      <h2><span class="fr">Votre boutique d’entreprise.</span><span class="en">Your company store.</span></h2>
+      <p class="lead"><span class="fr">Chaque entreprise partenaire a sa tuile. Cliquez sur la vôtre, entrez votre mot de passe et magasinez la collection préparée pour votre équipe.</span><span class="en">Each partner company has its own tile. Click yours, enter your password and shop the collection prepared for your team.</span></p>
+    </div>
+    <div class="part-grid" id="tuiles"></div>
+    <p class="disc"><span class="fr">Maquette : les entreprises nommées sont des exemples de démonstration, sans logo officiel ni affiliation. Mot de passe de démonstration pour toutes les boutiques : <b>corpo</b></span><span class="en">Mockup: the companies named are demonstration examples, with no official logo or affiliation. Demo password for every store: <b>corpo</b></span></p>
+  </div>
+</section>
+
+<section class="sec dark" id="fonctionnement">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow"><span class="fr">Comment ça marche</span><span class="en">How it works</span></span>
+      <h2><span class="fr">De la tuile à la livraison.</span><span class="en">From tile to delivery.</span></h2>
+      <p class="lead"><span class="fr">Fini les tableaux de tailles par courriel. Une plateforme par client, gérée par Concept Corpo.</span><span class="en">No more size charts by email. One platform per client, managed by Concept Corpo.</span></p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3><span class="fr">On crée la boutique</span><span class="en">We build the store</span></h3><p><span class="fr">Logo, couleurs, collection et prix convenus avec l’entreprise.</span><span class="en">Logo, colours, collection and prices agreed with the company.</span></p></div>
+      <div class="step"><div class="n">02</div><h3><span class="fr">On fixe les allocations</span><span class="en">We set allowances</span></h3><p><span class="fr">Chaque employé reçoit un budget à dépenser, payé par l’employeur.</span><span class="en">Each employee gets a budget to spend, paid by the employer.</span></p></div>
+      <div class="step"><div class="n">03</div><h3><span class="fr">L’équipe magasine</span><span class="en">The team shops</span></h3><p><span class="fr">Mot de passe, taille, couleur : quelques minutes, sur téléphone ou ordinateur.</span><span class="en">Password, size, colour: a few minutes, on phone or computer.</span></p></div>
+      <div class="step"><div class="n">04</div><h3><span class="fr">On regroupe et on livre</span><span class="en">We group and deliver</span></h3><p><span class="fr">Une seule production, une seule livraison, une seule facture à l’entreprise.</span><span class="en">One production run, one delivery, one invoice to the company.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-alt">
+  <div class="wrap adm">
+    <div>
+      <span class="eyebrow"><span class="fr">Pour Concept Corpo</span><span class="en">For Concept Corpo</span></span>
+      <div class="sec-head" style="margin-bottom:0"><h2><span class="fr">Une nouvelle plateforme client en quelques clics.</span><span class="en">A new client platform in a few clicks.</span></h2></div>
+      <ul>
+        <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b><span class="fr">Une seule administration</span><span class="en">One single back office</span></b><span class="fr">Toutes les boutiques au même endroit, au lieu d’un outil par client.</span><span class="en">Every store in one place, instead of one tool per client.</span></div></li>
+        <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b><span class="fr">Produits, prix, allocations</span><span class="en">Products, prices, allowances</span></b><span class="fr">Vous les changez vous-même, sans passer par le développeur.</span><span class="en">You change them yourself, without calling the developer.</span></div></li>
+        <li><span class="chk"><svg><use href="#i-check"/></svg></span><div><b><span class="fr">Commandes regroupées par client</span><span class="en">Orders grouped by client</span></b><span class="fr">Prêtes pour la production et la facturation.</span><span class="en">Ready for production and invoicing.</span></div></li>
+      </ul>
+    </div>
+    <div class="win">
+      <div class="win-bar"><div class="dots"><b></b><b></b><b></b></div><div class="url">conceptcorpo.ca/admin</div></div>
+      <table class="tbl" id="admin-tbl">
+        <thead><tr><th><span class="fr">Plateforme</span><span class="en">Platform</span></th><th class="hide-m"><span class="fr">Employés</span><span class="en">Employees</span></th><th><span class="fr">Allocation utilisée</span><span class="en">Allowance used</span></th><th><span class="fr">Statut</span><span class="en">Status</span></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div class="contact-info">
+        <span class="eyebrow" style="color:var(--accent-hi)">Contact</span>
+        <h2><span class="fr">Parlons de votre collection.</span><span class="en">Let’s talk about your collection.</span></h2>
+        <p><span class="fr">Une soumission, une boutique d’entreprise ou un cadeau corporatif : écrivez-nous, on vous revient rapidement.</span><span class="en">A quote, a company store or a corporate gift: write to us and we’ll get back to you quickly.</span></p>
+        <div class="person"><div class="av">LB</div><div><b>Ludovic Blain</b><span><span class="fr">Fondateur, Concept Corpo</span><span class="en">Founder, Concept Corpo</span></span></div></div>
+        <ul>
+          <li><svg><use href="#i-mail"/></svg><a href="mailto:ludovic@conceptcorpo.ca">ludovic@conceptcorpo.ca</a></li>
+          <li><svg><use href="#i-phone"/></svg><a href="tel:+15143491752">514 349-1752</a></li>
+          <li><svg><use href="#i-web"/></svg>conceptcorpo.ca</li>
+          <li><svg><use href="#i-pin"/></svg><span class="fr">Montréal, Québec</span><span class="en">Montréal, Québec</span></li>
+        </ul>
+      </div>
+      <form class="contact-form" id="form" onsubmit="return envoyer(event)">
+        <div><label><span class="fr">Nom</span><span class="en">Name</span></label><input required></div>
+        <div><label><span class="fr">Entreprise</span><span class="en">Company</span></label><input></div>
+        <div><label><span class="fr">Courriel</span><span class="en">Email</span></label><input type="email" required></div>
+        <div><label><span class="fr">Téléphone</span><span class="en">Phone</span></label><input></div>
+        <div class="full"><label><span class="fr">Votre besoin</span><span class="en">What you need</span></label>
+          <select><option class="fr">Une boutique d’entreprise pour mes employés</option><option class="en">A company store for my employees</option><option class="fr">Des vêtements corporatifs</option><option class="en">Corporate apparel</option><option class="fr">Des articles promotionnels</option><option class="en">Promotional products</option></select></div>
+        <div class="full"><label>Message</label><textarea></textarea></div>
+        <div class="full"><button class="btn btn-primary" type="submit"><span class="fr">Envoyer ma demande</span><span class="en">Send my request</span></button></div>
+        <div class="merci"><span class="fr">Merci ! (maquette : aucun envoi réel)</span><span class="en">Thank you! (mockup: nothing is actually sent)</span></div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="logo.png" alt="Concept Corpo">
+    <span>© 2026 Concept Corpo · conceptcorpo.ca · <span class="fr">Articles et vêtements corporatifs</span><span class="en">Corporate apparel and promotional products</span></span>
+    <span><span class="fr">Maquette par</span><span class="en">Mockup by</span> <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=concept-corpo" style="text-decoration:underline">Dimas Studio</a></span>
+  </div>
+</footer>
+</div>
+
+<!-- ===================== BOUTIQUE PARTENAIRE ===================== -->
+<div id="vue-partenaire">
+  <div class="ps-top"><div class="wrap">
+    <div class="ps-who"><div class="mono" id="ps-mono"></div><div><b id="ps-nom"></b><small><span class="fr">Boutique privée des employés</span><span class="en">Private employee store</span></small></div></div>
+    <div class="ps-right">
+      <div class="lang" role="group" aria-label="Langue" style="border-color:rgba(255,255,255,.3)"><button data-l="fr" class="on">FR</button><button data-l="en">EN</button></div>
+      <span class="wallet"><span class="fr">Solde</span><span class="en">Balance</span> <b id="ps-solde-mini"></b></span>
+      <button class="cartbtn" onclick="ouvrirPanier()"><svg width="16" height="16"><use href="#i-cart"/></svg><span class="fr">Panier</span><span class="en">Cart</span> <em id="ps-nb">0</em></button>
+      <button class="out" onclick="sortir()"><span class="fr">Déconnexion</span><span class="en">Log out</span></button>
+    </div>
+  </div></div>
+  <section class="ps-hero"><div class="wrap">
+    <div>
+      <span class="eyebrow" id="ps-eyebrow"></span>
+      <h1 id="ps-titre"></h1>
+      <p id="ps-intro"></p>
+    </div>
+    <div class="budget">
+      <small><span class="fr">Votre allocation annuelle, payée par votre employeur</span><span class="en">Your annual allowance, paid by your employer</span></small>
+      <b id="ps-solde"></b>
+      <div class="bar"><i id="ps-bar" style="width:100%"></i></div>
+      <p><span class="fr">Bonjour, Employé démo · solde restant sur</span><span class="en">Hello, Demo employee · balance left of</span> <span id="ps-alloc"></span></p>
+    </div>
+  </div></section>
+  <section class="ps-body"><div class="wrap">
+    <div class="ps-note"><h2><span class="fr">La collection de l’équipe</span><span class="en">The team collection</span></h2><span class="tag ex"><span class="fr">Articles et prix d’exemple</span><span class="en">Sample items and prices</span></span></div>
+    <div class="grid" id="ps-grid"></div>
+  </div></section>
+  <div class="powered"><span class="fr">Plateforme propulsée par</span><span class="en">Platform powered by</span> <img src="logo.png" alt="Concept Corpo"></div>
+</div>
+
+<!-- modale mot de passe -->
+<div class="modal" id="modal" onclick="if(event.target===this)fermer()">
+  <div class="gate" id="gate">
+    <div class="gate-brand">
+      <div>
+        <div class="mono lg" id="g-mono"></div>
+        <h4 id="g-nom"></h4>
+        <p><span class="fr">Boutique privée réservée aux employés. Collection aux couleurs de l’entreprise.</span><span class="en">Private store for employees only. A collection in the company’s colours.</span></p>
+      </div>
+      <div class="pw"><svg width="14" height="14"><use href="#i-lock"/></svg><span class="fr">Accès protégé par mot de passe</span><span class="en">Password-protected access</span></div>
+    </div>
+    <form class="gate-form" onsubmit="return entrer(event)">
+      <button type="button" class="x" onclick="fermer()" aria-label="Fermer">×</button>
+      <h4><span class="fr">Bonjour.</span><span class="en">Hello.</span></h4>
+      <p class="sub"><span class="fr">Entrez le mot de passe fourni par votre employeur.</span><span class="en">Enter the password provided by your employer.</span></p>
+      <label for="pw"><span class="fr">Mot de passe</span><span class="en">Password</span></label>
+      <input id="pw" type="password" autocomplete="off">
+      <p class="err" id="err"><span class="fr">Mot de passe incorrect.</span><span class="en">Incorrect password.</span></p>
+      <button class="go" type="submit"><span class="fr">Entrer dans la boutique</span><span class="en">Enter the store</span></button>
+      <p class="hint"><span class="fr">Démo : le mot de passe est</span><span class="en">Demo: the password is</span> <code>corpo</code></p>
+    </form>
+  </div>
+</div>
+
+<!-- panier -->
+<div class="veil" id="veil" onclick="fermerPanier()"></div>
+<aside class="drawer" id="drawer" aria-label="Panier">
+  <div class="drawer-h"><h4><span class="fr">Votre panier</span><span class="en">Your cart</span></h4><button class="x" style="position:static" onclick="fermerPanier()" aria-label="Fermer">×</button></div>
+  <div class="drawer-b" id="lignes"></div>
+  <div class="done-box" id="done"><div class="big"><svg><use href="#i-check"/></svg></div><h4><span class="fr">Commande transmise</span><span class="en">Order submitted</span></h4><p><span class="fr">Elle s’ajoute à la commande groupée de votre entreprise. Concept Corpo la produit et la livre avec celles de vos collègues.</span><span class="en">It joins your company’s grouped order. Concept Corpo produces it and delivers it with your colleagues’ orders.</span></p></div>
+  <div class="drawer-f" id="pied">
+    <div class="row"><span><span class="fr">Sous-total</span><span class="en">Subtotal</span></span><b id="st"></b></div>
+    <div class="row"><span><span class="fr">Payé par l’allocation</span><span class="en">Paid by allowance</span></span><b id="pa"></b></div>
+    <div class="row tot"><span><span class="fr">À payer par l’employé</span><span class="en">Employee pays</span></span><b id="ap"></b></div>
+    <button class="go" id="valider" onclick="valider()"><span class="fr">Passer la commande</span><span class="en">Place order</span></button>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+// ---------- produits (dessins SVG recolorables avec le monogramme du client) ----------
+const FORMES = {
+  tshirt:(c,m,t)=>`<path d="M42 18 26 26 10 46l16 10 7-9v55h54V47l7 9 16-10-16-20-16-8c-3 8-10 12-18 12s-15-4-18-12z" fill="${c}"/><path d="M42 18c3 8 10 12 18 12s15-4 18-12" fill="none" stroke="rgba(0,0,0,.18)" stroke-width="3"/>${badge(60,58,m,t)}`,
+  polo:(c,m,t)=>`<path d="M44 17 26 25 10 45l16 10 7-9v56h54V46l7 9 16-10-16-20-18-8-8 14h-8z" fill="${c}" stroke="rgba(15,27,51,.18)" stroke-width="1.5"/><path d="M44 17l8 16 8-8 8 8 8-16" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="2.5" stroke-linejoin="round"/><circle cx="60" cy="38" r="1.6" fill="rgba(0,0,0,.35)"/><circle cx="60" cy="45" r="1.6" fill="rgba(0,0,0,.35)"/>${badge(76,54,m,t,.75)}`,
+  hoodie:(c,m,t)=>`<path d="M42 20c2-8 10-12 18-12s16 4 18 12l16 6 14 50-14 4-8-30v60H34V50l-8 30-14-4 14-50z" fill="${c}"/><path d="M42 20c2 12 9 18 18 18s16-6 18-18" fill="rgba(0,0,0,.2)"/><path d="M44 84h32v14H44z" fill="rgba(0,0,0,.14)"/>${badge(60,62,m,t)}`,
+  veste:(c,m,t)=>`<path d="M40 16 22 24 12 50l2 54h24V44h44v60h24l2-54-10-26-18-8-10 10H50z" fill="${c}"/><path d="M60 26v80" stroke="rgba(0,0,0,.3)" stroke-width="2.5"/><path d="M40 16l10 10h20l10-10" fill="none" stroke="rgba(0,0,0,.25)" stroke-width="2.5"/>${badge(76,46,m,t,.7)}`,
+  hivis:(c,m,t)=>`<path d="M40 14 28 22v84h64V22L80 14l-8 22H48z" fill="${c}"/><path d="M28 62h64M28 76h64" stroke="#d9dde4" stroke-width="6"/><path d="M60 36v70" stroke="rgba(0,0,0,.25)" stroke-width="2"/>${badge(46,48,m,t,.6)}`,
+  cap:(c,m,t)=>`<path d="M18 74c0-26 18-42 42-42s42 16 42 42z" fill="${c}"/><path d="M14 74h92c4 0 6 3 6 6v2c0 3-3 5-6 5H50c-14 0-28-4-36-13z" fill="rgba(0,0,0,.28)"/>${badge(60,56,m,t,.85)}`,
+  tuque:(c,m,t)=>`<path d="M26 82c0-32 14-52 34-52s34 20 34 52z" fill="${c}"/><rect x="22" y="78" width="76" height="22" rx="6" fill="${c}" stroke="rgba(0,0,0,.22)" stroke-width="3"/><circle cx="60" cy="26" r="9" fill="${c}" stroke="rgba(0,0,0,.2)" stroke-width="2"/>${badge(60,89,m,t,.7)}`,
+  gourde:(c,m,t)=>`<rect x="48" y="8" width="24" height="14" rx="4" fill="#24365e"/><path d="M44 28c0-4 3-6 6-6h20c3 0 6 2 6 6l4 8v70c0 5-4 8-8 8H48c-4 0-8-3-8-8V36z" fill="${c}"/>${badge(60,70,m,t,.8)}`,
+  tasse:(c,m,t)=>`<path d="M84 50h8c8 0 12 6 12 14s-4 14-12 14h-8" fill="none" stroke="${c}" stroke-width="7"/><path d="M24 36h62v54c0 8-6 14-14 14H38c-8 0-14-6-14-14z" fill="${c}"/>${badge(55,68,m,t,.85)}`,
+  sac:(c,m,t)=>`<path d="M42 42c0-16 8-26 18-26s18 10 18 26" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="5"/><path d="M26 42h68l-4 66H30z" fill="${c}"/>${badge(60,76,m,t)}`
+};
+function badge(x,y,m,t,s=1){ if(!m) return ''; const r=13*s; return `<circle cx="${x}" cy="${y}" r="${r}" fill="${t}"/><text x="${x}" y="${y+r*.36}" text-anchor="middle" font-family="Sora,sans-serif" font-weight="700" font-size="${r*.95}" fill="#fff">${m}</text>`; }
+function dessin(f,c,m,t){ return `<svg viewBox="0 0 120 120" aria-hidden="true">${FORMES[f](c,m,t)}</svg>`; }
+const T=(fr,en)=>`<span class="fr">${fr}</span><span class="en">${en}</span>`;
+const $=s=>document.querySelector(s);
+const argent=n=>LANG==='fr'?n.toFixed(2).replace('.',',')+' $':'$'+n.toFixed(2);
+
+// ---------- catalogue standard ----------
+const CAT=[
+  {f:'polo',c:'#0f1b33',cat:'vet',n:['Polo brodé','Embroidered polo'],d:['Piqué, logo poitrine','Piqué, chest logo'],p:32,s:['P','M','G','TG']},
+  {f:'tshirt',c:'#c4552b',cat:'vet',n:['T-shirt imprimé','Printed t-shirt'],d:['Coton, impression 1 couleur','Cotton, 1-colour print'],p:14,s:['P','M','G','TG']},
+  {f:'hoodie',c:'#3b4a63',cat:'vet',n:['Coton ouaté','Hoodie'],d:['Capuchon, logo devant','Hooded, front logo'],p:46,s:['P','M','G','TG']},
+  {f:'veste',c:'#1a2a4d',cat:'vet',n:['Veste softshell','Softshell jacket'],d:['Coupe-vent, logo brodé','Windproof, embroidered logo'],p:68,s:['P','M','G','TG']},
+  {f:'cap',c:'#0f1b33',cat:'acc',n:['Casquette','Cap'],d:['Ajustable, broderie avant','Adjustable, front embroidery'],p:19,s:['Unique']},
+  {f:'tuque',c:'#c4552b',cat:'acc',n:['Tuque','Beanie'],d:['Tricot, étiquette tissée','Knit, woven label'],p:16,s:['Unique']},
+  {f:'gourde',c:'#9aa6b8',cat:'promo',n:['Gourde isotherme','Insulated bottle'],d:['Acier, logo gravé','Steel, engraved logo'],p:24,s:['500 ml']},
+  {f:'tasse',c:'#ffffff',cat:'promo',n:['Tasse céramique','Ceramic mug'],d:['Impression pleine couleur','Full-colour print'],p:11,s:['350 ml']}
+];
+const FILTRES=[['tout','Tout','All'],['vet','Vêtements','Apparel'],['acc','Accessoires','Accessories'],['promo','Promotionnel','Promotional']];
+let filtre='tout';
+function carte(p,c,m,t,acheter){
+  return `<article class="prod"><div class="pic"><span class="tag">${T(p.tag?p.tag[0]:'Logo personnalisé',p.tag?p.tag[1]:'Custom logo')}</span>${dessin(p.f,p.c||c,m,t)}</div><div class="info"><h5>${T(p.n[0],p.n[1])}</h5><div class="meta">${T(p.d[0],p.d[1])}</div><div class="sizes">${p.s.map(s=>`<i>${s}</i>`).join('')}</div><div class="foot"><span class="price">${acheter?'<span class="m" data-p="'+p.p+'"></span>':T('Dès <span class="m" data-p="'+p.p+'"></span>','From <span class="m" data-p="'+p.p+'"></span>')}<small>${acheter?T('prix de l’entreprise','company price'):T('min. 12 unités','min. 12 units')}</small></span><button class="add" ${acheter?`onclick="ajouter('${acheter}',this)"`:`onclick="soumission(this)"`}>${acheter?T('Ajouter','Add'):T('Personnaliser','Customize')}</button></div></div></article>`;
+}
+function rendreCatalogue(){
+  $('#filtres').innerHTML=FILTRES.map(([k,fr,en])=>`<button class="${k===filtre?'on':''}" onclick="filtre='${k}';rendreCatalogue()">${T(fr,en)}</button>`).join('');
+  $('#catalogue').innerHTML=CAT.filter(p=>filtre==='tout'||p.cat===filtre).map(p=>carte(p,p.c,'CC','#c4552b')).join('');
+  prix();
+}
+function soumission(b){ b.classList.add('done'); b.innerHTML=T('Ajouté à la soumission ✓','Added to quote ✓'); toast(T('Ajouté à votre demande de soumission','Added to your quote request')); }
+
+// ---------- partenaires ----------
+const P={
+  f1:{nom:'Formule 1 Canada',nomEn:'Formula 1 Canada',m:'F1',c1:'#c8102e',c2:'#15151e',ink:'#fff',soft:'#f7eceb',alloc:300,
+     titre:['La collection paddock de l’équipe.','The team paddock collection.'],intro:['Vêtements et accessoires du Grand Prix, réservés au personnel et aux bénévoles.','Grand Prix apparel and gear, reserved for staff and volunteers.'],ey:['Saison 2027','2027 season'],
+     items:[['tshirt','T-shirt paddock','Paddock t-shirt','Coton, logo poitrine','Cotton, chest logo',28],['cap','Casquette d’équipe','Team cap','Brodée, visière courbée','Embroidered, curved visor',34],['veste','Veste softshell piste','Track softshell jacket','Coupe-vent, brodée','Windproof, embroidered',89],['polo','Polo hospitalité','Hospitality polo','Piqué, logo brodé','Piqué, embroidered logo',45],['gourde','Gourde circuit','Circuit bottle','Acier, logo gravé','Steel, engraved logo',29],['sac','Sac de piste','Track bag','Toile, logo imprimé','Canvas, printed logo',24]]},
+  ch:{nom:'Groupe CH',nomEn:'Groupe CH',m:'CH',c1:'#192168',c2:'#af1e2d',ink:'#fff',soft:'#eceef7',alloc:250,
+     titre:['La collection corporative du Groupe.','The Group’s corporate collection.'],intro:['Bleu, blanc, rouge : la tenue de bureau et d’événement des employés.','Blue, white, red: office and event wear for employees.'],ey:['Employés et partenaires','Employees and partners'],
+     items:[['polo','Polo corporatif','Corporate polo','Logo brodé','Embroidered logo',42],['hoodie','Coton ouaté','Hoodie','Capuchon, logo devant','Hooded, front logo',58],['tuque','Tuque à pompon','Pom-pom beanie','Tricot, rayures','Knit, stripes',24],['cap','Casquette','Cap','Broderie avant','Front embroidery',30],['gourde','Gourde','Bottle','Acier, logo gravé','Steel, engraved',27],['tasse','Tasse de bureau','Office mug','Céramique','Ceramic',14]]},
+  bn:{nom:'Banque Nationale',nomEn:'National Bank',m:'BN',c1:'#e41c23',c2:'#0b2341',ink:'#fff',soft:'#fbecec',alloc:200,
+     titre:['La boutique des succursales.','The branch store.'],intro:['Tenue d’accueil, articles de bureau et cadeaux clients, pour toutes les succursales.','Front-desk wear, office items and client gifts for every branch.'],ey:['Réseau des succursales','Branch network'],
+     items:[['polo','Polo de succursale','Branch polo','Piqué, logo brodé','Piqué, embroidered',38],['veste','Veste softshell','Softshell jacket','Logo brodé','Embroidered logo',72],['sac','Sac pour ordinateur','Laptop bag','Logo imprimé','Printed logo',44],['gourde','Gourde','Bottle','Logo gravé','Engraved logo',26],['tasse','Tasse','Mug','Céramique','Ceramic',13],['cap','Casquette','Cap','Brodée','Embroidered',25]]},
+  dj:{nom:'Caisse Desjardins',nomEn:'Desjardins Caisse',m:'D',c1:'#00874e',c2:'#004f2d',ink:'#fff',soft:'#e7f4ed',alloc:200,
+     titre:['La collection de la Caisse.','The Caisse collection.'],intro:['Pour les conseillers, les événements dans la communauté et l’équipe du siège.','For advisors, community events and head-office staff.'],ey:['Équipe de la Caisse','Caisse team'],
+     items:[['polo','Polo conseiller','Advisor polo','Logo brodé','Embroidered logo',36],['veste','Veste d’événement','Event jacket','Coupe-vent','Windbreaker',64],['tuque','Tuque','Beanie','Tricot','Knit',20],['tasse','Tasse','Mug','Céramique','Ceramic',12],['gourde','Gourde','Bottle','Acier, gravée','Steel, engraved',24],['sac','Sac réutilisable','Reusable bag','Toile','Canvas',15]]},
+  pm:{nom:'Patrick Morin',nomEn:'Patrick Morin',m:'PM',c1:'#d52b1e',c2:'#1d3c78',ink:'#fff',soft:'#fbecea',alloc:175,
+     titre:['La tenue de magasin et de cour à bois.','Store and lumber-yard workwear.'],intro:['Des vêtements robustes pour le plancher, la cour et la livraison.','Durable wear for the floor, the yard and delivery.'],ey:['Magasins et cours à bois','Stores and lumber yards'],
+     items:[['tshirt','T-shirt de magasin','Store t-shirt','Coton, logo dos','Cotton, back logo',22],['hivis','Veste haute visibilité','High-visibility vest','Cour à bois, logo poitrine','Lumber yard, chest logo',34],['veste','Manteau de travail','Work jacket','Doublé, brodé','Lined, embroidered',95],['cap','Casquette','Cap','Brodée','Embroidered',24],['tuque','Tuque d’hiver','Winter beanie','Tricot double','Double knit',19],['gourde','Gourde','Bottle','Acier','Steel',24]]},
+  cds:{nom:'Cirque du Soleil',nomEn:'Cirque du Soleil',m:'CS',c1:'#1c1330',c2:'#e0a526',ink:'#fff',soft:'#f1edf6',alloc:250,
+     titre:['La collection des coulisses.','The backstage collection.'],intro:['Pour les artistes, les techniciens et les équipes de tournée.','For artists, technicians and touring crews.'],ey:['Artistes et tournées','Artists and tours'],
+     items:[['tshirt','T-shirt de tournée','Tour t-shirt','Coton, impression or','Cotton, gold print',30],['hoodie','Coton ouaté coulisses','Backstage hoodie','Capuchon, brodé','Hooded, embroidered',62],['cap','Casquette','Cap','Brodée or','Gold embroidery',32],['sac','Sac de tournée','Tour bag','Toile épaisse','Heavy canvas',36],['gourde','Gourde','Bottle','Gravée','Engraved',28],['tasse','Tasse','Mug','Céramique noire','Black ceramic',15]]},
+  pj:{nom:'Plomberie Josselin',nomEn:'Plomberie Josselin',m:'PJ',c1:'#1d5fa8',c2:'#0d2f57',ink:'#fff',soft:'#e9f0f9',alloc:150,
+     titre:['La tenue des plombiers.','The plumbers’ uniforms.'],intro:['Vêtements de chantier et de service, au nom de l’entreprise sur chaque camion.','Job-site and service wear, with the company name on every truck crew.'],ey:['Équipe de service','Service team'],
+     items:[['tshirt','T-shirt de service','Service t-shirt','Logo poitrine et dos','Chest and back logo',20],['veste','Veste de travail','Work jacket','Doublée, brodée','Lined, embroidered',78],['hoodie','Coton ouaté','Hoodie','Logo dos','Back logo',48],['cap','Casquette','Cap','Brodée','Embroidered',22],['tuque','Tuque','Beanie','Tricot','Knit',18],['gourde','Gourde','Bottle','Acier','Steel',22]]},
+  ej:{nom:'Électricien Joliette',nomEn:'Électricien Joliette',m:'ÉJ',c1:'#f2b705',c2:'#26272b',ink:'#1a1a1a',soft:'#fdf6dd',alloc:150,
+     titre:['La tenue des électriciens.','The electricians’ workwear.'],intro:['Visibles sur le chantier, reconnus chez le client.','Visible on the job site, recognized at the client’s.'],ey:['Équipe de chantier','Job-site crew'],
+     items:[['hivis','Veste haute visibilité','High-visibility vest','Classe 2, logo','Class 2, logo',36],['tshirt','T-shirt de chantier','Job-site t-shirt','Coton, logo dos','Cotton, back logo',20],['veste','Manteau de travail','Work jacket','Doublé, brodé','Lined, embroidered',92],['cap','Casquette','Cap','Brodée','Embroidered',22],['tuque','Tuque','Beanie','Tricot','Knit',18],['gourde','Gourde','Bottle','Acier','Steel',22]]},
+  cp:{nom:'Club Piscine',nomEn:'Club Piscine',m:'CP',c1:'#0077c8',c2:'#00a3e0',ink:'#fff',soft:'#e6f3fb',alloc:175,
+     titre:['La collection de l’été.','The summer collection.'],intro:['Pour les conseillers en magasin, l’entretien et les techniciens.','For in-store advisors, maintenance and technicians.'],ey:['Magasins et service','Stores and service'],
+     items:[['polo','Polo de magasin','Store polo','Respirant, brodé','Breathable, embroidered',34],['tshirt','T-shirt d’été','Summer t-shirt','Coton léger','Light cotton',20],['cap','Casquette','Cap','Visière, brodée','Visor, embroidered',22],['gourde','Gourde','Bottle','Isotherme','Insulated',26],['sac','Sac de plage','Beach bag','Toile, imprimé','Canvas, printed',22],['hoodie','Coton ouaté','Hoodie','Logo devant','Front logo',48]]}
+};
+function tuile(k,mini){
+  const p=P[k];
+  if(mini) return `<div class="st" onclick="ouvrir('${k}')"><span class="mono" style="background:${p.c1};color:${p.ink};width:34px;height:34px;font-size:12px;border-radius:9px">${p.m}</span>${T(p.nom,p.nomEn)}</div>`;
+  return `<button class="tile" style="--tc:${p.c1}" onclick="ouvrir('${k}')"><span class="mono" style="background:${p.c1};color:${p.ink}">${p.m}</span><b>${T(p.nom,p.nomEn)}</b><small><svg><use href="#i-lock"/></svg>${T('Boutique privée','Private store')}</small></button>`;
+}
+function rendreTuiles(){
+  const ks=Object.keys(P);
+  $('#tuiles').innerHTML=ks.map(k=>tuile(k)).join('')+`<a class="tile new" href="#contact"><span class="mono">+</span><b>${T('Votre entreprise ici','Your company here')}</b><small>${T('Ouvrir une boutique','Open a store')}</small></a>`;
+  $('#stage-tiles').innerHTML=['f1','cds','bn','ch','cp','pm'].map(k=>tuile(k,1)).join('');
+  const st=[['f1',148,62,1],['cds',212,48,1],['bn',96,71,1],['cp',54,35,0]];
+  $('#admin-tbl tbody').innerHTML=st.map(([k,e,u,ok])=>{const p=P[k];return `<tr><td><span class="cell"><span class="mono" style="background:${p.c1};color:${p.ink}">${p.m}</span>${T(p.nom,p.nomEn)}</span></td><td class="hide-m">${e}</td><td><div class="bar"><i style="width:${u}%"></i></div></td><td>${ok?`<span class="tag ok">${T('Ouverte','Open')}</span>`:`<span class="tag">${T('Saisonnière','Seasonal')}</span>`}</td></tr>`}).join('');
+}
+
+// ---------- mot de passe et boutique ----------
+let cle=null, panier=[], solde=0;
+function ouvrir(k){ cle=k; const p=P[k]; const g=$('#gate'); g.style.setProperty('--gc',p.c1); g.style.setProperty('--gc2',p.c2); $('#g-mono').textContent=p.m; $('#g-mono').style.color=p.c1; $('#g-nom').innerHTML=T(p.nom,p.nomEn); $('#err').classList.remove('on'); $('#pw').value=''; $('#modal').classList.add('on'); setTimeout(()=>$('#pw').focus(),50); }
+function fermer(){ $('#modal').classList.remove('on'); }
+function entrer(e){ e.preventDefault(); if($('#pw').value.trim().toLowerCase()!=='corpo'){ $('#err').classList.add('on'); const g=$('#gate'); g.classList.remove('shake'); void g.offsetWidth; g.classList.add('shake'); return false; } fermer(); location.hash='#/partenaire/'+cle; return false; }
+function boutique(k){
+  const p=P[k]; if(!p) return accueil(); cle=k;
+  const r=document.documentElement.style; r.setProperty('--b1',p.c1); r.setProperty('--b2',p.c2); r.setProperty('--bink',p.ink); r.setProperty('--bsoft',p.soft);
+  $('#ps-mono').textContent=p.m; $('#ps-nom').innerHTML=T(p.nom,p.nomEn); $('#ps-eyebrow').innerHTML=T(p.ey[0],p.ey[1]); $('#ps-titre').innerHTML=T(p.titre[0],p.titre[1]); $('#ps-intro').innerHTML=T(p.intro[0],p.intro[1]);
+  panier=[]; solde=p.alloc;
+  $('#ps-grid').innerHTML=p.items.map((it,i)=>carte({f:it[0],n:[it[1],it[2]],d:[it[3],it[4]],p:it[5],s:/tasse|gourde|sac|cap|tuque/.test(it[0])?['Unique']:['P','M','G','TG'],tag:['Logo '+p.m,p.m+' logo']},it[0]==='hivis'?(k==='ej'?'#d7f205':'#f2b705'):p.c1,p.m,p.c2,k+':'+i)).join('');
+  document.body.classList.add('in-shop'); window.scrollTo(0,0); document.title=p.nom+' · Boutique privée · Concept Corpo'; maj();
+}
+function accueil(){ document.body.classList.remove('in-shop'); ['--b1','--b2','--bink','--bsoft'].forEach(v=>document.documentElement.style.removeProperty(v)); document.title='Concept Corpo · Articles et vêtements corporatifs (maquette de concept)'; }
+function sortir(){ fermerPanier(); location.hash='#partenaires'; }
+function ajouter(id,b){ const [k,i]=id.split(':'); const it=P[k].items[+i]; panier.push({k,i:+i,f:it[0],n:[it[1],it[2]],p:it[5]}); b.classList.add('done'); b.innerHTML=T('Ajouté ✓','Added ✓'); setTimeout(()=>{b.classList.remove('done');b.innerHTML=T('Ajouter','Add')},1200); toast(T(it[1]+' ajouté au panier',it[2]+' added to cart')); maj(); }
+function retirer(j){ panier.splice(j,1); maj(); }
+function maj(){
+  const p=P[cle]; if(!p) return; const tot=panier.reduce((s,x)=>s+x.p,0); const paye=Math.min(tot,p.alloc); const reste=p.alloc-paye;
+  $('#ps-nb').textContent=panier.length;
+  $('#ps-solde').innerHTML=`<span class="m" data-p="${reste}"></span>`; $('#ps-solde-mini').innerHTML=`<span class="m" data-p="${reste}"></span>`; $('#ps-alloc').innerHTML=`<span class="m" data-p="${p.alloc}"></span>`;
+  $('#ps-bar').style.width=(reste/p.alloc*100)+'%';
+  $('#lignes').innerHTML=panier.length?panier.map((x,j)=>`<div class="line"><span class="th">${dessin(x.f,x.f==='hivis'?'#f2b705':p.c1,p.m,p.c2)}</span><div><b>${T(x.n[0],x.n[1])}</b><span class="m" data-p="${x.p}"></span></div><button onclick="retirer(${j})" aria-label="Retirer">×</button></div>`).join(''):`<p class="empty">${T('Votre panier est vide.','Your cart is empty.')}</p>`;
+  $('#st').innerHTML=`<span class="m" data-p="${tot}"></span>`; $('#pa').innerHTML=`<span class="m" data-p="${paye}"></span>`; $('#ap').innerHTML=`<span class="m" data-p="${tot-paye}"></span>`;
+  $('#valider').disabled=!panier.length; prix();
+}
+function ouvrirPanier(){ $('#done').style.display='none'; $('#lignes').style.display=''; $('#pied').style.display=''; $('#drawer').classList.add('on'); $('#veil').classList.add('on'); }
+function fermerPanier(){ $('#drawer').classList.remove('on'); $('#veil').classList.remove('on'); }
+function valider(){ const p=P[cle]; p.alloc=Math.max(0,p.alloc-Math.min(panier.reduce((s,x)=>s+x.p,0),p.alloc)); panier=[]; maj(); $('#lignes').style.display='none'; $('#pied').style.display='none'; $('#done').style.display='block'; }
+function prix(){ document.querySelectorAll('.m[data-p]').forEach(e=>e.textContent=argent(+e.dataset.p)); }
+let tt; function toast(h){ const t=$('#toast'); t.innerHTML=h; t.classList.add('on'); clearTimeout(tt); tt=setTimeout(()=>t.classList.remove('on'),1800); }
+function envoyer(e){ e.preventDefault(); document.querySelector('.merci').style.display='block'; return false; }
+
+// ---------- langue ----------
+let LANG='fr';
+function langue(l){ LANG=l; document.documentElement.dataset.lang=l; document.documentElement.lang=l==='fr'?'fr-CA':'en-CA'; document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.l===l)); prix(); try{localStorage.setItem('cc-lang',l)}catch(_){} }
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>langue(b.dataset.l));
+
+// ---------- routes ----------
+function route(){ const m=location.hash.match(/^#\/partenaire\/(\w+)/); if(m) boutique(m[1]); else accueil(); }
+window.addEventListener('hashchange',route);
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){fermer();fermerPanier();} });
+rendreCatalogue(); rendreTuiles();
+const q=new URLSearchParams(location.search).get('lang'); langue(q==='en'||q==='fr'?q:(localStorage.getItem('cc-lang')||'fr'));
+route();
+</script>
+</body>
+</html>
