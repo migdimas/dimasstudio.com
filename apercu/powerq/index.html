@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>PowerQ | Efficacité énergétique pour l’industrie et le commerce, Montréal</title>
+<meta name="description" content="Correction du facteur de puissance, contrôle de la demande maximale, filtres d’harmoniques, bornes de recharge et éclairage DEL pour entreprises. Conçu et installé par PowerQ, Montréal.">
+<link rel="icon" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PowerQ","url":"https://power-q.ca/","telephone":"+1-514-667-6810","email":"info@power-q.ca","address":{"@type":"PostalAddress","streetAddress":"9600, boul. Saint-Laurent, bureau 300","addressLocality":"Montréal","addressRegion":"QC","addressCountry":"CA"}}</script>
+<style>
+:root{--nuit:#00212f;--marine:#024a63;--vert:#98cb4f;--cyan:#45c5e0;--encre:#101c22;--gris:#5d6b72;--ligne:#dfe5e8;--brume:#f4f6f7;--r:28px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Geist,-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:var(--encre);background:#fff;font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:8px}
+.w{width:min(1200px,calc(100% - 48px));margin:auto}
+.bandeau{background:#0b0b0f;color:#fff;font-size:12px;height:32px;display:flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;overflow:hidden;padding:0 12px}.bandeau a{text-decoration:underline;opacity:.8}
+h1,h2,h3{font-weight:600;letter-spacing:-.035em;line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(36px,5.2vw,64px)}h3{font-size:24px;letter-spacing:-.02em;line-height:1.15}
+.intro{color:var(--gris);font-size:clamp(18px,1.7vw,21px);max-width:620px;margin-top:18px;text-wrap:pretty}
+section{padding:clamp(72px,10vw,132px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:99px;font-weight:500;font-size:16px;transition:.25s;white-space:nowrap}
+.btn.v{background:var(--vert);color:#0d2108}.btn.v:hover{background:#a9dc60}
+.btn.m{background:var(--marine);color:#fff}.btn.m:hover{background:#03607f}
+.btn.l{background:#e9eef0}.btn.l:hover{background:#dde5e8}
+.btn i{width:8px;height:8px;border-top:2px solid;border-right:2px solid;transform:rotate(45deg);transition:.25s}.btn:hover i{translate:4px 0}
+/* nav */
+nav{position:sticky;top:0;z-index:50;height:64px;background:rgba(0,33,47,.93);backdrop-filter:saturate(180%) blur(20px);color:#fff}
+nav .w{height:100%;display:flex;align-items:center;gap:30px}nav img{height:24px;width:auto}
+nav .li{display:flex;gap:26px;margin-left:auto;font-size:14.5px}nav .li a{opacity:.82}nav .li a:hover{opacity:1}
+.lang{font-size:14px;min-width:44px;min-height:44px;opacity:.85}nav .btn{min-height:40px;padding:0 18px;font-size:14.5px}
+/* heros */
+.heros{position:relative;background:var(--nuit);color:#fff;padding:0;overflow:hidden;height:calc(100svh - 96px);min-height:760px;max-height:920px;isolation:isolate}
+.heros:before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(#dff1f5 0,#f7fbfb 62%,#e3ecee 62.1%,#fff);opacity:0;transition:opacity 1.1s}
+.heros.on:before{opacity:1}
+.faisceau{position:absolute;z-index:-1;left:50%;top:150px;width:min(1500px,160vw);height:110%;transform:translateX(-50%);background:radial-gradient(60% 70% at 50% 0,rgba(255,250,214,.95),rgba(255,246,190,.35) 45%,transparent 75%);clip-path:polygon(43.5% 0,56.5% 0,100% 100%,0 100%);opacity:0;transition:opacity .5s}
+.heros.on .faisceau{opacity:1;animation:allume .7s}
+@keyframes allume{0%{opacity:0}18%{opacity:.8}28%{opacity:.1}48%{opacity:.9}58%{opacity:.4}100%{opacity:1}}
+.lampe{position:absolute;left:50%;top:0;transform:translateX(-50%);width:230px;z-index:1}
+.lampe:before{content:"";display:block;width:2px;height:34px;background:#4a565c;margin:auto}
+.lampe img{filter:brightness(.55);transition:filter .6s}.on .lampe img{filter:none}
+.heros .txt{position:absolute;left:0;right:0;top:162px;text-align:center;padding:0 20px;transition:color .9s}
+.heros.on .txt{color:var(--encre)}.txt{z-index:2}
+.heros h1{font-size:clamp(44px,7.4vw,98px);letter-spacing:-.05em;line-height:.97}
+.heros p{font-size:clamp(17px,1.6vw,21px);max-width:600px;margin:18px auto 26px;opacity:.86}
+.heros .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.inter{display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 24px 0 8px;border-radius:99px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);font-weight:500;font-size:16px;transition:.3s}
+.inter span:first-child{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#fff1;border:1px solid #fff5;transition:.3s}
+.on .inter{background:#fff;border-color:#cfdade}.on .inter span:first-child{background:var(--marine);color:#fff;border-color:transparent}
+.scene{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(1180px,100%);height:calc(100% - 530px);display:flex;align-items:flex-end;justify-content:center;gap:clamp(20px,6vw,90px)}
+.scene img{filter:brightness(.16) saturate(.4);transition:filter 1s .15s}.on .scene img{filter:drop-shadow(0 22px 18px rgba(0,40,55,.22))}
+.scene .a{height:98%;width:auto;margin-bottom:10px}.scene .b{height:88%;width:auto;margin-bottom:22px}.scene .c{height:86%;width:auto;border-radius:20px;margin-bottom:28px}
+/* preuves */
+.preuves{padding:34px 0;border-bottom:1px solid var(--ligne)}.preuves .w{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.preuves b{display:block;font-size:20px;font-weight:600;letter-spacing:-.02em}.preuves span{color:var(--gris);font-size:15px}
+/* selecteur */
+.choix{display:grid;grid-template-columns:minmax(330px,430px) 1fr;gap:28px;margin-top:52px}
+.pb{display:flex;flex-direction:column;gap:6px}
+.pb button{text-align:left;padding:17px 22px;border-radius:18px;font-size:18px;font-weight:500;letter-spacing:-.01em;color:var(--gris);transition:.25s;line-height:1.3}
+.pb button:hover{background:var(--brume);color:var(--encre)}.pb button[aria-selected=true]{background:var(--marine);color:#fff}
+.vue{background:var(--brume);border-radius:var(--r);overflow:hidden;display:grid;grid-template-columns:1.05fr 1fr;min-height:560px}
+.vue .ph{position:relative;background:#fff;margin:14px 0 14px 14px;border-radius:18px;overflow:hidden}.vue .ph img{width:100%;height:100%;object-fit:cover;position:absolute}.vue .ph.k img{object-fit:contain;padding:34px}
+.vue .ct{padding:40px 36px;display:flex;flex-direction:column}.vue h3{font-size:38px;letter-spacing:-.04em}
+.vue .st{color:var(--marine);font-weight:500;margin-top:6px}.vue p{margin-top:16px;color:#3c4a51}
+.vue ul{list-style:none;padding:0;margin:20px 0 26px}.vue li{padding:11px 0;border-top:1px solid var(--ligne);font-size:16px}
+.vue .btn{margin-top:auto;align-self:flex-start}
+.entre{animation:entre .5s both}@keyframes entre{from{opacity:0;transform:translateY(14px)}}
+/* labo */
+.labo{background:var(--nuit);color:#fff}.labo .intro{color:#a9c0ca}
+.grille{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:52px}
+.carte{border-radius:var(--r);padding:34px;background:#062f41;display:flex;flex-direction:column;min-width:0}
+.carte p{color:#a9c0ca;font-size:16px;margin-top:8px;max-width:520px}.c7{grid-column:span 7}.c5{grid-column:span 5}.c12{grid-column:span 12}
+.carte svg{width:100%;display:block;margin-top:20px}
+.bascule{display:inline-flex;background:#ffffff14;border-radius:99px;padding:4px;margin-top:22px;align-self:flex-start}.bascule button{min-height:42px;padding:0 20px;border-radius:99px;font-size:15px;color:#cfe0e7}.bascule [aria-pressed=true]{background:#fff;color:var(--nuit);font-weight:500}
+input[type=range]{appearance:none;width:100%;height:36px;background:none;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:6px;border-radius:9px;background:linear-gradient(90deg,var(--vert) var(--p,50%),#ffffff2b var(--p,50%))}
+input[type=range]::-moz-range-track{height:6px;border-radius:9px;background:#ffffff2b}input[type=range]::-moz-range-progress{height:6px;border-radius:9px;background:var(--vert)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;margin-top:-11px;box-shadow:0 2px 10px #0006}
+.calc{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center}.calc>*{min-width:0}.calc label{display:flex;justify-content:space-between;margin-top:26px;font-size:16px;color:#cfe0e7}.calc label b{color:#fff;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+.res{background:var(--vert);color:#0d2108;border-radius:22px;padding:32px}.res .n{font-size:clamp(60px,7vw,92px);font-weight:600;letter-spacing:-.06em;line-height:1;font-variant-numeric:tabular-nums}.res .n small{font-size:.32em;letter-spacing:-.01em;margin-left:8px;font-weight:500}.res p{color:#24400f;margin:8px 0 0}.res .btn{margin-top:22px;white-space:normal;text-align:center;line-height:1.2;max-width:100%}
+.note{font-size:13.5px!important;opacity:.85}
+/* chargex */
+.cx .w{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:center}
+.cx .boite{background:linear-gradient(#e8f4f7,#fff);border-radius:var(--r);height:640px;display:grid;place-items:end center;overflow:hidden}.cx .boite img{height:560px;width:auto;margin-bottom:30px;filter:drop-shadow(0 30px 24px #023a4d30)}
+.kw{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0}.kw button{min-height:50px;padding:0 20px;border-radius:99px;background:var(--brume);font-weight:500}.kw [aria-pressed=true]{background:var(--marine);color:#fff}
+.gros{font-size:clamp(72px,10vw,136px);font-weight:600;letter-spacing:-.07em;line-height:.95;color:var(--marine);font-variant-numeric:tabular-nums}.gros small{font-size:.25em;letter-spacing:-.02em;margin-left:10px}
+.specs{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;margin:30px 0}.specs div{border-top:1px solid var(--ligne);padding:13px 0;font-size:16px}.specs span{display:block;color:var(--gris);font-size:14px}
+/* del */
+.del{background:var(--brume)}.filtres{display:flex;flex-wrap:wrap;gap:8px;margin:36px 0 26px}.filtres button{min-height:46px;padding:0 20px;border-radius:99px;background:#fff;font-size:15.5px;font-weight:500}.filtres [aria-pressed=true]{background:var(--encre);color:#fff}
+.prods{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.prod{background:#fff;border-radius:22px;padding:18px;display:flex;flex-direction:column;transition:.3s}.prod:hover{box-shadow:0 18px 40px #0030451a;transform:translateY(-4px)}
+.prod img{aspect-ratio:1;object-fit:contain;width:100%;mix-blend-mode:multiply}.prod h3{font-size:18px;margin-top:10px}.prod p{font-size:14.5px;color:var(--gris);margin:6px 0 16px}.prod code{font:500 13px Geist,sans-serif;color:var(--marine)}
+.aj{margin-top:auto;min-height:44px;border-radius:99px;background:#e9eef0;font-weight:500;font-size:15px;transition:.2s}.aj:hover{background:#dbe4e7}.aj.ok{background:var(--vert)}
+/* resultats */
+.resu{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:52px}
+.tem{border-radius:var(--r);padding:42px;display:flex;flex-direction:column;background:var(--brume)}.tem.g{background:var(--marine);color:#fff;grid-row:span 2}
+.tem .x{font-size:clamp(60px,8.5vw,124px);font-weight:600;letter-spacing:-.045em;line-height:.95}.tem.g .x{color:var(--vert)}.tem:not(.g) .x{font-size:60px;color:var(--marine)}
+.tem .d{font-size:18px;margin:10px 0 24px}.tem blockquote{font-size:17px;line-height:1.55;margin:0}.tem.g blockquote{font-size:20px}.tem cite{font-style:normal;margin-top:auto;padding-top:24px;font-size:15px;opacity:.8}
+.fp{margin:6px 0 30px}.fp div{height:12px;border-radius:9px;background:#ffffff24;position:relative;overflow:hidden}.fp i{position:absolute;inset:0 6% 0 0;border-radius:9px;background:linear-gradient(90deg,var(--cyan),var(--vert))}.fp p{display:flex;justify-content:space-between;font-size:15px;margin-top:10px;color:#cfe0e7}
+.logos{display:grid;grid-template-columns:repeat(6,1fr);gap:34px 44px;align-items:center;margin-top:64px}.logos img{margin:auto;max-height:46px;width:auto;max-width:130px;filter:grayscale(1);opacity:.72;mix-blend-mode:multiply}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:56px max(24px,calc((100vw - 1200px)/2)) 10px;scrollbar-width:none}.rail figure{flex:0 0 380px;scroll-snap-align:center}.rail img{border-radius:20px;height:230px;width:100%;object-fit:cover}.rail figcaption{margin-top:12px;font-weight:500}.rail strong{display:block;font-size:32px;font-weight:600;letter-spacing:-.04em;color:var(--marine)}.rail strong small{font-size:16px;letter-spacing:0;font-weight:500}.rail figcaption span{margin-top:4px;display:block;color:var(--gris);font-weight:400;font-size:15px}
+/* etapes */
+.et{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:52px}.et div{border-top:3px solid var(--vert);padding-top:20px}.et p{color:var(--gris);font-size:16px;margin-top:8px}
+.sub{background:#e6f5f9;border-radius:var(--r);padding:40px 44px;margin-top:64px;display:flex;align-items:center;gap:40px;justify-content:space-between}.sub p{color:#3c5661;margin-top:6px;max-width:640px}
+/* demande */
+.dem{background:var(--nuit);color:#fff}.dem .w{display:grid;grid-template-columns:1fr 1.1fr;gap:70px}.dem .intro{color:#a9c0ca}
+.dem address{font-style:normal;margin-top:36px;line-height:1.8;color:#cfe0e7}.dem address a{color:#fff;font-size:26px;font-weight:600;letter-spacing:-.02em}
+form{background:#fff;color:var(--encre);border-radius:var(--r);padding:34px}
+form label{display:block;font-size:15px;font-weight:500;margin-top:18px}form input,form select,form textarea{width:100%;min-height:50px;border:1px solid #c9d3d7;border-radius:14px;padding:12px 16px;margin-top:6px;background:#fff}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.liste{display:flex;flex-wrap:wrap;gap:8px;min-height:44px;margin-top:10px;color:var(--gris);font-size:15px;align-items:center}.liste button{background:#e6f5f9;color:var(--marine);border-radius:99px;min-height:40px;padding:0 14px;font-weight:500}
+form .btn{width:100%;margin-top:24px}.ok-msg{display:none;margin-top:16px;background:#eef7e1;border-radius:14px;padding:14px 18px}
+footer{background:var(--nuit);color:#9db4be;font-size:14.5px;padding:34px 0 48px;border-top:1px solid #ffffff1c}footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.panier{position:fixed;right:24px;bottom:24px;z-index:60;background:var(--vert);color:#0d2108;box-shadow:0 14px 34px #00212f55;transform:translateY(120px);visibility:hidden;transition:transform .4s cubic-bezier(.2,1.3,.4,1),visibility .4s}.panier.vu{transform:none;visibility:visible}.panier b{background:#0d2108;color:#fff;border-radius:99px;min-width:26px;height:26px;display:grid;place-items:center;font-size:14px}
+.mbar{display:none}
+@media(max-width:1000px){
+ nav .li{display:none}nav .w{gap:12px}.lang{margin-left:auto}
+ .choix,.cx .w,.dem .w,.resu,.calc{grid-template-columns:1fr;gap:28px}.c7,.c5{grid-column:span 12}
+ .pb{flex-direction:row;overflow-x:auto;margin:0 -24px;padding:0 24px;scrollbar-width:none}.pb button{flex:0 0 220px;background:var(--brume);font-size:16px}
+ .prods{grid-template-columns:1fr 1fr}.et,.preuves .w{grid-template-columns:1fr 1fr}.logos{grid-template-columns:repeat(3,1fr)}.sub{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:640px){
+ .w{width:calc(100% - 40px)}.pb{margin:0 -20px;padding:0 20px}.bandeau .x{display:none}nav .btn{display:none}
+ .heros{min-height:700px;height:740px}.heros .txt{top:150px}.lampe{width:170px}.faisceau{top:118px}.scene{height:225px;gap:16px}.scene .c{display:none}
+ .vue{grid-template-columns:1fr}.vue .ph{margin:12px 12px 0;height:300px}.vue .ct{padding:28px 24px}.carte{padding:26px 22px}
+ .cx .boite{height:420px}.cx .boite img{height:370px;margin-bottom:20px}.prods{gap:10px}.prod{padding:12px}.prod h3{font-size:16px}.duo{grid-template-columns:1fr}.tem{padding:28px 24px}.tem.g blockquote{font-size:18px}.rail figure{flex-basis:290px}form{padding:24px 20px}.sub{padding:28px 24px}
+ .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#fffffff0;backdrop-filter:blur(14px);border-top:1px solid var(--ligne)}.mbar .btn{padding:0 12px}.panier{bottom:84px;right:14px}footer{padding-bottom:110px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="bandeau"><span data-en="Mock-up prepared by Dimas Studio for PowerQ">Maquette préparée par Dimas Studio pour PowerQ</span><span class="x" data-en="· unofficial preview">· aperçu non officiel</span><a href="https://dimasstudio.com/?utm_source=apercu&utm_campaign=powerq">dimasstudio.com</a></div>
+<nav aria-label="Principal"><div class="w"><a href="#haut" aria-label="PowerQ"><img src="images/logo-blanc.png" alt="PowerQ" width="164" height="24"></a>
+<div class="li"><a href="#solutions">Solutions</a><a href="#labo" data-en="Calculator">Calculateur</a><a href="#bornes" data-en="EV charging">Bornes</a><a href="#del" data-en="LED lighting">Éclairage DEL</a><a href="#resultats" data-en="Results">Résultats</a></div>
+<button class="lang" id="lang" aria-label="Switch to English">EN</button><a class="btn v" href="#demande" data-en="Plan my assessment">Planifier mon évaluation</a></div></nav>
+
+<header class="heros" id="haut">
+ <div class="faisceau"></div><div class="lampe"><img src="images/lampe.png" alt="" width="860" height="480"></div>
+ <div class="txt"><h1 data-en="Energy in a<br>new light.">L’énergie sous<br>un nouveau jour.</h1>
+ <p data-en="PowerQ designs and installs the systems that cut your electricity bill, from the power inlet to the last light fixture.">PowerQ conçoit et installe les systèmes qui réduisent votre facture d’électricité, de l’entrée électrique au dernier luminaire.</p>
+ <div class="cta"><a class="btn v" href="#solutions"><span data-en="Find my savings">Trouver mes économies</span><i></i></a>
+ <button class="inter" id="inter" aria-pressed="false"><span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 3v9M6.5 6.8a8 8 0 1 0 11 0"/></svg></span><span id="interT">Allumer</span></button></div></div>
+ <div class="scene"><img class="c" src="images/imdc.webp" alt="IMDC" width="566" height="760"><img class="a" src="images/chargex.webp" alt="ChargeX" width="756" height="1300"><img class="b" src="images/loadmizer.webp" alt="LoadMizer" width="406" height="900"></div>
+</header>
+
+<div class="preuves"><div class="w">
+ <div><b data-en="10+ years">Plus de 10 ans</b><span data-en="developing energy-saving solutions">à développer des solutions d’économie d’énergie</span></div>
+ <div><b data-en="1,000+ systems">Plus de 1 000 systèmes</b><span data-en="installed worldwide">installés à travers le monde</span></div>
+ <div><b data-en="Engineering in-house">Génie à l’interne</b><span data-en="multidisciplinary team of engineers">équipe multidisciplinaire d’ingénieurs</span></div>
+ <div><b data-en="Montreal">Montréal</b><span data-en="HARMONIX designed and assembled here">conception et assemblage du HARMONIX</span></div>
+</div></div>
+
+<section id="solutions"><div class="w">
+ <h2 data-en="What is costing you<br>too much?">Qu’est-ce qui vous<br>coûte trop cher?</h2><p class="intro" data-en="Start from your problem. We show you the system that solves it.">Partez de votre problème. Nous vous montrons le système qui le règle.</p>
+ <div class="choix"><div class="pb" role="tablist" id="pb"></div><div class="vue" id="vue" role="tabpanel" aria-live="polite"></div></div>
+</div></section>
+
+<section class="labo" id="labo"><div class="w">
+ <h2 data-en="See it before you buy it.">Voyez-le avant de l’acheter.</h2><p class="intro" data-en="Three systems, three live demonstrations. Move the controls.">Trois systèmes, trois démonstrations. Touchez aux commandes.</p>
+ <div class="grille">
+  <div class="carte c12"><div class="calc"><div><h3 data-en="EVAR: how many kvar do you need?">EVAR : combien de kvar vous faut-il?</h3><p data-en="Both numbers are on your electricity bill.">Les deux chiffres sont sur votre facture d’électricité.</p>
+   <label for="kw"><span data-en="Real power demand">Puissance réelle appelée</span><b id="kwV"></b></label><input type="range" id="kw" min="30" max="800" step="5" value="200">
+   <label for="fp"><span data-en="Current power factor">Facteur de puissance actuel</span><b id="fpV"></b></label><input type="range" id="fp" min="60" max="94" value="82"></div>
+   <div class="res"><div class="n"><span id="kvar"></span><small>kvar</small></div><p id="resT"></p><button class="btn m" data-add="EVAR" id="evarAdd"></button></div></div>
+   <p class="note" data-en="Indicative calculation for a 95% target power factor. The on-site assessment confirms the sizing.">Calcul indicatif pour un facteur de puissance visé de 95 %. L’évaluation sur place confirme le dimensionnement.</p></div>
+  <div class="carte c7"><h3 data-en="IMDC: flatten the peak, keep everything running">IMDC : écraser la pointe, sans rien arrêter</h3><p data-en="The system modulates power in real time instead of shutting equipment down.">Le système module la puissance en temps réel au lieu de couper les équipements.</p><div class="bascule" id="bI"><button aria-pressed="false" data-en="Without IMDC">Sans IMDC</button><button aria-pressed="true" data-en="With IMDC">Avec IMDC</button></div><svg viewBox="0 0 640 250" id="svI" role="img" aria-label="Demande électrique sur une journée"></svg><p class="note" data-en="Illustration of the principle.">Illustration du principe.</p></div>
+  <div class="carte c5"><h3 data-en="HARMONIX: clean the wave">HARMONIX : nettoyer l’onde</h3><p data-en="The filter injects the same harmonics in opposite phase. They cancel out.">Le filtre injecte les mêmes harmoniques en phase opposée. Elles s’annulent.</p><svg viewBox="0 0 440 210" role="img" aria-label="Onde de courant"><path id="onde" fill="none" stroke="#98cb4f" stroke-width="4" stroke-linecap="round"/></svg><label for="hx" style="color:#cfe0e7;font-size:15px;margin-top:auto" data-en="Filtering">Filtrage</label><input type="range" id="hx" min="0" max="100" value="35"></div>
+ </div></div></section>
+
+<section class="cx" id="bornes"><div class="w"><div class="boite"><img src="images/chargex.webp" alt="Borne de recharge rapide ChargeX de PowerQ" width="756" height="1300" loading="lazy"></div>
+ <div><h2>ChargeX.</h2><p class="intro" data-en="Integrated DC fast charging for fleets, workplaces, destinations and heavy vehicles. Pick your power.">La recharge rapide CC intégrée pour flottes, lieux de travail, destinations et véhicules lourds. Choisissez votre puissance.</p>
+ <div class="kw" id="kwb"></div><div class="gros"><span id="mn"></span><small>min</small></div><p style="color:var(--gris)" data-en="Theoretical time to deliver 60 kWh at full power">Temps théorique pour livrer 60 kWh à pleine puissance</p>
+ <div class="specs"><div><span data-en="Connectors">Connecteurs</span>CCS1, CCS1 double, CHAdeMO</div><div><span data-en="Input voltage">Tension d’entrée</span>480 V CA</div><div><span data-en="Operating temperature">Température</span>-25 °C <span style="display:inline;font-size:inherit;color:inherit" data-en="to">à</span> +50 °C</div><div><span data-en="Enclosure">Boîtier</span><span style="display:inline;font-size:inherit;color:inherit" data-en="304 stainless steel, IP55">Acier inoxydable 304, IP55</span></div></div>
+ <button class="btn m" data-add="ChargeX" id="cxAdd"></button></div></div></section>
+
+<section class="del" id="del"><div class="w"><h2 data-en="Light for every environment.">Une lumière pour chaque milieu.</h2><p class="intro" data-en="Choose your environment, add fixtures to your list, receive one quote.">Choisissez votre milieu, ajoutez vos luminaires à la liste, recevez une seule soumission.</p>
+ <div class="filtres" id="fil"></div><div class="prods" id="prods"></div></div></section>
+
+<section id="resultats" style="padding-bottom:40px"><div class="w"><h2 data-en="Results signed by our clients.">Des résultats signés par nos clients.</h2>
+ <div class="resu"><div class="tem g"><div class="x" data-en="-17.28%">-17,28 %</div><div class="d" data-en="on the energy bill, over $15,000 saved per year">sur la facture énergétique, plus de 15 000 $ économisés par année</div>
+  <div class="fp"><div><i></i></div><p><span data-en="Power factor before: 82%">Facteur de puissance avant : 82 %</span><span data-en="after: 94%">après : 94 %</span></p></div>
+  <blockquote data-en="“PowerQ’s industrial installation has fulfilled our requirements in accordance with the highest standards of our industry.”">« PowerQ a su très bien satisfaire nos exigences d’installation industrielle, l’un des plus hauts standards de notre industrie. »</blockquote><cite>Louis Lemoine, Coppex · EVAR</cite></div>
+ <div class="tem"><div class="x">13 450 $</div><div class="d" data-en="saved per year, 12% average on the bill">économisés par année, 12 % en moyenne sur la facture</div><cite>Bernard Lemay, Metro Plus Notre-Dame-de-l’Île-Perrot · IMDC</cite></div>
+ <div class="tem"><blockquote data-en="“They deliver projects on time, within budget. We saved in energy and in electricity cost through PowerQ’s equipment.”">« L’exécution de nos projets a été accomplie dans le respect du délai et du budget alloué. »</blockquote><cite>Daniel-Henri Brunet, Purolator</cite></div></div>
+ <div class="logos" id="logos"></div></div>
+ <div class="rail" id="rail" tabindex="0" aria-label="Projets"></div></section>
+
+<section><div class="w"><h2 data-en="One team, start to finish.">Une seule équipe, du début à la fin.</h2>
+ <div class="et"><div><h3 data-en="Free assessment">Évaluation sans frais</h3><p data-en="We read your bills and measure your network.">Nous lisons vos factures et mesurons votre réseau.</p></div><div><h3 data-en="Engineering">Génie-conseil</h3><p data-en="Our engineers size the system and simulate your lighting.">Nos ingénieurs dimensionnent le système et simulent votre éclairage.</p></div><div><h3 data-en="Turnkey project">Projet clé en main</h3><p data-en="Supply, installation and commissioning.">Fourniture, installation et mise en service.</p></div><div><h3 data-en="Follow-up">Suivi après installation</h3><p data-en="Data records and a 5-year warranty on EVAR.">Relevé de données et garantie de 5 ans sur l’EVAR.</p></div></div>
+ <div class="sub"><div><h3 data-en="Have part of your project funded">Faites financer une partie de votre projet</h3><p data-en="Hydro-Québec, SaskPower, Save on Energy: our team helps you get the most from incentive programs.">Hydro-Québec, SaskPower, Save on Energy : notre équipe vous aide à profiter des programmes de subvention.</p></div><a class="btn m" href="#demande"><span data-en="Check my eligibility">Vérifier mon admissibilité</span><i></i></a></div></div></section>
+
+<section class="dem" id="demande"><div class="w"><div><h2 data-en="Send us one bill. We’ll find the savings.">Envoyez-nous une facture. On trouve les économies.</h2><p class="intro" data-en="A PowerQ specialist reviews your file and calls you back with a first diagnosis.">Un spécialiste PowerQ étudie votre dossier et vous rappelle avec un premier diagnostic.</p>
+ <address><a href="tel:+15146676810">514 667-6810</a><br><a href="mailto:info@power-q.ca" style="font-size:18px;font-weight:500">info@power-q.ca</a><br>9600, boul. Saint-Laurent, bureau 300<br>Montréal (Québec)</address></div>
+ <form id="form"><h3 data-en="My request">Ma demande</h3><div class="liste" id="liste"></div>
+ <div class="duo"><label><span data-en="Name">Nom</span><input name="n" autocomplete="name" required></label><label><span data-en="Company">Entreprise</span><input name="e" autocomplete="organization" required></label><label><span data-en="Work email">Courriel professionnel</span><input type="email" name="c" autocomplete="email" required></label><label><span data-en="Phone">Téléphone</span><input type="tel" name="t" autocomplete="tel"></label></div>
+ <label><span data-en="Type of building">Type de bâtiment</span><select name="b" id="bat"></select></label>
+ <label><span data-en="Latest electricity bill (PDF, optional)">Dernière facture d’électricité (PDF, facultatif)</span><input type="file" accept="application/pdf,image/*"></label>
+ <button class="btn v"><span data-en="Get my diagnosis">Obtenir mon diagnostic</span><i></i></button><div class="ok-msg" id="okm" role="status" data-en="Thank you! This is a demonstration mock-up: nothing was sent.">Merci! Ceci est une maquette de démonstration : rien n’a été envoyé.</div></form></div></section>
+<footer><div class="w"><span>© 2026 PowerQ</span><span data-en="Website proposal by Dimas Studio">Proposition de site web par Dimas Studio</span></div></footer>
+<a class="btn panier" id="panier" href="#demande"><span data-en="My request">Ma demande</span><b id="nb">0</b></a>
+<div class="mbar"><a class="btn l" href="tel:+15146676810" data-en="Call">Appeler</a><a class="btn v" href="#demande" data-en="My assessment">Mon évaluation</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+let L=new URLSearchParams(location.search).get('lang')==='en'?1:0, sel=0, fi=0, kwi=4, panier=[];
+const t=a=>Array.isArray(a)?a[L]:a;
+const P=[
+{q:['Ma demande de pointe fait exploser la facture','My peak demand drives up the bill'],n:'IMDC',s:['Contrôle intelligent de la demande maximale','Intelligent Maximum Demand Control'],i:'imdc',d:['Module en temps réel la puissance livrée à vos équipements, sans les éteindre. Votre production continue, la pointe baisse.','Modulates the power delivered to your equipment in real time, without turning it off. Production goes on, the peak comes down.'],l:[['Prévision de la prochaine facture','Next bill projection'],['Surveillance et contrôle à distance','Remote monitoring and control'],['S’adapte à Micro Thermo, CSC, etc.','Works with Micro Thermo, CSC, etc.']]},
+{q:['Je paie une pénalité de facteur de puissance','I pay a power factor penalty'],n:'EVAR',s:['Correction du facteur de puissance','Power factor correction'],i:'evar',d:['Une série modulaire qui grandit avec votre entreprise : on ajoute un module, pas un nouveau système.','A modular series that grows with your company: add a module, not a new system.'],l:[['Compensation en temps réel','Real-time compensation'],['Extensible de 30 à 90 kvar, puis série PQ100 et plus','Expandable from 30 to 90 kvar, then PQ100 series and up'],['Garantie de 5 ans','5-year warranty']]},
+{q:['Mon réseau est pollué par les harmoniques','Harmonics pollute my network'],n:'HARMONIX',s:['Filtre actif d’harmoniques','Active harmonic filter'],i:'harmonix',d:['Mesure le courant de la charge et annule les harmoniques en continu. Pour les centres de données, les hôpitaux, l’industrie lourde.','Measures the load current and cancels harmonics continuously. For data centres, hospitals and heavy industry.'],l:[['Cabinets de 50 à 800 A, 200 à 480 V CA','50-800 A cabinets, 200-480 VAC'],['Surveillance à distance Merus Wise','Merus Wise remote monitoring'],['Conçu et assemblé à Montréal','Designed and assembled in Montreal']]},
+{q:['Je veux des bornes, mais mon entrée électrique est pleine','I want chargers, but my panel is full'],n:'LoadMizer',s:['Recharge intelligente pour immeubles','Smart charging for buildings'],i:'loadmizer',k:1,d:['Une seule boîte réunit l’alimentation du logement et celle de la borne. Pensé pour les complexes à logements multiples.','A single box combines the unit’s main supply and the charger’s. Built for multi-residential complexes.'],l:[['Coûts d’installation initiaux réduits','Lower initial installation costs'],['Fonctionne seul, sans système central','Runs on its own, no central system'],['Compatible avec un réseau maillé','Works with a mesh network']]},
+{q:['Je veux produire et stocker mon énergie','I want to produce and store my own energy'],n:['Solaire','Solar'],s:['Systèmes solaires et stockage','Solar systems and storage'],i:'solaire',d:['Au toit, au sol ou sur mât : des systèmes solaires clés en main, pour un bâtiment comme pour un site éloigné.','Roof, ground or pole mounted: turnkey solar systems for a building or a remote site.'],l:[['Systèmes hors réseau','Off-grid systems'],['Luminaires solaires autonomes','Self-sufficient solar lighting'],['Solution clé en main','Turnkey solution']]},
+{q:['Mon éclairage date et consomme trop','My lighting is old and uses too much'],n:['Éclairage DEL','LED lighting'],s:['Conception et simulation incluses','Design and simulation'],i:'p-ufo-high-bay-pq-hbst2',k:1,d:['Nos ingénieurs simulent votre éclairage et choisissent les luminaires qui conviennent à chaque zone.','Our engineers simulate your lighting and choose the right fixtures for each area.'],l:[['High bay à 180 lumens par watt','High bay at 180 lumens per watt'],['Plus de 200 modèles au catalogue','Over 200 models in the catalogue'],['Projets sur mesure','Custom projects']]}];
+const F=[['Tout','All'],['Entrepôt et usine','Warehouse and plant'],['Extérieur','Outdoor'],['Agroalimentaire','Food processing'],['Zone dangereuse','Hazardous location'],['Serre','Greenhouse'],['Bureau et commerce','Office and retail']];
+const D=[['ufo-high-bay-pq-hbst2','PQ-HBST2',['High bay circulaire','UFO high bay'],['180 lm/W, puissance réglable','180 lm/W, tunable wattage'],[1]],['led-linear-high-bay-pq-hbl12-14-22','PQ-HBL',['High bay linéaire','Linear high bay'],['Grand flux, faible coût initial','High output, low initial cost'],[1]],['explosion-proof-a-series-pq-exas','PQ-EXAS',['Antidéflagrant série A','Explosion proof A series'],['Classe I, division 2, IP66','Class I, Division 2, IP66'],[4,1]],['ip69-proof-lamps-pq-wpm','PQ-WPM',['Luminaire étanche IP69','IP69 proof lamp'],['Résiste à l’ammoniac et au lavage','Resists ammonia and washdown'],[3]],['led-shoebox-pq-sbys','PQ-SBYS',['Projecteur de stationnement','Shoebox area light'],['Profil mince, plusieurs fixations','Slim profile, several mounts'],[2]],['tennis-court-light-pq-sptc','PQ-SPTC',['Éclairage de terrain','Sports court light'],['Optique sans éblouissement, IP66','Glare-free optics, IP66'],[2]],['megagrow-pq-gwhb','PQ-GWHB',['MegaGrow horticole','MegaGrow horticultural'],['Spectre complet, de la semence au fruit','Full spectrum, seed to fruit'],[5]],['t-bar-pq-tb22-pq-tb24','PQ-TB',['Cadre lumineux T-bar','T-bar perimeter fixture'],['5 teintes et 5 puissances, sans scintillement','5 CCT and 5 wattages, flicker-free'],[6]],['power-track-pq-shpt','PQ-SHPT',['Éclairage de tablette','Shelf power track'],['14 mm de large, sans outil','14 mm wide, tool-free'],[6,3]],['explosion-proof-e-series-pq-exes','PQ-EXES',['Antidéflagrant série E','Explosion proof E series'],['Classe I, division 1, jusqu’à 140 lm/W','Class I, Division 1, up to 140 lm/W'],[4]],['linear-explosion-proof-pq-exct','PQ-EXCT',['Antidéflagrant linéaire','Linear explosion proof'],['Boîtier mince, lentille antichoc','Low profile, impact-resistant lens'],[4]],['linear-series-pq-gwln','PQ-GWLN',['Horticole linéaire','Linear grow light'],['2,9 µmol/J, IP65','2.9 µmol/J, IP65'],[5]],['wide-surface-series-pq-gwws','PQ-GWWS',['Horticole grande surface','Wide surface grow light'],['Commande infrarouge séparée, IP65','Separate IR switch, IP65'],[5]],['vapor-tight-pq-wpvt8','PQ-WPVT8',['Étanche à la vapeur','Vapor tight'],['Résistance aux chocs IK10','IK10 impact resistance'],[3,1]],['overhead-crane-light-pq-tps','PQ-TPS',['Projecteur de pont roulant','Overhead crane light'],['Avertit les piétons au sol','Warns pedestrians on the floor'],[1]],['wallpack-pq-wkt','PQ-WKT',['Applique murale','Wall pack'],['Aluminium moulé, haut rendement','Die-cast aluminium, high efficiency'],[2]]];
+const BAT=[['Usine ou industrie','Plant or industry'],['Commerce ou épicerie','Retail or grocery'],['Immeuble à bureaux','Office building'],['Multilogement','Multi-residential'],['Municipal ou institutionnel','Municipal or institutional'],['Agricole ou serre','Farm or greenhouse'],['Centre de données','Data centre']];
+const KW=[80,120,160,200,240];
+const nom=x=>x==='Solaire'?t(['Solaire','Solar']):x==='Éclairage DEL'?t(['Éclairage DEL','LED lighting']):x;
+const cle=n=>Array.isArray(n)?n[0]:n;
+function boutAdd(b,k){const on=panier.includes(k);b.classList.toggle('ok',on);b.textContent=on?t(['Ajouté ✓','Added ✓']):b.dataset.lbl||t(['Ajouter à ma demande','Add to my request']);}
+function bascule(k){panier=panier.includes(k)?panier.filter(x=>x!==k):[...panier,k];rPanier();}
+function rPanier(){$('#nb').textContent=panier.length;$('#panier').classList.toggle('vu',panier.length>0);
+ $('#liste').innerHTML=panier.length?panier.map(k=>`<button type="button" data-rm="${k}" aria-label="${t(['Retirer','Remove'])} ${nom(k)}">${nom(k)} ×</button>`).join(''):t(['Ajoutez des produits plus haut, ou décrivez simplement votre bâtiment.','Add products above, or simply describe your building.']);
+ $$('[data-add]').forEach(b=>boutAdd(b,b.dataset.add));}
+function rPb(){$('#pb').innerHTML=P.map((p,i)=>`<button role="tab" aria-selected="${i===sel}" data-i="${i}">${t(p.q)}</button>`).join('');const p=P[sel];
+ $('#vue').innerHTML=`<div class="ph ${p.k?'k':''} entre"><img src="images/${p.i}.webp" alt="${t(p.n)}"></div><div class="ct entre"><h3>${t(p.n)}</h3><div class="st">${t(p.s)}</div><p>${t(p.d)}</p><ul>${p.l.map(x=>`<li>${t(x)}</li>`).join('')}</ul><button class="btn m" data-add="${cle(p.n)}"></button></div>`;rPanier();}
+function rDel(){$('#fil').innerHTML=F.map((f,i)=>`<button aria-pressed="${i===fi}" data-f="${i}">${t(f)}</button>`).join('');
+ $('#prods').innerHTML=D.filter(d=>!fi||d[4].includes(fi)).slice(0,fi?9:8).map(d=>`<article class="prod entre"><img src="images/p-${d[0]}.webp" alt="${t(d[2])}" loading="lazy" width="640" height="640"><code>${d[1]}</code><h3>${t(d[2])}</h3><p>${t(d[3])}</p><button class="aj" data-add="${d[1]}"></button></article>`).join('');rPanier();}
+function rCalc(){const k=+$('#kw').value,f=+$('#fp').value/100;$('#kw').style.setProperty('--p',(k-30)/7.7+'%');$('#fp').style.setProperty('--p',(f*100-60)/.34+'%');
+ $('#kwV').textContent=k+' kW';$('#fpV').textContent=Math.round(f*100)+' %';const q=Math.round(k*(Math.tan(Math.acos(f))-Math.tan(Math.acos(.95))));const va=Math.round(k/f-k/.95);$('#kvar').textContent=q;
+ const g=q<=90?'PQ30-90EVAR':t(['PQ100 et plus','PQ100 and up']);$('#resT').innerHTML=t([`à compenser. Vous libérez ${va} kVA sur votre réseau.<br>Série suggérée : <b>${g}</b>`,`to compensate. You free up ${va} kVA on your network.<br>Suggested series: <b>${g}</b>`]);}
+let imdc=1;function rI(){const N=96,base=i=>{const h=i/4;return 62+70*Math.exp(-((h-8)**2)/5)+92*Math.exp(-((h-13.2)**2)/2.2)+58*Math.exp(-((h-18)**2)/4)+9*Math.sin(i*1.9)+6*Math.sin(i*.8)};
+ const pts=Array.from({length:N},(_,i)=>{let v=base(i);if(imdc)v=Math.min(v,122+3*Math.sin(i));return[i*640/(N-1),235-v]}),mx=imdc?125:167;
+ const d='M'+pts.map(p=>p.map(x=>x.toFixed(1)).join(',')).join('L');$('#svI').innerHTML=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${imdc?'#98cb4f':'#45c5e0'}" stop-opacity=".5"/><stop offset="1" stop-color="#062f41" stop-opacity="0"/></linearGradient></defs><path d="${d}L640,240L0,240Z" fill="url(#g)"/><path d="${d}" fill="none" stroke="${imdc?'#98cb4f':'#45c5e0'}" stroke-width="3"/><line x1="0" x2="640" y1="${235-mx}" y2="${235-mx}" stroke="#fff" stroke-dasharray="5 6" opacity=".6"/><text x="0" y="${235-mx-10}" fill="#fff" font-size="15" font-family="Geist">${imdc?t(['Pointe facturée, avec IMDC','Billed peak, with IMDC']):t(['Pointe facturée','Billed peak'])}</text>`;
+ [...$('#bI').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===imdc));}
+function rH(){const a=1-$('#hx').value/100;$('#hx').style.setProperty('--p',$('#hx').value+'%');let d='';for(let x=0;x<=436;x+=2){const w=x/436*Math.PI*4;const y=Math.sin(w)+a*(.3*Math.sin(5*w)+.2*Math.sin(7*w)+.12*Math.sin(11*w));d+=(x?'L':'M')+(x+2)+','+(105-y*66).toFixed(1)}$('#onde').setAttribute('d',d);}
+function rKw(){$('#kwb').innerHTML=KW.map((k,i)=>`<button aria-pressed="${i===kwi}" data-k="${i}">${k} kW</button>`).join('');$('#mn').textContent=Math.round(60/KW[kwi]*60);}
+const LG=['tommy','purolator_','cogan','crete','manheim','coppex','halo','cambrex','IGA','fondremy','marvid','euromarche'],LGN=['Tommy Hilfiger','Purolator','Cogan','Crête','Manheim','Coppex','Halo Pharma','Cambrex','IGA extra','Fondrémy','Marvid','Euro Marché'];
+$('#logos').innerHTML=LG.map((l,i)=>`<img src="images/l-${l}.webp" alt="${LGN[i]}" loading="lazy">`).join('');
+const C=[['cas-acier','Acier Nova','LaSalle','55 936','56 863','1,4'],['cas-fondremy','Fondrémy','Chambly','53 515','117 105','0,9'],['cas-tommy','Tommy Hilfiger','','76 224','152 235','3,2'],['cas-mathers','Mathers','Saint-Eustache','50 251','40 844','2'],['cas-1000','1000 De La Gauchetière','Montréal','13 687','16 042','2,9'],['cas-purolator','Purolator','Boucherville','5 386','3 047','2']];
+const m=x=>L?'$'+x.replace(/\s/g,','):x+' $',an=x=>L?x.replace(',','.')+(x==='0,9'?' year':' years'):x+(parseFloat(x.replace(',','.'))<2?' an':' ans');
+function rCas(){$('#rail').innerHTML=C.map(c=>`<figure><img src="images/${c[0]}.webp" alt="${c[1]}" loading="lazy"><figcaption><strong>${m(c[3])} <small>${t(['économisés par an','saved per year'])}</small></strong>${c[1]}${c[2]?', '+c[2]:''}<span>${t(['Subvention Hydro-Québec','Hydro-Québec grant'])} : ${m(c[4])}<br>${t(['Rentabilisé en','Payback in'])} ${an(c[5])}</span></figcaption></figure>`).join('')}
+const H=$('#haut');let allume=false;function lum(v){allume=v;H.classList.toggle('on',v);$('#inter').setAttribute('aria-pressed',v);$('#interT').textContent=v?t(['Éteindre','Switch off']):t(['Allumer','Switch on']);}
+$$('[data-en]').forEach(e=>e.dataset.fr=e.innerHTML);
+function langue(){document.documentElement.lang=L?'en-CA':'fr-CA';$$('[data-en]').forEach(e=>e.innerHTML=L?e.dataset.en:e.dataset.fr);$('#lang').textContent=L?'FR':'EN';$('#lang').setAttribute('aria-label',L?'Passer au français':'Switch to English');
+ $('#evarAdd').dataset.lbl=t(['Valider ce calcul avec un ingénieur','Have an engineer validate this']);$('#cxAdd').dataset.lbl=t(['Ajouter ChargeX à ma demande','Add ChargeX to my request']);$('#bat').innerHTML=BAT.map(b=>`<option>${t(b)}</option>`).join('');lum(allume);rPb();rDel();rCalc();rI();rH();rKw();rCas();}
+$('#lang').onclick=()=>{L=1-L;langue()};$('#inter').onclick=()=>lum(!allume);
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.i!==undefined){sel=+d.i;rPb()}else if(d.f!==undefined){fi=+d.f;rDel()}else if(d.k!==undefined){kwi=+d.k;rKw()}else if(d.add)bascule(d.add);else if(d.rm)bascule(d.rm);});
+[...$('#bI').children].forEach((b,i)=>b.onclick=()=>{imdc=i;rI()});$('#kw').oninput=$('#fp').oninput=rCalc;$('#hx').oninput=rH;
+$('#form').onsubmit=e=>{e.preventDefault();$('#okm').style.display='block'};
+new IntersectionObserver(e=>$('#panier').style.display=e[0].isIntersecting?'none':'').observe($('#demande'));
+langue();setTimeout(()=>lum(true),700);
+</script>
+</body></html>
