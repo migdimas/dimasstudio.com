@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Studio Cycle Maglia Rosa · Boutique et atelier vélo à Montréal</title>
+<meta name="description" content="Boutique et atelier vélo à Rosemont, Montréal : vélos de route et gravel, positionnement avec kinésiologue, montage sur mesure. 6393 Avenue Papineau.">
+<link rel="icon" type="image/png" href="images/logo-rose.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BicycleStore",
+  "name": "Studio Cycle Maglia Rosa",
+  "url": "https://studiocyclemagliarosa.com/",
+  "telephone": "+1-514-507-7922",
+  "email": "bonjour@magliarosa.ca",
+  "foundingDate": "2014",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6393 Avenue Papineau",
+    "addressLocality": "Montréal",
+    "addressRegion": "QC",
+    "addressCountry": "CA"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Friday"], "opens": "11:00", "closes": "18:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "11:00", "closes": "19:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "15:00"}
+  ],
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=100085184995102",
+    "https://www.instagram.com/studiocycle__magliarosa"
+  ]
+}
+</script>
+<style>
+:root{
+  --ivoire:#f3f0ea; --papier:#faf8f4; --encre:#141414; --gris:#5c5a57; --rose:#f4b3bf; --rose-pale:#fbe3e8;
+  --filet:3px solid var(--encre);
+  --titre:"Archivo Black", "Arial Black", Impact, sans-serif;
+  --texte:"Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivoire);color:var(--encre);font-family:var(--texte);font-size:18px;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font:12px/32px var(--texte);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px}
+.dimas a{color:#fff;text-decoration:underline;margin-left:6px}
+
+/* navigation */
+.nav{position:sticky;top:0;z-index:20;background:var(--ivoire);border-bottom:var(--filet)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+.nav img{height:44px;width:auto;filter:brightness(0)}
+.nav ul{display:flex;gap:26px;list-style:none;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.04em}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{background:var(--rose)}
+.nav .actions{display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:700 16px/1 var(--texte);text-decoration:none;padding:15px 22px;border:var(--filet);background:var(--papier);color:var(--encre);cursor:pointer;transition:transform .15s, box-shadow .15s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:3px 3px 0 var(--encre)}
+.btn-noir{background:var(--encre);color:#fff}
+.btn-rose{background:var(--rose)}
+
+/* héros */
+.heros{padding:56px 0 0}
+.eyebrow{display:inline-block;font:700 14px/1 var(--texte);text-transform:uppercase;letter-spacing:.12em;border:2px solid var(--encre);padding:8px 12px;background:var(--papier)}
+h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:.92;letter-spacing:-.025em;text-transform:uppercase}
+h1{font-size:clamp(52px,9vw,132px);margin:22px 0 24px}
+.surligne{background:linear-gradient(transparent 14%,var(--rose) 14%,var(--rose) 90%,transparent 90%);padding:0 .06em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.heros-bas{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:end;border-top:var(--filet);padding:28px 0 36px}
+.heros-bas p{font-size:21px;max-width:640px}
+.heros-bas .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end}
+.carte-image{position:relative;border:var(--filet);overflow:hidden;background:#ddd}
+.carte-image img{width:100%;height:470px;object-fit:cover;filter:grayscale(1) contrast(1.06)}
+.etiquette{position:absolute;left:0;bottom:0;background:var(--encre);color:#fff;font:700 15px/1.3 var(--texte);padding:14px 18px;max-width:80%}
+.etiquette b{color:var(--rose)}
+
+/* chiffres */
+.faits{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:var(--filet);margin-top:40px}
+.fait{padding:28px 24px;border-right:var(--filet)}
+.fait:last-child{border-right:0}
+.fait strong{display:block;font:400 clamp(40px,5vw,64px)/1 var(--titre);letter-spacing:-.02em}
+.fait span{display:block;margin-top:10px;color:var(--gris);font-size:16px}
+
+section{padding:72px 0}
+.tete{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:36px}
+h2{font-size:clamp(44px,5.6vw,80px)}
+.tete p{font-size:20px;color:var(--gris)}
+
+/* trois services */
+.services{display:grid;grid-template-columns:repeat(3,1fr);border:var(--filet)}
+.service{border-right:var(--filet);display:flex;flex-direction:column;background:var(--papier)}
+.service:last-child{border-right:0}
+.service img{width:100%;height:260px;object-fit:cover;filter:grayscale(1) contrast(1.08);border-bottom:var(--filet)}
+.service .num{font:400 64px/1 var(--titre);padding:22px 24px 0}
+.service h3{font-size:30px;padding:10px 24px 12px}
+.service p{padding:0 24px;flex:1}
+.service a{margin:22px 24px 24px;align-self:flex-start}
+
+/* positionnement (bande rose) */
+.rose{background:var(--rose);border-top:var(--filet);border-bottom:var(--filet)}
+.rose .tete p{color:var(--encre)}
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.inconforts{list-style:none;border-top:var(--filet)}
+.inconforts li{border-bottom:2px solid var(--encre);padding:14px 0;font-weight:700;font-size:20px;display:flex;justify-content:space-between;gap:16px}
+.inconforts li::after{content:"✕";font-family:var(--texte)}
+.etapes{display:grid;gap:0;border:var(--filet);background:var(--papier)}
+.etape{padding:22px 24px;border-bottom:var(--filet);display:grid;grid-template-columns:72px 1fr;gap:16px}
+.etape:last-child{border-bottom:0}
+.etape b{font:400 44px/1 var(--titre)}
+.etape h3{font-size:22px;line-height:1.05;margin-bottom:6px}
+.etape p{font-size:17px}
+.note{margin-top:22px;font-weight:700}
+
+/* atelier */
+.atelier{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
+.atelier figure{border:var(--filet);background:var(--papier)}
+.atelier figure img{width:100%;height:420px;object-fit:cover}
+figcaption{padding:12px 16px;font-size:15px;border-top:var(--filet);font-weight:500}
+.atelier .texte p{margin-bottom:18px}
+.pieces{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 26px}
+.pieces span{border:2px solid var(--encre);padding:6px 10px;font-weight:700;font-size:15px;background:var(--papier)}
+.rangee{display:grid;grid-template-columns:repeat(3,1fr);border:var(--filet);margin-top:48px;background:var(--papier)}
+.rangee div{padding:24px;border-right:var(--filet)}
+.rangee div:last-child{border-right:0}
+.rangee b{font:400 40px/1 var(--titre)}
+.rangee h3{font-size:22px;margin:12px 0 8px;line-height:1.05}
+.rangee p{font-size:17px}
+
+/* montage sur mesure */
+.projets{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:var(--filet)}
+.projet{padding:26px 22px;border-right:var(--filet);background:var(--papier)}
+.projet:last-child{border-right:0}
+.projet small{display:block;font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:13px;margin-bottom:14px}
+.projet h3{font-size:24px;line-height:1.02;margin-bottom:12px}
+.projet p{font-size:17px}
+.trio{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:20px}
+.trio p{font-size:17px;border-top:var(--filet);padding-top:14px}
+.trio b{display:block;font-family:var(--titre);font-weight:400;text-transform:uppercase;font-size:20px;margin-bottom:6px}
+
+/* rail vélos */
+.rail-tete{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+.fleches{display:flex;gap:10px}
+.fleches button{width:52px;height:52px;border:var(--filet);background:var(--papier);font:700 22px/1 var(--texte);cursor:pointer}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px;scrollbar-width:thin}
+.velo{flex:0 0 360px;scroll-snap-align:start;border:var(--filet);background:var(--papier);display:flex;flex-direction:column}
+.velo img{width:100%;height:240px;object-fit:cover;filter:grayscale(1) contrast(1.05);border-bottom:var(--filet)}
+.velo .marque{font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:13px;padding:16px 20px 0}
+.velo h3{font-size:24px;padding:8px 20px 10px;line-height:1.02}
+.velo p{padding:0 20px 22px;font-size:17px}
+.marques{display:flex;flex-wrap:wrap;gap:0;margin-top:36px;border:var(--filet)}
+.marques span{flex:1 1 auto;text-align:center;padding:18px 14px;font:400 24px/1 var(--titre);text-transform:uppercase;border-right:var(--filet)}
+.marques span:last-child{border-right:0}
+
+/* histoire (section sombre unique) */
+.sombre{background:var(--encre);color:#f3f0ea}
+.sombre h2 .surligne{color:var(--encre)}
+.sombre .tete p{color:#c9c6c0}
+.ligne{display:grid;grid-template-columns:repeat(4,1fr);border-top:3px solid #f3f0ea}
+.ligne div{padding:24px 22px 0 0}
+.ligne b{display:block;font:400 34px/1 var(--titre);color:var(--rose);text-transform:uppercase;margin-bottom:12px}
+.ligne p{font-size:17px;color:#dcd9d3}
+.equipe{display:grid;grid-template-columns:repeat(5,1fr);margin-top:40px;border:3px solid #f3f0ea}
+.equipe div{padding:20px;border-right:3px solid #f3f0ea}
+.equipe div:last-child{border-right:0}
+.equipe strong{display:block;font:400 20px/1.05 var(--titre);text-transform:uppercase}
+.equipe span{display:block;margin-top:8px;color:#c9c6c0;font-size:16px}
+.citation{margin-top:40px;display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+.citation img{border:3px solid #f3f0ea;width:100%;height:320px;object-fit:cover;filter:grayscale(1) contrast(1.1)}
+.citation blockquote{font:400 clamp(28px,3.4vw,46px)/1.05 var(--titre);text-transform:uppercase;letter-spacing:-.02em}
+.citation cite{display:block;margin-top:18px;font:500 16px/1.4 var(--texte);font-style:normal;color:#c9c6c0;text-transform:none;letter-spacing:0}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;border:var(--filet);background:var(--papier)}
+.infos{padding:36px;border-right:var(--filet)}
+.infos dl{display:grid;grid-template-columns:130px 1fr;gap:12px 16px;margin:22px 0 28px}
+.infos dt{font-weight:700;text-transform:uppercase;font-size:14px;letter-spacing:.08em;padding-top:3px}
+.infos dd a{font-weight:700}
+.heures{border-top:var(--filet)}
+.heures div{display:flex;justify-content:space-between;border-bottom:2px solid var(--encre);padding:9px 0;font-size:17px}
+.heures .ferme{color:var(--gris)}
+.infos .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+form{padding:36px;display:grid;gap:16px;align-content:start}
+form h3{font-size:34px;line-height:1}
+label{display:grid;gap:6px;font-weight:700;font-size:15px;text-transform:uppercase;letter-spacing:.06em}
+input,select,textarea{font:400 17px/1.4 var(--texte);padding:13px 14px;border:var(--filet);background:#fff;color:var(--encre);width:100%;border-radius:0}
+textarea{min-height:120px;resize:vertical}
+.merci{display:none;background:var(--rose);border:var(--filet);padding:14px;font-weight:700}
+form.envoye .merci{display:block}
+
+footer{border-top:var(--filet);padding:36px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;font-size:16px}
+footer img{height:48px;width:auto;filter:brightness(0)}
+
+.mbar{display:none}
+
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .heros-bas,.tete,.fit,.atelier,.contact,.citation{grid-template-columns:1fr}
+  .heros-bas .cta{justify-content:flex-start}
+  .services{grid-template-columns:1fr}
+  .service{border-right:0;border-bottom:var(--filet)}
+  .service:last-child{border-bottom:0}
+  .projets{grid-template-columns:1fr 1fr}
+  .projet:nth-child(2){border-right:0}
+  .projet:nth-child(-n+2){border-bottom:var(--filet)}
+  .ligne{grid-template-columns:1fr 1fr;gap:0 20px}
+  .equipe{grid-template-columns:1fr 1fr}
+  .equipe div{border-bottom:3px solid #f3f0ea}
+  .infos{border-right:0;border-bottom:var(--filet)}
+}
+@media (max-width:640px){
+  body{font-size:17px;padding-bottom:68px}
+  .wrap{padding:0 18px}
+  .dimas{font-size:11px}
+  .nav .wrap{height:64px}
+  .nav img{height:36px}
+  .nav .actions .btn{display:none}
+  .nav .actions .btn-noir{display:inline-flex;padding:12px 14px;font-size:16px}
+  .heros{padding-top:32px}
+  h1{font-size:clamp(42px,12.5vw,64px)}
+  .heros-bas p{font-size:18px}
+  .carte-image img{height:340px}
+  .etiquette{max-width:100%;font-size:16px}
+  .faits{grid-template-columns:1fr 1fr}
+  .fait{border-bottom:var(--filet)}
+  .fait:nth-child(2){border-right:0}
+  .fait:nth-child(n+3){border-bottom:0}
+  section{padding:64px 0}
+  h2{font-size:clamp(38px,11vw,54px)}
+  .tete p{font-size:18px}
+  .projets{grid-template-columns:1fr}
+  .projet{border-right:0;border-bottom:var(--filet)}
+  .projet:last-child{border-bottom:0}
+  .trio,.rangee{grid-template-columns:1fr}
+  .rangee div{border-right:0;border-bottom:var(--filet)}
+  .rangee div:last-child{border-bottom:0}
+  .velo{flex-basis:82%}
+  .fleches{display:none}
+  .marques span{flex:1 1 50%;border-bottom:var(--filet);font-size:20px}
+  .ligne,.equipe{grid-template-columns:1fr}
+  .atelier figure img{height:320px}
+  .infos,form{padding:24px 18px}
+  .infos dl{grid-template-columns:1fr;gap:2px}
+  .infos dd{margin-bottom:12px}
+  .etape{grid-template-columns:52px 1fr;padding:18px}
+  .etape p,.projet p,.velo p,.rangee p,.ligne p,.trio p{font-size:17px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--encre);border-top:3px solid var(--rose)}
+  .mbar a{color:#fff;text-decoration:none;text-align:center;font:700 16px/1 var(--texte);padding:20px 4px;border-right:1px solid #333}
+  .mbar a:first-child{background:var(--rose);color:var(--encre)}
+  .mbar a:last-child{border-right:0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="dimas">Maquette préparée par Dimas Studio pour Studio Cycle Maglia Rosa · aperçu non officiel · <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=studio-maglia-rosa-cycle-montreal">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#haut" aria-label="Studio Cycle Maglia Rosa, accueil"><img src="images/logo-gris.png" alt="Logo Studio Maglia Rosa Cycle" width="720" height="292"></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#positionnement">Positionnement</a></li>
+      <li><a href="#atelier">Atelier</a></li>
+      <li><a href="#sur-mesure">Sur mesure</a></li>
+      <li><a href="#velos">Vélos</a></li>
+      <li><a href="#contact">Nous joindre</a></li>
+    </ul>
+    <div class="actions">
+      <a class="btn" href="#contact">Prendre rendez-vous</a>
+      <a class="btn btn-noir" href="tel:+15145077922">Appeler</a>
+    </div>
+  </div>
+</header>
+
+<main id="haut">
+<section class="heros" style="padding-bottom:0">
+  <div class="wrap">
+    <span class="eyebrow">Boutique et atelier vélo · Rosemont, Montréal</span>
+    <h1>Haut de gamme sans la <span class="surligne">prétention.</span></h1>
+    <div class="heros-bas">
+      <p>Vélos de route et gravel, positionnement avec Hervé, kinésiologue, et montages pièce par pièce. Que vous rouliez depuis deux ans ou vingt, on vous reçoit de la même façon : avec du temps, de l’attention et une recommandation honnête.</p>
+      <div class="cta">
+        <a class="btn btn-rose" href="#contact">Prendre rendez-vous</a>
+        <a class="btn btn-noir" href="tel:+15145077922">Appeler (514) 507-7922</a>
+      </div>
+    </div>
+    <div class="carte-image">
+      <img src="images/hiver.jpg" alt="Cycliste de dos sur une route enneigée bordée de sapins, en sortie d’hiver" width="1400" height="788" fetchpriority="high">
+      <div class="etiquette">L’hiver, on peut entreposer ou rouler. <b>Nos experts peuvent vous aider.</b></div>
+    </div>
+    <div class="faits">
+      <div class="fait"><strong>2014</strong><span>Une conversation entre amis autour d’un café</span></div>
+      <div class="fait"><strong>7</strong><span>Marques partenaires</span></div>
+      <div class="fait"><strong>3</strong><span>Métiers : positionnement, atelier, montage</span></div>
+      <div class="fait"><strong>Mar–Sam</strong><span>6393 Avenue Papineau</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="tete">
+      <h2>Trois métiers. Une <span class="surligne">adresse.</span></h2>
+      <p>Une petite équipe de passionnés qui roulent, qui montent des vélos et qui savent de quoi ils parlent. Pas de division marketing, pas de script de vente.</p>
+    </div>
+    <div class="services">
+      <article class="service">
+        <img src="images/cervelo-route.jpg" alt="Cycliste sur un vélo de route Cervélo vert, position en selle vue de côté" width="900" height="601" loading="lazy">
+        <span class="num">01</span>
+        <h3>Positionnement</h3>
+        <p>Hervé est kinésiologue. Il analyse ton mouvement et positionne le vélo autour de toi, pas l’inverse.</p>
+        <a class="btn" href="#positionnement">En savoir plus ›</a>
+      </article>
+      <article class="service">
+        <img src="images/atelier-cables.jpg" alt="Mains gantées qui ajustent un câble de frein à l’atelier" width="1000" height="563" loading="lazy">
+        <span class="num">02</span>
+        <h3>Atelier</h3>
+        <p>Réparation et entretien de vélos haut de gamme. On travaille sur ce qu’on connaît, avec le soin que ça mérite.</p>
+        <a class="btn" href="#atelier">En savoir plus ›</a>
+      </article>
+      <article class="service">
+        <img src="images/gravel-sacoches.jpg" alt="Vélo gravel chargé de sacoches qui soulève la poussière d’un chemin de sable" width="1200" height="800" loading="lazy">
+        <span class="num">03</span>
+        <h3>Montage sur mesure</h3>
+        <p>Tu choisis les composants, on assemble. Géométrie, transmission, points de contact. On documente tout.</p>
+        <a class="btn" href="#sur-mesure">Commencer mon projet ›</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="positionnement" class="rose">
+  <div class="wrap">
+    <div class="tete">
+      <h2>Votre corps, votre position.</h2>
+      <p>Un vélo ajusté à votre morphologie roule mieux, fait moins mal et vous permet d’aller plus loin. Séances dynamiques : vous pédalez sur votre vélo, Hervé ajuste en temps réel.</p>
+    </div>
+    <div class="fit">
+      <div>
+        <p style="font-weight:700;margin-bottom:14px">Si vous reconnaissez un de ces inconforts, un ajustement est probablement la solution :</p>
+        <ul class="inconforts">
+          <li>Engourdissement des mains ou des pieds</li>
+          <li>Maux de dos ou de cou</li>
+          <li>Douleurs aux articulations</li>
+          <li>Irritation et douleur aux fesses</li>
+          <li>Genoux qui tirent ou brûlent</li>
+          <li>Fatigue prématurée en sortie</li>
+        </ul>
+        <p class="note">Route, montagne ou hybride, débutant ou coureur aguerri : la prise de rendez-vous est obligatoire. Quand vous êtes là, vous avez toute notre attention.</p>
+      </div>
+      <div class="etapes">
+        <div class="etape"><b>01</b><div><h3>Entrevue et évaluation</h3><p>Votre pratique, vos objectifs, vos antécédents physiques et vos inconforts actuels. Selon la formule, Hervé évalue aussi votre souplesse et votre structure.</p></div></div>
+        <div class="etape"><b>02</b><div><h3>Analyse en mouvement</h3><p>Votre vélo sur un support spécialisé. Patron de pédalage, trajectoire des genoux, appui des mains, rotation des hanches : tout est observé en situation réelle.</p></div></div>
+        <div class="etape"><b>03</b><div><h3>Ajustements et résultats</h3><p>Hauteur et recul de selle, potence, largeur de guidon, cales. Selon la formule, vous repartez avec un rapport PDF complet de vos mesures.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="atelier">
+  <div class="wrap">
+    <div class="tete">
+      <h2>Des mains qui connaissent les vélos.</h2>
+      <p>Plusieurs décennies d’expérience, des pièces de remplacement de qualité et une approche qui commence toujours par comprendre ce dont votre vélo a vraiment besoin.</p>
+    </div>
+    <div class="atelier">
+      <figure>
+        <img src="images/atelier-potence.jpg" alt="Technicien qui serre au couple la potence d’un vélo de route à l’atelier" width="1200" height="675" loading="lazy">
+        <figcaption>Alexis et Jimmy montent les vélos qu’on vend : quand le vôtre arrive à l’atelier, il n’a pas besoin d’être expliqué.</figcaption>
+      </figure>
+      <div class="texte">
+        <p>On ne remplace pas avec n’importe quoi. Les pièces qu’on pose à l’atelier :</p>
+        <div class="pieces">
+          <span>CeramicSpeed</span><span>Wheels Manufacturing</span><span>SRAM</span><span>Shimano</span><span>Campagnolo</span><span>Kool Stop</span><span>SwissStop</span><span>Shimano Optislick</span>
+        </div>
+        <p>Le meilleur moment pour l’entretien annuel reste l’automne ou l’hiver. Vous pouvez laisser votre vélo en boutique ou le ramener la veille, et on vous appelle si quelque chose d’imprévu est découvert.</p>
+        <a class="btn btn-noir" href="#contact">Réserver une évaluation</a>
+      </div>
+    </div>
+    <div class="rangee">
+      <div><b>01</b><h3>Rendez-vous d’évaluation</h3><p>10 à 15 minutes pour examiner le vélo, expliquer ce qui doit être fait et donner une estimation. Il vous donne la priorité sur les clients de passage.</p></div>
+      <div><b>02</b><h3>Planification</h3><p>On vous confirme la date et le coût des travaux avant de commencer.</p></div>
+      <div><b>03</b><h3>Travaux et livraison</h3><p>Les pièces validées à l’évaluation, rien d’autre. Votre vélo repart propre, ajusté et prêt à rouler.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="sur-mesure" style="padding-top:0">
+  <div class="wrap">
+    <div class="tete">
+      <h2>Un vélo qui vous <span class="surligne">ressemble.</span></h2>
+      <p>Chaque montage commence par une conversation : vos habitudes, votre corps, ce que vous voulez ressentir en selle. La conversation vient toujours avant le catalogue.</p>
+    </div>
+    <div class="projets">
+      <div class="projet"><small>Route performance</small><h3>Le vélo de route taillé pour durer</h3><p>Un cadre Colnago ou Cervélo, groupe Shimano Dura-Ace ou SRAM Red, roues choisies selon votre profil de puissance.</p></div>
+      <div class="projet"><small>Longue distance</small><h3>Le vélo de randonnée complet</h3><p>Dynamo, porte-bagages intégrés, guidon confort et pneus larges sur un cadre gravel ou rando.</p></div>
+      <div class="projet"><small>Cyclocross et gravel</small><h3>Le polyvalent quatre saisons</h3><p>Un Ridley X-Night ou un Orbea Terra, prêt pour les sentiers du mont Royal comme pour les pistes gelées de novembre.</p></div>
+      <div class="projet"><small>Premier vélo sérieux</small><h3>L’entrée dans le haut de gamme</h3><p>Un cadre à votre hauteur, monté avec soin, puis le fitting pour poser des bases solides.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="velos" style="padding-top:0">
+  <div class="wrap">
+    <div class="rail-tete">
+      <h2>Vélos d’exception.</h2>
+      <div class="fleches"><button type="button" data-dir="-1" aria-label="Vélos précédents">‹</button><button type="button" data-dir="1" aria-label="Vélos suivants">›</button></div>
+    </div>
+    <div class="rail" id="rail">
+      <article class="velo"><img src="images/orbea-terra.jpg" alt="Orbea Terra blanc, gros plan sur le cadre et le pédalier en sentier" width="1000" height="688" loading="lazy"><span class="marque">Orbea</span><h3>Terra Race</h3><p>Géométrie race, composants sérieux. L’univers gravel d’Orbea, sans compromis sur l’essentiel.</p></article>
+      <article class="velo"><img src="images/colnago-y1rs.jpg" alt="Vélo de route Colnago Y1RS noir et blanc sur fond noir" width="1000" height="625" loading="lazy"><span class="marque">Colnago</span><h3>Y1RS</h3><p>Colnago fait des vélos depuis 1954. Le Y1RS, c’est ce que ça donne quand on ne s’arrête pas de s’améliorer. Sur commande.</p></article>
+      <article class="velo"><img src="images/basso-palta.jpg" alt="Vélo gravel Basso Palta III violet, vue de profil" width="1000" height="635" loading="lazy"><span class="marque">Basso</span><h3>Palta III GRX Di2</h3><p>Le gravel selon Basso : élégant, polyvalent, construit pour rouler longtemps. En boutique.</p></article>
+      <article class="velo"><img src="images/cervelo-nuages.jpg" alt="Cycliste sur un vélo de route rouge au-dessus des nuages" width="1200" height="675" loading="lazy"><span class="marque">Cervélo</span><h3>Collection 2026</h3><p>Repensée pour la vitesse. L’ascension selon Cervélo : rapide dans les bosses, agile dans les descentes.</p></article>
+      <article class="velo"><img src="images/cervelo-aspero.jpg" alt="Cycliste en forêt sur un Cervélo Áspero gris" width="1000" height="376" loading="lazy"><span class="marque">Cervélo</span><h3>Áspero 5</h3><p>Partez à l’aventure, sur route comme sur gravelle.</p></article>
+      <article class="velo"><img src="images/parlee-ouray.jpg" alt="Deux cyclistes côte à côte sur des vélos Parlee" width="900" height="600" loading="lazy"><span class="marque">Parlee</span><h3>Ouray</h3><p>Des marques choisies pour leurs valeurs : transparence et respect du savoir-faire.</p></article>
+    </div>
+    <div class="marques" aria-label="Marques partenaires">
+      <span>Cervélo</span><span>Basso</span><span>Chapter2</span><span>Colnago</span><span>Orbea</span><span>Parlee</span><span>Ridley</span>
+    </div>
+  </div>
+</section>
+
+<section class="sombre" id="histoire">
+  <div class="wrap">
+    <div class="tete">
+      <h2>Le rose comme point de <span class="surligne">départ.</span></h2>
+      <p>On a ouvert une boutique parce que les boutiques sérieuses étaient rarement accueillantes. L’idée, c’est que ces deux choses ne devraient pas s’exclure.</p>
+    </div>
+    <div class="ligne">
+      <div><b>2014</b><p>Une conversation entre amis autour d’un café. Maglia Rosa naît de là : un nom, une couleur, une conviction.</p></div>
+      <div><b>Le nom</b><p>Maglia rosa, le maillot rose du Giro d’Italia. Une couleur que personne n’utilisait au Québec.</p></div>
+      <div><b>COVID</b><p>Perdu des choses, reconstruit d’autres. La boutique est restée ce qu’elle a toujours voulu être.</p></div>
+      <div><b>Aujourd’hui</b><p>Une équipe, une adresse à Rosemont, et une façon de faire qui n’a pas changé.</p></div>
+    </div>
+    <div class="equipe">
+      <div><strong>Yan Perreault</strong><span>Fondateur et directeur</span></div>
+      <div><strong>Chantal Brodeur</strong><span>Fondatrice et opérations</span></div>
+      <div><strong>Hervé</strong><span>Kinésiologue, positionnement</span></div>
+      <div><strong>Alexis Thériault</strong><span>Atelier et montages</span></div>
+      <div><strong>Jimmy</strong><span>Atelier et montages</span></div>
+    </div>
+    <div class="citation">
+      <img src="images/foret.jpg" alt="Cycliste seul sur un chemin forestier traversé par la lumière" width="1200" height="675" loading="lazy">
+      <blockquote>« La route idéale ? Sans voiture, en nature, avec des amis. Elle débute par un espresso et se termine par une bière. »<cite>Yan Perreault, fondateur</cite></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="tete">
+      <h2>On est là pour <span class="surligne">vous.</span></h2>
+      <p>Un ajustement, une évaluation de vélo ou un projet sur mesure : écrivez-nous ou appelez, on vous rappelle pour fixer le rendez-vous.</p>
+    </div>
+    <div class="contact">
+      <div class="infos">
+        <h3 style="font-size:34px;line-height:1">Nous joindre</h3>
+        <dl>
+          <dt>Téléphone</dt><dd><a href="tel:+15145077922">(514) 507-7922</a></dd>
+          <dt>Courriel</dt><dd><a href="mailto:bonjour@magliarosa.ca">bonjour@magliarosa.ca</a></dd>
+          <dt>Adresse</dt><dd>6393 Avenue Papineau, Montréal</dd>
+        </dl>
+        <div class="heures" aria-label="Heures d’ouverture">
+          <div class="ferme"><span>Lundi</span><span>Fermé</span></div>
+          <div><span>Mardi</span><span>11 h à 18 h</span></div>
+          <div><span>Mercredi</span><span>11 h à 18 h</span></div>
+          <div><span>Jeudi</span><span>11 h à 19 h</span></div>
+          <div><span>Vendredi</span><span>11 h à 18 h</span></div>
+          <div><span>Samedi</span><span>10 h à 15 h</span></div>
+          <div class="ferme"><span>Dimanche</span><span>Fermé</span></div>
+        </div>
+        <div class="cta">
+          <a class="btn btn-noir" href="tel:+15145077922">Appeler</a>
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=6393+Avenue+Papineau+Montr%C3%A9al" target="_blank" rel="noopener">Itinéraire ›</a>
+          <a class="btn" href="https://www.instagram.com/studiocycle__magliarosa" target="_blank" rel="noopener">Instagram ›</a>
+        </div>
+      </div>
+      <form onsubmit="event.preventDefault();this.classList.add('envoye');">
+        <h3>Prendre rendez-vous</h3>
+        <label>Nom<input type="text" name="nom" autocomplete="name" required></label>
+        <label>Courriel ou téléphone<input type="text" name="joindre" required></label>
+        <label>Service
+          <select name="service">
+            <option>Positionnement avec Hervé</option>
+            <option>Évaluation à l’atelier</option>
+            <option>Montage sur mesure</option>
+            <option>Entreposage ou préparation d’hiver</option>
+            <option>Autre question</option>
+          </select>
+        </label>
+        <label>Votre vélo, votre besoin<textarea name="message"></textarea></label>
+        <button class="btn btn-rose" type="submit">Envoyer la demande</button>
+        <p class="merci" role="status">Merci, maquette de démonstration.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="images/logo-gris.png" alt="Studio Maglia Rosa Cycle" width="720" height="292" loading="lazy">
+    <span>© 2026 Studio Cycle Maglia Rosa · 6393 Avenue Papineau, Montréal</span>
+    <a href="https://www.facebook.com/profile.php?id=100085184995102" target="_blank" rel="noopener">Facebook</a>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a href="tel:+15145077922">Appeler</a>
+  <a href="#contact">Rendez-vous</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=6393+Avenue+Papineau+Montr%C3%A9al" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script>
+document.querySelectorAll('.fleches button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var r=document.getElementById('rail');
+    r.scrollBy({left:r.clientWidth*0.8*Number(b.dataset.dir),behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>

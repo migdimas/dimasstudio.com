@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pourvoirie Vent de la Savane | Chasse, pêche et chalets à Saint-Michel-des-Saints</title>
+<meta name="description" content="Pourvoirie de chasse et de pêche sur un territoire exclusif de 82 km² près de Saint-Michel-des-Saints, en Haute-Mauricie et Lanaudière. Chalets au bord des lacs, truite, brochet, doré. 450 803-7451.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<!--
+  Mesure des visites : le site actuel n’en a aucune. À brancher à la mise en ligne
+  (Google Analytics 4 ou Plausible, avec le bandeau de consentement déjà en place).
+  Volontairement non branché dans cette maquette.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Pourvoirie Vent de la Savane",
+  "url": "https://ventdelasavane.com/",
+  "telephone": "+1-450-803-7451",
+  "email": "admin@ventdelasavane.com",
+  "logo": "https://ventdelasavane.com/wp-content/uploads/2022/04/IMG_0012.png",
+  "description": "Pourvoirie de chasse, pêche et villégiature sur un territoire exclusif de 82 km².",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Saint-Michel-des-Saints",
+    "addressRegion": "QC",
+    "addressCountry": "CA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 46.730151, "longitude": -74.171647 },
+  "sameAs": ["https://www.facebook.com/ventdelasavane", "https://www.instagram.com/ventdelasavane/"]
+}
+</script>
+<style>
+:root{
+  --paper:#f3f0e8; --paper-2:#e9e4d8; --ink:#17201a; --ink-2:#4d564f; --ink-3:#737a72;
+  --forest:#2f5410; --forest-2:#3c6b03; --moss:#dfe6cf; --ember:#d65f27; --night:#111811;
+  --line:#d6d0c2; --r:6px;
+  --head:"Oswald", "Arial Narrow", sans-serif; --body:"Source Sans 3", "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);font-size:18px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3,.head{font-family:var(--head);font-weight:600;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+h2{font-size:clamp(36px,4.6vw,62px)}
+h3{font-size:clamp(24px,2.4vw,32px)}
+.eyebrow{font-family:var(--head);font-size:14px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--ember);display:block;margin-bottom:14px}
+.lead{font-size:clamp(19px,1.6vw,22px);color:var(--ink-2);max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--head);font-size:16px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:15px 26px;border-radius:var(--r);border:2px solid transparent;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-ember{background:var(--ember);color:#fff}
+.btn-forest{background:var(--forest);color:#fff}
+.btn-line{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-line-dark{border-color:var(--ink);color:var(--ink)}
+.ico{width:18px;height:18px;flex:none}
+
+/* Bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font:12px/32px var(--body);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px;position:relative;z-index:60}
+.dimas a{color:#fff;text-decoration:underline;margin-left:6px}
+
+/* Navigation */
+.nav{position:absolute;top:32px;left:0;right:0;z-index:50;color:#fff}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:92px;gap:20px}
+.brand{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brand img{height:66px;width:auto}
+.brand span{font-family:var(--head);font-size:17px;letter-spacing:.12em;text-transform:uppercase;line-height:1.15}
+.nav ul{display:flex;gap:28px;list-style:none;font-family:var(--head);font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+.nav ul a{text-decoration:none;opacity:.9}
+.nav ul a:hover{opacity:1;color:#ffd9c4}
+.nav .btn{padding:11px 18px;font-size:15px}
+
+/* Héros plein cadre */
+.hero{position:relative;min-height:calc(100vh - 32px);min-height:calc(100svh - 32px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#20231f}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;animation:drift 24s ease-out both}
+@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,14,10,.55) 0%,rgba(10,14,10,.25) 30%,rgba(10,14,10,.3) 55%,rgba(10,14,10,.82) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:56px;padding-top:140px}
+.hero .eyebrow{color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.6)}
+.hero h1{font-size:clamp(44px,7vw,104px);max-width:12ch;font-weight:700;line-height:.94}
+.hero h1 em{font-style:normal;color:#ffb48a;display:block;font-size:.42em;letter-spacing:.06em;margin-top:14px;font-weight:500}
+.hero p{font-size:clamp(18px,1.5vw,21px);max-width:46ch;margin:18px 0 26px;color:rgba(255,255,255,.92)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero .meta{position:absolute;right:28px;bottom:66px;z-index:2;text-align:right;font-family:var(--head);font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8);line-height:1.9}
+
+/* Chiffres */
+.facts{background:var(--forest);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(5,1fr)}
+.fact{padding:28px 20px;border-left:1px solid rgba(255,255,255,.18)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font-family:var(--head);font-size:clamp(40px,4.4vw,60px);font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
+.fact span{display:block;margin-top:8px;font-size:16px;color:rgba(255,255,255,.82);line-height:1.35}
+
+/* Intro magazine */
+.intro{padding:66px 0 80px}
+.intro .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:72px;align-items:center}
+.intro h2{margin-bottom:22px}
+.intro p+p{margin-top:16px}
+.intro .sign{font-family:var(--head);font-size:20px;letter-spacing:.06em;text-transform:uppercase;color:var(--forest);margin-top:26px}
+.fig{position:relative}
+.fig img{width:100%;border-radius:var(--r);object-fit:cover}
+.fig figcaption{font-size:15px;color:var(--ink-3);margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.fig .tag{position:absolute;left:-22px;bottom:70px;background:var(--night);color:#fff;padding:16px 20px;border-radius:var(--r);font-size:16px;max-width:250px;line-height:1.35}
+.fig .tag b{font-family:var(--head);display:block;font-size:20px;letter-spacing:.04em;text-transform:uppercase;color:#ffb48a;font-weight:500}
+
+/* Planches activités */
+.plate{display:grid;grid-template-columns:1fr 1fr;min-height:360px;background:#fff}
+.plate.flip .plate-img{order:2}
+.plate-img{position:relative;overflow:hidden}
+.plate-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.plate:hover .plate-img img{transform:scale(1.03)}
+.plate-img .num{position:absolute;left:28px;top:22px;font-family:var(--head);font-size:110px;font-weight:700;color:rgba(255,255,255,.9);line-height:1;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.plate-txt{padding:40px 60px;display:flex;flex-direction:column;justify-content:center}
+.plate-txt h2{font-size:clamp(36px,3.8vw,54px);margin-bottom:16px}
+.plate-txt p{color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 6px}
+.chip{font-size:16px;padding:6px 14px;border-radius:40px;background:var(--moss);color:var(--forest);font-weight:600}
+.ticks{list-style:none;margin-top:22px;display:grid;gap:10px}
+.ticks li{padding-left:28px;position:relative;font-size:17px}
+.ticks li::before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;background:var(--ember);border-radius:2px}
+.plate.dark{background:var(--night);color:#fff}
+.plate.dark .plate-txt p{color:rgba(255,255,255,.8)}
+.plate.dark .chip{background:rgba(255,255,255,.1);color:#fff}
+.winter{display:grid;grid-template-columns:1fr 1fr;min-height:0}
+.winter .w-logo{background:linear-gradient(160deg,#25402a,#0f1a12);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;padding:40px}
+.winter .w-logo img{height:170px;width:auto;opacity:.95}
+.winter .w-logo span{font-family:var(--head);color:#cfe3ff;letter-spacing:.3em;text-transform:uppercase;font-size:15px}
+
+/* Rail des chalets */
+.chalets{padding:66px 0 80px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px}
+.sec-head p{max-width:46ch;color:var(--ink-2)}
+.rail-ctrl{display:flex;gap:10px}
+.rail-ctrl button{width:52px;height:52px;border-radius:50%;border:2px solid var(--ink);background:none;font-size:22px;cursor:pointer;color:var(--ink)}
+.rail-ctrl button:hover{background:var(--ink);color:#fff}
+.rail{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 28px 18px;max-width:1240px;margin:0 auto;scrollbar-width:thin}
+.card{flex:0 0 340px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.card .noimg{aspect-ratio:16/11;background:var(--paper-2);display:flex;align-items:center;justify-content:center;font-family:var(--head);font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);text-align:center;padding:20px}
+.card .body{padding:22px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card h3{font-size:30px}
+.card .lake{font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--forest-2)}
+.spec{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:auto}
+.spec div{padding:10px 0;font-size:15px;color:var(--ink-3)}
+.spec b{display:block;font-family:var(--head);font-size:22px;color:var(--ink);font-weight:500}
+.card p{font-size:16px;color:var(--ink-2);line-height:1.5}
+.two-types{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.two-types div{border-left:4px solid var(--ember);padding:6px 0 6px 20px;font-size:17px;color:var(--ink-2)}
+.two-types b{color:var(--ink);font-family:var(--head);text-transform:uppercase;letter-spacing:.04em;font-weight:500;font-size:20px;display:block}
+
+/* Lacs */
+.lakes{background:#fff;padding:66px 0}
+.lakes-top{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-bottom:46px}
+.pano{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-bottom:40px}
+.pano figure{position:relative;overflow:hidden;border-radius:var(--r)}
+.pano img{width:100%;height:210px;object-fit:cover}
+.pano figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-family:var(--head);text-transform:uppercase;letter-spacing:.1em;font-size:16px}
+.tbls{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.tbl{width:100%;border-collapse:collapse;font-size:16px}
+.tbl th{text-align:left;font-family:var(--head);font-weight:500;text-transform:uppercase;letter-spacing:.1em;font-size:14px;color:var(--ink-3);padding:12px 14px;border-bottom:2px solid var(--ink)}
+.tbl td{padding:7px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl td:first-child{font-family:var(--head);font-size:19px;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
+.tbl tr:hover td{background:#faf8f3}
+.pill{display:inline-block;font-size:14px;font-weight:700;padding:2px 10px;border-radius:30px;background:var(--moss);color:var(--forest);margin:2px 4px 2px 0}
+.pill.atv{background:#fbe3d6;color:#9a3d12}
+.note{margin-top:22px;font-size:16px;color:var(--ink-3)}
+.eco{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.eco div{background:var(--paper);border-radius:var(--r);padding:26px}
+.eco b{font-family:var(--head);font-size:22px;text-transform:uppercase;font-weight:500;display:block;margin-bottom:6px;color:var(--forest)}
+.eco p{font-size:17px;color:var(--ink-2)}
+
+/* Galerie bento */
+.gallery{padding:66px 0}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:140px;gap:12px}
+.bento figure{position:relative;overflow:hidden;border-radius:var(--r);background:#ccc}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.bento figure:hover img{transform:scale(1.04)}
+.bento figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 14px 10px;background:linear-gradient(transparent,rgba(0,0,0,.7));color:#fff;font-size:15px}
+.b1{grid-column:span 3;grid-row:span 2}.b2{grid-column:span 3}.b3{grid-column:span 2}.b4{grid-column:span 1}
+.b5{grid-column:span 2}.b6{grid-column:span 2}.b7{grid-column:span 2}.b8{grid-column:span 2}.b9{grid-column:span 2}
+
+/* Pratique */
+.pratique{padding:0 0 76px}
+.prat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:2px solid var(--ink)}
+.prat-grid div{padding:18px 22px 18px 0;border-bottom:1px solid var(--line);font-size:17px;color:var(--ink-2)}
+.prat-grid b{display:block;font-family:var(--head);font-size:20px;text-transform:uppercase;font-weight:500;color:var(--ink);margin-bottom:4px;letter-spacing:.03em}
+
+/* S'y rendre */
+.route{background:var(--night);color:#fff;padding:66px 0;position:relative;overflow:hidden}
+.route .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px}
+.route .lead{color:rgba(255,255,255,.78)}
+.warn{margin-top:28px;background:var(--ember);color:#fff;border-radius:var(--r);padding:18px 22px;font-weight:600;font-size:18px}
+.warn small{display:block;font-weight:400;font-size:16px;opacity:.92;margin-top:4px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:86px 1fr;gap:18px;padding:18px 0;border-top:1px solid rgba(255,255,255,.16)}
+.steps li::before{counter-increment:s;content:"0" counter(s);font-family:var(--head);font-size:44px;font-weight:600;color:#ffb48a;line-height:1}
+.steps b{font-family:var(--head);font-weight:500;text-transform:uppercase;letter-spacing:.05em;font-size:20px;display:block}
+.steps span{color:rgba(255,255,255,.78);font-size:17px}
+.avenza{margin-top:30px;border:1px solid rgba(255,255,255,.2);border-radius:var(--r);padding:22px;font-size:17px;color:rgba(255,255,255,.85)}
+.avenza b{color:#fff}
+
+/* Contact */
+.contact{padding:66px 0}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.tel-big{font-family:var(--head);font-size:clamp(38px,4.6vw,62px);font-weight:600;text-decoration:none;color:var(--forest);display:block;margin:20px 0 8px;line-height:1}
+.contact .wifi{font-size:17px;color:var(--ink-2);font-style:italic}
+.coords{margin-top:32px;display:grid;gap:0;border-top:1px solid var(--line)}
+.coords div{display:grid;grid-template-columns:140px 1fr;padding:14px 0;border-bottom:1px solid var(--line);font-size:17px}
+.coords dt,.coords .k{font-family:var(--head);text-transform:uppercase;letter-spacing:.08em;font-size:15px;color:var(--ink-3);padding-top:2px}
+.coords a{color:var(--forest-2);font-weight:600;word-break:break-word}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:36px}
+form h3{margin-bottom:20px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:15px;font-weight:600;margin:14px 0 6px;color:var(--ink-2)}
+input,select,textarea{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--forest-2);border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+form .btn{margin-top:22px;width:100%;justify-content:center;border:0;cursor:pointer}
+.merci{display:none;margin-top:16px;padding:14px;border-radius:var(--r);background:var(--moss);color:var(--forest);font-weight:700;text-align:center}
+
+/* Pied */
+footer{background:#0c110c;color:rgba(255,255,255,.72);padding:56px 0 56px;font-size:16px}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+footer img{height:80px;width:auto;margin-bottom:16px}
+footer b{font-family:var(--head);color:#fff;text-transform:uppercase;letter-spacing:.1em;font-weight:500;display:block;margin-bottom:10px}
+footer a{color:#fff}
+footer ul{list-style:none;display:grid;gap:6px}
+
+/* Barre mobile */
+.mbar{display:none}
+
+@media (max-width:1020px){
+  .nav ul{display:none}
+  .facts .wrap{grid-template-columns:repeat(3,1fr)}
+  .fact{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.18)}
+  .intro .wrap,.route .wrap,.contact .wrap,.lakes-top{grid-template-columns:1fr;gap:44px}
+  .plate,.winter{grid-template-columns:1fr}
+  .plate.flip .plate-img{order:0}
+  .plate-img{min-height:420px}
+  .plate-txt{padding:56px 28px}
+  .prat-grid{grid-template-columns:1fr 1fr}
+  .tbls{grid-template-columns:1fr;gap:0}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .wrap{padding:0 20px}
+  .dimas{font-size:12px}
+  .nav .wrap{height:76px}
+  .brand img{height:50px}
+  .brand span{font-size:15px}
+  .nav .btn span{display:none}
+  .hero .wrap{padding-bottom:40px}
+  .hero .meta{display:none}
+  .hero h1{font-size:46px}
+  .hero .eyebrow .x{display:none}
+  .hero .wrap{padding-top:120px}
+  .hero p{font-size:18px}
+  .hero .btn-line{display:none}
+  .hero .btn{flex:1 1 100%;justify-content:center}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .fact{padding:22px 10px 22px 0}
+  .intro,.chalets,.lakes,.gallery,.route,.contact{padding:80px 0}
+  .fig .tag{left:12px;bottom:60px}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .rail{padding:0 20px 18px}
+  .card{flex-basis:84vw}
+  .two-types{grid-template-columns:1fr}
+  .pano{grid-template-columns:1fr}
+  .pano img{height:200px}
+  .tbl thead{display:none}
+  .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+  .tbl tr{border-bottom:1px solid var(--line);padding:12px 0}
+  .tbl td{border:0;padding:3px 0;font-size:16px}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .bento figure{grid-column:span 1 !important;grid-row:span 1 !important}
+  .bento .b1{grid-column:span 2 !important;grid-row:span 2 !important}
+  .bento .b2{grid-column:span 2 !important}
+  .prat-grid{grid-template-columns:1fr}
+  .steps li{grid-template-columns:60px 1fr}
+  .steps li::before{font-size:34px}
+  .row{grid-template-columns:1fr}
+  form{padding:24px 20px}
+  .coords div{grid-template-columns:1fr;gap:2px}
+  footer{padding-bottom:120px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:80;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(17,24,17,.96);backdrop-filter:blur(10px)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 8px;border-radius:var(--r);font-family:var(--head);font-size:17px;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#fff}
+  .mbar .call{background:var(--ember)}
+  .mbar .mail{background:var(--forest)}
+}
+@media (prefers-reduced-motion:reduce){.hero>img{animation:none}*{transition:none !important}}
+</style>
+</head>
+<body>
+
+<div class="dimas">Maquette préparée par Dimas Studio pour Pourvoirie Vent de la Savane · aperçu non officiel <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=vent-de-la-savane-lac-matawin">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Pourvoirie Vent de la Savane, accueil">
+      <img src="images/logo.png" alt="Logo de la Pourvoirie Vent de la Savane : orignal, chevreuil et poisson" width="155" height="240">
+      <span>Vent de<br>la Savane</span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="#peche">Pêche</a></li>
+        <li><a href="#chasse">Chasse</a></li>
+        <li><a href="#chalets">Chalets</a></li>
+        <li><a href="#lacs">Lacs et quotas</a></li>
+        <li><a href="#acces">S’y rendre</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-ember" href="tel:+14508037451" aria-label="Appeler la pourvoirie au 450 803-7451">
+      <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+      <span>450 803-7451</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. Héros plein cadre -->
+<section class="hero">
+  <img src="images/hero.jpg" alt="Vue aérienne d’une rivière qui serpente dans la forêt boréale au coucher du soleil, territoire de la pourvoirie" width="1600" height="959" fetchpriority="high">
+  <div class="wrap">
+    <span class="eyebrow">Saint-Michel-des-Saints<span class="x"> · Haute-Mauricie</span></span>
+    <h1>Pourvoirie Vent de la Savane <em>Chasse, pêche et chalets au bord de l’eau</em></h1>
+    <p>Un territoire exclusif de 82 km², une trentaine de lacs et un nombre limité de clients, pour une pêche et une chasse de qualité.</p>
+    <div class="ctas">
+      <a class="btn btn-ember" href="#contact">Réserver un séjour</a>
+      <a class="btn btn-line" href="tel:+14508037451">
+        <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>
+        Appeler
+      </a>
+    </div>
+  </div>
+  <div class="meta">CITQ 850071<br>Permis 14-917</div>
+</section>
+
+<!-- 2. Chiffres -->
+<section class="facts" aria-label="La pourvoirie en chiffres">
+  <div class="wrap">
+    <div class="fact"><b>82 km²</b><span>de territoire exclusif</span></div>
+    <div class="fact"><b>32</b><span>lacs sur le territoire, une quinzaine ouverts à la pêche</span></div>
+    <div class="fact"><b>4</b><span>lacs ensemencés en truite</span></div>
+    <div class="fact"><b>11</b><span>territoires de chasse rattachés aux chalets</span></div>
+    <div class="fact"><b>4</b><span>saisons : pêche, chasse, villégiature, hiver</span></div>
+  </div>
+</section>
+
+<!-- 3. Intro -->
+<section class="intro">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">La pourvoirie</span>
+      <h2>Chasse, pêche et bon temps.</h2>
+      <p class="lead">Le vaste territoire exclusif de la pourvoirie offre une faune et une flore diversifiées qui interpellent autant les amateurs de chasse et de pêche sportives que les amants de la nature.</p>
+      <p>Les forfaits de pêche et de chasse sont contingentés : la pourvoirie reçoit un nombre limité de clients afin d’offrir une qualité de pêche et de chasse exceptionnelle. Une équipe de biologistes accompagne la gestion des lacs, et les moteurs à essence y sont strictement interdits.</p>
+      <p class="sign">En toute simplicité, et au plaisir de vous recevoir.</p>
+    </div>
+    <figure class="fig">
+      <img src="images/quai.jpg" alt="Chaloupes amarrées à un quai sur un lac calme au lever du jour" width="900" height="482" loading="lazy" style="aspect-ratio:4/3">
+      <div class="tag"><b>Chaloupes incluses</b>Une embarcation à rames par groupe, directement devant le chalet.</div>
+      <figcaption>Les chaloupes attendent au quai, face aux chalets.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 4. Planches : pêche, chasse, villégiature, hiver -->
+<section id="activites" aria-label="Activités">
+<div id="peche" class="plate">
+  <div class="plate-img">
+    <img src="images/brochet-duo.jpg" alt="Deux pêcheurs souriants tiennent un gros brochet dans leur chaloupe" width="900" height="900" loading="lazy">
+    <span class="num" aria-hidden="true">01</span>
+  </div>
+  <div class="plate-txt">
+    <span class="eyebrow">Pêche</span>
+    <h2>Des lacs limpides, une pêche multi-espèces.</h2>
+    <p>Les eaux limpides des lacs offrent une pêche alliant plaisir sportif et contemplation de paysages magnifiques. Certains lacs sont ensemencés, d’autres sont naturels.</p>
+    <div class="chips"><span class="chip">Truite ensemencée</span><span class="chip">Truite indigène</span><span class="chip">Brochet</span><span class="chip">Doré</span><span class="chip">Perchaude</span></div>
+    <ul class="ticks">
+      <li>Pêche avec hébergement ou pêche journalière</li>
+      <li>Remise à l’eau encadrée pour protéger les brochets</li>
+      <li>Bacs à éviscérer à la disposition des pêcheurs</li>
+    </ul>
+  </div>
+</div>
+
+<div id="chasse" class="plate flip dark">
+  <div class="plate-img">
+    <img src="images/mirador.jpg" alt="Mirador de chasse en bois sur pilotis à l’orée de la forêt" width="900" height="1200" loading="lazy">
+    <span class="num" aria-hidden="true">02</span>
+  </div>
+  <div class="plate-txt">
+    <span class="eyebrow">Chasse</span>
+    <h2>Onze territoires, un seul groupe à l’ours à la fois.</h2>
+    <p>Le territoire de 82 km² est divisé en 11 territoires rattachés aux chalets, pour que chaque groupe de chasseurs s’y retrouve facilement. Selon les disponibilités et la taille du groupe, plus d’un territoire peut être attribué.</p>
+    <div class="chips"><span class="chip">Orignal</span><span class="chip">Ours</span><span class="chip">Chevreuil</span><span class="chip">Petits gibiers</span></div>
+    <ul class="ticks">
+      <li>Secteurs réservés à la chasse à pied et d’autres pour la chasse en VTT</li>
+      <li>Calendrier des disponibilités pour la chasse à l’ours</li>
+      <li>Saison complète possible pour l’orignal, sur demande</li>
+    </ul>
+  </div>
+</div>
+
+<div id="villegiature" class="plate">
+  <div class="plate-img">
+    <img src="images/automne.jpg" alt="Lac miroir bordé de forêt aux couleurs d’automne, un chien au bord de l’eau" width="900" height="673" loading="lazy">
+    <span class="num" aria-hidden="true">03</span>
+  </div>
+  <div class="plate-txt">
+    <span class="eyebrow">Villégiature</span>
+    <h2>Décrocher au bord d’un lac isolé.</h2>
+    <p>Pour qui aime la nature sauvage et le calme d’un chalet isolé : accès au lac avec chaloupe et rames, baignade, randonnées en forêt, observation de la faune et plus de 200 km de sentiers pour la marche ou le vélo.</p>
+    <div class="chips"><span class="chip">Seul, en couple ou en groupe</span><span class="chip">Corporatif</span><span class="chip">Boondocking</span></div>
+    <ul class="ticks">
+      <li>Expédition en VTT avec guide et initiation à la pêche, sur réservation</li>
+      <li>Cueillette de champignons selon la saison</li>
+      <li>Camping autonome (vanlife) près du lac Drapeau</li>
+    </ul>
+  </div>
+</div>
+
+<div id="hiver" class="winter plate dark flip">
+  <div class="w-logo">
+    <img src="images/logo.png" alt="" width="155" height="240">
+    <span>Accès en motoneige</span>
+  </div>
+  <div class="plate-txt">
+    <span class="eyebrow">Hiver</span>
+    <h2>L’hiver, on y entre en motoneige.</h2>
+    <p>Durant la saison hivernale, l’accès à la pourvoirie se fait uniquement en motoneige. En hiver, les chalets sont chauffés au bois et n’ont pas d’eau courante.</p>
+    <div class="chips"><span class="chip">Pêche blanche (truite)</span><span class="chip">Petit gibier</span><span class="chip">Trappage</span><span class="chip">Relaxation</span></div>
+    <ul class="ticks">
+      <li>Lacs Jens, Savane et Tiny ouverts l’hiver</li>
+      <li>Location de motoneige, tente de pêche sur glace et raquettes</li>
+      <li>Transport en motoneige du village à la pourvoirie</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- 5. Chalets en rail -->
+<section id="chalets" class="chalets">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">Hébergement</span>
+        <h2>Sept chalets, tous au bord de l’eau.</h2>
+      </div>
+      <div>
+        <p>Charme rustique sur les lacs à brochets, ou confort plus moderne sur les lacs à truites ensemencées. Chaque chalet a son poêle à bois, sa cuisine équipée, sa douche chaude, son BBQ et son espace pour feux extérieurs.</p>
+        <div class="rail-ctrl" style="margin-top:18px">
+          <button type="button" aria-label="Chalet précédent" data-dir="-1">‹</button>
+          <button type="button" aria-label="Chalet suivant" data-dir="1">›</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="rail" id="rail">
+    <article class="card">
+      <img src="images/chalet-ours.jpg" alt="Chalet L’Ours en bois avec galerie couverte, au bord du lac Savane" width="800" height="600" loading="lazy">
+      <div class="body"><span class="lake">Lac Savane · truites ensemencées</span><h3>L’Ours</h3>
+        <p>Directement sur les rives du lac Savane, quatre chambres fermées et un futon. Seuls les locataires du lac y pêchent.</p>
+        <div class="spec"><div><b>10</b>personnes</div><div><b>4</b>chambres</div></div></div>
+    </article>
+    <article class="card">
+      <img src="images/chalet-loutre.jpg" alt="Chalet La Loutre, construction en bois naturel au toit vert" width="800" height="600" loading="lazy">
+      <div class="body"><span class="lake">Lac Savane · truites ensemencées</span><h3>La Loutre</h3>
+        <p>Aux abords du lac Savane, à environ un kilomètre de L’Ours. Chaloupes directement face au chalet.</p>
+        <div class="spec"><div><b>12</b>personnes</div><div><b>5</b>chambres</div></div></div>
+    </article>
+    <article class="card">
+      <img src="images/chalet-castor.jpg" alt="Chambre du chalet Le Castor avec lits superposés en bois" width="800" height="600" loading="lazy">
+      <div class="body"><span class="lake">Lac Jens · truites ensemencées</span><h3>Le Castor</h3>
+        <p>Sur les rives du lac Jens, où se trouve aussi l’accueil. À une centaine de mètres de L’Outarde.</p>
+        <div class="spec"><div><b>12</b>personnes</div><div><b>5</b>chambres</div></div></div>
+    </article>
+    <article class="card">
+      <img src="images/chalet-outarde.jpg" alt="Chalet L’Outarde avec toit de tôle verte et galerie, en forêt" width="800" height="600" loading="lazy">
+      <div class="body"><span class="lake">Lac Jens · truites ensemencées</span><h3>L’Outarde</h3>
+        <p>Sur les rives du lac Jens, avec système d’éclairage solaire, poêle à bois et réchaud au propane.</p>
+        <div class="spec"><div><b>10</b>personnes</div><div><b>4</b>chambres</div></div></div>
+    </article>
+    <article class="card">
+      <img src="images/chalet-orignal.jpg" alt="Intérieur boisé du chalet L’Orignal avec table et cuisine" width="800" height="600" loading="lazy">
+      <div class="body"><span class="lake">Lac Descôteaux · brochets</span><h3>L’Orignal</h3>
+        <p>Surplombe le lac Descôteaux, réservé aux chalets Orignal, Brochet et Huards. Mezzanine et chambre dortoir.</p>
+        <div class="spec"><div><b>7</b>personnes</div><div><b>1 + mezz.</b>chambre</div></div></div>
+    </article>
+    <article class="card">
+      <div class="noimg">Le Brochet<br>chalet entièrement rénové</div>
+      <div class="body"><span class="lake">Lac Descôteaux · brochets</span><h3>Le Brochet</h3>
+        <p>Entièrement rénové, éclairage électrique 12 V, douche chaude et bain, dortoir de six couchages.</p>
+        <div class="spec"><div><b>6</b>personnes</div><div><b>20 × 18</b>pieds</div></div></div>
+    </article>
+    <article class="card">
+      <img src="images/chalet-hirondelles.jpg" alt="Petit chalet Les Hirondelles en bois rond avec galerie, seul sur son lac" width="800" height="600" loading="lazy">
+      <div class="body"><span class="lake">Lac Dame (Thomelin) · brochets</span><h3>Les Hirondelles</h3>
+        <p>Le plus petit et le plus intime : seul chalet sur son lac, « seul au monde ».</p>
+        <div class="spec"><div><b>4</b>personnes</div><div><b>1</b>chambre + futon</div></div></div>
+    </article>
+  </div>
+</section>
+
+<!-- 6. Lacs et quotas -->
+<section id="lacs" class="lakes">
+  <div class="wrap">
+    <div class="lakes-top">
+      <div>
+        <span class="eyebrow">Lacs et quotas</span>
+        <h2>Choisir son lac avant de partir.</h2>
+      </div>
+      <p class="lead">Une quinzaine de lacs sont ouverts sur les 32 du territoire. On avise la pourvoirie de son choix de lac pour répartir la pression de pêche, et on remplit le tableau de ses prises au départ.</p>
+    </div>
+    <div class="pano">
+      <figure><img src="images/lac-jens.jpg" alt="Panorama du lac Jens sous un ciel bleu, rives boisées" width="1200" height="448" loading="lazy"><figcaption>Lac Jens</figcaption></figure>
+      <figure><img src="images/lac-tiny.jpg" alt="Lac Tiny entouré de conifères, reflets du ciel sur l’eau" width="900" height="365" loading="lazy"><figcaption>Lac Tiny</figcaption></figure>
+      <figure><img src="images/lac-thomelin.jpg" alt="Lac Thomelin avec colline boisée et nuages" width="900" height="315" loading="lazy"><figcaption>Lac Thomelin</figcaption></figure>
+    </div>
+    <div class="tbls"><table class="tbl"><thead><tr><th>Lac</th><th>Espèces</th><th>À savoir</th></tr></thead><tbody>
+<tr><td>Jens</td><td>Truite ensemencée</td><td><span class="pill">Accueil sur place</span> Aucune remise à l’eau</td></tr>
+<tr><td>Savane</td><td>Truite ensemencée</td><td><span class="pill">Chalets Ours et Loutre</span> Aucune remise à l’eau</td></tr>
+<tr><td>Tiny</td><td>Truite ensemencée</td><td><span class="pill">Idéal pour les moucheurs</span></td></tr>
+<tr><td>Drapeau</td><td>Grosse truite ensemencée et indigène</td><td><span class="pill atv">VTT seulement</span></td></tr>
+<tr><td>Descôteaux</td><td>Brochet et doré</td><td><span class="pill">Chalets Brochet, Huards, Orignal</span></td></tr>
+<tr><td>Thomelin</td><td>Brochet et doré</td><td><span class="pill">Chalet Hirondelles</span></td></tr>
+</tbody></table><table class="tbl"><thead><tr><th>Lac</th><th>Espèces</th><th>À savoir</th></tr></thead><tbody>
+<tr><td>Léonora</td><td>Brochet</td><td>Remises à l’eau limitées</td></tr>
+<tr><td>Rouillé</td><td>Gros brochet, perchaude, doré</td><td>Remise à l’eau obligatoire du brochet de 30 po et plus</td></tr>
+<tr><td>Éole</td><td>Truite indigène</td><td><span class="pill atv">VTT seulement</span></td></tr>
+<tr><td>Poêle · Marina</td><td>Gros brochet</td><td><span class="pill atv">VTT seulement</span> Remise à l’eau obligatoire</td></tr>
+<tr><td>Trout</td><td>Brochet</td><td><span class="pill atv">VTT seulement</span></td></tr>
+</tbody></table></div>
+    <p class="note">Quotas détaillés par lac et par durée de séjour : envoyés avant votre arrivée. Les hameçons trépieds sont interdits, sauf pour la pêche à la truite. Moteur électrique et batterie en location.</p>
+  </div>
+</section>
+
+<!-- 7. Galerie -->
+<section class="gallery" aria-labelledby="g-titre">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">Sur le territoire</span><h2 id="g-titre">Ce qu’on rapporte de Vent de la Savane.</h2></div>
+      <p>Des photos de la pourvoirie et de ses clients, tirées de leur propre site.</p>
+    </div>
+    <div class="bento">
+      <figure class="b1"><img src="images/brochet-2.jpg" alt="Pêcheur en manteau bleu tenant un brochet dans sa chaloupe" loading="lazy" width="900" height="900"><figcaption>Brochet sorti en chaloupe</figcaption></figure>
+      <figure class="b2"><img src="images/rive.jpg" alt="Deux hommes sur la rive rocheuse d’un lac, chaloupe à côté" loading="lazy" width="900" height="675"><figcaption>Sur la rive</figcaption></figure>
+      <figure class="b3"><img src="images/dore-jeune.jpg" alt="Jeune pêcheur fier tenant un doré dans une chaloupe rouge" loading="lazy" width="800" height="600"><figcaption>Un doré, et un sourire</figcaption></figure>
+      <figure class="b4"><img src="images/truites.jpg" alt="Pêcheuse tenant deux truites mouchetées" loading="lazy" width="700" height="872"><figcaption>Truites</figcaption></figure>
+      <figure class="b5"><img src="images/chasseurs.jpg" alt="Deux chasseurs en dossard orange avec leur prise devant un bâtiment de la pourvoirie" loading="lazy" width="900" height="675"><figcaption>Retour de chasse</figcaption></figure>
+      <figure class="b6"><img src="images/prises.jpg" alt="Deux pêcheurs montrant plusieurs brochets" loading="lazy" width="700" height="875"><figcaption>Bonne journée de pêche</figcaption></figure>
+      <figure class="b7"><img src="images/chasse-chien.jpg" alt="Chasseur en dossard orange avec son chien sur un chemin forestier" loading="lazy" width="700" height="933"><figcaption>Petit gibier, avec le chien</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 9. S'y rendre -->
+<section id="acces" class="route">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">S’y rendre</span>
+      <h2>En VUS ou en camion.</h2>
+      <p class="lead" style="margin-top:20px">Les chemins peuvent être difficiles en voiture. L’accueil est au lac Jens, à partir du village de Saint-Michel-des-Saints.</p>
+      <div class="warn">Ne suivez pas les indications de Google Maps.<small>Suivez plutôt les étapes ci-contre, ou la carte gratuite Avenza.</small></div>
+      <div class="avenza"><b>Carte du territoire gratuite sur Avenza</b><br>La route à suivre en rouge depuis le village, les chemins et sentiers, les lacs et les zones de chasse.</div>
+    </div>
+    <ol class="steps">
+      <li><div><b>Au centre du village</b><span>Près de l’Hôtel Central, prenez le chemin des Aulnaies (à 120 m de l’hôtel) sur 5 km.</span></div></li>
+      <li><div><b>Tournez à gauche</b><span>Suivez la direction du chemin du Lac-de-la-Dame (chemin Kataway) sur 2,8 km.</span></div></li>
+      <li><div><b>À la fourche, à droite</b><span>Prenez le chemin forestier et suivez les indications « VDLS » sur 14 km.</span></div></li>
+      <li><div><b>L’accueil</b><span>Il se trouve à 6 km après l’entrée de la pourvoirie.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 10. Contact -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Réservation</span>
+      <h2>Parlons de votre séjour.</h2>
+      <a class="tel-big" href="tel:+14508037451">450 803-7451</a>
+      <p class="wifi">La pourvoirie utilise les appels Wi-Fi. Écrivez-nous ou laissez un message : on vous rappelle.</p>
+      <ul class="ticks" style="margin-top:24px"><li>Forfaits en plan européen (sans repas), literie non incluse</li><li>Minimum deux nuits, deux personnes ; arrivée 16 h, départ midi</li><li>Animaux acceptés, à mentionner à la réservation</li><li>Mini dépanneur sur place, pas de bar ni de restaurant</li></ul>
+      <div class="coords">
+        <div><span class="k">Courriel</span><a href="mailto:admin@ventdelasavane.com">admin@ventdelasavane.com</a></div>
+        <div><span class="k">Information</span><a href="mailto:info@ventdelasavane.com">info@ventdelasavane.com</a></div>
+        <div><span class="k">Village</span><span>Saint-Michel-des-Saints, Québec</span></div>
+        <div><span class="k">Suivre</span><span><a href="https://www.facebook.com/ventdelasavane">Facebook</a> · <a href="https://www.instagram.com/ventdelasavane/">Instagram</a></span></div>
+        <div><span class="k">Permis</span><span>CITQ 850071 · permis 14-917</span></div>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();document.getElementById('merci').style.display='block';">
+      <h3>Demande de réservation</h3>
+      <div class="row">
+        <div><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="name" required></div>
+        <div><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <label for="courriel">Courriel</label><input id="courriel" name="courriel" type="email" autocomplete="email" required>
+      <div class="row">
+        <div><label for="type">Séjour</label>
+          <select id="type" name="type"><option>Pêche</option><option>Chasse</option><option>Villégiature</option><option>Hiver</option><option>Boondocking</option></select></div>
+        <div><label for="pers">Personnes</label><input id="pers" name="pers" type="number" min="1" max="12" value="2"></div>
+      </div>
+      <label for="msg">Dates souhaitées, chalet, questions</label><textarea id="msg" name="msg"></textarea>
+      <button class="btn btn-forest" type="submit">Envoyer la demande</button>
+      <p class="merci" id="merci" role="status">Merci, maquette de démonstration.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="images/logo.png" alt="Logo Pourvoirie Vent de la Savane" width="71" height="110" loading="lazy">
+      <p>Pourvoirie Vent de la Savane<br>Nature et villégiature, Saint-Michel-des-Saints</p>
+    </div>
+    <div><b>Explorer</b><ul><li><a href="#peche">Pêche</a></li><li><a href="#chasse">Chasse</a></li><li><a href="#villegiature">Villégiature</a></li><li><a href="#hiver">Hiver</a></li><li><a href="#chalets">Chalets</a></li></ul></div>
+    <div><b>Joindre</b><ul><li><a href="tel:+14508037451">450 803-7451</a></li><li><a href="mailto:admin@ventdelasavane.com">admin@ventdelasavane.com</a></li><li>CITQ 850071 · permis 14-917</li></ul></div>
+  </div>
+</footer>
+
+<div class="mbar" role="navigation" aria-label="Actions rapides">
+  <a class="call" href="tel:+14508037451"><svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Appeler</a>
+  <a class="mail" href="#contact">Réserver</a>
+</div>
+
+<script>
+document.querySelectorAll('.rail-ctrl button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var r=document.getElementById('rail');
+    r.scrollBy({left:(+b.dataset.dir)*362,behavior:'smooth'});
+  });
+});
+</script>
+</body>
+</html>

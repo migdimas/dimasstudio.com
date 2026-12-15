@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tite-Dent, coopérative dentaire solidaire à Montréal</title>
+<meta name="description" content="Tite-Dent, coopérative de solidarité dentaire au 275, rue Saint-Zotique Est à Montréal : soins préventifs, esthétiques, urgences, chirurgie et prothèses. Nouveaux patients bienvenus, Régime canadien de soins dentaires accepté.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<meta property="og:title" content="Tite-Dent, la coopérative dentaire pour tous">
+<meta property="og:image" content="images/equipe.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Mesure des visites : Google Analytics 4 (ou Plausible) branché ici au lancement, avec suivi des clics « Appeler », « Rendez-vous » et des demandes envoyées. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Dentist", "LocalBusiness"],
+  "name": "Tite-Dent, coopérative de solidarité",
+  "alternateName": "Coop de solidarité Tite-Dent",
+  "description": "Coopérative dentaire solidaire à Montréal qui offre des soins dentaires accessibles, éthiques et humains.",
+  "url": "https://titedent.com/",
+  "logo": "https://titedent.com/_assets/media/d0f41c99b6df477a21b64b1a2dc3e5d0.png",
+  "image": "https://titedent.com/_assets/media/2e104499e3ed0869589ece497ff54f15.jpg",
+  "telephone": "+1-514-721-2421",
+  "email": "info@titedent.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "275, rue Saint-Zotique Est",
+    "addressLocality": "Montréal",
+    "addressRegion": "QC",
+    "postalCode": "H2S 1L5",
+    "addressCountry": "CA"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "16:00"
+  }],
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=61578331559492",
+    "https://www.instagram.com/titedentcoop/"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#ffffff; --bg-alt:#f4f6fa; --creme:#f6f3ec;
+  --ink:#0f1633; --ink-2:#555b6e; --ink-3:#7c8194; --line:#dde1ea;
+  --accent:#1a5fa6; --accent-2:#3a9fd8; --soleil:#f6e3a1; --nuit:#071245;
+  --radius:22px;
+  --display:"Lexend",system-ui,sans-serif; --text:"Plus Jakarta Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);font-size:17px;line-height:1.6;color:var(--ink);background:var(--bg);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.025em;line-height:1.06;font-weight:600}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:22px;letter-spacing:-.015em;line-height:1.2}
+.eyebrow{font-family:var(--display);font-size:14px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--ink-2);max-width:640px}
+section{padding:74px 0}
+.alt{background:var(--bg-alt)}
+
+/* bandeau */
+.demo{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;white-space:nowrap;overflow:hidden;font-family:var(--text)}
+.demo span{overflow:hidden;text-overflow:ellipsis}
+.demo a{color:#fff;opacity:.85;text-decoration:underline;flex:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:20px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:-.01em}
+.brand img{width:40px;height:40px;object-fit:contain}
+.brand small{display:block;font-family:var(--text);font-weight:500;font-size:12px;color:var(--ink-3);letter-spacing:.02em}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--ink-2)}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:980px;padding:14px 26px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:var(--text);transition:transform .2s,background .2s,box-shadow .2s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#144d88;transform:translateY(-1px)}
+.btn-ghost{color:var(--accent);background:transparent;padding-left:6px;padding-right:6px}
+.btn-ghost:hover{text-decoration:underline}
+.btn-light{background:#fff;color:var(--nuit)}
+.btn-sm{padding:10px 18px;font-size:14px}
+
+/* héros */
+.hero{padding:64px 0 0;text-align:center;background:linear-gradient(180deg,#fff 0%,var(--bg-alt) 100%)}
+.hero .logo-hero{width:112px;height:112px;object-fit:contain;margin:0 auto 22px}
+.hero h1{font-size:clamp(44px,7.2vw,86px);max-width:960px;margin:14px auto 22px;font-weight:600;letter-spacing:-.035em;line-height:1.02}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero .lead{margin:0 auto}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:34px 0 18px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:56px}
+.tag{font-size:14px;font-weight:500;background:#fff;border:1px solid var(--line);border-radius:980px;padding:7px 14px;color:var(--ink-2)}
+.tag b{color:var(--accent);font-weight:600}
+.hero-card{border-radius:28px;overflow:hidden;box-shadow:0 30px 80px -30px rgba(7,18,69,.35);position:relative;aspect-ratio:16/7;background:#dfe6ef}
+.hero-card img{width:100%;height:118%;object-fit:cover;object-position:50% 30%;will-change:transform}
+.hero-card figcaption{position:absolute;left:20px;bottom:20px;background:rgba(255,255,255,.88);backdrop-filter:blur(10px);border-radius:14px;padding:10px 16px;font-size:14px;font-weight:500;text-align:left}
+
+/* engagement */
+.engage{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+.engage p{color:var(--ink-2);margin-top:20px}
+.valeurs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.valeur{background:var(--bg-alt);border-radius:18px;padding:20px 18px}
+.valeur strong{display:block;font-family:var(--display);font-size:20px;font-weight:600;color:var(--ink)}
+.valeur span{font-size:14px;color:var(--ink-3)}
+.engage-img{position:relative}
+.engage-img img{border-radius:var(--radius);aspect-ratio:1/1.1;object-fit:cover;object-position:50% 40%;width:100%}
+.devise{position:absolute;right:-18px;bottom:36px;background:var(--soleil);color:var(--nuit);border-radius:20px;padding:22px 26px;font-family:var(--display);font-size:24px;font-weight:600;line-height:1.15;letter-spacing:-.02em;max-width:260px;box-shadow:0 18px 40px -18px rgba(7,18,69,.35)}
+
+/* soins bento */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:38px;flex-wrap:wrap}
+.head .lead{max-width:520px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.tuile{position:relative;border-radius:var(--radius);overflow:hidden;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.04);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.tuile:hover{transform:translateY(-4px);box-shadow:0 22px 50px -24px rgba(7,18,69,.3)}
+.tuile .ph{overflow:hidden;aspect-ratio:16/10}
+.tuile .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tuile:hover .ph img{transform:scale(1.04)}
+.tuile .tx{padding:24px 24px 28px}
+.tuile p{color:var(--ink-2);font-size:16px;margin-top:10px}
+.tuile .num{font-family:var(--display);font-size:13px;color:var(--accent);font-weight:600;letter-spacing:.06em}
+.s4{grid-column:span 4}.s2{grid-column:span 2}.s3{grid-column:span 3}
+.tuile.large{flex-direction:row}
+.tuile.large .ph{aspect-ratio:auto;flex:1.1}
+.tuile.large .tx{flex:1;display:flex;flex-direction:column;justify-content:center;padding:30px}
+.tuile.large.s6 .ph{max-height:340px}
+.tuile.urgence{background:var(--nuit);color:#fff}
+.tuile.urgence p{color:#c9d2ef}
+.tuile.urgence .num{color:var(--soleil)}
+.tuile.urgence a{color:var(--soleil);font-weight:600;margin-top:18px;display:inline-block}
+
+/* rendez-vous sombre */
+.dark{background:var(--nuit);color:#fff}
+.dark h2{color:#fff}
+.dark .lead{color:#b9c3e6}
+.dark .eyebrow{color:var(--soleil)}
+.etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:54px}
+.etape{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius);padding:32px 28px}
+.etape .n{font-family:var(--display);font-size:56px;font-weight:600;color:var(--accent-2);letter-spacing:-.04em;line-height:1}
+.etape h3{color:#fff;margin:18px 0 10px}
+.etape p{color:#c2cbea;font-size:16px}
+.dark .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:40px}
+.dark .btn-ghost{color:#fff}
+
+/* coop */
+.coop{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.carte{background:#fff;border-radius:var(--radius);padding:38px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.carte p{color:var(--ink-2);margin-top:14px}
+.carte.photo{padding:0;overflow:hidden;position:relative;min-height:320px}
+.carte.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.carte.soleil{background:var(--soleil)}
+.carte.soleil p{color:#3c3a2c}
+.carte .lien{display:inline-block;margin-top:18px;color:var(--accent);font-weight:600}
+.badge{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:#e6effa;color:var(--accent);border-radius:980px;padding:6px 12px;margin-bottom:14px}
+
+/* art */
+.art-head{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:44px}
+.art-head p{color:var(--ink-2)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.rail figure{flex:0 0 340px;scroll-snap-align:start;background:var(--creme);border-radius:var(--radius);padding:18px}
+.rail img{width:100%;height:330px;object-fit:cover;border-radius:12px}
+.rail figcaption{font-size:14px;color:var(--ink-3);margin-top:12px}
+.rail-nav{display:flex;gap:10px;margin-top:18px}
+.rail-nav button{width:46px;height:46px;border-radius:980px;border:1px solid var(--line);background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+
+/* partenaires */
+.part{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+.part span{background:#fff;border:1px solid var(--line);border-radius:980px;padding:10px 18px;font-size:15px;font-weight:500}
+.part-intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.part-intro p{color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:860px;margin:40px auto 0}
+.faq details{border-bottom:1px solid var(--line);padding:22px 0}
+.faq summary{list-style:none;cursor:pointer;font-family:var(--display);font-size:21px;font-weight:500;display:flex;justify-content:space-between;gap:20px;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:28px;line-height:1;transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--ink-2);margin-top:12px;max-width:740px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:20px}
+.infos{background:var(--bg-alt);border-radius:var(--radius);padding:40px}
+.infos dl{margin-top:26px;display:grid;gap:20px}
+.infos dt{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.infos dd{font-size:18px;margin-top:4px}
+.infos dd a{text-decoration:none;color:var(--accent);font-weight:600}
+.horaire{display:grid;grid-template-columns:auto auto;gap:4px 20px;font-size:16px;margin-top:6px}
+.infos .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+form{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:40px;box-shadow:0 20px 60px -40px rgba(7,18,69,.4)}
+form h3{font-size:28px}
+form .sub{color:var(--ink-2);font-size:16px;margin:8px 0 24px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;font-weight:400;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fbfcfe;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent-2);border-color:transparent}
+textarea{min-height:110px;resize:vertical}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:500;color:var(--ink-2)}
+.check input{width:20px;height:20px;margin-top:2px;flex:none}
+form .btn{width:100%;margin-top:8px}
+.merci{display:none;margin-top:16px;background:#e8f6ee;color:#145a32;border-radius:12px;padding:14px 16px;font-weight:600}
+.note{font-size:13px;color:var(--ink-3);margin-top:12px}
+
+footer{background:var(--nuit);color:#c2cbea;padding:60px 0 40px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+footer .brand{color:#fff}
+footer .brand img{background:#fff;border-radius:12px;padding:3px}
+footer a{color:#fff}
+footer .liens{display:flex;gap:18px;flex-wrap:wrap}
+
+.mbar{display:none}
+
+@media (max-width:980px){
+  .nav ul{display:none}
+  .engage,.art-head,.part-intro,.contact,.coop{grid-template-columns:1fr;gap:30px}
+  .devise{right:12px}
+  .s4,.s2,.s3{grid-column:span 6}
+  .tuile.large{flex-direction:column}
+  .tuile.large .ph{aspect-ratio:16/10}
+  .etapes{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{padding-bottom:72px}
+  section{padding:76px 0}
+  .wrap{padding:0 20px}
+  .demo{justify-content:flex-start}
+  .nav .btn{display:none}
+  .hero{padding-top:44px}
+  .hero .logo-hero{display:none}
+  .hero-card{aspect-ratio:4/4.4}
+  .hero-card figcaption{display:none}
+  .valeurs{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  .rail figure{flex-basis:78%}
+  .rail img{height:320px}
+  form,.infos,.carte{padding:28px 22px}
+  .devise{position:static;margin-top:-40px;margin-left:16px;margin-right:16px;position:relative;font-size:21px}
+  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-top:1px solid var(--line);padding:10px 10px calc(10px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{display:flex;align-items:center;justify-content:center;border-radius:980px;padding:13px 6px;font-weight:600;font-size:15px;text-decoration:none;color:var(--accent);background:#e6effa}
+  .mbar a.p{background:var(--accent);color:#fff}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="demo"><span>Maquette préparée par Dimas Studio pour Tite-Dent · aperçu non officiel</span><a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=tite-dent">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#haut"><img src="images/logo.png" alt="Logo de Tite-Dent, deux mains tenant une dent" width="40" height="40"><span>Tite-Dent<small>Coop de solidarité</small></span></a>
+    <ul>
+      <li><a href="#soins">Soins</a></li>
+      <li><a href="#rendez-vous">Rendez-vous</a></li>
+      <li><a href="#coop">La coop</a></li>
+      <li><a href="#partenaires">Partenaires</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary btn-sm" href="#contact">Prendre rendez-vous</a>
+  </div>
+</header>
+
+<main id="haut">
+
+<!-- 1. Héros -->
+<section class="hero">
+  <div class="wrap">
+    <img class="logo-hero" src="images/logo.png" alt="Logo Tite-Dent, coop de solidarité" width="112" height="112">
+    <p class="eyebrow">Coopérative dentaire solidaire · Montréal</p>
+    <h1>Des soins dentaires <em>pour tous.</em></h1>
+    <p class="lead">Tite-Dent démocratise l’accès aux soins dentaires : une alternative communautaire, éthique et accessible aux cliniques traditionnelles, au 275, rue Saint-Zotique Est.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="#contact">Prendre rendez-vous</a>
+      <a class="btn btn-ghost" href="tel:+15147212421">Appeler le 514 721-2421 ›</a>
+    </div>
+    <div class="tags">
+      <span class="tag"><b>Nouveaux patients</b> bienvenus</span>
+      <span class="tag"><b>RCSD</b> accepté</span>
+      <span class="tag"><b>Urgences</b> dentaires</span>
+      <span class="tag">Lun. au ven. 8 h à 16 h</span>
+    </div>
+    <figure class="hero-card">
+      <img id="parallaxe" src="images/equipe.jpg" alt="L’équipe de la coopérative Tite-Dent réunie dans la clinique, devant une œuvre colorée" width="1600" height="1066" fetchpriority="high">
+      <figcaption>L’équipe de Tite-Dent, rue Saint-Zotique Est</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 2. Engagement -->
+<section>
+  <div class="wrap engage">
+    <div>
+      <p class="eyebrow">Au cœur de notre engagement</p>
+      <h2>Chacun mérite un accès équitable à la santé dentaire.</h2>
+      <p>La mission de la Coop de solidarité Tite-Dent est de démocratiser l’accès aux soins dentaires en offrant une alternative communautaire, éthique et accessible aux cliniques traditionnelles, particulièrement pour les populations vulnérables à Montréal.</p>
+      <p>Nous offrons des soins dentaires accessibles à tous, peu importe votre revenu. En choisissant Tite-Dent, vous faites partie d’un projet collectif qui vise à rendre les soins dentaires plus accessibles, plus humains et plus équitables.</p>
+      <div class="valeurs">
+        <div class="valeur"><strong>Solidarité</strong><span>un projet collectif</span></div>
+        <div class="valeur"><strong>Justice sociale</strong><span>peu importe le revenu</span></div>
+        <div class="valeur"><strong>Dignité</strong><span>des soins humains</span></div>
+      </div>
+    </div>
+    <div class="engage-img">
+      <img src="images/sourire.jpg" alt="Une membre de l’équipe Tite-Dent ajuste la lampe d’un fauteuil dentaire en souriant" width="600" height="800" loading="lazy">
+      <div class="devise">Soignons ensemble, soignons autrement.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Soins -->
+<section class="alt" id="soins">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Nos soins</p>
+        <h2>Une approche du soin, pour adultes et enfants.</h2>
+      </div>
+      <p class="lead">Des soins préventifs aux prothèses, chaque traitement est adapté aux besoins de chaque patient, pour une santé bucco-dentaire optimale.</p>
+    </div>
+    <div class="bento">
+      <article class="tuile large s4">
+        <div class="ph"><img src="images/hygiene.jpg" alt="Une hygiéniste dentaire de Tite-Dent prépare un patient au fauteuil" width="1200" height="800" loading="lazy"></div>
+        <div class="tx">
+          <span class="num">01</span>
+          <h3>Soins dentaires préventifs</h3>
+          <p>Nettoyage, détartrage, polissage, traitement au fluorure et hygiène des enfants : une gamme complète de soins préventifs pour adultes et enfants.</p>
+        </div>
+      </article>
+      <article class="tuile urgence s2">
+        <div class="tx">
+          <span class="num">02</span>
+          <h3>Urgences dentaires</h3>
+          <p>Douleur importante, infection, dent cassée ou traumatisme : contactez-nous dès que possible. Notre équipe évalue votre situation pour vous proposer le rendez-vous le plus rapide possible.</p>
+          <a href="tel:+15147212421">514 721-2421 ›</a>
+        </div>
+      </article>
+      <article class="tuile s2">
+        <div class="ph"><img src="images/fauteuil.jpg" alt="Fauteuil dentaire moderne d’une salle de soins Tite-Dent" width="533" height="800" loading="lazy"></div>
+        <div class="tx">
+          <span class="num">03</span>
+          <h3>Soins esthétiques</h3>
+          <p>Blanchiment pour redonner éclat et brillance à votre sourire, et protège-dents sur mesure pour le sport.</p>
+        </div>
+      </article>
+      <article class="tuile s2">
+        <div class="ph"><img src="images/chirurgie.jpg" alt="Une professionnelle de Tite-Dent en tenue chirurgicale, loupes au front" width="557" height="799" loading="lazy"></div>
+        <div class="tx">
+          <span class="num">04</span>
+          <h3>Chirurgie dentaire</h3>
+          <p>Extraction des dents de sagesse, pose d’implants, greffes osseuses et greffes de gencive, avec précision et dans le respect de votre confort.</p>
+        </div>
+      </article>
+      <article class="tuile s2">
+        <div class="ph"><img src="images/imagerie.jpg" alt="Une assistante de Tite-Dent prépare l’appareil de radiographie" width="533" height="800" loading="lazy"></div>
+        <div class="tx">
+          <span class="num">05</span>
+          <h3>Soins personnalisés</h3>
+          <p>Des soins dentaires sur mesure, adaptés aux besoins spécifiques de chaque patient.</p>
+        </div>
+      </article>
+      <article class="tuile large s6" style="grid-column:span 6">
+        <div class="ph"><img src="images/salle.jpg" alt="Salle de soins lumineuse de la clinique Tite-Dent, écran au logo de la coop" width="1400" height="933" loading="lazy"></div>
+        <div class="tx">
+          <span class="num">06</span>
+          <h3>Prothèse dentaire</h3>
+          <p>Prothèses fixes et amovibles pour remplacer une ou plusieurs dents manquantes : couronnes, ponts, prothèses complètes ou partielles, conçues sur mesure pour le confort, la fonctionnalité, la durabilité et une apparence naturelle.</p>
+          <a class="lien btn-ghost" style="padding:0;margin-top:18px;color:var(--accent);font-weight:600;text-decoration:none" href="#contact">Demander un rendez-vous ›</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Rendez-vous (section sombre) -->
+<section class="dark" id="rendez-vous">
+  <div class="wrap">
+    <p class="eyebrow">Sur rendez-vous uniquement</p>
+    <h2>Prendre rendez-vous, en trois gestes.</h2>
+    <p class="lead">Réservez en ligne en quelques minutes, ou écrivez-nous avec le formulaire plus bas : l’équipe vous rappelle.</p>
+    <div class="etapes">
+      <div class="etape"><div class="n">01</div><h3>Réservez en ligne</h3><p>Choisissez votre plage horaire sur notre plateforme de prise de rendez-vous en ligne.</p></div>
+      <div class="etape"><div class="n">02</div><h3>Confirmez par courriel</h3><p>Écrivez-nous à info@titedent.com pour confirmer. Sans cette confirmation, la plage peut être libérée pour d’autres patients.</p></div>
+      <div class="etape"><div class="n">03</div><h3>On vous accueille</h3><p>Au 275, rue Saint-Zotique Est, du lundi au vendredi, de 8 h à 16 h.</p></div>
+    </div>
+    <div class="ctas">
+      <a class="btn btn-light" href="https://portailpatient.com/rv/newrv/dVNBM0d1REFiVDA9" target="_blank" rel="noopener">Réserver en ligne</a>
+      <a class="btn btn-ghost" href="mailto:info@titedent.com">Confirmer par courriel ›</a>
+    </div>
+  </div>
+</section>
+
+<!-- 5. La coop -->
+<section class="alt" id="coop">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Une clinique qui vous appartient</p>
+        <h2>Qu’est-ce qu’une coopérative dentaire?</h2>
+      </div>
+    </div>
+    <div class="coop">
+      <div class="carte">
+        <span class="badge">Décisions démocratiques</span>
+        <h3>Des membres, pas un consortium.</h3>
+        <p>Une coopérative dentaire appartient à ses membres plutôt qu’à un propriétaire unique ou à un consortium. Chez Tite-Dent, les décisions sont prises de façon démocratique, dans le respect des patients, des professionnels et de la communauté.</p>
+        <p>Les revenus sont réinvestis dans la mission : améliorer les services, soutenir l’équipe et favoriser l’accès aux soins pour tous.</p>
+      </div>
+      <div class="carte photo"><img src="images/instruments.jpg" alt="Deux membres de l’équipe Tite-Dent préparent les instruments d’un tiroir de soins" width="800" height="533" loading="lazy"></div>
+      <div class="carte photo"><img src="images/duo.jpg" alt="Deux membres de l’équipe Tite-Dent en uniforme bleu, souriantes, dans la salle de soins" width="800" height="1202" loading="lazy" style="object-position:50% 25%"></div>
+      <div class="carte soleil">
+        <span class="badge" style="background:#fff">Régime canadien de soins dentaires</span>
+        <h3>Le RCSD est accepté.</h3>
+        <p>Nous acceptons les patients admissibles au Régime canadien de soins dentaires. Notre équipe vous accompagne et vous explique les frais qui pourraient s’appliquer selon votre situation.</p>
+        <p>Une tarification transparente, sans mauvaises surprises : on vous fournit une estimation claire avant votre rendez-vous.</p>
+        <a class="lien" href="https://www.canada.ca/fr/services/prestations/dentaire/regime-soins-dentaires.html" target="_blank" rel="noopener">Le régime sur canada.ca ›</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. L’art -->
+<section>
+  <div class="wrap">
+    <div class="art-head">
+      <div>
+        <p class="eyebrow">L’art qui nous entoure</p>
+        <h2>Des artistes d’ici, exposés au cœur de la clinique.</h2>
+      </div>
+      <p>Les Galeries Robert Poulin sont entre nos murs depuis l’ouverture. Le prêt des œuvres par monsieur Poulin permet de proposer un environnement unique et de mettre à l’avant-plan des artistes d’ici.</p>
+    </div>
+    <div class="rail" id="rail">
+      <figure><img src="images/oeuvre-1.jpg" alt="Œuvre abstraite aux coups de pinceau verts, bleus et orangés exposée chez Tite-Dent" width="552" height="739" loading="lazy"><figcaption>Œuvre prêtée par les Galeries Robert Poulin</figcaption></figure>
+      <figure><img src="images/oeuvre-2.jpg" alt="Œuvre aux traits noirs sur fond jaune exposée chez Tite-Dent" width="586" height="768" loading="lazy"><figcaption>Œuvre prêtée par les Galeries Robert Poulin</figcaption></figure>
+      <figure><img src="images/oeuvre-3.jpg" alt="Grande œuvre textile colorée représentant des silhouettes, exposée chez Tite-Dent" width="554" height="640" loading="lazy"><figcaption>Œuvre exposée à la clinique</figcaption></figure>
+      <figure><img src="images/poste.jpg" alt="Une membre de l’équipe Tite-Dent au poste d’accueil, fenêtre sur la rue" width="533" height="800" loading="lazy"><figcaption>La clinique, rue Saint-Zotique Est</figcaption></figure>
+      <figure><img src="images/preparation.jpg" alt="Deux membres de l’équipe Tite-Dent préparent une salle de soins" width="700" height="933" loading="lazy" style="object-position:30% 50%"><figcaption>Une salle de soins</figcaption></figure>
+    </div>
+    <div class="rail-nav">
+      <button type="button" aria-label="Précédent" onclick="document.getElementById('rail').scrollBy({left:-360,behavior:'smooth'})">‹</button>
+      <button type="button" aria-label="Suivant" onclick="document.getElementById('rail').scrollBy({left:360,behavior:'smooth'})">›</button>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Partenaires -->
+<section class="alt" id="partenaires">
+  <div class="wrap">
+    <div class="part-intro">
+      <div>
+        <p class="eyebrow">Nos partenaires</p>
+        <h2>Un projet collectif, porté par la communauté.</h2>
+      </div>
+      <p>Le projet Tite-Dent s’est bâti grâce à un solide réseau de partenaires communautaires et de l’économie solidaire qui ont cru en notre mission dès les premières étapes. Ensemble, nous pouvons transformer l’accès aux soins bucco-dentaires.</p>
+    </div>
+    <div class="part">
+      <span>PME MTL</span><span>Caisse d’économie solidaire Desjardins</span><span>Evol</span><span>Patro Villeray</span><span>Investissement Québec</span><span>Médecins du Monde</span><span>Projet Logement Montréal</span><span>SDC Petite-Italie</span><span>Les Galeries Robert Poulin</span><span>Technident</span><span>Bonhomme à lunette</span><span>Resto-Plateau</span><span>ABDF Construction</span><span>MCube Plomberie</span>
+    </div>
+  </div>
+</section>
+
+<!-- 8. FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <p class="eyebrow" style="text-align:center">Foire aux questions</p>
+    <h2 style="text-align:center">Vos questions, nos réponses.</h2>
+    <div class="faq">
+      <details open><summary>Acceptez-vous de nouveaux patients?</summary><p>Oui, et c’est même au cœur de notre mission. Chaque nouveau patient contribue à faire vivre un modèle de soins différent : une coopérative où les décisions sont prises dans l’intérêt de la communauté plutôt que dans une logique de profit.</p></details>
+      <details><summary>Acceptez-vous le Régime canadien de soins dentaires?</summary><p>Oui. Nous acceptons les patients admissibles au Régime canadien de soins dentaires (RCSD). Si vous avez des questions sur votre couverture, notre équipe vous accompagne et vous explique les frais qui pourraient s’appliquer selon votre situation.</p></details>
+      <details><summary>Combien coûte un examen dentaire?</summary><p>Le coût d’un examen varie selon vos besoins et les radiographies nécessaires. Communiquez avec nous : notre équipe vous fournira une estimation claire avant votre rendez-vous.</p></details>
+      <details><summary>Prenez-vous les urgences dentaires?</summary><p>Oui. Nous faisons notre possible pour offrir des rendez-vous rapides aux personnes qui vivent une urgence dentaire : douleur importante, infection, dent cassée ou traumatisme. Contactez-nous dès que possible.</p></details>
+      <details><summary>Qu’est-ce qu’une coopérative dentaire?</summary><p>Une clinique qui appartient à ses membres plutôt qu’à un propriétaire unique ou à un consortium. Les décisions sont prises de façon démocratique et les revenus sont réinvestis dans la mission.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Contact + formulaire -->
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="eyebrow">Échangez avec nous</p>
+        <h2>Pour un rendez-vous ou toute autre question.</h2>
+      </div>
+    </div>
+    <div class="contact">
+      <div class="infos">
+        <h3>Tite-Dent, coop de solidarité</h3>
+        <dl>
+          <div><dt>Adresse</dt><dd>275, rue Saint-Zotique Est<br>Montréal (Québec) H2S 1L5</dd></div>
+          <div><dt>Téléphone</dt><dd><a href="tel:+15147212421">514 721-2421</a></dd></div>
+          <div><dt>Courriel</dt><dd><a href="mailto:info@titedent.com">info@titedent.com</a></dd></div>
+          <div><dt>Horaire, sur rendez-vous uniquement</dt><dd><div class="horaire"><span>Lundi au vendredi</span><span>8 h à 16 h</span><span>Dimanche</span><span>Fermé</span></div></dd></div>
+        </dl>
+        <div class="ctas">
+          <a class="btn btn-primary btn-sm" href="tel:+15147212421">Appeler</a>
+          <a class="btn btn-sm" style="background:#fff;color:var(--accent)" href="https://www.google.com/maps/dir/?api=1&amp;destination=275+rue+Saint-Zotique+Est+Montr%C3%A9al+QC+H2S+1L5" target="_blank" rel="noopener">Itinéraire</a>
+          <a class="btn btn-sm" style="background:#fff;color:var(--accent)" href="https://www.instagram.com/titedentcoop/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn-sm" style="background:#fff;color:var(--accent)" href="https://www.facebook.com/profile.php?id=61578331559492" target="_blank" rel="noopener">Facebook</a>
+        </div>
+      </div>
+      <form onsubmit="event.preventDefault();document.getElementById('merci').style.display='block';this.querySelector('button').disabled=true;">
+        <h3>Demande de rendez-vous</h3>
+        <p class="sub">Le soir ou la fin de semaine, laissez-nous un mot : l’équipe vous répond pendant les heures d’ouverture.</p>
+        <div class="row">
+          <label>Nom complet<input type="text" name="nom" autocomplete="name" required></label>
+          <label>Téléphone<input type="tel" name="tel" autocomplete="tel" required></label>
+        </div>
+        <label>Courriel<input type="email" name="courriel" autocomplete="email"></label>
+        <div class="row">
+          <label>Motif
+            <select name="motif">
+              <option>Examen et nettoyage</option>
+              <option>Urgence dentaire</option>
+              <option>Soins esthétiques</option>
+              <option>Chirurgie dentaire</option>
+              <option>Prothèse dentaire</option>
+              <option>Autre question</option>
+            </select>
+          </label>
+          <label>Pour
+            <select name="pour"><option>Un adulte</option><option>Un enfant</option></select>
+          </label>
+        </div>
+        <label>Message<textarea name="message" placeholder="Disponibilités, questions, détails utiles"></textarea></label>
+        <label class="check"><input type="checkbox" name="rcsd"> Je suis inscrit au Régime canadien de soins dentaires</label>
+        <label class="check"><input type="checkbox" name="nouveau"> Je suis un nouveau patient</label>
+        <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+        <div class="merci" id="merci" role="status">Merci, maquette de démonstration : ce formulaire n’est pas encore branché.</div>
+        <p class="note">Une urgence? Appelez directement le 514 721-2421.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#haut"><img src="images/favicon.png" alt="Logo de Tite-Dent" width="40" height="40"><span>Tite-Dent<small style="color:#9aa6cf">Coopérative de solidarité</small></span></a>
+    <div class="liens">
+      <a href="#soins">Soins</a><a href="#partenaires">Partenaires</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </div>
+    <p>© 2026 Tite-Dent coopérative de solidarité</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="p" href="tel:+15147212421">Appeler</a>
+  <a href="#contact">Rendez-vous</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=275+rue+Saint-Zotique+Est+Montr%C3%A9al" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script>
+// Parallaxe légère du héros, en amélioration seulement
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const img = document.getElementById('parallaxe');
+  let t = false;
+  addEventListener('scroll', () => {
+    if (t) return; t = true;
+    requestAnimationFrame(() => {
+      const r = img.parentElement.getBoundingClientRect();
+      const p = Math.max(-1, Math.min(1, r.top / innerHeight));
+      img.style.transform = 'translateY(' + (p * 6 - 8) + '%)';
+      t = false;
+    });
+  }, { passive: true });
+}
+</script>
+</body>
+</html>

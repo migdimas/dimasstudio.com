@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>TÉTÛ Taverne Gaspésienne · Gaspé · produits locaux et classiques revisités</title>
+<meta name="description" content="TÉTÛ, taverne gaspésienne au 178, rue de la Reine à Gaspé : produits locaux et classiques revisités, brunch du jeudi au dimanche, souper tous les soirs de 17 h à 21 h. Réservez ou appelez le 418 368-3355.">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Fraunces:opsz,wght,SOFT@9..144,300..700,0..100&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "TÉTÛ Taverne Gaspésienne",
+  "url": "https://www.teturesto.ca/fr/",
+  "telephone": "+1-418-368-3355",
+  "email": "info@teturesto.ca",
+  "servesCuisine": "Cuisine gaspésienne et québécoise",
+  "image": "https://www.teturesto.ca/app/uploads/2020/04/tetu-02_16x9hd.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "178, rue de la Reine",
+    "addressLocality": "Gaspé",
+    "addressRegion": "QC",
+    "postalCode": "G4X 1T6",
+    "addressCountry": "CA"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday","Friday"], "opens": "06:30", "closes": "10:30"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday","Sunday"], "opens": "08:00", "closes": "12:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "17:00", "closes": "21:00"}
+  ],
+  "acceptsReservations": "https://widgets.libroreserve.com/WEB/QC015537993313/book",
+  "sameAs": ["https://www.facebook.com/teturesto/", "https://www.instagram.com/teturesto/"]
+}
+</script>
+<style>
+:root{
+  --bg:#17130f; --bg-2:#1f1a15; --card:#28211b; --card-2:#312920;
+  --ink:#f4efe6; --ink-2:#c3b8a8; --ink-3:#8f8474;
+  --mint:#b6e2b9; --mint-d:#8fcb94; --copper:#d9894a;
+  --cream:#f4efe6; --cream-2:#e9e1d3; --dark-ink:#1d1814;
+  --line:rgba(244,239,230,.13);
+  --r:22px;
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+.display,h1,h2,h3{font-family:var(--serif);font-variation-settings:"SOFT" 80,"opsz" 96;font-weight:580;letter-spacing:-.035em;line-height:1.02;margin:0}
+.eyebrow{font-family:var(--sans);font-size:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor;border-radius:2px}
+.lead{font-size:19px;color:var(--ink-2);max-width:56ch}
+section{position:relative}
+
+/* bandeau démo */
+.demo{height:32px;background:#0b0b0f;color:#fff;font:12px/32px var(--sans);text-align:center;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(23,19,15,.78);backdrop-filter:saturate(160%) blur(18px);-webkit-backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.nav .logo img{width:52px;height:52px}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--ink-2)}
+.nav ul a:hover{color:var(--ink)}
+.nav .acts{margin-left:auto;display:flex;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:14px 24px;font:600 16px/1 var(--sans);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-mint{background:var(--mint);color:#14210f}
+.btn-mint:hover{background:#c9edcb}
+.btn-line{border-color:rgba(244,239,230,.35);color:var(--ink)}
+.btn-line:hover{border-color:var(--mint);color:var(--mint)}
+.btn-copper{background:var(--copper);color:#1b0f05}
+.btn-sm{padding:11px 18px;font-size:15px}
+
+/* héros */
+.hero{padding:72px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(50px,6.6vw,104px)}
+.hero h1 .kicker{display:block;font-family:var(--sans);font-size:clamp(17px,1.5vw,20px);font-weight:600;letter-spacing:0;line-height:1.3;color:var(--mint);margin-bottom:22px}
+.hero h1 em{font-style:italic;font-weight:420;color:var(--copper);font-variation-settings:"SOFT" 100,"opsz" 144}
+.hero .lead{margin:28px 0 34px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:58% 50%;transform:scale(1.02)}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(15,12,9,.75))}
+.stamp{position:absolute;right:-26px;top:-26px;width:150px;height:150px;z-index:2;filter:drop-shadow(0 10px 25px rgba(0,0,0,.5))}
+.hero-wrap{position:relative}
+.tag{position:absolute;left:22px;bottom:22px;z-index:2;background:rgba(23,19,15,.82);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:15px;max-width:80%}
+.tag b{display:block;color:var(--mint);font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:2px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:64px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{padding:26px 28px 24px 0}
+.facts div+div{padding-left:28px;border-left:1px solid var(--line)}
+.facts .big{font-family:var(--serif);font-size:clamp(30px,3vw,42px);font-weight:520;letter-spacing:-.03em;line-height:1.05;color:var(--ink)}
+.facts small{display:block;color:var(--ink-3);font-size:15px;margin-top:6px}
+
+/* bienvenue */
+.welcome{padding:120px 0 110px}
+.welcome-grid{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.welcome h2{font-size:clamp(40px,4.6vw,68px)}
+.welcome .quote{font-family:var(--serif);font-size:clamp(24px,2.3vw,32px);line-height:1.3;font-weight:380;letter-spacing:-.015em;color:var(--ink);margin:0 0 26px;font-variation-settings:"SOFT" 60,"opsz" 48}
+.welcome .quote span{color:var(--mint)}
+.welcome p{color:var(--ink-2)}
+.gg{display:inline-flex;align-items:center;gap:16px;margin-top:22px;background:#fff;border-radius:16px;padding:12px 18px 12px 14px;color:#1d1814;font-size:15px;font-weight:600}
+.gg img{width:150px;height:auto}
+.salle{margin-top:64px;border-radius:var(--r);overflow:hidden;position:relative;aspect-ratio:21/9}
+.salle img{width:100%;height:100%;object-fit:cover}
+.salle figcaption{position:absolute;left:24px;bottom:22px;background:rgba(23,19,15,.8);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15px;color:var(--ink-2)}
+
+/* à table */
+.table{padding:110px 0;background:var(--bg-2);border-block:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{font-size:clamp(40px,4.6vw,68px);max-width:14ch}
+.head p{color:var(--ink-2);max-width:42ch;margin:0}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.grid figure{margin:0;position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:var(--card)}
+.grid figure.wide{grid-column:span 2;aspect-ratio:auto}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.grid figure:hover img{transform:scale(1.05)}
+.grid figcaption{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(12,10,8,.88));font-size:15px;font-weight:600}
+.grid figcaption small{display:block;font-weight:400;color:var(--ink-2);font-size:14px}
+.ig-note{margin-top:22px;color:var(--ink-3);font-size:15px}
+.ig-note a{color:var(--mint)}
+
+/* heures */
+.hours{padding:120px 0}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;align-items:stretch}
+.hours-intro h2{font-size:clamp(40px,4.4vw,64px)}
+.hours-intro p{color:var(--ink-2)}
+.hcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:34px 30px}
+.hcard h3{font-size:44px;margin-bottom:6px}
+.hcard .when{color:var(--mint);font-weight:600;font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+.hcard dl{margin:26px 0 0;display:grid;gap:0}
+.hcard dl div{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.hcard dt{color:var(--ink-2)}
+.hcard dd{margin:0;font-weight:600;text-align:right}
+.hcard dd.off{color:var(--ink-3);font-weight:500}
+.hcard dl div.today{color:var(--ink)}
+.hcard dl div.today dt{color:var(--mint);font-weight:700}
+.hcard dl div.today dt::after{content:" · aujourd’hui";font-weight:500;font-size:14px}
+.hcard.souper{background:linear-gradient(160deg,#3a2a1c,#28211b 60%)}
+
+/* réserver (section claire) */
+.book{background:var(--cream);color:var(--dark-ink);padding:120px 0}
+.book .eyebrow{color:#8a4b1c}
+.book h2{font-size:clamp(40px,4.6vw,68px);color:var(--dark-ink)}
+.book .lead{color:#5d5348}
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:46px 0 60px}
+.way{background:#fff;border:1px solid #e2d9ca;border-radius:18px;padding:26px 24px;text-decoration:none;display:flex;flex-direction:column;gap:8px;transition:transform .2s,box-shadow .2s}
+.way:hover{transform:translateY(-4px);box-shadow:0 18px 40px -20px rgba(60,40,20,.35)}
+.way .n{font-family:var(--serif);font-size:15px;color:#8a4b1c;font-weight:600}
+.way strong{font-family:var(--serif);font-size:28px;font-weight:560;letter-spacing:-.025em;line-height:1.1}
+.way span{color:#5d5348;font-size:16px}
+.way .go{margin-top:auto;padding-top:12px;font-weight:700;color:#1d1814}
+.form-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.form-grid h3{font-size:clamp(32px,3vw,44px)}
+.form-grid aside p{color:#5d5348}
+.form-grid aside ul{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.form-grid aside li{display:flex;gap:10px;align-items:flex-start}
+.form-grid aside li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--copper);margin-top:9px;flex:none}
+form{background:#fff;border:1px solid #e2d9ca;border-radius:var(--r);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:#3e352c}
+form .full{grid-column:1/-1}
+input,select,textarea{font:16px var(--sans);color:#1d1814;background:#faf7f1;border:1.5px solid #ddd2c1;border-radius:12px;padding:13px 14px;width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#8a4b1c;background:#fff}
+textarea{min-height:110px;resize:vertical}
+form .btn{background:#1d1814;color:var(--mint);justify-self:start}
+form .fine{font-size:14px;color:#7b7064;font-weight:400;align-self:center}
+.merci{grid-column:1/-1;display:none;background:#e7f4e8;border:1px solid #b6e2b9;color:#1f4d23;border-radius:12px;padding:14px 16px;font-weight:600}
+form.sent .merci{display:block}
+
+/* boutique */
+.shop{padding:120px 0}
+.shop-card{display:grid;grid-template-columns:1.1fr 1fr;gap:0;background:var(--card);border:1px solid var(--line);border-radius:28px;overflow:hidden}
+.shop-card .pic{background:#0f0c0a;display:grid;place-items:center;padding:40px}
+.shop-card .pic img{border-radius:14px;transform:rotate(-4deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.8)}
+.shop-card .txt{padding:60px 56px;display:flex;flex-direction:column;justify-content:center}
+.shop-card h2{font-size:clamp(38px,4vw,58px);margin-bottom:18px}
+.shop-card p{color:var(--ink-2);margin:0 0 30px}
+
+/* instagram */
+.ig{background:var(--mint);color:#14210f;padding:76px 0}
+.ig .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap}
+.ig h2{font-size:clamp(40px,5.4vw,84px);letter-spacing:-.045em}
+.ig p{margin:10px 0 0;font-size:18px;max-width:46ch}
+.ig .btn{background:#14210f;color:var(--mint)}
+
+/* contact */
+.visit{padding:120px 0 110px}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.vcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:40px}
+.vcard h2{font-size:clamp(40px,4.4vw,64px);margin-bottom:28px}
+.coords{display:grid;gap:0}
+.coords a,.coords div{display:flex;gap:16px;align-items:flex-start;padding:18px 0;border-top:1px solid var(--line);text-decoration:none}
+.coords svg{width:22px;height:22px;color:var(--mint);flex:none;margin-top:3px}
+.coords b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+.coords span{font-size:19px;font-weight:500}
+.vphoto{border-radius:var(--r);overflow:hidden;position:relative;min-height:420px}
+.vphoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 50%}
+.vphoto .over{position:absolute;inset:auto 20px 20px 20px;display:flex;gap:10px;flex-wrap:wrap}
+.vcard .ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+
+footer{border-top:1px solid var(--line);padding:46px 0 120px;color:var(--ink-3);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer img{width:84px}
+footer nav{display:flex;gap:22px}
+footer a{text-decoration:none;color:var(--ink-2)}
+
+/* consentement */
+.consent{position:fixed;right:20px;bottom:20px;z-index:60;width:340px;background:#0f0c0a;border:1px solid rgba(182,226,185,.35);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.45;color:var(--ink-2);box-shadow:0 20px 40px -15px rgba(0,0,0,.7)}
+.consent strong{color:var(--ink);font-weight:600}
+.consent .row{display:flex;gap:8px;margin-top:10px}
+.consent button{flex:1;font:600 14px var(--sans);border-radius:999px;padding:9px 12px;cursor:pointer;border:1px solid rgba(244,239,230,.3);background:transparent;color:var(--ink)}
+.consent button.ok{background:var(--mint);color:#14210f;border-color:var(--mint)}
+.consent.hide{display:none}
+
+/* barre mobile */
+.mbar{display:none}
+
+/* révélation (amélioration seulement : visible par défaut) */
+.js-anim .rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.js-anim .rv.in{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .nav ul{display:none}
+  .hero{padding:44px 0 28px}
+  .hero-grid,.welcome-grid,.form-grid,.shop-card,.visit-grid{grid-template-columns:1fr}
+  .hero-grid{gap:40px}
+  .hours-grid{grid-template-columns:1fr 1fr}
+  .hours-intro{grid-column:1/-1}
+  .ways{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .shop-card .txt{padding:40px 30px}
+}
+@media (max-width:640px){
+  body{font-size:17px}
+  .wrap{width:calc(100% - 36px)}
+  .demo{font-size:11px}
+  .nav .wrap{height:64px;gap:12px}
+  .nav .logo img{width:44px;height:44px}
+  .nav .acts .btn-line{display:none}
+  .hero h1{font-size:50px}
+  .stamp{width:96px;height:96px;right:-8px;top:-18px}
+  .hero-photo{aspect-ratio:4/4.4}
+  .facts{grid-template-columns:1fr}
+  .facts div,.facts div+div{padding:18px 0;border-left:0}
+  .facts div+div{border-top:1px solid var(--line)}
+  .welcome,.table,.hours,.book,.shop,.visit{padding:80px 0}
+  .salle{aspect-ratio:4/3;margin-top:44px}
+  .hours-grid{grid-template-columns:1fr}
+  .hcard{padding:28px 22px}
+  form{grid-template-columns:1fr;padding:24px 20px}
+  .vcard{padding:28px 22px}
+  .gg{flex-direction:column;align-items:flex-start}
+  .consent{left:12px;right:12px;width:auto;bottom:80px;padding:10px 12px;display:flex;align-items:center;gap:10px;font-size:14px}
+  .consent p{margin:0;flex:1}
+  .consent .row{margin:0;flex:none}
+  .consent button{flex:none;padding:8px 12px}
+  .consent .long{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(15,12,9,.94);backdrop-filter:blur(14px);border-top:1px solid var(--line)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;border-radius:999px;padding:13px 6px;font:700 16px var(--sans);text-decoration:none;color:var(--ink);border:1px solid rgba(244,239,230,.25)}
+  .mbar a.call{background:var(--mint);color:#14210f;border-color:var(--mint)}
+  .mbar svg{width:17px;height:17px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="demo">Maquette préparée par Dimas Studio pour TÉTÛ Taverne Gaspésienne · aperçu non officiel · <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=tetu-gaspe">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="TÉTÛ Taverne Gaspésienne, accueil"><img src="images/logo.svg" alt="Logo TÉTÛ"></a>
+    <ul>
+      <li><a href="#bienvenue">La taverne</a></li>
+      <li><a href="#a-table">À table</a></li>
+      <li><a href="#heures">Heures</a></li>
+      <li><a href="#reserver">Réserver</a></li>
+      <li><a href="#boutique">Boutique</a></li>
+      <li><a href="#nous-joindre">Nous joindre</a></li>
+    </ul>
+    <div class="acts">
+      <a class="btn btn-line btn-sm" href="tel:+14183683355"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+      <a class="btn btn-mint btn-sm" href="https://widgets.libroreserve.com/WEB/QC015537993313/book">Réserver</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. Héros -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <h1><span class="kicker">TÉTÛ, taverne gaspésienne à Gaspé</span>Produits d’ici, classiques <em>revisités.</em></h1>
+        <p class="lead">Les saveurs uniques de la Gaspésie et du reste du Québec, dans une ambiance chaleureuse et sans prétention. Viens en famille ou entre amis, rue de la Reine.</p>
+        <div class="ctas">
+          <a class="btn btn-mint" href="https://widgets.libroreserve.com/WEB/QC015537993313/book">Réserver une table</a>
+          <a class="btn btn-line" href="tel:+14183683355"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Appeler 418 368-3355</a>
+          <a class="btn btn-line" href="https://www.teturesto.ca/fr/commander/">Commander pour emporter</a>
+        </div>
+      </div>
+      <div class="hero-wrap">
+        <img class="stamp" src="images/logo-taverne.svg" alt="Sceau TÉTÛ Taverne Gaspésienne">
+        <figure class="hero-photo" style="margin:0">
+          <img src="images/cuisine.jpg" alt="Un cuisinier de TÉTÛ fait sauter des champignons au poêlon devant les flammes de la cuisine" fetchpriority="high">
+        </figure>
+        <div class="tag"><b>En cuisine</b>Produits locaux, cuisinés devant le feu</div>
+      </div>
+    </div>
+    <div class="facts">
+      <div><div class="big">17 h à 21 h</div><small>Souper, du lundi au dimanche</small></div>
+      <div><div class="big">Jeudi au dimanche</div><small>Brunch le matin, voir les heures plus bas</small></div>
+      <div><div class="big">178, rue de la Reine</div><small>Gaspé, Québec G4X 1T6</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Bienvenue -->
+<section class="welcome" id="bienvenue">
+  <div class="wrap">
+    <div class="welcome-grid">
+      <div class="rv">
+        <p class="eyebrow">Bienvenue au TÉTÛ</p>
+        <h2>Notre coin de pays, servi à table.</h2>
+      </div>
+      <div class="rv">
+        <p class="quote">Une taverne gaspésienne qui t’offre <span>des produits locaux</span> et <span>des classiques revisités</span> pour te faire vivre une expérience authentique et mémorable.</p>
+        <p>Viens nous visiter en famille ou entre amis! Au TÉTÛ, nous sommes toujours emballés de vous partager notre coin de pays.</p>
+        <div class="gg"><img src="images/gaspesie-gourmande.jpg" alt="Logo Gaspésie Gourmande">Fier membre de Gaspésie Gourmande</div>
+      </div>
+    </div>
+    <figure class="salle rv" style="margin-left:0;margin-right:0">
+      <img src="images/salle.jpg" alt="Salle à manger du TÉTÛ : tables de bois, banquettes bleues, lampes suspendues et grandes fenêtres sur la baie" loading="lazy">
+      <figcaption>La salle, ses banquettes et ses fenêtres sur la baie</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 3. À table -->
+<section class="table" id="a-table">
+  <div class="wrap">
+    <div class="head rv">
+      <div>
+        <p class="eyebrow">Vu sur #teturesto</p>
+        <h2>Ce qui passe à table ces temps-ci.</h2>
+      </div>
+      <p>Des assiettes publiées par l’équipe sur Instagram. Le menu change : on te tient au courant là-bas, au fil des saisons.</p>
+    </div>
+    <div class="grid">
+      <figure class="rv"><img src="images/insta-01.jpg" alt="La Guédaille servie avec frites sur un plateau TÉTÛ" loading="lazy"><figcaption>La Guédaille<small>« de retour au menu »</small></figcaption></figure>
+      <figure class="rv"><img src="images/insta-02.jpg" alt="Une bière dans un verre TÉTÛ et un poêlon de poutine garnie" loading="lazy"><figcaption>Une pinte au TÉTÛ<small>et de quoi l’accompagner</small></figcaption></figure>
+      <figure class="rv"><img src="images/insta-03.jpg" alt="Cinq bouteilles de vin alignées sur le comptoir, dont deux pet nat" loading="lazy"><figcaption>Côté cellier<small>vins choisis par l’équipe</small></figcaption></figure>
+      <figure class="rv"><img src="images/insta-04.jpg" alt="Burger de poulet et frites dans une boîte pour emporter" loading="lazy"><figcaption>Burger de poulet de grains<small>« on se sent nostalgique »</small></figcaption></figure>
+      <figure class="rv"><img src="images/insta-05.jpg" alt="Bol de potage garni de pousses et de bacon" loading="lazy"><figcaption>Potage Parmentier<small>servi chaud</small></figcaption></figure>
+      <figure class="rv"><img src="images/insta-06.jpg" alt="Coffret de bouteilles de vin en importation privée" loading="lazy"><figcaption>Importation privée<small>« nouveautés disponibles »</small></figcaption></figure>
+      <figure class="rv"><img src="images/insta-07.jpg" alt="Tartare garni de pousses dans une boîte pour emporter, avec frites" loading="lazy"><figcaption>Le tartare du jeudi<small>un classique revisité</small></figcaption></figure>
+      <figure class="rv"><img src="images/insta-08.jpg" alt="Pizza margherita cuite au feu de bois, basilic frais" loading="lazy"><figcaption>Pizza cuite au feu de bois<small>« rien de mieux »</small></figcaption></figure>
+    </div>
+    <p class="ig-note">Toutes les photos de cette section viennent du compte <a href="https://www.instagram.com/teturesto/">@teturesto</a>.</p>
+  </div>
+</section>
+
+<!-- 4. Heures -->
+<section class="hours" id="heures">
+  <div class="wrap">
+    <div class="hours-grid">
+      <div class="hours-intro rv">
+        <p class="eyebrow">Heures d’ouverture</p>
+        <h2>Du brunch au souper.</h2>
+        <p>Le souper se sert tous les soirs. Le brunch, du jeudi au dimanche. Pour une table à une heure précise, réserve en ligne ou appelle-nous.</p>
+      </div>
+      <div class="hcard rv">
+        <p class="when">Le matin</p>
+        <h3>Brunch</h3>
+        <dl>
+          <div data-d="1"><dt>Lundi</dt><dd class="off">Fermé</dd></div>
+          <div data-d="2"><dt>Mardi</dt><dd class="off">Fermé</dd></div>
+          <div data-d="3"><dt>Mercredi</dt><dd class="off">Fermé</dd></div>
+          <div data-d="4"><dt>Jeudi</dt><dd>6 h 30 à 10 h 30</dd></div>
+          <div data-d="5"><dt>Vendredi</dt><dd>6 h 30 à 10 h 30</dd></div>
+          <div data-d="6"><dt>Samedi</dt><dd>8 h à 12 h</dd></div>
+          <div data-d="0"><dt>Dimanche</dt><dd>8 h à 12 h</dd></div>
+        </dl>
+      </div>
+      <div class="hcard souper rv">
+        <p class="when">Le soir</p>
+        <h3>Souper</h3>
+        <dl>
+          <div data-d="1"><dt>Lundi</dt><dd>17 h à 21 h</dd></div>
+          <div data-d="2"><dt>Mardi</dt><dd>17 h à 21 h</dd></div>
+          <div data-d="3"><dt>Mercredi</dt><dd>17 h à 21 h</dd></div>
+          <div data-d="4"><dt>Jeudi</dt><dd>17 h à 21 h</dd></div>
+          <div data-d="5"><dt>Vendredi</dt><dd>17 h à 21 h</dd></div>
+          <div data-d="6"><dt>Samedi</dt><dd>17 h à 21 h</dd></div>
+          <div data-d="0"><dt>Dimanche</dt><dd>17 h à 21 h</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Réserver + formulaire -->
+<section class="book" id="reserver">
+  <div class="wrap">
+    <p class="eyebrow">Réserver, commander, nous écrire</p>
+    <h2>Une table, un groupe ou un repas pour emporter.</h2>
+    <div class="ways">
+      <a class="way" href="https://widgets.libroreserve.com/WEB/QC015537993313/book"><span class="n">01</span><strong>Réserver en ligne</strong><span>Choisis ta date, ton heure et le nombre de personnes.</span><span class="go">Réserver une table ›</span></a>
+      <a class="way" href="https://www.teturesto.ca/fr/commander/"><span class="n">02</span><strong>Commander pour emporter</strong><span>Passe ta commande en ligne et viens la chercher au TÉTÛ.</span><span class="go">Commander ›</span></a>
+      <a class="way" href="tel:+14183683355"><span class="n">03</span><strong>Appeler la taverne</strong><span>Une question, une allergie, une table de dernière minute.</span><span class="go">418 368-3355 ›</span></a>
+    </div>
+    <div class="form-grid">
+      <aside>
+        <h3>Un groupe, un souper d’équipe, une fête?</h3>
+        <p>Écris-nous ce que tu as en tête : on te revient avec les possibilités.</p>
+        <ul>
+          <li>Ta demande arrive directement à info@teturesto.ca</li>
+          <li>Fonctionne le soir et la fin de semaine, même quand la taverne est pleine</li>
+          <li>Pratique pour les cartes-cadeaux en quantité</li>
+        </ul>
+      </aside>
+      <form onsubmit="event.preventDefault();this.classList.add('sent');this.querySelector('.merci').scrollIntoView({block:'nearest'});" aria-label="Demande de réservation de groupe">
+        <label>Nom<input name="nom" autocomplete="name" required placeholder="Ton nom"></label>
+        <label>Téléphone<input name="tel" type="tel" autocomplete="tel" placeholder="418 000-0000"></label>
+        <label class="full">Courriel<input name="courriel" type="email" autocomplete="email" required placeholder="toi@exemple.ca"></label>
+        <label>Date souhaitée<input name="date" type="date"></label>
+        <label>Nombre de personnes<input name="personnes" type="number" min="1" placeholder="Ex. 12"></label>
+        <label class="full">Type de demande
+          <select name="type">
+            <option>Réservation de groupe</option>
+            <option>Souper d’équipe ou fête</option>
+            <option>Brunch en groupe</option>
+            <option>Cartes-cadeaux</option>
+            <option>Autre question</option>
+          </select>
+        </label>
+        <label class="full">Message<textarea name="message" placeholder="Heure, occasion, allergies, questions..."></textarea></label>
+        <button class="btn" type="submit">Envoyer ma demande</button>
+        <span class="fine">Réponse par courriel ou par téléphone.</span>
+        <div class="merci" role="status">Merci, maquette de démonstration.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- 6. Boutique -->
+<section class="shop" id="boutique">
+  <div class="wrap">
+    <div class="shop-card rv">
+      <div class="pic"><img src="images/carte-cadeau.jpg" alt="Carte-cadeau TÉTÛ Taverne Gaspésienne sur fond de bois" loading="lazy"></div>
+      <div class="txt">
+        <p class="eyebrow">Boutique</p>
+        <h2>Offre le TÉTÛ en cadeau.</h2>
+        <p>Offre l’expérience unique du TÉTÛ taverne gaspésienne en cadeau : un souper, un brunch, une soirée entre amis à Gaspé.</p>
+        <div><a class="btn btn-copper" href="https://www.hotelbaker.ca/fr/se-faire-plaisir/">Magasiner sur notre boutique</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Instagram -->
+<section class="ig">
+  <div class="wrap">
+    <div>
+      <h2>#teturesto</h2>
+      <p>Partage tes moments avec nous : on suit les nouveautés du menu et les arrivages sur Instagram et Facebook.</p>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn" href="https://www.instagram.com/teturesto/">Instagram @teturesto</a>
+      <a class="btn" href="https://www.facebook.com/teturesto/">Facebook</a>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Nous joindre -->
+<section class="visit" id="nous-joindre">
+  <div class="wrap">
+    <div class="visit-grid">
+      <div class="vcard rv">
+        <p class="eyebrow">Nous joindre</p>
+        <h2>On t’attend rue de la Reine.</h2>
+        <div class="coords">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=178+Rue+de+la+Reine+Gasp%C3%A9+QC+G4X+1T6"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></svg><div><b>Adresse</b><span>178, rue de la Reine, Gaspé (Québec) G4X 1T6</span></div></a>
+          <a href="tel:+14183683355"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Téléphone</b><span>418 368-3355</span></div></a>
+          <a href="mailto:info@teturesto.ca"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Courriel</b><span>info@teturesto.ca</span></div></a>
+          <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Heures</b><span>Souper tous les soirs, 17 h à 21 h · Brunch du jeudi au dimanche</span></div></div>
+        </div>
+        <div class="ctas">
+          <a class="btn btn-mint" href="tel:+14183683355">Appeler</a>
+          <a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=178+Rue+de+la+Reine+Gasp%C3%A9+QC+G4X+1T6">Itinéraire</a>
+          <a class="btn btn-line" href="https://widgets.libroreserve.com/WEB/QC015537993313/book">Réserver</a>
+        </div>
+      </div>
+      <figure class="vphoto rv" style="margin:0">
+        <img src="images/salle.jpg" alt="Le bar et la salle du TÉTÛ, éclairés par des lampes suspendues" loading="lazy">
+      </figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="images/logo-taverne.svg" alt="TÉTÛ Taverne Gaspésienne">
+    <nav aria-label="Pied de page">
+      <a href="#reserver">Réserver</a>
+      <a href="https://www.teturesto.ca/fr/commander/">Commander</a>
+      <a href="#boutique">Boutique</a>
+      <a href="https://www.teturesto.ca/en/">English</a>
+    </nav>
+    <span>© 2026 TÉTÛ Taverne gaspésienne · Tous droits réservés</span>
+  </div>
+</footer>
+
+<div class="consent" id="consent" role="dialog" aria-label="Témoins">
+  <p style="margin:0"><strong>Témoins de mesure.</strong> <span class="long">On mesure les visites pour améliorer le site, seulement avec ton accord (Loi 25).</span><span class="short-m"></span></p>
+  <div class="row"><button type="button" onclick="consent(false)">Refuser</button><button type="button" class="ok" onclick="consent(true)">Accepter</button></div>
+</div>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="call" href="tel:+14183683355"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Appeler</a>
+  <a href="https://widgets.libroreserve.com/WEB/QC015537993313/book">Réserver</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=178+Rue+de+la+Reine+Gasp%C3%A9+QC+G4X+1T6">Itinéraire</a>
+</nav>
+
+<script>
+function consent(v){try{localStorage.setItem('tetu-consent',v?'1':'0')}catch(e){}document.getElementById('consent').classList.add('hide')}
+// jour courant dans les heures
+(function(){var d=new Date().getDay();document.querySelectorAll('.hcard dl div[data-d="'+d+'"]').forEach(function(el){el.classList.add('today')})})();
+// révélations : amélioration seulement
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  var below=els.filter(function(el){return el.getBoundingClientRect().top>innerHeight});
+  if(!below.length)return;
+  document.documentElement.classList.add('js-anim');
+  els.forEach(function(el){if(below.indexOf(el)<0)el.classList.add('in')});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  below.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
