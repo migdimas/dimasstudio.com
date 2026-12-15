@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ludtech | Services CNC et automatisation à Granby depuis 2004</title>
+<meta name="description" content="Ludtech, Granby : réparation hors garantie de machines à contrôle numérique sur place, réparation de cartes et contrôleurs en atelier, réfection et mise aux normes CSST. Au service de l’industrie depuis 2004.">
+<link rel="icon" href="images/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Albert+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"LocalBusiness",
+ "name":"Ludtech",
+ "description":"Services CNC et automatisation : service sur place, service en atelier, réfection, systèmes de sécurité CSST.",
+ "url":"https://ludtech.ca/",
+ "telephone":"+1-450-305-6285",
+ "faxNumber":"+1-450-263-4660",
+ "email":"info@ludtech.ca",
+ "foundingDate":"2004",
+ "address":{"@type":"PostalAddress","streetAddress":"645 Rue Laurent","addressLocality":"Granby","addressRegion":"QC","postalCode":"J2G 8P4","addressCountry":"CA"}
+}
+</script>
+<style>
+:root{
+ --bleu:#428bca; --bleu-f:#2a69a3; --bleu-p:#eaf2fa;
+ --ink:#1f2328; --ink-2:#5a6069; --ink-3:#8a9099;
+ --anth:#24272b; --anth-2:#2f3338;
+ --bg:#ffffff; --bg-alt:#f3f5f7; --line:#dde1e6;
+ --r:6px;
+ --titre:"Chakra Petch",system-ui,sans-serif;
+ --texte:"Albert Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--texte);font-size:17px;line-height:1.6;color:var(--ink);background:var(--bg);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-family:var(--titre);font-weight:600;line-height:1.08;letter-spacing:-.01em}
+.eyebrow{font-family:var(--titre);font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--bleu-f)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--titre);font-weight:600;font-size:15px;letter-spacing:.02em;text-decoration:none;padding:14px 24px;border-radius:var(--r);border:1.5px solid transparent;transition:background .2s,transform .2s;cursor:pointer}
+.btn-p{background:var(--bleu-f);color:#fff}
+.btn-p:hover{background:#1f5a8f;transform:translateY(-2px)}
+.btn-g{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-g:hover{background:var(--ink);color:#fff}
+.btn svg{width:18px;height:18px}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;white-space:nowrap;overflow:hidden;font-family:var(--texte)}
+.dimas a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--titre);font-weight:700;font-size:24px;letter-spacing:.04em;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{display:inline-block;width:12px;height:12px;background:var(--bleu);transform:rotate(45deg)}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--ink-2)}
+.nav ul a:hover{color:var(--bleu-f)}
+.nav .btn{padding:10px 18px;font-size:14px}
+
+/* héros */
+.hero{padding:64px 0 56px;background:linear-gradient(180deg,#fff 0%,var(--bg-alt) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.2vw,68px);margin:16px 0 22px}
+.hero h1 em{font-style:normal;color:var(--bleu-f)}
+.hero .lead{font-size:19px;color:var(--ink-2);max-width:540px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 34px}
+.puces{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 22px;max-width:520px;list-style:none;font-weight:500;font-size:16px}
+.puces li{display:flex;gap:10px;align-items:center}
+.puces li::before{content:"";width:8px;height:8px;background:var(--bleu);flex:none}
+.hero figure{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:0 30px 60px -30px rgba(20,40,70,.45)}
+.hero figure img{width:100%;aspect-ratio:13/9;object-fit:cover}
+.etiq{position:absolute;left:16px;bottom:16px;background:rgba(31,35,40,.92);color:#fff;padding:10px 14px;border-radius:4px;font-size:14px;line-height:1.35;max-width:78%}
+.etiq b{font-family:var(--titre);display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9cc6ec;font-weight:600}
+
+/* bande bord à bord */
+.bande{display:grid;grid-template-columns:repeat(3,1fr);width:100%}
+.bande figure{position:relative;overflow:hidden}
+.bande img{width:100%;height:340px;object-fit:cover;transition:transform .6s}
+.bande figure:hover img{transform:scale(1.04)}
+.bande figcaption{position:absolute;inset:auto 0 0 0;padding:40px 20px 16px;background:linear-gradient(180deg,transparent,rgba(15,18,22,.78));color:#fff;font-family:var(--titre);font-weight:600;font-size:16px}
+
+/* sections */
+section{padding:96px 0}
+.tete{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px;flex-wrap:wrap}
+.tete h2{font-size:clamp(32px,3.6vw,46px);margin-top:10px;max-width:640px}
+.tete p{color:var(--ink-2);max-width:440px}
+
+/* catalogue services */
+.cat{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.carte{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.carte:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(20,40,70,.4)}
+.carte .ph{position:relative;overflow:hidden}
+.carte img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.carte .no{position:absolute;top:12px;left:12px;background:#fff;color:var(--ink);font-family:var(--titre);font-weight:700;font-size:13px;padding:4px 9px;border-radius:3px}
+.carte .corps{padding:20px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.carte h3{font-size:22px}
+.carte p{font-size:16px;color:var(--ink-2)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tags span{font-size:13px;font-weight:500;background:var(--bleu-p);color:var(--bleu-f);padding:3px 9px;border-radius:3px}
+
+/* inventaire de travaux */
+.alt{background:var(--bg-alt)}
+.filtres{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.filtres button{font-family:var(--titre);font-weight:600;font-size:14px;padding:9px 16px;border-radius:4px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.filtres button[aria-pressed="true"]{background:var(--anth);border-color:var(--anth);color:#fff}
+.items{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.item{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;display:flex;flex-direction:column;gap:6px;min-height:118px}
+.item small{font-family:var(--titre);font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.item b{font-family:var(--titre);font-weight:600;font-size:19px;line-height:1.2}
+.item.cache{display:none}
+
+/* marques */
+.marques{display:grid;grid-template-columns:repeat(6,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.marques div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 12px;text-align:center;font-family:var(--titre);font-weight:600;font-size:21px;color:var(--ink);transition:background .2s,color .2s}
+.marques div:hover{background:var(--bleu-p);color:var(--bleu-f)}
+.note{margin-top:18px;font-size:15px;color:var(--ink-3)}
+
+/* aplat bleu : chiffres et secteurs */
+.aplat{background:var(--bleu);color:#fff}
+.aplat .eyebrow{color:#fff;opacity:.85}
+.aplat .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}
+.aplat h2{font-size:clamp(32px,3.6vw,46px);margin:10px 0 18px}
+.aplat p{font-size:18px;color:#f2f7fc}
+.chiffres{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.chiffres div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:var(--r);padding:18px}
+.chiffres b{display:block;font-family:var(--titre);font-weight:700;font-size:46px;line-height:1}
+.chiffres span{font-size:15px;color:#eef5fc}
+.secteurs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.secteurs div{background:#fff;color:var(--ink);border-radius:var(--r);padding:22px 20px;min-height:120px;display:flex;flex-direction:column;justify-content:space-between}
+.secteurs small{font-family:var(--titre);font-weight:700;font-size:13px;color:var(--bleu-f)}
+.secteurs b{font-family:var(--titre);font-weight:600;font-size:22px;line-height:1.15}
+
+/* galerie */
+.galerie{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:210px;gap:12px}
+.galerie figure{position:relative;border-radius:var(--r);overflow:hidden}
+.galerie img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.galerie figure:hover img{transform:scale(1.04)}
+.galerie figcaption{position:absolute;left:12px;bottom:12px;background:rgba(31,35,40,.9);color:#fff;font-size:14px;padding:6px 10px;border-radius:3px}
+.g1{grid-column:span 3;grid-row:span 2}.g2{grid-column:span 3}.g3{grid-column:span 3}.g4{grid-column:span 2}.g5{grid-column:span 2}.g6{grid-column:span 2}
+
+/* contact sombre */
+.contact{background:var(--anth);color:#fff}
+.contact .eyebrow{color:#9cc6ec}
+.contact .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact h2{font-size:clamp(32px,3.6vw,46px);margin:10px 0 16px}
+.contact p.l{color:#c9ced5;font-size:18px;max-width:480px}
+.coord{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:30px 0}
+.coord a,.coord div{display:block;text-decoration:none;background:var(--anth-2);border:1px solid #3c4148;border-radius:var(--r);padding:16px 18px}
+.coord small{display:block;font-family:var(--titre);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#9aa1aa;font-weight:600}
+.coord b{font-weight:600;font-size:17px}
+.coord a:hover{border-color:var(--bleu)}
+.carteplan{border-radius:var(--r);overflow:hidden;border:1px solid #3c4148}
+.carteplan img{width:100%;height:240px;object-fit:cover}
+form{background:#fff;color:var(--ink);border-radius:var(--r);padding:32px}
+form h3{font-size:26px;margin-bottom:6px}
+form .s{color:var(--ink-2);font-size:16px;margin-bottom:20px}
+label{display:block;font-weight:600;font-size:15px;margin:14px 0 6px}
+input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:4px;background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--bleu)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{width:100%;justify-content:center;margin-top:22px}
+.merci{display:none;margin-top:16px;padding:14px;background:var(--bleu-p);color:var(--bleu-f);font-weight:600;border-radius:4px}
+
+footer{background:#1a1c1f;color:#a3a9b1;font-size:15px;padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.mbar{display:none}
+
+@media (max-width:1000px){
+ .cat,.items{grid-template-columns:repeat(2,1fr)}
+ .marques{grid-template-columns:repeat(3,1fr)}
+ .aplat .grid,.contact .grid,.hero .wrap{grid-template-columns:1fr;gap:40px}
+}
+@media (max-width:640px){
+ body{padding-bottom:64px}
+ .wrap{padding:0 20px}
+ .dimas{font-size:11px;gap:6px;height:auto;min-height:32px;white-space:normal;text-align:center;flex-wrap:wrap;row-gap:0;padding:4px 12px;line-height:1.4}
+ .dimas span{overflow:visible}
+ .puces{display:none}
+ .hero .actions{margin-bottom:0}
+ .nav ul{display:none}
+ .nav .btn{padding:9px 14px}
+ .hero{padding:40px 0 44px}
+ .hero h1{font-size:38px}
+ .hero .lead{font-size:18px}
+ .bande{grid-template-columns:1fr 1fr}
+ .bande figure:first-child{grid-column:span 2}
+ .bande img{height:200px}
+ .bande figcaption{font-size:14px;padding:28px 12px 10px}
+ section{padding:64px 0}
+ .cat,.items{grid-template-columns:1fr}
+ .item{min-height:0}
+ .marques{grid-template-columns:repeat(2,1fr)}
+ .marques div{font-size:18px;padding:22px 8px}
+ .chiffres{grid-template-columns:1fr 1fr 1fr;gap:8px}
+ .chiffres div{padding:12px}
+ .chiffres b{font-size:30px}
+ .chiffres span{font-size:14px}
+ .secteurs b{font-size:19px}
+ .galerie{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+ .g1{grid-column:span 2;grid-row:span 2}.g2,.g3,.g4,.g5,.g6{grid-column:span 1}
+ .g6{grid-column:span 2}
+ .coord,.duo{grid-template-columns:1fr}
+ form{padding:24px 20px}
+ .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--anth);border-top:1px solid #3c4148}
+ .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;height:60px;color:#fff;text-decoration:none;font-family:var(--titre);font-weight:600;font-size:15px}
+ .mbar a:first-child{background:var(--bleu-f)}
+ .mbar svg{width:18px;height:18px}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour Ludtech · aperçu non officiel</span><a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=ludtech">dimasstudio.com</a></div>
+
+<header class="nav">
+ <div class="wrap">
+  <a class="logo" href="#haut"><i></i>LUDTECH</a>
+  <ul>
+   <li><a href="#services">Services</a></li>
+   <li><a href="#travaux">Travaux</a></li>
+   <li><a href="#marques">Marques</a></li>
+   <li><a href="#atelier">L’atelier</a></li>
+   <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn btn-p" href="tel:+14503056285"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Appeler</a>
+ </div>
+</header>
+
+<main id="haut">
+
+<section class="hero">
+ <div class="wrap">
+  <div>
+   <p class="eyebrow">Granby · au service de l’industrie depuis 2004</p>
+   <h1>Services CNC et automatisation pour vos <em>machines-outils</em>.</h1>
+   <p class="lead">Ludtech répare, remet à neuf et met aux normes les machines à contrôle numérique : chez vous, sur le plancher de production, ou dans notre atelier de Granby.</p>
+   <div class="actions">
+    <a class="btn btn-p" href="tel:+14503056285"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>450 305-6285</a>
+    <a class="btn btn-g" href="#contact">Demander un service</a>
+   </div>
+   <ul class="puces">
+    <li>Service sur place</li>
+    <li>Service en atelier</li>
+    <li>Réfection de machines</li>
+    <li>Systèmes de sécurité CSST</li>
+   </ul>
+  </div>
+  <figure>
+   <img src="images/photo-00.jpg" alt="Tour CNC Mazak avec son contrôleur" width="650" height="350">
+   <figcaption class="etiq"><b>Service sur place</b>Réparation hors garantie, dont les machines Mazak</figcaption>
+  </figure>
+ </div>
+</section>
+
+<div class="bande" aria-label="Photos de machines">
+ <figure><img src="images/photo-05.jpg" alt="Broche et tourelle d’outils d’un tour CNC" width="650" height="350"><figcaption>Broches et tourelles</figcaption></figure>
+ <figure><img src="images/photo-02.jpg" alt="Grande machine à portique sur un plancher de production" width="650" height="350"><figcaption>Intervention sur le plancher</figcaption></figure>
+ <figure><img src="images/photo-04.jpg" alt="Centre d’usinage HAAS Super VF-2 alimenté par un robot" width="650" height="350"><figcaption>Cellules robotisées</figcaption></figure>
+</div>
+
+<section id="services">
+ <div class="wrap">
+  <div class="tete">
+   <div><p class="eyebrow">Nos services</p><h2>Quatre façons de remettre votre machine en production.</h2></div>
+   <p>Une machine arrêtée, c’est une ligne qui ne produit plus. Choisissez le service, on s’occupe du reste.</p>
+  </div>
+  <div class="cat">
+   <article class="carte">
+    <div class="ph"><img src="images/photo-02.jpg" alt="Machine à portique en usine" loading="lazy" width="650" height="350"><span class="no">01</span></div>
+    <div class="corps"><h3>Service sur place</h3><p>Réparation hors garantie des machines à contrôle numérique, directement dans votre usine.</p><div class="tags"><span>Hors garantie</span><span>12 marques</span></div></div>
+   </article>
+   <article class="carte">
+    <div class="ph"><img src="images/photo-01.jpg" alt="Panneau de contrôleur CNC" loading="lazy" width="650" height="350"><span class="no">02</span></div>
+    <div class="corps"><h3>Service en atelier</h3><p>Réparation de cartes électroniques, contrôleurs, entraînements et moteurs asservis.</p><div class="tags"><span>Cartes</span><span>Contrôleurs</span><span>Moteurs</span></div></div>
+   </article>
+   <article class="carte">
+    <div class="ph"><img src="images/photo-03.jpg" alt="Atelier avec centres d’usinage" loading="lazy" width="650" height="350"><span class="no">03</span></div>
+    <div class="corps"><h3>Réfection</h3><p>Remplacement de contrôleurs, entraînements, moteurs. Panneaux électriques, programmation automate, paramétrisation, mise en marche et formation.</p><div class="tags"><span>Panneaux</span><span>Automate</span><span>Formation</span></div></div>
+   </article>
+   <article class="carte">
+    <div class="ph"><img src="images/photo-04.jpg" alt="Cellule robotisée fermée" loading="lazy" width="650" height="350"><span class="no">04</span></div>
+    <div class="corps"><h3>Systèmes de sécurité</h3><p>Modification de machines conformément aux exigences de la CSST.</p><div class="tags"><span>CSST</span><span>Mise aux normes</span></div></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="travaux" class="alt">
+ <div class="wrap">
+  <div class="tete">
+   <div><p class="eyebrow">Ce que nous réparons</p><h2>Du contrôleur au panneau électrique.</h2></div>
+   <p>Filtrez par service pour voir les travaux que Ludtech prend en charge.</p>
+  </div>
+  <div class="filtres" role="group" aria-label="Filtrer les travaux">
+   <button type="button" data-f="tout" aria-pressed="true">Tout</button>
+   <button type="button" data-f="place" aria-pressed="false">Sur place</button>
+   <button type="button" data-f="atelier" aria-pressed="false">En atelier</button>
+   <button type="button" data-f="refection" aria-pressed="false">Réfection</button>
+   <button type="button" data-f="securite" aria-pressed="false">Sécurité</button>
+  </div>
+  <div class="items">
+   <div class="item" data-c="place"><small>Sur place</small><b>Machines à contrôle numérique, hors garantie</b></div>
+   <div class="item" data-c="atelier"><small>En atelier</small><b>Cartes électroniques</b></div>
+   <div class="item" data-c="atelier"><small>En atelier</small><b>Contrôleurs</b></div>
+   <div class="item" data-c="atelier"><small>En atelier</small><b>Entraînements</b></div>
+   <div class="item" data-c="atelier"><small>En atelier</small><b>Moteurs asservis</b></div>
+   <div class="item" data-c="refection"><small>Réfection</small><b>Remplacement de contrôleurs, entraînements, moteurs</b></div>
+   <div class="item" data-c="refection"><small>Réfection</small><b>Fabrication de panneaux électriques</b></div>
+   <div class="item" data-c="refection"><small>Réfection</small><b>Programmation automate</b></div>
+   <div class="item" data-c="refection"><small>Réfection</small><b>Paramétrisation et mise en marche</b></div>
+   <div class="item" data-c="refection"><small>Réfection</small><b>Formation</b></div>
+   <div class="item" data-c="securite"><small>Sécurité</small><b>Modification de machines selon la CSST</b></div>
+   <div class="item" data-c="place"><small>Sur place</small><b>12 marques de machines</b></div>
+  </div>
+ </div>
+</section>
+
+<section id="marques">
+ <div class="wrap">
+  <div class="tete">
+   <div><p class="eyebrow">Marques</p><h2>Les machines que nous connaissons.</h2></div>
+   <p>Parmi les marques réparées hors garantie par notre service sur place.</p>
+  </div>
+  <div class="marques">
+   <div>Cincinnati</div><div>HAAS</div><div>Hurco</div><div>Mazak</div><div>Miyano</div><div>Matsuura</div>
+   <div>Mighty</div><div>TOS</div><div>Ingersoll</div><div>Makino</div><div>MAHO</div><div>Hitachi-Seiki</div>
+  </div>
+  <p class="note">Votre marque n’est pas dans la liste ? Appelez-nous pour en parler.</p>
+ </div>
+</section>
+
+<section class="aplat" id="apropos">
+ <div class="wrap grid">
+  <div>
+   <p class="eyebrow">À propos</p>
+   <h2>Au service de l’industrie depuis 2004.</h2>
+   <p>Pendant ces années, nous avons bâti une solide expérience dans le service et la réfection des machines-outils. Nos clients œuvrent dans des domaines très variés.</p>
+   <div class="chiffres">
+    <div><b>2004</b><span>année de fondation</span></div>
+    <div><b>12</b><span>marques nommées</span></div>
+    <div><b>4</b><span>services</span></div>
+   </div>
+  </div>
+  <div class="secteurs">
+   <div><small>01</small><b>Usinage général</b></div>
+   <div><small>02</small><b>Aérospatiale</b></div>
+   <div><small>03</small><b>Fabrication de meubles</b></div>
+   <div><small>04</small><b>Textile</b></div>
+  </div>
+ </div>
+</section>
+
+<section id="atelier">
+ <div class="wrap">
+  <div class="tete">
+   <div><p class="eyebrow">Sur le terrain</p><h2>Nos machines, nos interventions.</h2></div>
+   <p>Des photos de machines et d’ateliers où Ludtech intervient.</p>
+  </div>
+  <div class="galerie">
+   <figure class="g1"><img src="images/photo-00.jpg" alt="Tours Mazak" loading="lazy"><figcaption>Mazak</figcaption></figure>
+   <figure class="g2"><img src="images/photo-01.jpg" alt="Contrôleur CNC" loading="lazy"><figcaption>Contrôleur</figcaption></figure>
+   <figure class="g3"><img src="images/photo-03.jpg" alt="Atelier de centres d’usinage" loading="lazy"><figcaption>Atelier</figcaption></figure>
+   <figure class="g4"><img src="images/photo-04.jpg" alt="Centre d’usinage HAAS avec robot" loading="lazy"><figcaption>HAAS et robot</figcaption></figure>
+   <figure class="g5"><img src="images/photo-05.jpg" alt="Broche de tour CNC" loading="lazy"><figcaption>Broche</figcaption></figure>
+   <figure class="g6"><img src="images/photo-02.jpg" alt="Machine à portique" loading="lazy"><figcaption>Portique</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap grid">
+  <div>
+   <p class="eyebrow">Nous joindre</p>
+   <h2>Une machine arrêtée ? Parlons-en.</h2>
+   <p class="l">Appelez directement, ou laissez-nous les détails de la machine : marque, modèle et symptôme.</p>
+   <div class="coord">
+    <a href="tel:+14503056285"><small>Téléphone</small><b>+1 450 305-6285</b></a>
+    <a href="mailto:info@ludtech.ca"><small>Courriel</small><b>info@ludtech.ca</b></a>
+    <div><small>Télécopieur</small><b>+1 450 263-4660</b></div>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=645+Rue+Laurent+Granby+QC+J2G+8P4" target="_blank" rel="noopener"><small>Adresse</small><b>645, rue Laurent, Granby (QC) J2G 8P4</b></a>
+   </div>
+   <a class="carteplan" href="https://www.google.com/maps/search/?api=1&amp;query=645+Rue+Laurent+Granby+QC+J2G+8P4" target="_blank" rel="noopener" style="display:block"><img src="images/carte.jpg" alt="Plan d’accès au 645, rue Laurent à Granby" loading="lazy"></a>
+  </div>
+  <form onsubmit="event.preventDefault();this.querySelector('.merci').style.display='block';">
+   <h3>Demande de service</h3>
+   <p class="s">Réponse par téléphone ou par courriel.</p>
+   <div class="duo">
+    <div><label for="nom">Nom</label><input id="nom" required autocomplete="name"></div>
+    <div><label for="ent">Entreprise</label><input id="ent" autocomplete="organization"></div>
+   </div>
+   <div class="duo">
+    <div><label for="tel">Téléphone</label><input id="tel" type="tel" required autocomplete="tel"></div>
+    <div><label for="mel">Courriel</label><input id="mel" type="email" autocomplete="email"></div>
+   </div>
+   <label for="svc">Service</label>
+   <select id="svc"><option>Service sur place</option><option>Service en atelier</option><option>Réfection</option><option>Systèmes de sécurité CSST</option></select>
+   <label for="mac">Machine (marque, modèle)</label>
+   <input id="mac" placeholder="Ex. : Mazak, HAAS, Hurco…">
+   <label for="msg">Le problème</label>
+   <textarea id="msg" rows="4"></textarea>
+   <button class="btn btn-p" type="submit">Envoyer la demande</button>
+   <p class="merci">Merci, maquette de démonstration</p>
+  </form>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap"><span>Ludtech © 2026 · Services CNC et automatisation · Granby (QC)</span><span>645, rue Laurent · 450 305-6285</span></div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+ <a href="tel:+14503056285"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Appeler</a>
+ <a href="mailto:info@ludtech.ca">Courriel</a>
+ <a href="https://www.google.com/maps/search/?api=1&amp;query=645+Rue+Laurent+Granby+QC+J2G+8P4" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script>
+document.querySelectorAll('.filtres button').forEach(function(b){
+ b.addEventListener('click',function(){
+  var f=b.dataset.f;
+  document.querySelectorAll('.filtres button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+  document.querySelectorAll('.item').forEach(function(i){i.classList.toggle('cache',f!=='tout'&&i.dataset.c!==f)});
+ });
+});
+</script>
+</body>
+</html>
