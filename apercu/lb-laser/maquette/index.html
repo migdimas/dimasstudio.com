@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LB Laser | Découpe laser et fabrication métallique, Lévis</title>
+<meta name="description" content="LB Laser découpe et transforme le métal à Lévis depuis 2015 : découpe laser, pliage, soudure, usinage, assemblage, finition et livraison. 5,0 sur Google.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --acier:#e7e8ea; --acier-2:#d6d8dc; --alu:#f4f5f6; --encre:#141214; --encre-2:#4a4549; --gris:#7c767a;
+  --rouge:#e10600; --rouge-fonce:#a80400; --chaud:#ff7a1a; --nuit:#1b1715; --nuit-2:#2a2426;
+  --r:14px; --disp:"Unbounded","Arial Black",system-ui,sans-serif; --txt:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--txt);color:var(--encre);background:var(--alu);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--disp);letter-spacing:-.02em;line-height:1.02}
+h2{font-size:clamp(32px,4.6vw,58px);font-weight:900}
+h3{font-size:20px;font-weight:700}
+.eb{display:inline-flex;gap:8px;align-items:center;font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--rouge)}
+.eb::before{content:"";width:10px;height:10px;background:var(--rouge);border-radius:50%;box-shadow:0 0 0 4px rgba(225,6,0,.18)}
+.sous{color:var(--encre-2);font-size:19px;max-width:620px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:700;font-size:15px;padding:16px 24px;border-radius:999px;text-decoration:none;border:2px solid var(--encre);transition:transform .2s,box-shadow .2s;cursor:pointer;background:none}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--encre)}
+.btn-r{background:var(--rouge);border-color:var(--rouge);color:#fff}
+.btn-r:hover{box-shadow:4px 4px 0 var(--encre)}
+.btn-b{background:#fff}
+section{padding:110px 0;position:relative}
+.rv{transform:translateY(28px);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{transform:none}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(244,245,246,.78);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid rgba(20,18,20,.08)}
+nav .w{display:flex;align-items:center;gap:22px;height:68px}
+.logo{background:var(--encre);border-radius:10px;padding:9px 14px;display:flex;transform:rotate(-2deg);transition:transform .2s}
+.logo:hover{transform:rotate(2deg) scale(1.04)}
+.logo img{height:22px;width:auto}
+nav ul{list-style:none;display:flex;gap:22px;margin-left:auto;font-weight:800;font-size:15px}
+nav ul a{text-decoration:none;opacity:.8}
+nav ul a:hover{opacity:1;color:var(--rouge)}
+nav .btn{padding:11px 18px;font-size:13px}
+
+/* héros : la tôle */
+.hero{padding:56px 0 90px}
+.tole{position:relative;border-radius:24px;padding:64px 56px 56px;overflow:hidden;cursor:crosshair;
+  background:
+   repeating-linear-gradient(90deg,rgba(255,255,255,.0) 0 2px,rgba(255,255,255,.35) 2px 3px,rgba(0,0,0,.025) 3px 5px),
+   linear-gradient(160deg,#f2f3f5 0%,#d9dbdf 45%,#eceef0 70%,#cfd2d6 100%);
+  box-shadow:inset 0 1px 0 #fff,inset 0 -2px 0 rgba(0,0,0,.08),0 30px 60px -30px rgba(20,18,20,.35)}
+.tole .vis{position:absolute;width:16px;height:16px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#9da1a7 60%,#6d7177);box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.tole .vis::after{content:"";position:absolute;left:3px;right:3px;top:7px;height:2px;background:#5b5f64;transform:rotate(35deg)}
+.v1{left:18px;top:18px}.v2{right:18px;top:18px}.v3{left:18px;bottom:18px}.v4{right:18px;bottom:18px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;position:relative;z-index:2}
+.titre-zone{position:relative}
+.hero h1{font-size:clamp(40px,5.2vw,74px);font-weight:900;position:relative}
+.hero h1 .fant{color:transparent;-webkit-text-stroke:1.5px rgba(20,18,20,.16)}
+.hero h1 .coupe{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,0)*1%) 0 0);}
+.hero h1 .coupe span.r{color:var(--rouge)}
+.laser{position:absolute;top:-34px;bottom:-12px;left:calc(var(--p,0)*1%);width:0;pointer-events:none;opacity:var(--on,1);transition:opacity .4s}
+.laser .tete{position:absolute;top:0;left:-22px;width:44px;height:30px;border-radius:6px 6px 14px 14px;background:linear-gradient(#fafafa,#b9bcc1);box-shadow:0 2px 0 #8d9096,0 6px 14px rgba(0,0,0,.25)}
+.laser .tete::after{content:"KMLA";position:absolute;inset:0;font:900 8px/30px var(--txt);text-align:center;color:#555;letter-spacing:.1em}
+.laser .faisceau{position:absolute;top:30px;bottom:0;left:-1.5px;width:3px;background:linear-gradient(#fff,#ff3a2e 20%,#e10600);box-shadow:0 0 12px 3px rgba(255,60,30,.7);animation:vibre .08s infinite alternate}
+@keyframes vibre{to{opacity:.75}}
+canvas#etincelles{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+.hero .sous{margin-top:22px}
+.ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.astuce{margin-top:18px;font-size:14px;color:var(--gris);font-weight:600}
+.astuce b{color:var(--encre)}
+.photo-hero{position:relative}
+.photo-hero img{border-radius:18px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 24px 40px -20px rgba(0,0,0,.5)}
+.etiq{position:absolute;left:-18px;bottom:22px;background:var(--encre);color:#fff;border-radius:12px;padding:12px 16px;font-size:14px;max-width:240px;transform:rotate(-3deg)}
+.etiq b{font-family:var(--disp);font-size:13px;display:block;color:#ff4d45;margin-bottom:2px}
+.brule{position:absolute;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle,#1b1715 0 30%,rgba(120,60,20,.55) 45%,rgba(255,120,30,.0) 70%);pointer-events:none;z-index:1;animation:refroidit 2.5s forwards}
+@keyframes refroidit{0%{box-shadow:0 0 14px 6px rgba(255,90,20,.9)}100%{box-shadow:0 0 0 0 rgba(255,90,20,0)}}
+
+/* autocollants */
+.collants{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;margin-top:-34px;position:relative;z-index:5}
+.collant{background:#fff;border:2px solid var(--encre);border-radius:16px;padding:14px 20px;box-shadow:4px 4px 0 var(--encre);text-align:center;transition:transform .25s}
+.collant:nth-child(odd){transform:rotate(-2.5deg)}.collant:nth-child(even){transform:rotate(2deg)}
+.collant:hover{transform:rotate(0) scale(1.06)}
+.collant strong{font-family:var(--disp);font-weight:900;font-size:30px;display:block;line-height:1.1}
+.collant span{font-size:13px;font-weight:700;color:var(--encre-2)}
+.collant.r{background:var(--rouge);color:#fff}.collant.r span{color:#ffd9d7}
+.collant.j{background:var(--encre);color:#fff}.collant.j span{color:#c9c3c6}
+.source{font-size:12px;color:var(--gris);text-align:center;margin-top:18px}
+
+/* fil d'actu */
+.fil{background:#fff}
+.fil-tete{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.post{border:2px solid var(--encre);border-radius:20px;overflow:hidden;background:var(--alu);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.post:hover{transform:translateY(-6px) rotate(-.6deg);box-shadow:6px 6px 0 var(--encre)}
+.post-h{display:flex;align-items:center;gap:10px;padding:14px 16px;font-weight:800;font-size:14px}
+.post-h .av{width:34px;height:34px;border-radius:50%;background:var(--encre) center/70% no-repeat;flex:none}
+.post-h small{display:block;font-weight:600;color:var(--gris);font-size:12px}
+.post .vis-post{aspect-ratio:1/1;position:relative;overflow:hidden}
+.post .vis-post img{width:100%;height:100%;object-fit:cover}
+.memebox{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:18px;text-align:center;font-family:var(--disp);font-weight:900;font-size:22px;line-height:1.1;color:#fff;text-shadow:0 2px 0 #000,0 0 12px rgba(0,0,0,.6);text-transform:uppercase}
+.post-b{padding:16px;font-size:15px;flex:1}
+.post-b .tag{display:inline-block;margin-top:10px;font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;background:var(--acier)}
+.kd{background:linear-gradient(135deg,#ffb400,#ff7a00)}
+.kd .boite{position:absolute;left:50%;top:50%;width:46%;aspect-ratio:3/4;transform:translate(-50%,-46%) rotate(-8deg);background:#1f4fc4;border-radius:8px;box-shadow:0 14px 24px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center;flex-direction:column;color:#ffd23f;font-family:var(--disp);font-weight:900;font-size:clamp(14px,1.6vw,20px);text-shadow:none;letter-spacing:-.02em}
+.kd .boite i{font-style:normal;font-size:.55em;color:#fff;margin-top:4px;font-family:var(--txt)}
+.gta{background:linear-gradient(160deg,#ff3fa4 0%,#ff7b3a 45%,#3b1d6e 100%)}
+.gta .six{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-weight:900;font-size:180px;color:rgba(255,255,255,.18);text-shadow:none}
+.note-fil{margin-top:26px;font-size:14px;color:var(--gris);display:flex;gap:10px;align-items:center}
+.note-fil::before{content:"i";font:900 12px/20px var(--disp);width:20px;height:20px;border-radius:50%;background:var(--encre);color:#fff;text-align:center;flex:none}
+
+/* menu de l'usine */
+.menu-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;margin-top:44px;align-items:start}
+.choix{display:flex;flex-direction:column;gap:10px}
+.choix button{all:unset;cursor:pointer;display:flex;align-items:center;gap:16px;padding:16px 18px;border-radius:16px;border:2px solid transparent;font-weight:800;font-size:17px;transition:background .2s,border-color .2s}
+.choix button .no{font-family:var(--disp);font-size:13px;color:var(--gris);width:28px}
+.choix button .pr{margin-left:auto;font-size:13px;color:var(--gris);font-weight:700}
+.choix button:hover{background:#fff}
+.choix button[aria-selected="true"]{background:#fff;border-color:var(--encre);box-shadow:4px 4px 0 var(--encre)}
+.choix button[aria-selected="true"] .no{color:var(--rouge)}
+.plat{position:sticky;top:100px;background:#fff;border:2px solid var(--encre);border-radius:24px;overflow:hidden}
+.plat .img{aspect-ratio:16/10;background:var(--acier) center/cover no-repeat;position:relative;transition:background-image .3s}
+.plat .img .pastille{position:absolute;right:16px;top:16px;background:#fff;border:2px solid var(--encre);border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px;transform:rotate(4deg)}
+.plat .txt{padding:26px 28px 30px}
+.plat h3{font-size:28px}
+.plat p{margin-top:10px;color:var(--encre-2)}
+.plat .blague{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--alu);font-size:15px;border-left:4px solid var(--rouge)}
+.plat a{margin-top:18px}
+
+/* testeur de fichiers */
+.testeur{background:repeating-linear-gradient(90deg,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.4) 2px 3px,rgba(0,0,0,.03) 3px 5px),linear-gradient(160deg,#eceef0,#d6d8dc 60%,#e4e6e9);border-top:2px solid var(--encre);border-bottom:2px solid var(--encre)}
+.testeur .w{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.boite-test{background:#fff;border:2px solid var(--encre);border-radius:22px;padding:28px;box-shadow:8px 8px 0 var(--encre)}
+.boite-test label{font-weight:800;font-size:14px;display:block;margin-bottom:10px}
+.champ{display:flex;align-items:center;border:2px solid var(--encre);border-radius:14px;overflow:hidden;font-family:var(--disp);font-size:20px}
+.champ span{padding:14px 6px 14px 16px;color:var(--gris)}
+.champ input{flex:1;border:0;outline:0;font:inherit;padding:14px 16px 14px 0;min-width:0;background:transparent}
+.puces{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.puces button{border:2px solid var(--encre);background:var(--alu);border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px;cursor:pointer}
+.puces button:hover{background:var(--encre);color:#fff}
+.verdict{margin-top:20px;min-height:84px;border-radius:14px;padding:16px 18px;background:var(--alu);font-weight:700;transition:background .2s}
+.verdict.ok{background:#e3f7e7}.verdict.non{background:#ffe4e2}
+.verdict b{font-family:var(--disp);display:block;font-size:18px;margin-bottom:4px}
+
+/* processus sombre */
+.sombre{background:var(--nuit);color:#f3eeea;overflow:hidden}
+.sombre .eb{color:#ff4d45}.sombre .eb::before{background:#ff4d45;box-shadow:0 0 0 4px rgba(255,77,69,.25)}
+.sombre .sous{color:#bfb6b2}
+.convoyeur{position:relative;margin-top:60px}
+.rail{position:absolute;left:0;right:0;top:46px;height:8px;border-radius:8px;background:repeating-linear-gradient(90deg,#3a3335 0 18px,#2a2426 18px 24px)}
+.rail .progres{position:absolute;left:0;top:0;bottom:0;width:calc(var(--k,0)*100%);background:linear-gradient(90deg,var(--rouge),var(--chaud));border-radius:8px;box-shadow:0 0 18px rgba(255,80,20,.6)}
+.piece{position:absolute;top:22px;left:calc(var(--k,0)*(100% - 56px));width:56px;height:56px;transition:left .1s linear}
+.piece svg{width:100%;height:100%;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5))}
+.etapes{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;padding-top:110px}
+.etape{background:var(--nuit-2);border-radius:18px;padding:22px;border:1px solid #3a3335;transition:border-color .3s,transform .3s}
+.etape.on{border-color:var(--rouge);transform:translateY(-6px)}
+.etape .n{font-family:var(--disp);font-weight:900;font-size:40px;color:#4a4144;transition:color .3s}
+.etape.on .n{color:var(--rouge)}
+.etape h3{font-size:17px;margin-top:8px;color:#fff}
+.etape p{font-size:14px;color:#bfb6b2;margin-top:8px}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:220px;gap:16px;margin-top:44px}
+.tuile{position:relative;border-radius:20px;overflow:hidden;cursor:zoom-in;border:2px solid var(--encre)}
+.tuile img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tuile:hover img{transform:scale(1.05)}
+.tuile figcaption{position:absolute;left:12px;bottom:12px;background:#fff;border:2px solid var(--encre);border-radius:999px;padding:5px 12px;font-weight:800;font-size:13px}
+.t1{grid-column:span 3;grid-row:span 2}.t2{grid-column:span 3}.t3{grid-column:span 3}.t4{grid-column:span 2}.t5{grid-column:span 2}.t6{grid-column:span 2}
+#lb{position:fixed;inset:0;background:rgba(15,12,13,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:30px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-height:88vh;border-radius:14px}
+
+/* histoire règle */
+.histoire{background:#fff}
+.regle{margin-top:50px;position:relative;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x mandatory}
+.regle-in{display:flex;gap:0;min-width:1100px;position:relative;padding-top:40px}
+.regle-in::before{content:"";position:absolute;left:0;right:0;top:0;height:30px;background:
+ repeating-linear-gradient(90deg,var(--encre) 0 2px,transparent 2px 20px) top/100% 30px no-repeat,
+ repeating-linear-gradient(90deg,var(--encre) 0 1px,transparent 1px 5px) top/100% 12px no-repeat;
+ border-top:3px solid var(--encre)}
+.an{flex:1;padding:0 18px 0 16px;border-left:3px solid var(--encre);scroll-snap-align:start}
+.an .y{font-family:var(--disp);font-weight:900;font-size:34px;color:var(--rouge)}
+.an h3{font-size:16px;margin:6px 0 8px}
+.an p{font-size:14px;color:var(--encre-2)}
+.an .mesure{display:inline-block;margin-top:10px;font-weight:800;font-size:12px;background:var(--acier);padding:3px 9px;border-radius:99px}
+
+/* carrières */
+.carriere{background:var(--rouge);color:#fff;overflow:hidden}
+.carriere .eb{color:#fff}.carriere .eb::before{background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.25)}
+.carriere .sous{color:#ffe1df}
+.c-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.postes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.postes span{background:#fff;color:var(--encre);border:2px solid var(--encre);border-radius:999px;padding:10px 16px;font-weight:800;box-shadow:3px 3px 0 var(--encre);transition:transform .2s}
+.postes span:hover{transform:rotate(-4deg) scale(1.06)}
+.carriere .btn-b{color:var(--encre);margin-top:30px;border-color:var(--encre)}
+.carte-photo{position:relative}
+.carte-photo img{border-radius:22px;border:3px solid var(--encre);aspect-ratio:4/3;object-fit:cover;width:100%;transform:rotate(2deg)}
+.bulle{position:absolute;right:-10px;top:-24px;background:#fff;color:var(--encre);border:2px solid var(--encre);border-radius:20px 20px 20px 4px;padding:14px 18px;font-weight:800;max-width:260px;transform:rotate(-3deg);box-shadow:4px 4px 0 var(--encre)}
+
+/* faq */
+.faq-l{margin-top:40px;display:grid;gap:12px;max-width:880px}
+details{background:#fff;border:2px solid var(--encre);border-radius:16px;padding:18px 22px}
+details[open]{box-shadow:4px 4px 0 var(--encre)}
+summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::after{content:"+";font-family:var(--disp);color:var(--rouge);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--encre-2)}
+
+/* contact */
+.contact{background:var(--nuit);color:#f3eeea}
+.contact .eb{color:#ff4d45}.contact .eb::before{background:#ff4d45}
+.ct-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;margin-top:40px}
+.coord{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.coord a,.coord div{background:var(--nuit-2);border:1px solid #3a3335;border-radius:18px;padding:22px;text-decoration:none;transition:border-color .2s,transform .2s}
+.coord a:hover{border-color:var(--rouge);transform:translateY(-3px)}
+.coord small{display:block;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a99f9b;margin-bottom:6px}
+.coord strong{font-family:var(--disp);font-size:15px;font-weight:700;line-height:1.3}
+.envoi{align-self:start;background:#fff;color:var(--encre);border-radius:22px;padding:30px;border:2px solid var(--encre)}
+.envoi h3{font-size:24px}
+.envoi ol{margin:16px 0 0 20px;display:grid;gap:10px}
+.envoi .btn{margin-top:22px}
+.carte{margin-top:16px;border-radius:18px;overflow:hidden;border:1px solid #3a3335;height:240px;background:var(--nuit-2)}
+.carte iframe{width:100%;height:100%;border:0;filter:grayscale(.3) contrast(1.05)}
+footer{background:#0f0d0e;color:#8e8589;padding:36px 0 110px;font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:#fff}
+.mbar{display:none}
+
+@media (max-width:980px){
+  nav ul{display:none}
+  nav .btn{margin-left:auto}
+  .tole{padding:48px 24px 36px}
+  .hero-grid,.menu-grid,.testeur .w,.c-grid,.ct-grid{grid-template-columns:1fr}
+  .photo-hero{max-width:420px}
+  .posts{grid-template-columns:1fr}
+  .etapes{grid-template-columns:1fr 1fr}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .t1{grid-column:span 2;grid-row:span 2}.t2,.t3{grid-column:span 2}.t4,.t5,.t6{grid-column:span 1}
+  .t6{grid-column:span 2}
+  .coord{grid-template-columns:1fr}
+  .plat{position:static}
+  section{padding:80px 0}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--encre);border-radius:999px;padding:6px;gap:6px}
+  .mbar a{flex:1;text-align:center;color:#fff;text-decoration:none;font-weight:800;font-size:14px;padding:12px 6px;border-radius:999px}
+  .mbar a:first-child{background:var(--rouge)}
+}
+@media (prefers-reduced-motion:reduce){.rv{transform:none}.laser{display:none}.hero h1 .coupe{clip-path:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="w">
+    <a class="logo" href="#haut" aria-label="LB Laser, accueil"><img src="images/logo-blanc.png" alt="LB Laser"></a>
+    <ul>
+      <li><a href="#fil">L’actu</a></li>
+      <li><a href="#menu">Services</a></li>
+      <li><a href="#processus">Processus</a></li>
+      <li><a href="#histoire">Histoire</a></li>
+      <li><a href="#carrieres">Carrières</a></li>
+    </ul>
+    <a class="btn btn-r" href="#contact">Envoyer mes plans</a>
+  </div>
+</nav>
+
+<header class="hero" id="haut">
+  <div class="w">
+    <div class="tole" id="tole">
+      <i class="vis v1"></i><i class="vis v2"></i><i class="vis v3"></i><i class="vis v4"></i>
+      <canvas id="etincelles"></canvas>
+      <div class="hero-grid">
+        <div>
+          <span class="eb">Lévis · découpe et transforme le métal depuis 2015</span>
+          <div class="titre-zone" id="titre">
+            <h1><span class="fant">On coupe le métal au poil. Pas les coins ronds.</span>
+              <span class="coupe" aria-hidden="true">On coupe le métal au poil. Pas les <span class="r">coins ronds.</span></span>
+            </h1>
+            <div class="laser" id="laser"><div class="tete"></div><div class="faisceau"></div></div>
+          </div>
+          <p class="sous">Découpe laser, pliage, soudure, usinage, assemblage, finition et livraison. Vingt-cinq personnes à Lévis qui prennent vos pièces très au sérieux. Le reste, un peu moins.</p>
+          <div class="ctas">
+            <a class="btn btn-r" href="#contact">Demander une soumission →</a>
+            <a class="btn btn-b" href="#fil">Voir ce qui se passe à l’usine</a>
+          </div>
+          <p class="astuce"><b>Essayez :</b> cliquez n’importe où sur la tôle.</p>
+        </div>
+        <div class="photo-hero">
+          <img src="images/laser-etincelles.jpg" alt="Tête de découpe laser en action sur une tôle, gerbe d’étincelles">
+          <div class="etiq"><b>Ça, c’est vrai</b>La découpeuse laser de l’usine, en plein travail.</div>
+        </div>
+      </div>
+    </div>
+    <div class="collants">
+      <div class="collant r rv"><strong>5,0 ★</strong><span>sur Google</span></div>
+      <div class="collant rv"><strong>10 M+</strong><span>pièces produites</span></div>
+      <div class="collant j rv"><strong>300+</strong><span>clients</span></div>
+      <div class="collant rv"><strong>2015</strong><span>trois employés au départ</span></div>
+      <div class="collant r rv"><strong>25</strong><span>personnes aujourd’hui</span></div>
+    </div>
+    <p class="source">Note Google : fiche LB Laser inc (8 avis). Autres chiffres : déclarés par LB Laser sur lblaser.ca.</p>
+  </div>
+</header>
+
+<section class="fil" id="fil">
+  <div class="w">
+    <div class="fil-tete rv">
+      <div>
+        <span class="eb">Le fil de l’usine</span>
+        <h2>On suit l’actu.<br>Au millimètre.</h2>
+        <p class="sous">Sur Instagram et Facebook, LB Laser commente l’actualité à sa façon. Le site devient la vitrine de cet humour : les dernières publications s’affichent ici, toutes seules.</p>
+      </div>
+      <a class="btn btn-b" href="https://www.facebook.com/lblaserinc/" target="_blank" rel="noopener">Suivre sur Facebook ›</a>
+    </div>
+    <div class="posts">
+      <article class="post rv">
+        <div class="post-h"><i class="av" style="background-image:url(images/logo-blanc.png)"></i><div>lb_laser_inc<small>Facebook · 15 déc. 2026</small></div></div>
+        <div class="vis-post"><img src="images/decoupe-plaque-2015.jpg" alt="Plaque gravée au laser : découpe et transforme le métal depuis 2015"></div>
+        <div class="post-b">Aluminium 6061 T6, 25 mm. La découpeuse n’a même pas soupiré.<span class="tag">#vraiepublication</span></div>
+      </article>
+      <article class="post rv">
+        <div class="post-h"><i class="av" style="background-image:url(images/logo-blanc.png)"></i><div>lb_laser_inc<small>Instagram · actu municipale</small></div></div>
+        <div class="vis-post kd"><div class="boite">K.D.<i>édition économies</i></div>
+          <div class="memebox"><span>La mairesse mange du KD</span><span>Nous, on imbrique vos pièces</span></div></div>
+        <div class="post-b">Pour économiser, on ne coupe pas dans le souper : on optimise l’imbrication pour perdre le moins de tôle possible.<span class="tag">#budget</span></div>
+      </article>
+      <article class="post rv">
+        <div class="post-h"><i class="av" style="background-image:url(images/logo-blanc.png)"></i><div>lb_laser_inc<small>Instagram · jeux vidéo</small></div></div>
+        <div class="vis-post gta"><div class="six">VI</div>
+          <div class="memebox"><span>GTA 6 est sorti</span><span>Nos plieuses ne prennent pas congé</span></div></div>
+        <div class="post-b">Quarts de soir inclus. Vous jouez, on plie. Tout le monde est content.<span class="tag">#gta6</span></div>
+      </article>
+    </div>
+    <p class="note-fil rv">Maquette : la première carte reprend leur publication Facebook du 15 décembre ; les deux autres illustrent le ton de leurs sujets d’actualité. En ligne, le fil Instagram s’affiche automatiquement.</p>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="w">
+    <span class="eb rv">Le menu de l’usine</span>
+    <h2 class="rv">De l’idée à la palette.<br>Sous le même toit.</h2>
+    <p class="sous rv">Transformation de métal en feuille pour les manufacturiers, du prototype à la production en série. Choisissez un plat.</p>
+    <div class="menu-grid">
+      <div class="choix" role="tablist" id="choix"></div>
+      <div class="plat rv" id="plat">
+        <div class="img" id="platImg"><span class="pastille" id="platPast"></span></div>
+        <div class="txt">
+          <h3 id="platT"></h3>
+          <p id="platP"></p>
+          <div class="blague" id="platB"></div>
+          <a class="btn btn-r" href="#contact">Soumission pour ce service →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="testeur" id="fichiers">
+  <div class="w">
+    <div class="rv">
+      <span class="eb">Le testeur de fichiers</span>
+      <h2>Votre fichier, on le mange-tu&nbsp;?</h2>
+      <p class="sous" style="color:var(--encre)">Des fichiers bien organisés accélèrent la soumission et la mise en production. Chaque pièce doit être accompagnée d’un PDF pour validation.</p>
+    </div>
+    <div class="boite-test rv">
+      <label for="ext">Tapez l’extension de votre fichier</label>
+      <div class="champ"><span>plan.</span><input id="ext" placeholder="dxf" maxlength="8" autocomplete="off"></div>
+      <div class="puces" id="puces"></div>
+      <div class="verdict" id="verdict"><b>En attente de votre fichier</b>dxf, dwg, step, sldprt, pdf, ai, eps, svg : tout ça passe.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sombre" id="processus">
+  <div class="w">
+    <span class="eb rv">Processus de commande</span>
+    <h2 class="rv">Cinq étapes.<br>Zéro surprise.</h2>
+    <p class="sous rv">Faites défiler : votre pièce avance sur le convoyeur.</p>
+    <div class="convoyeur" id="convoyeur">
+      <div class="rail"><div class="progres"></div></div>
+      <div class="piece"><svg viewBox="0 0 56 56"><path d="M6 10h44v12H34v24H22V22H6z" fill="#cfd2d6" stroke="#fff" stroke-width="1.5"/><circle cx="28" cy="16" r="3" fill="#1b1715"/><circle cx="28" cy="38" r="3" fill="#1b1715"/></svg></div>
+      <div class="etapes">
+        <div class="etape"><div class="n">01</div><h3>Soumission et analyse</h3><p>On lit vos plans comme d’autres lisent un roman. Avec plus d’attention.</p></div>
+        <div class="etape"><div class="n">02</div><h3>Optimisation et validation</h3><p>Validation technique avant la première étincelle.</p></div>
+        <div class="etape"><div class="n">03</div><h3>Production et contrôle qualité</h3><p>Découpe, pliage, usinage. Puis on mesure. Puis on remesure.</p></div>
+        <div class="etape"><div class="n">04</div><h3>Assemblage, finition, peinture</h3><p>Poudre, liquide ou galvanisation, selon ce que la pièce doit endurer.</p></div>
+        <div class="etape"><div class="n">05</div><h3>Livraison</h3><p>Québec et Chaudière-Appalaches. Rapide, fiable, sans détour.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="atelier">
+  <div class="w">
+    <span class="eb rv">L’atelier</span>
+    <h2 class="rv">Des vraies photos.<br>Du vrai métal.</h2>
+    <div class="bento">
+      <figure class="tuile t1 rv"><img src="images/production.jpg" alt="Palettes de panneaux d’aluminium ajourés prêts à livrer"><figcaption>Production en série</figcaption></figure>
+      <figure class="tuile t2 rv"><img src="images/soudure.jpg" alt="Soudure d’un tube carré sur une table perforée"><figcaption>Soudure</figcaption></figure>
+      <figure class="tuile t3 rv"><img src="images/pliage.jpg" alt="Pliage d’une pièce sur presse plieuse numérique"><figcaption>Pliage</figcaption></figure>
+      <figure class="tuile t4 rv"><img src="images/assemblage.jpg" alt="Boîtier en acier assemblé sur la table de soudure"><figcaption>Assemblage</figcaption></figure>
+      <figure class="tuile t5 rv"><img src="images/sablage.jpg" alt="Sablage d’une tôle à la main"><figcaption>Finition</figcaption></figure>
+      <figure class="tuile t6 rv"><img src="images/decoupe-plaque-2015.jpg" alt="Gravure laser de la plaque LB Laser depuis 2015"><figcaption>Découpe laser</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="histoire" id="histoire">
+  <div class="w">
+    <span class="eb rv">Notre histoire, mesurée</span>
+    <h2 class="rv">De trois employés<br>à vingt-cinq.</h2>
+    <p class="sous rv">Une croissance continue depuis 2015, à coups d’agrandissements et de machines. Glissez la règle.</p>
+    <div class="regle rv">
+      <div class="regle-in">
+        <div class="an"><div class="y">2015</div><h3>Fondation</h3><p>Trois employés. L’achat d’une découpeuse numérique oriente l’entreprise vers la découpe laser de précision.</p><span class="mesure">3 personnes</span></div>
+        <div class="an"><div class="y">2016</div><h3>Premier agrandissement</h3><p>Une presse plieuse de grande capacité, quatre nouveaux employés et un quart de soir.</p><span class="mesure">+5 000 pi²</span></div>
+        <div class="an"><div class="y">2017</div><h3>Automatisation</h3><p>Investissement d’un million de dollars, laser avec cellule de chargement robotisée et nouvelle plieuse.</p><span class="mesure">12 personnes</span></div>
+        <div class="an"><div class="y">2019</div><h3>Expansion majeure</h3><p>Troisième unité de découpe, deux plieuses numériques et création du département de soudure.</p><span class="mesure">+15 000 pi²</span></div>
+        <div class="an"><div class="y">2021</div><h3>Conception</h3><p>Ajout d’un département de conception : un service intégré, de l’idée à la livraison.</p><span class="mesure">service complet</span></div>
+        <div class="an"><div class="y">Auj.</div><h3>Toujours en croissance</h3><p>Vingt-cinq personnes à temps plein, sur plusieurs quarts de travail.</p><span class="mesure">25 personnes</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="carriere" id="carrieres">
+  <div class="w c-grid">
+    <div class="rv">
+      <span class="eb">Carrières</span>
+      <h2>Viens faire des étincelles avec nous.</h2>
+      <p class="sous">Une équipe qui grandit, des machines à la fine pointe et des projets variés. Et un fil Instagram dont tu pourrais devenir la vedette.</p>
+      <div class="postes"><span>Opérateur</span><span>Programmeur</span><span>Soudeur</span><span>Technicien</span><span>Journalier</span><span>Toute expertise en métal en feuille</span></div>
+      <a class="btn btn-b" href="mailto:info@lblaser.ca?subject=Candidature%20spontan%C3%A9e">Envoyer ma candidature →</a>
+    </div>
+    <div class="carte-photo rv">
+      <img src="images/soudure.jpg" alt="Soudeur de l’équipe LB Laser au travail">
+      <div class="bulle">Plusieurs quarts de travail. Choisis celui qui te ressemble.</div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="w">
+    <span class="eb rv">Questions fréquentes</span>
+    <h2 class="rv">Les vraies questions.</h2>
+    <div class="faq-l">
+      <details class="rv"><summary>Quels fichiers acceptez-vous pour la coupe&nbsp;?</summary><p>dxf, dwg, step, sldprt, pdf, ai, eps et svg. Chaque pièce doit être accompagnée d’un PDF pour validation.</p></details>
+      <details class="rv"><summary>Je n’ai pas de plans. Vous pouvez m’aider&nbsp;?</summary><p>Oui, le département de conception transforme vos idées en pièces prêtes à fabriquer. Des frais de conception s’appliquent si le fichier de coupe n’est pas prêt et conforme pour la production.</p></details>
+      <details class="rv"><summary>Faites-vous du prototype ou seulement de la série&nbsp;?</summary><p>Les deux : du prototype à la production en série, avec des pièces précises et répétables.</p></details>
+      <details class="rv"><summary>Quelles finitions offrez-vous&nbsp;?</summary><p>Revêtement en poudre, peinture liquide ou galvanisation, pour un produit prêt à l’utilisation ou à l’assemblage.</p></details>
+      <details class="rv"><summary>Livrez-vous&nbsp;?</summary><p>Oui, dans les régions de Québec et de Chaudière-Appalaches.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="w">
+    <span class="eb rv">Nouveau projet&nbsp;?</span>
+    <h2 class="rv">Envoyez vos plans.<br>On s’occupe du reste.</h2>
+    <div class="ct-grid">
+      <div class="rv">
+        <div class="coord">
+          <a href="https://www.google.com/maps/search/?api=1&query=LB+Laser+425+3e+Avenue+L%C3%A9vis+QC" target="_blank" rel="noopener"><small>Usine</small><strong>425, 3e Avenue, local 300<br>Lévis (Québec) G6W 5M6</strong></a>
+          <a href="tel:+14188343013"><small>Téléphone</small><strong>418 834-3013</strong></a>
+          <a href="mailto:info@lblaser.ca"><small>Courriel</small><strong>info@lblaser.ca</strong></a>
+          <div><small>Heures</small><strong>À jour sur la fiche Google</strong></div>
+        </div>
+        <div class="carte"><iframe title="Carte de LB Laser à Lévis" loading="lazy" src="https://www.google.com/maps?q=425+3e+Avenue+L%C3%A9vis+QC+G6W+5M6&output=embed"></iframe></div>
+      </div>
+      <div class="envoi rv">
+        <h3>Pour une soumission rapide</h3>
+        <ol>
+          <li>Votre fichier de coupe (dxf, dwg, step…).</li>
+          <li>Un PDF par pièce, pour validation.</li>
+          <li>Matériau, épaisseur et quantité.</li>
+          <li>Finition voulue et date de livraison souhaitée.</li>
+        </ol>
+        <a class="btn btn-r" href="mailto:info@lblaser.ca?subject=Demande%20de%20soumission">Envoyer à info@lblaser.ca →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <span>© 2026 LB Laser inc. · Lévis, Québec</span>
+    <span><a href="https://www.facebook.com/lblaserinc/" target="_blank" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/lb_laser_inc/" target="_blank" rel="noopener">Instagram</a></span>
+    <span>Proposition de site web par Dimas Studio</span>
+  </div>
+</footer>
+
+<div class="mbar"><a href="tel:+14188343013">Appeler</a><a href="https://www.google.com/maps/search/?api=1&query=LB+Laser+L%C3%A9vis" target="_blank" rel="noopener">Itinéraire</a><a href="mailto:info@lblaser.ca">Plans</a></div>
+<div id="lb"><img alt=""></div>
+
+<script>
+const IMG={
+  laser:'images/laser-etincelles.jpg', plaque:'images/decoupe-plaque-2015.jpg', pliage:'images/pliage.jpg',
+  soudure:'images/soudure.jpg', assemblage:'images/assemblage.jpg', sablage:'images/sablage.jpg', production:'images/production.jpg'
+};
+const reduit=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* révélations */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+/* étincelles */
+const cv=document.getElementById('etincelles'),cx=cv.getContext('2d'),tole=document.getElementById('tole');
+let parts=[];
+function taille(){const r=tole.getBoundingClientRect();cv.width=r.width*devicePixelRatio;cv.height=r.height*devicePixelRatio;cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}
+taille();addEventListener('resize',taille);
+function gerbe(x,y,n){for(let i=0;i<n;i++){const a=Math.PI*(.15+Math.random()*.7),v=2+Math.random()*6;parts.push({x,y,vx:Math.cos(a)*v*(Math.random()<.5?-1:1),vy:-Math.sin(a)*v*.6+Math.random()*2,l:1})}}
+(function boucle(){cx.clearRect(0,0,cv.width,cv.height);parts=parts.filter(p=>p.l>0);for(const p of parts){p.vy+=.25;p.x+=p.vx;p.y+=p.vy;p.l-=.022;cx.strokeStyle=`rgba(255,${150+Math.random()*90|0},40,${p.l})`;cx.lineWidth=2;cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(p.x-p.vx*1.6,p.y-p.vy*1.6);cx.stroke()}requestAnimationFrame(boucle)})();
+
+/* laser qui découpe le titre */
+const titre=document.getElementById('titre'),laser=document.getElementById('laser');
+function decoupe(){
+  if(reduit){titre.style.setProperty('--p',100);laser.style.setProperty('--on',0);return}
+  const t0=performance.now(),D=2600;
+  setTimeout(()=>{titre.style.setProperty('--p',100);laser.style.setProperty('--on',0)},D+900);
+  (function pas(t){const k=Math.min(1,(t-t0)/D),p=k*100;titre.style.setProperty('--p',p);
+    const tr=tole.getBoundingClientRect(),hr=titre.getBoundingClientRect();
+    if(k<1){gerbe(hr.left-tr.left+hr.width*k,hr.top-tr.top+hr.height*(.3+Math.random()*.6),3);requestAnimationFrame(pas)}
+    else setTimeout(()=>laser.style.setProperty('--on',0),300)})(t0);
+}
+setTimeout(decoupe,400);
+tole.addEventListener('click',e=>{if(e.target.closest('a,button'))return;const r=tole.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;gerbe(x,y,26);const b=document.createElement('i');b.className='brule';b.style.left=(x-5)+'px';b.style.top=(y-5)+'px';tole.appendChild(b);if(tole.querySelectorAll('.brule').length>40)tole.querySelector('.brule').remove()});
+
+/* menu de l'usine */
+const SERV=[
+ ['Conception','2021','plaque','Transformer vos idées en solutions prêtes pour la fabrication. Le département existe depuis 2021.','Vous avez un croquis sur un napperon ? On a déjà vu pire. On en fait un fichier de coupe.'],
+ ['Découpe laser','depuis 2015','laser','Précision millimétrique et tolérances strictes, avec chargement robotisé sur une des découpeuses.','Aluminium 6061 T6 de 25 mm cette semaine. Le laser a demandé : c’est tout ?'],
+ ['Pliage','2016','pliage','Des pièces précises et répétables, du prototype à la production en série, sur plieuses numériques.','On plie le métal. Les règles de l’art, jamais.'],
+ ['Machinage','précision','assemblage','Usinage de précision pour les pièces complexes.','Les trous sont à la bonne place. Toujours. On vérifie deux fois.'],
+ ['Soudure','2019','soudure','Soudure de qualité structurale pour des assemblages robustes. Département créé en 2019.','Des cordons tellement propres qu’on pourrait les mettre sur Instagram. D’ailleurs, on le fait.'],
+ ['Assemblage','clé en main','assemblage','On assemble vos composantes pour vous livrer un produit complet, prêt pour l’étape suivante.','Comme un meuble en kit, mais il ne reste jamais de vis en trop.'],
+ ['Finition','3 options','sablage','Revêtement en poudre, peinture liquide ou galvanisation : prêt à l’utilisation ou à l’assemblage.','Le look compte. Même pour un support de convoyeur.'],
+ ['Livraison','Québec et Chaudière-Appalaches','production','Livraison rapide et fiable dans les régions de Québec et Chaudière-Appalaches.','Le pont de Québec, on le connaît par cœur.']
+];
+const choix=document.getElementById('choix');
+SERV.forEach((s,i)=>{const b=document.createElement('button');b.role='tab';b.innerHTML=`<span class="no">${String(i+1).padStart(2,'0')}</span>${s[0]}<span class="pr">${s[1]}</span>`;b.onclick=()=>montre(i);choix.appendChild(b)});
+function montre(i){const s=SERV[i];[...choix.children].forEach((b,j)=>b.setAttribute('aria-selected',i===j));
+  document.getElementById('platImg').style.backgroundImage=`url(${IMG[s[2]]})`;document.getElementById('platPast').textContent=s[1];
+  document.getElementById('platT').textContent=s[0];document.getElementById('platP').textContent=s[3];document.getElementById('platB').textContent=s[4]}
+montre(1);
+
+/* testeur */
+const OK=['dxf','dwg','step','stp','sldprt','pdf','ai','eps','svg'],ext=document.getElementById('ext'),ver=document.getElementById('verdict');
+const DROLE={jpg:'Une photo de votre pièce ? Belle tentative. On a besoin d’un vrai fichier de coupe, ou de notre département de conception.',png:'Même réponse que pour le jpg : joli, mais le laser ne lit pas les pixels.',docx:'Un document Word… On respecte. Mais le laser, lui, ne lit pas les romans.',xlsx:'Un tableur ? Parfait pour les quantités. Joignez aussi le plan.',napperon:'Le croquis sur napperon, c’est le département de conception. Des frais s’appliquent, mais on adore ça.'};
+['dxf','step','pdf','jpg','docx','napperon'].forEach(x=>{const b=document.createElement('button');b.textContent='.'+x;b.onclick=()=>{ext.value=x;juge()};document.getElementById('puces').appendChild(b)});
+function juge(){const v=ext.value.trim().toLowerCase().replace(/^\./,'');if(!v){ver.className='verdict';ver.innerHTML='<b>En attente de votre fichier</b>dxf, dwg, step, sldprt, pdf, ai, eps, svg : tout ça passe.';return}
+  if(OK.includes(v)){ver.className='verdict ok';ver.innerHTML=`<b>.${v} : on mange ça.</b>Ajoutez un PDF par pièce pour la validation, et c’est parti.`}
+  else{ver.className='verdict non';ver.innerHTML=`<b>.${v.replace(/[<>&]/g,'')} : hmm.</b>${DROLE[v]||'Pas un fichier de coupe. Notre département de conception peut le préparer, des frais de conception s’appliquent.'}`}}
+ext.addEventListener('input',juge);
+
+/* convoyeur */
+const conv=document.getElementById('convoyeur'),et=conv.querySelectorAll('.etape');
+function avance(){const r=conv.getBoundingClientRect(),h=innerHeight;let k=(h*.85-r.top)/(r.height+h*.25);k=Math.max(0,Math.min(1,k));conv.style.setProperty('--k',k);et.forEach((e,i)=>e.classList.toggle('on',k>=i/5+.02))}
+addEventListener('scroll',avance,{passive:true});avance();
+
+/* zoom */
+const lb=document.getElementById('lb');
+document.querySelectorAll('.tuile').forEach(t=>t.onclick=()=>{lb.querySelector('img').src=t.querySelector('img').src;lb.classList.add('on')});
+lb.onclick=()=>lb.classList.remove('on');
+</script>
+</body>
+</html>
