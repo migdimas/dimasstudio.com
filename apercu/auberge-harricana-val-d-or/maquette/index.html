@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Auberge Harricana · Auberge en bois rond au bord du lac Lemoyne, Val-d’Or</title>
+<meta name="description" content="Auberge en bois rond au bord du lac Lemoyne, à Val-d’Or : 17 chambres, 2 suites, salle de réception de 150 places, salles de réunion. Location pour groupes et événements : réunions, mariages, lacs-à-l’épaule.">
+<link rel="icon" href="images/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "name": "Auberge Harricana",
+  "url": "https://aubergeharricana.ca/",
+  "telephone": "+1-819-825-5501",
+  "email": "info@aubergeharricana.com",
+  "image": "images/hero-coucher-lac.jpg",
+  "description": "Entreprise récréotouristique en bordure du lac Lemoyne. Location sur une base événementielle et de groupe : réunions d’affaires, réunions de famille, mariages, conférences et lacs-à-l’épaule.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1, chemin des Scouts",
+    "addressLocality": "Val-d’Or",
+    "addressRegion": "QC",
+    "postalCode": "J9P 7A8",
+    "addressCountry": "CA"
+  },
+  "numberOfRooms": 19,
+  "amenityFeature": [
+    {"@type": "LocationFeatureSpecification", "name": "Salle de réception de 150 places assises", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Internet gratuit", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Salon avec foyer", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "Bar", "value": true}
+  ]
+}
+</script>
+<style>
+:root{
+  --paper:#f7f3ec;      /* écorce de bouleau */
+  --paper-2:#efe8dc;
+  --white:#fffdf9;
+  --ink:#1b1a17;        /* noir du logo */
+  --ink-2:#55524b;
+  --ink-3:#8a857b;
+  --line:#ddd4c4;
+  --wood:#a4581c;       /* bois rond au soleil couchant */
+  --wood-d:#83440f;
+  --lake:#26404c;       /* eau du lac Lemoyne */
+  --lake-2:#3d5b69;
+  --serif:"Young Serif", Georgia, serif;
+  --sans:"Figtree", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:var(--paper);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+
+/* Bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+.dimas a{color:#fff;opacity:.85;text-decoration:underline;text-underline-offset:2px;flex:none}
+
+/* Navigation */
+.nav{position:absolute;top:32px;left:0;right:0;z-index:20;color:#fff}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;flex-direction:column;line-height:1.05;text-decoration:none}
+.brand b{font-family:var(--serif);font-weight:400;font-size:22px;letter-spacing:.01em}
+.brand small{font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.8;margin-top:4px}
+.nav ul{list-style:none;display:flex;gap:28px;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;opacity:.9}
+.nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.pill{display:inline-flex;align-items:center;gap:8px;border-radius:980px;padding:13px 24px;font-weight:600;font-size:15px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,background .2s}
+.pill:hover{transform:translateY(-1px)}
+.pill-wood{background:var(--wood);color:#fff}
+.pill-wood:hover{background:var(--wood-d)}
+.pill-glass{background:rgba(255,255,255,.16);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.35)}
+.pill-line{border:1px solid var(--ink);color:var(--ink);background:transparent}
+.nav .pill{padding:10px 18px;font-size:14px}
+
+/* Héros plein cadre */
+.hero{position:relative;height:min(92vh,880px);min-height:620px;color:#fff;overflow:hidden;background:#2a1d12}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,6,.45) 0%,rgba(10,8,6,0) 22%,rgba(10,8,6,0) 45%,rgba(10,8,6,.72) 100%)}
+.hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:64px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase}
+.hero .eyebrow{color:#ffd9a8}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,6.2vw,84px);line-height:1.04;letter-spacing:-.015em;max-width:15ch;margin:14px 0 18px}
+.hero p.lead{text-shadow:0 1px 12px rgba(0,0,0,.55);font-size:clamp(17px,1.5vw,20px);max-width:54ch;color:rgba(255,255,255,.9)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.hero .credit{position:absolute;right:24px;bottom:22px;z-index:2;font-size:12px;color:rgba(255,255,255,.7)}
+
+/* Sections */
+section{padding:110px 0}
+.kicker{color:var(--wood);font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:14px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.6vw,50px);line-height:1.1;letter-spacing:-.01em}
+h3{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2}
+.muted{color:var(--ink-2)}
+
+/* Accueil / vocation */
+.intro .grid{display:grid;grid-template-columns:1.05fr 1fr;gap:72px;align-items:center}
+.intro p{margin-top:20px;color:var(--ink-2);font-size:18px}
+.note{margin-top:28px;display:flex;gap:14px;align-items:flex-start;padding:18px 20px;background:var(--white);border-left:3px solid var(--wood);border-radius:6px;font-size:16px;color:var(--ink)}
+.intro figure{position:relative}
+.intro figure img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r)}
+.intro figcaption,.cap{font-size:13px;color:var(--ink-3);margin-top:10px}
+
+/* Chiffres */
+.chiffres{padding:0 0 110px}
+.chiffres ul{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.chiffres li{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px 20px}
+.chiffres b{display:block;font-family:var(--serif);font-weight:400;font-size:52px;line-height:1;color:var(--lake)}
+.chiffres span{display:block;margin-top:10px;font-size:15px;color:var(--ink-2);line-height:1.35}
+
+/* Bande pleine largeur */
+.band{position:relative;height:640px;overflow:hidden;color:#fff;padding:0}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,12,6,.72) 0%,rgba(18,12,6,.25) 55%,rgba(18,12,6,0) 100%)}
+.band .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center}
+.band h2{max-width:14ch}
+.band p{max-width:44ch;margin-top:18px;font-size:18px;color:rgba(255,255,255,.88)}
+.band .kicker{color:#ffd9a8}
+
+/* Espaces : alternance */
+.espaces{background:var(--white)}
+.espaces .head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+.espaces .head p{max-width:46ch}
+.row{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center;padding:28px 0}
+.row + .row{border-top:1px solid var(--line);padding-top:56px;margin-top:28px}
+.row.rev{grid-template-columns:1fr 1.25fr}
+.row.rev .media{order:2}
+.media{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.media img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.media .main{aspect-ratio:3/2;grid-row:span 2}
+.row ul{list-style:none;margin-top:20px;display:grid;gap:10px}
+.row li{padding-left:22px;position:relative;color:var(--ink-2)}
+.row li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:2px;background:var(--wood)}
+.row p{margin-top:16px;color:var(--ink-2)}
+
+/* Chambres */
+.chambres{background:var(--lake);color:#f4efe6}
+.chambres .kicker{color:#f0b27a}
+.chambres .grid{display:grid;grid-template-columns:1fr 1.5fr;gap:64px;align-items:start}
+.chambres p{color:rgba(244,239,230,.82);margin-top:18px;font-size:18px}
+.facts{margin-top:30px;display:grid;gap:0;border-top:1px solid rgba(255,255,255,.18)}
+.facts div{display:flex;justify-content:space-between;gap:20px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:16px}
+.facts dt{color:rgba(244,239,230,.7)}
+.facts dd{text-align:right;font-weight:600}
+.photos3{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:12px}
+.photos3 img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:14px}
+.photos3 img:first-child{grid-column:span 2;aspect-ratio:16/8}
+
+/* Traiteur */
+.traiteur .grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.traiteur figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r)}
+.quote{font-family:var(--serif);font-size:clamp(24px,2.4vw,32px);line-height:1.3;margin-top:18px}
+.traiteur p{margin-top:18px;color:var(--ink-2)}
+.chip{display:inline-block;margin-top:24px;padding:8px 14px;border-radius:980px;background:var(--paper-2);font-size:14px;font-weight:600;color:var(--ink)}
+
+/* Pour quelles occasions */
+.occasions{background:var(--paper-2)}
+.occasions .cards{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:var(--white);border-radius:14px;padding:26px 22px;border:1px solid var(--line)}
+.card i{font-style:normal;font-family:var(--serif);color:var(--wood);font-size:15px}
+.card h3{margin-top:10px;font-size:22px}
+.card p{margin-top:8px;font-size:15px;color:var(--ink-2)}
+
+/* Rail */
+.rail-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:32px}
+.rail-btns{display:flex;gap:8px}
+.rail-btns button{width:46px;height:46px;border-radius:50%;border:1px solid var(--ink);background:transparent;font-size:18px;cursor:pointer;color:var(--ink)}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(24px,calc((100vw - 1200px)/2)) 12px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:0 0 360px;scroll-snap-align:start}
+.rail img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.rail figcaption{margin-top:10px;font-size:14px;color:var(--ink-2)}
+
+/* Histoire */
+.histoire{padding-top:40px}
+.timeline{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--ink)}
+.timeline div{padding:22px 24px 0 0}
+.timeline b{font-family:var(--serif);font-weight:400;font-size:40px;color:var(--lake)}
+.timeline p{margin-top:8px;color:var(--ink-2);font-size:16px;max-width:32ch}
+
+/* Contact */
+.contact{background:var(--white)}
+.contact .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.coord{margin-top:28px;display:grid;gap:18px}
+.coord div{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.coord dt{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);padding-top:3px}
+.coord dd a{text-decoration:none;font-weight:600}
+.coord dd a:hover{color:var(--wood)}
+.contact .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+form{background:var(--paper);border-radius:var(--r);padding:34px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form h3{grid-column:1/-1}
+form label{display:grid;gap:6px;font-size:14px;font-weight:600;color:var(--ink)}
+form .full{grid-column:1/-1}
+input,select,textarea{font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:var(--white);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--wood);outline-offset:1px}
+textarea{min-height:110px;resize:vertical}
+form .pill{justify-self:start}
+.merci{grid-column:1/-1;display:none;padding:14px 16px;border-radius:10px;background:#e9f0ea;color:#1f4a2c;font-weight:600}
+
+footer{background:var(--ink);color:rgba(255,255,255,.72);padding:48px 0 40px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{font-family:var(--serif);font-weight:400;color:#fff;font-size:20px}
+
+.mbar{display:none}
+
+/* Mobile */
+@media (max-width:1000px){
+  .nav ul{display:none}
+  .intro .grid,.chambres .grid,.traiteur .grid,.contact .grid{grid-template-columns:1fr;gap:40px}
+  .row,.row.rev{grid-template-columns:1fr;gap:28px}
+  .row.rev .media{order:0}
+  .chiffres ul{grid-template-columns:repeat(3,1fr)}
+  .occasions .cards{grid-template-columns:repeat(2,1fr)}
+  .espaces .head{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:640px){
+  body{font-size:16px;padding-bottom:72px}
+  .wrap{width:calc(100% - 40px)}
+  section{padding:72px 0}
+  .chiffres{padding:0 0 72px}
+  .nav .wrap{height:64px}
+  .brand b{font-size:19px}
+  .hero{min-height:600px;height:86vh}
+  .hero .wrap{padding-bottom:40px}
+  .hero .credit{display:none}
+  .hero::after{background:linear-gradient(180deg,rgba(10,8,6,.5) 0%,rgba(10,8,6,.15) 25%,rgba(10,8,6,.45) 55%,rgba(10,8,6,.8) 100%)}
+  .hero img{object-position:68% 50%}
+  .hero .eyebrow{font-size:12px;letter-spacing:.14em}
+  .chiffres ul{grid-template-columns:repeat(2,1fr);gap:10px}
+  .chiffres b{font-size:42px}
+  .band{height:520px}
+  .band::after{background:linear-gradient(180deg,rgba(18,12,6,.15) 0%,rgba(18,12,6,.75) 100%)}
+  .band .wrap{justify-content:flex-end;padding-bottom:40px}
+  .occasions .cards{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .timeline div{padding:20px 0;border-bottom:1px solid var(--line)}
+  .rail figure{flex-basis:78vw}
+  .rail-btns{display:none}
+  form{grid-template-columns:1fr;padding:22px}
+  .coord div{grid-template-columns:1fr;gap:4px}
+  .dimas{font-size:11px}
+  .mbar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(27,26,23,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:10px 10px calc(10px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{display:flex;align-items:center;justify-content:center;height:46px;border-radius:980px;color:#fff;text-decoration:none;font-weight:600;font-size:15px;background:rgba(255,255,255,.1)}
+  .mbar a.call{background:var(--wood)}
+  footer{padding-bottom:110px}
+}
+.reveal{opacity:1}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour Auberge Harricana · aperçu non officiel</span><a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=auberge-harricana-val-d-or">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>Auberge Harricana</b><small>Val-d’Or · Québec</small></a>
+    <ul>
+      <li><a href="#auberge">L’auberge</a></li>
+      <li><a href="#espaces">Espaces</a></li>
+      <li><a href="#chambres">Chambres</a></li>
+      <li><a href="#traiteur">Traiteur</a></li>
+      <li><a href="#contact">Nous joindre</a></li>
+    </ul>
+    <a class="pill pill-glass" href="tel:+18198255501">819 825-5501</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Accueil">
+  <img src="images/hero-coucher-lac.jpg" alt="Coucher de soleil sur le lac Lemoyne, vu de l’Auberge Harricana" fetchpriority="high">
+  <div class="wrap">
+    <p class="eyebrow">Lac Lemoyne · Val-d’Or, la porte du Nord</p>
+    <h1>Une auberge en bois rond, au bord du lac.</h1>
+    <p class="lead">Un endroit calme et confortable en pleine nature semi-sauvage, pour vos réunions, vos mariages et vos séjours de groupe. À 10 minutes de l’aéroport de Val-d’Or.</p>
+    <div class="cta">
+      <a class="pill pill-wood" href="#contact">Réserver l’auberge pour votre groupe</a>
+      <a class="pill pill-glass" href="tel:+18198255501">Appeler le 819 825-5501</a>
+    </div>
+  </div>
+  <span class="credit">Coucher de soleil sur le lac Lemoyne</span>
+</section>
+
+<section class="intro" id="auberge">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">L’auberge</p>
+      <h2>Toute l’auberge, rien que pour votre groupe.</h2>
+      <p>L’Auberge Harricana est une entreprise récréotouristique en bordure du lac Lemoyne. Elle offre, en milieu de villégiature, un endroit calme et propice aux réunions d’affaires, aux réunions de famille, aux mariages et à toute occasion qui réunit un groupe : motoneigistes, travailleurs, équipes en lac-à-l’épaule.</p>
+      <p>On loue l’auberge pour ses espaces de réunion, avec ou sans les chambres, pour une soirée, une journée ou plus. Le service est personnalisé, pour que vous vous sentiez chez vous à tout moment du séjour.</p>
+      <div class="note"><span>La location se fait sur une base événementielle et de groupe seulement.</span></div>
+    </div>
+    <figure>
+      <img src="images/auberge-lac.jpg" alt="L’Auberge Harricana en bois rond vue du lac Lemoyne" loading="lazy">
+      <figcaption>L’auberge vue du lac Lemoyne, entre les bouleaux et les épinettes.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="chiffres" aria-label="L’auberge en chiffres">
+  <div class="wrap">
+    <ul>
+      <li><b>17</b><span>chambres, chacune avec sa salle de bain</span></li>
+      <li><b>2</b><span>suites au deuxième étage, vue sur le lac</span></li>
+      <li><b>150</b><span>places assises dans la salle de réception</span></li>
+      <li><b>3</b><span>salons, dont un avec foyer</span></li>
+      <li><b>2</b><span>salles de réunion</span></li>
+      <li><b>10</b><span>minutes de l’aéroport de Val-d’Or</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" aria-label="L’intérieur en bois rond">
+  <img src="images/piano.jpg" alt="Piano à queue dans la grande salle en bois rond de l’auberge" loading="lazy">
+  <div class="wrap">
+    <p class="kicker">À l’intérieur</p>
+    <h2>Des billes de bois rond, un piano, des fenêtres sur le lac.</h2>
+    <p>Plafonds cathédrale, mezzanine, foyer de pierre : l’auberge a été construite pour recevoir, à la chaleur du bois.</p>
+  </div>
+</section>
+
+<section class="espaces" id="espaces">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <p class="kicker">Location de l’auberge</p>
+        <h2>Des espaces pour chaque moment de l’événement.</h2>
+      </div>
+      <p class="muted">Une conférence le jour, un souper le soir, une veillée au salon : tout se passe sous le même toit, sans déplacer votre groupe.</p>
+    </div>
+
+    <div class="row">
+      <div class="media">
+        <img class="main" src="images/salle-reception.jpg" alt="Salle de réception en bois rond, tables rondes dressées" loading="lazy">
+        <img src="images/mezzanine-bar.jpg" alt="Mezzanine et bar de la grande salle" loading="lazy">
+        <img src="images/salle-tables.jpg" alt="Salle de réception vue de la mezzanine" loading="lazy">
+      </div>
+      <div>
+        <h3>Salle de réception et bar</h3>
+        <p>La grande salle accueille jusqu’à 150 personnes assises pour un mariage, un souper corporatif ou un événement culturel, avec un bar à votre disposition.</p>
+        <ul>
+          <li>1 salle de réception de 150 places assises</li>
+          <li>1 bar à votre disposition</li>
+          <li>Location pour une soirée, une journée ou plus</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="row rev">
+      <div class="media">
+        <img class="main" src="images/salon-billard.jpg" alt="Salon avec table de billard et sofas" loading="lazy">
+        <img src="images/foyer.jpg" alt="Salon avec foyer de pierre" loading="lazy">
+        <img src="images/vue-fenetres.jpg" alt="Grandes fenêtres donnant sur le lac et la forêt" loading="lazy">
+      </div>
+      <div>
+        <h3>Salons et salles de réunion</h3>
+        <p>Pour travailler au calme le jour, puis se retrouver autour du feu le soir.</p>
+        <ul>
+          <li>3 salons, dont un avec foyer et téléviseur</li>
+          <li>2 salles de réunion, certains équipements fournis</li>
+          <li>Internet gratuit</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="chambres" id="chambres">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">Location des chambres</p>
+      <h2>Dormir sur place, au bord du lac.</h2>
+      <p>Votre groupe reste ensemble du premier café à la dernière veillée. Toutes les chambres ont leur propre salle de bain et l’accès gratuit à Internet.</p>
+      <dl class="facts">
+        <div><dt>Chambres</dt><dd>17</dd></div>
+        <div><dt>Literie</dt><dd>2 lits doubles, ou 1 lit double et 1 lit simple</dd></div>
+        <div><dt>Au sous-sol</dt><dd>13 chambres</dd></div>
+        <div><dt>Au deuxième étage</dt><dd>2 suites vue sur le lac, en supplément</dd></div>
+        <div><dt>Salle de bain</dt><dd>Privée, dans chaque chambre</dd></div>
+      </dl>
+    </div>
+    <div class="photos3">
+      <img src="images/chambre-1.jpg" alt="Chambre de l’auberge avec mur de bois et grand lit" loading="lazy">
+      <img src="images/chambre-2.jpg" alt="Chambre avec deux lits" loading="lazy">
+      <img src="images/chambre-3.jpg" alt="Chambre lumineuse avec lit double" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="traiteur" id="traiteur">
+  <div class="wrap grid">
+    <figure>
+      <img src="images/salle-manger.jpg" alt="Salle à manger dressée sous les poutres de bois rond" loading="lazy">
+      <figcaption class="cap">La salle à manger, sous les poutres de bois rond.</figcaption>
+    </figure>
+    <div>
+      <p class="kicker">Traiteur</p>
+      <h2>Vos repas, signés Traiteur 100 Manières.</h2>
+      <p class="quote">«&nbsp;Grâce à cette association exclusive, vos événements seront transformés en une fête gustative.&nbsp;»</p>
+      <p>Le service de restauration de l’auberge est offert en exclusivité par Traiteur 100 Manières, sous la responsabilité de la chef Édith Pellerin et de son équipe : une expérience culinaire unique, un service personnalisé et un personnel qualifié.</p>
+      <span class="chip">Service de restauration en exclusivité</span>
+    </div>
+  </div>
+</section>
+
+<section class="occasions" aria-label="Pour quelles occasions">
+  <div class="wrap">
+    <p class="kicker">Pour quelles occasions</p>
+    <h2>Un groupe, une date, et l’auberge est à vous.</h2>
+    <div class="cards">
+      <div class="card"><i>01</i><h3>Réunions d’affaires</h3><p>Conférences et lacs-à-l’épaule, à 10 minutes de l’aéroport et du centre commercial et financier de Val-d’Or.</p></div>
+      <div class="card"><i>02</i><h3>Mariages</h3><p>Réception de 150 places assises, chambres pour les invités et repas par Traiteur 100 Manières.</p></div>
+      <div class="card"><i>03</i><h3>Réunions de famille</h3><p>Les salons, le foyer et le lac pour se retrouver, et 17 chambres pour rester dormir.</p></div>
+      <div class="card"><i>04</i><h3>Groupes de passage</h3><p>Motoneigistes, travailleurs, événements culturels : un point de chute calme en pleine nature.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="paysage" aria-label="Le lac Lemoyne">
+  <div class="wrap rail-head">
+    <div>
+      <p class="kicker">Autour de l’auberge</p>
+      <h2>Le lac Lemoyne, au pas de la porte.</h2>
+    </div>
+    <div class="rail-btns">
+      <button type="button" aria-label="Photos précédentes" onclick="document.querySelector('.rail').scrollBy({left:-380,behavior:'smooth'})">‹</button>
+      <button type="button" aria-label="Photos suivantes" onclick="document.querySelector('.rail').scrollBy({left:380,behavior:'smooth'})">›</button>
+    </div>
+  </div>
+  <div class="rail">
+    <figure><img src="images/facade.jpg" alt="Façade de l’auberge en bois rond" loading="lazy"><figcaption>La façade en bois rond</figcaption></figure>
+    <figure><img src="images/hydravion.jpg" alt="Hydravion sur le lac Lemoyne" loading="lazy"><figcaption>Un hydravion sur le lac</figcaption></figure>
+    <figure><img src="images/terrasse.jpg" alt="Balcons de l’auberge sous un ciel bleu" loading="lazy"><figcaption>Les balcons, côté lac</figcaption></figure>
+    <figure><img src="images/coucher-arbres.jpg" alt="Coucher de soleil derrière les arbres, au bord du lac" loading="lazy"><figcaption>Fin de journée sur le lac Lemoyne</figcaption></figure>
+    <figure><img src="images/lac-bateau.jpg" alt="Le lac Lemoyne et la forêt boréale" loading="lazy"><figcaption>La forêt à perte de vue</figcaption></figure>
+    <figure><img src="images/sapin.jpg" alt="Grand sapin de Noël décoré dans la salle en bois rond" loading="lazy"><figcaption>La grande salle, au temps des fêtes</figcaption></figure>
+  </div>
+</section>
+
+<section class="histoire" aria-label="Histoire de l’auberge">
+  <div class="wrap">
+    <p class="kicker">Notre histoire</p>
+    <h2>Une auberge du Nord, gardée par des gens d’ici.</h2>
+    <div class="timeline">
+      <div><b>1999</b><p>Construction de l’auberge en bois rond en bordure du lac Lemoyne.</p></div>
+      <div><b>2011</b><p>Un groupe de six actionnaires locaux achète l’auberge et la rouvre en août.</p></div>
+      <div><b>Aujourd’hui</b><p>Sa vocation récréotouristique demeure : mariages, événements culturels, conférences et lacs-à-l’épaule.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">Nous joindre</p>
+      <h2>Parlez-nous de votre groupe.</h2>
+      <p class="muted" style="margin-top:16px">Dites-nous la date, le nombre de personnes et le type d’événement : nous vous revenons avec les disponibilités.</p>
+      <dl class="coord">
+        <div><dt>Téléphone</dt><dd><a href="tel:+18198255501">819 825-5501</a></dd></div>
+        <div><dt>Courriel</dt><dd><a href="mailto:info@aubergeharricana.com">info@aubergeharricana.com</a></dd></div>
+        <div><dt>Adresse</dt><dd>1, chemin des Scouts<br>Val-d’Or (Québec) J9P 7A8</dd></div>
+        <div><dt>Accès</dt><dd>À 10 minutes en voiture de l’aéroport de Val-d’Or</dd></div>
+      </dl>
+      <div class="acts">
+        <a class="pill pill-wood" href="tel:+18198255501">Appeler</a>
+        <a class="pill pill-line" href="https://www.google.com/maps/search/?api=1&amp;query=Auberge+Harricana+1+chemin+des+Scouts+Val-d%27Or" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.merci').style.display='block';">
+      <h3>Demande de disponibilité</h3>
+      <label>Nom<input name="nom" required autocomplete="name"></label>
+      <label>Téléphone<input name="tel" type="tel" autocomplete="tel"></label>
+      <label class="full">Courriel<input name="courriel" type="email" required autocomplete="email"></label>
+      <label>Type d’événement
+        <select name="type">
+          <option>Réunion d’affaires ou conférence</option>
+          <option>Mariage</option>
+          <option>Réunion de famille</option>
+          <option>Lac-à-l’épaule</option>
+          <option>Groupe de motoneigistes ou de travailleurs</option>
+          <option>Autre</option>
+        </select>
+      </label>
+      <label>Nombre de personnes<input name="nb" type="number" min="1" inputmode="numeric"></label>
+      <label>Date souhaitée<input name="date" type="date"></label>
+      <label>Chambres
+        <select name="chambres"><option>Avec les chambres</option><option>Sans les chambres</option><option>À discuter</option></select>
+      </label>
+      <label class="full">Message<textarea name="message" placeholder="Durée, repas, équipements de réunion…"></textarea></label>
+      <button class="pill pill-wood" type="submit">Envoyer la demande</button>
+      <p class="merci" role="status">Merci, maquette de démonstration.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Auberge Harricana</b><br>1, chemin des Scouts, Val-d’Or (Québec) J9P 7A8</div>
+    <div><a href="tel:+18198255501">819 825-5501</a> · <a href="mailto:info@aubergeharricana.com">info@aubergeharricana.com</a><br>© 2026 Auberge Harricana</div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="call" href="tel:+18198255501">Appeler</a>
+  <a href="#contact">Écrire</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Auberge+Harricana+1+chemin+des+Scouts+Val-d%27Or" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+</body>
+</html>
