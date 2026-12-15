@@ -45,7 +45,7 @@ h1,h2,h3,.k{font-family:Kanit,system-ui,sans-serif;font-weight:500;letter-spacin
 .nav .btn{padding:12px 20px;font-size:15px}
 /* héros */
 .hero{position:relative;min-height:calc(100vh - 100px);min-height:calc(100svh - 100px);display:flex;align-items:flex-end;overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;animation:kb 26s ease-out both}
+.hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%;background:#0b3550}
 @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.45) 38%,rgba(0,0,0,0) 66%),linear-gradient(180deg,rgba(0,0,0,.3) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.1) 55%,rgba(0,0,0,.8) 100%)}
 .hero .wrap{position:relative;z-index:2;padding:0 0 64px}
@@ -213,7 +213,7 @@ footer .logo img{height:58px;width:auto;margin-bottom:16px}
  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;height:48px;border-radius:999px;text-decoration:none;font:500 16px Kanit,sans-serif;border:1px solid rgba(255,255,255,.3)}
  .mbar a.tel{background:var(--bleu);border-color:var(--bleu)}
 }
-@media (prefers-reduced-motion:reduce){.hero>img{animation:none}*{transition:none!important}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -237,7 +237,7 @@ footer .logo img{height:58px;width:auto;margin-bottom:16px}
 <main id="haut">
 
 <section class="hero">
- <img src="images/hero-barrage.jpg" alt="Vue aérienne d’un chantier de barrage de Pronex : batardeau, structure de béton et rivière" fetchpriority="high">
+ <video src="images/hero.mp4" poster="images/hero-video.jpg" autoplay muted loop playsinline preload="auto" aria-label="Vidéo de chantiers Pronex : pelles mécaniques sur barge, enrochement et travaux en rivière"></video>
  <div class="wrap">
   <p class="eyebrow">Génie civil <b>·</b> Lachute, Québec <b>·</b> depuis plus de 30 ans</p>
   <h1>Génie civil. Des solutions, des idées<span class="pt">.</span></h1>
@@ -247,7 +247,7 @@ footer .logo img{height:58px;width:auto;margin-bottom:16px}
    <a class="btn btn-g" href="tel:+14505629651"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Appeler le 450 562-9651</a>
   </div>
  </div>
- <span class="cap">Barrages et ponts, vue de drone</span>
+ <span class="cap">Nos chantiers, en vidéo</span>
 </section>
 
 <section class="faits" aria-label="Pronex en bref">
