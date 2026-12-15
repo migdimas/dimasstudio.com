@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Serviceco | Main-d’œuvre, équipements, rebuts et démolition pour entrepreneurs, Montréal</title>
+<meta name="description" content="Serviceco centralise la location de main-d’œuvre, la location d’équipements de chantier, la collecte des rebuts et la démolition pour les entrepreneurs généraux et spécialisés de la grande région de Montréal. Licence RBQ 5729-9265-01.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "Serviceco",
+  "url": "https://www.serviceco.ca/",
+  "logo": "https://www.serviceco.ca/ServiceCo_Black-01.png",
+  "email": "info@serviceco.ca",
+  "description": "Location de main-d’œuvre, location d’équipements de chantier, collecte et gestion des rebuts et démolition pour les entrepreneurs généraux et spécialisés de la grande région de Montréal.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "5420, rue Chapleau",
+    "addressLocality": "Montréal",
+    "addressRegion": "QC",
+    "postalCode": "H2G 2E4",
+    "addressCountry": "CA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 45.5426449, "longitude": -73.5790375 },
+  "areaServed": "Grande région de Montréal",
+  "identifier": { "@type": "PropertyValue", "propertyID": "RBQ", "value": "5729-9265-01" },
+  "parentOrganization": { "@type": "Organization", "name": "Avantage-plus", "url": "https://www.avantage-plus.com/" }
+}
+</script>
+<style>
+:root{
+  --ink:#0d0d0d; --ink-2:#4a4a47; --ink-3:#7a7a75;
+  --paper:#f4f3ef; --white:#ffffff; --line:#d9d7d0; --line-dark:#2a2a28;
+  --green:#366135; --green-2:#51904e; --green-soft:#e6eee4;
+  --r:6px;
+  --display:"Syne", "Work Sans", system-ui, sans-serif;
+  --text:"Work Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--text);font-size:17px;line-height:1.6;color:var(--ink);background:var(--white);overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.eyebrow{font:600 13px/1.2 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--green)}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.06}
+h2{font-size:clamp(30px,3.6vw,46px);font-weight:700;margin:14px 0 18px;max-width:20ch}
+h3{font-size:22px;font-weight:700}
+.lead{font-size:clamp(17px,1.4vw,19px);color:var(--ink-2);max-width:62ch}
+section{position:relative}
+.pad{padding:clamp(72px,9vw,120px) 0}
+
+/* bandeau maquette */
+.demo{height:32px;background:#0b0b0f;color:#fff;font:400 12px/32px var(--text);text-align:center;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:24px}
+.nav img{height:24px;width:auto}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--ink-2)}
+.nav ul a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;font:600 16px/1 var(--text);text-decoration:none;padding:15px 24px;border-radius:var(--r);border:1.5px solid transparent;cursor:pointer;transition:transform .2s, background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:#2b4f2b}
+.btn-line{border-color:currentColor;background:transparent}
+.btn-sm{padding:11px 18px;font-size:15px}
+
+/* héros */
+.hero{background:var(--ink);color:#fff;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center;padding:clamp(64px,8vw,104px) 0 clamp(56px,7vw,88px)}
+.hero .eyebrow{color:#9cc596}
+.hero h1{font-size:clamp(38px,4.3vw,62px);font-weight:700;margin:18px 0 24px;letter-spacing:-.03em}
+.hero h1 em{font-style:normal;color:#9cc596}
+.hero p{font-size:19px;color:#cfcfca;max-width:52ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.hero .btn-line{color:#fff}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:34px;font-size:14px;color:#a3a39d}
+.hero .meta b{color:#fff;font-weight:600}
+.plan{position:relative}
+.plan svg{width:100%;height:auto}
+.plan .tag{position:relative;margin:14px 0 0 auto;background:#fff;color:var(--ink);font-size:13px;line-height:1.35;padding:10px 14px;border-radius:var(--r);max-width:270px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.plan .tag b{display:block;font-family:var(--display);font-size:14px}
+@keyframes flow{to{stroke-dashoffset:-40}}
+.flow{stroke-dasharray:6 8;animation:flow 2.4s linear infinite}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+
+/* bande de repères */
+.facts{background:var(--paper);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:28px 24px;border-left:1px solid var(--line)}
+.fact:first-child{border-left:0;padding-left:0}
+.fact b{display:block;font-family:var(--display);font-size:22px;font-weight:700;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.fact span{font-size:14px;color:var(--ink-3)}
+
+/* élévation pleine largeur */
+.elev{background:var(--paper);border-bottom:1px solid var(--line)}
+.elev svg{width:100%;height:auto}
+.elev figcaption{font-size:13px;color:var(--ink-3);padding:10px 0 18px}
+
+/* problème */
+.prob .grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;margin-top:40px}
+.obst{list-style:none;counter-reset:o}
+.obst li{counter-increment:o;display:grid;grid-template-columns:56px 1fr;gap:6px 16px;padding:22px 0;border-top:1px solid var(--line)}
+.obst li:last-child{border-bottom:1px solid var(--line)}
+.obst li::before{content:"0" counter(o);font:700 26px/1 var(--display);color:var(--ink-3);grid-row:span 2}
+.obst b{font-size:18px}
+.obst span{color:var(--ink-2);font-size:16px}
+.answer{border-left:4px solid var(--green);background:var(--green-soft);padding:32px 34px;border-radius:0 var(--r) var(--r) 0}
+.answer .eyebrow{margin-bottom:12px}
+.answer blockquote{font:600 clamp(21px,2vw,26px)/1.35 var(--display);letter-spacing:-.01em}
+.answer p{margin-top:16px;color:var(--ink-2);font-size:16px}
+.answer cite{display:block;margin-top:14px;font-style:normal;font-size:13px;color:var(--ink-3)}
+
+/* services */
+.svc{background:var(--paper)}
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:44px}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:32px;display:grid;grid-template-columns:84px 1fr;gap:6px 24px;transition:border-color .2s, transform .2s}
+.card:hover{border-color:var(--ink);transform:translateY(-3px)}
+.card .ico{grid-row:span 4;width:84px;height:84px;border-radius:var(--r);background:var(--paper);display:grid;place-items:center}
+.card .ico svg{width:56px;height:56px}
+.card .lab{font:600 12px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
+.card h3{margin:6px 0 8px}
+.card p{color:var(--ink-2);font-size:16px}
+.card ul{list-style:none;margin-top:14px;font-size:15.5px}
+.card li{padding:7px 0 7px 22px;border-top:1px dashed var(--line);position:relative}
+.card li::before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;background:var(--green)}
+.logi{margin-top:20px;background:var(--ink);color:#fff;border-radius:var(--r);padding:30px 34px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
+.logi svg{width:64px;height:64px}
+.logi h3{color:#fff;margin-bottom:6px}
+.logi p{color:#cfcfca;font-size:16px;max-width:70ch}
+.logi .btn-line{color:#fff}
+
+/* démarche (seul aplat accent) */
+.steps{background:var(--green);color:#fff}
+.steps .eyebrow{color:#cfe3cb}
+.steps h2{color:#fff}
+.steps .lead{color:#dfeadc}
+.steps ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:48px;border-top:1px solid rgba(255,255,255,.35)}
+.steps li{padding:28px 24px 8px 0;border-right:1px solid rgba(255,255,255,.2);margin-right:24px}
+.steps li:last-child{border-right:0}
+.steps .n{font:700 44px/1 var(--display);color:rgba(255,255,255,.55);font-variant-numeric:tabular-nums}
+.steps h3{color:#fff;margin:18px 0 10px;font-size:20px}
+.steps li p{color:#e3ede0;font-size:16px}
+
+/* comparaison */
+.cmp table{width:100%;border-collapse:collapse;margin-top:40px;font-size:16px}
+.cmp th,.cmp td{text-align:left;padding:16px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp thead th{font:600 13px/1.2 var(--text);letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);border-bottom:2px solid var(--ink)}
+.cmp tbody th{font-weight:600;width:26%}
+.cmp td:last-child{background:var(--green-soft);font-weight:500}
+.cmp thead th:last-child{color:var(--green)}
+
+/* avis + faq */
+.duo{background:var(--paper)}
+.duo .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.review{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:36px}
+.review .q{font:800 72px/0.6 var(--display);color:var(--green);height:34px}
+.review blockquote{font-size:20px;line-height:1.5;margin-top:10px}
+.review .who{margin-top:20px;font-size:14px;color:var(--ink-3)}
+.review .who b{color:var(--ink)}
+.stars{color:var(--green);letter-spacing:2px;font-size:15px}
+details{border-top:1px solid var(--line)}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:600;font-size:17.5px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:6px;top:14px;font:400 28px/1 var(--text);color:var(--green)}
+details[open] summary::after{content:"–"}
+details p{padding:0 0 20px;color:var(--ink-2);font-size:16px;max-width:62ch}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:start}
+.contact .eyebrow{color:#9cc596}
+.contact h2{color:#fff}
+.contact .lead{color:#cfcfca}
+.checks{list-style:none;margin:28px 0}
+.checks li{padding:9px 0 9px 32px;position:relative;color:#e5e5e0}
+.checks li::before{content:"";position:absolute;left:0;top:13px;width:18px;height:10px;border-left:2.5px solid #9cc596;border-bottom:2.5px solid #9cc596;transform:rotate(-45deg)}
+.coords{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line-dark);border:1px solid var(--line-dark);border-radius:var(--r);overflow:hidden}
+.coords div{background:var(--ink);padding:18px 20px}
+.coords small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8d8d87;margin-bottom:4px}
+.coords a{color:#fff;text-decoration:none;border-bottom:1px solid #555}
+form{background:#fff;color:var(--ink);border-radius:var(--r);padding:34px}
+form h3{margin-bottom:6px}
+form .sub{font-size:15px;color:var(--ink-3);margin-bottom:22px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:14px}
+input,textarea,select{display:block;width:100%;margin-top:6px;font:400 16px/1.4 var(--text);padding:12px 14px;border:1px solid #c9c7bf;border-radius:var(--r);background:#fff;color:var(--ink)}
+input:focus,textarea:focus{outline:2px solid var(--green);outline-offset:1px;border-color:var(--green)}
+fieldset{border:0;margin:4px 0 16px}
+legend{font-size:14px;font-weight:600;margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{margin:0;font-weight:500;display:inline-flex;align-items:center;gap:8px;border:1px solid #c9c7bf;border-radius:var(--r);padding:9px 12px;cursor:pointer}
+.chips input{width:auto;margin:0;accent-color:var(--green)}
+form .btn{width:100%;justify-content:center;margin-top:6px}
+.merci{display:none;margin-top:14px;padding:14px;border-radius:var(--r);background:var(--green-soft);color:var(--green);font-weight:600}
+
+footer{background:#000;color:#9a9a94;font-size:14px;padding:36px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:20px;width:auto;filter:invert(1)}
+footer a{color:#d6d6d0}
+
+.mbar{display:none}
+
+@media (max-width:960px){
+  .nav ul{display:none}
+  .hero .wrap,.prob .grid,.duo .grid,.contact .grid{grid-template-columns:1fr;gap:40px}
+  .cards{grid-template-columns:1fr}
+  .steps ol{grid-template-columns:1fr 1fr}
+  .steps li{border-right:0;margin-right:0;padding-right:16px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .fact:nth-child(3){border-left:0;padding-left:0}
+  .fact{border-top:1px solid var(--line)}
+  .fact:nth-child(-n+2){border-top:0}
+  .logi{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  .wrap{width:calc(100% - 36px)}
+  .demo{font-size:11px}
+  .nav .btn{display:none}
+  .card{grid-template-columns:1fr;padding:24px}
+  .card .ico{grid-row:auto;width:64px;height:64px}
+  .card .ico svg{width:44px;height:44px}
+  .steps ol{grid-template-columns:1fr}
+  .row,.coords{grid-template-columns:1fr}
+  .cmp table{font-size:15px}
+  .cmp th,.cmp td{padding:12px 8px}
+  .cmp thead th:first-child,.cmp tbody th{display:none}
+  .plan .tag{margin-left:0;max-width:none}
+  form{padding:24px}
+  .mbar{display:grid;grid-template-columns:1fr 1.4fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(13,13,13,.96)}
+  .mbar a{display:flex;justify-content:center;align-items:center;gap:8px;height:48px;border-radius:var(--r);font-weight:600;text-decoration:none;font-size:15px}
+  .mbar .m1{border:1.5px solid #fff;color:#fff}
+  .mbar .m2{background:var(--green);color:#fff}
+  footer{padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+
+<div class="demo">Maquette préparée par Dimas Studio pour Serviceco · aperçu non officiel · <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=serviceco">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a href="#haut" aria-label="Serviceco, accueil"><img src="images/logo.png" alt="Serviceco" width="1200" height="271"></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#demarche">Démarche</a></li>
+      <li><a href="#questions">Questions</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-green btn-sm" href="#contact">Demander une soumission</a>
+  </div>
+</header>
+
+<main id="haut">
+
+<!-- 1. HÉROS -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Pour entrepreneurs généraux et spécialisés · Grand Montréal</span>
+      <h1>Main-d’œuvre, équipements, rebuts et démolition. <em>Une seule ressource.</em></h1>
+      <p>Serviceco centralise l’ensemble de vos besoins en location de main-d’œuvre, logistique et approvisionnement, pour que vos équipes de chantier mettent leur énergie sur ce qui compte vraiment.</p>
+      <div class="ctas">
+        <a class="btn btn-green" href="#contact">Demander une soumission <span aria-hidden="true">→</span></a>
+        <a class="btn btn-line" href="#services">Voir les 4 services</a>
+      </div>
+      <div class="meta">
+        <span>Licence <b>RBQ 5729-9265-01</b></span>
+        <span><b>5420, rue Chapleau</b>, Montréal</span>
+        <span><b>info@serviceco.ca</b></span>
+      </div>
+    </div>
+
+    <figure class="plan" aria-label="Schéma : les quatre services de Serviceco reliés à votre chantier">
+      <svg viewBox="0 0 560 500" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+        <title>Plan schématique d’un chantier desservi par Serviceco</title>
+        <!-- trame du plan -->
+        <defs>
+          <pattern id="g" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#262624" stroke-width="1"/></pattern>
+        </defs>
+        <rect x="0" y="0" width="560" height="500" fill="url(#g)"/>
+        <!-- emprise du chantier -->
+        <rect x="150" y="140" width="260" height="210" stroke="#fff" stroke-width="2.5"/>
+        <path d="M150 220H260V350M260 270H410M330 140V270" stroke="#fff" stroke-width="1.5" opacity=".55"/>
+        <path d="M275 350a24 24 0 0 1 24-24" stroke="#fff" stroke-width="1.2" opacity=".55"/>
+        <!-- cotes -->
+        <path d="M150 380H410M150 372V388M410 372V388" stroke="#7d7d77" stroke-width="1"/>
+        <text x="280" y="400" fill="#8d8d87" font-family="Work Sans,Arial" font-size="12" text-anchor="middle">VOTRE CHANTIER</text>
+        <path d="M120 140V350M112 140H128M112 350H128" stroke="#7d7d77" stroke-width="1"/>
+        <!-- noyau Serviceco : le « co » infini du logo -->
+        <circle cx="280" cy="245" r="46" fill="#0d0d0d" stroke="#9cc596" stroke-width="2"/>
+        <path d="M262 245c0-8 6-14 13-14 4 0 7 2 9 4l5 6c2 3 5 4 8 4 6 0 10-4 10-10M262 245c0 8 6 14 13 14 4 0 7-2 9-5l4-5c3-3 6-4 9-4 6 0 10 4 10 10s-4 10-10 10c-3 0-6-1-8-4" stroke="#fff" stroke-width="4" stroke-linecap="round" transform="translate(-4 0)"/>
+        <!-- flux -->
+        <path class="flow" d="M88 92C150 120 210 170 246 214" stroke="#9cc596" stroke-width="2"/>
+        <path class="flow" d="M472 92C410 120 350 170 314 214" stroke="#9cc596" stroke-width="2"/>
+        <path class="flow" d="M88 430C150 400 210 320 246 276" stroke="#9cc596" stroke-width="2"/>
+        <path class="flow" d="M472 430C410 400 350 320 314 276" stroke="#9cc596" stroke-width="2"/>
+        <!-- 4 pastilles -->
+        <g>
+          <rect x="20" y="40" width="120" height="70" rx="6" fill="#fff"/>
+          <path d="M40 80a14 14 0 0 1 28 0M36 80h36M54 66v-4" stroke="#0d0d0d" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="74" y="70" fill="#0d0d0d" font-family="Syne,Arial" font-weight="700" font-size="13">Main-</text>
+          <text x="74" y="86" fill="#0d0d0d" font-family="Syne,Arial" font-weight="700" font-size="13">d’œuvre</text>
+        </g>
+        <g>
+          <rect x="420" y="40" width="120" height="70" rx="6" fill="#fff"/>
+          <path d="M436 92h34M442 92V64h22v28M442 74h22M442 84h22M453 64V54" stroke="#0d0d0d" stroke-width="2.4" stroke-linecap="round"/>
+          <text x="478" y="70" fill="#0d0d0d" font-family="Syne,Arial" font-weight="700" font-size="13">Équipe-</text>
+          <text x="478" y="86" fill="#0d0d0d" font-family="Syne,Arial" font-weight="700" font-size="13">ments</text>
+        </g>
+        <g>
+          <rect x="20" y="400" width="120" height="70" rx="6" fill="#fff"/>
+          <path d="M34 424h40l-5 30H39zM44 424v30M54 424v30M64 424v30" stroke="#0d0d0d" stroke-width="2.2" stroke-linejoin="round"/>
+          <text x="82" y="432" fill="#0d0d0d" font-family="Syne,Arial" font-weight="700" font-size="13">Rebuts</text>
+          <text x="82" y="448" fill="#4a4a47" font-family="Work Sans,Arial" font-size="11">collecte</text>
+        </g>
+        <g>
+          <rect x="420" y="400" width="120" height="70" rx="6" fill="#fff"/>
+          <path d="M438 456l22-22M452 422l16 16-6 6-16-16z" stroke="#0d0d0d" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+          <path d="M436 432l4 4M444 424l2 6" stroke="#0d0d0d" stroke-width="2" stroke-linecap="round"/>
+          <text x="478" y="432" fill="#0d0d0d" font-family="Syne,Arial" font-weight="700" font-size="13">Démo-</text>
+          <text x="478" y="448" fill="#0d0d0d" font-family="Syne,Arial" font-weight="700" font-size="13">lition</text>
+        </g>
+      </svg>
+      <figcaption class="tag"><b>Un seul interlocuteur</b>Les quatre besoins qui entourent le chantier passent par la même coordination : la vôtre reste libre pour l’ouvrage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 2. REPÈRES -->
+<section class="facts" aria-label="Repères">
+  <div class="wrap">
+    <div class="fact"><b>RBQ 5729-9265-01</b><span>Licence de la Régie du bâtiment du Québec</span></div>
+    <div class="fact"><b>Grand Montréal</b><span>Territoire servi</span></div>
+    <div class="fact"><b>4 services</b><span>Main-d’œuvre, équipements, rebuts, démolition</span></div>
+    <div class="fact"><b>1 interlocuteur</b><span>Une seule ressource pour tout le chantier</span></div>
+  </div>
+</section>
+
+<!-- 3. ÉLÉVATION DE CHANTIER, PLEINE LARGEUR -->
+<figure class="elev" aria-label="Élévation schématique d’un chantier">
+  <svg viewBox="0 0 1440 300" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+    <title>Élévation d’un chantier : bâtiment en construction, échafaudage, équipe, conteneur à rebuts et équipements</title>
+    <path d="M0 262H1440" stroke="#0d0d0d" stroke-width="2"/>
+    <path d="M0 270H1440" stroke="#c9c7bf" stroke-width="1" stroke-dasharray="2 8"/>
+    <!-- bâtiment existant à gauche -->
+    <path d="M60 262V120h170v142M60 160h170M60 200h170M100 120v142M145 120v142M190 120v142" stroke="#0d0d0d" stroke-width="1.5"/>
+    <!-- démolition partielle -->
+    <path d="M230 262V150l30 18 18-26 22 30v90" stroke="#0d0d0d" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <path d="M250 262l10-12 14 6 12-10 10 16z" fill="#d9d7d0"/>
+    <!-- bâtiment en construction + échafaudage -->
+    <path d="M470 262V70h360v192" stroke="#0d0d0d" stroke-width="2"/>
+    <path d="M470 118h360M470 166h360M470 214h360M560 70v192M650 70v192M740 70v192" stroke="#0d0d0d" stroke-width="1" opacity=".45"/>
+    <path d="M440 262V60M860 262V60M440 60h420M440 118h30M830 118h30M440 166h30M830 166h30M440 214h30M830 214h30M440 60l30 58M860 60l-30 58M440 166l30 48M860 166l-30 48" stroke="#0d0d0d" stroke-width="1.5"/>
+    <!-- grue -->
+    <path d="M960 262V30M980 262V30M960 30h20M960 70l20-20M960 110l20-20M960 150l20-20M960 190l20-20M960 230l20-20M880 30h260M900 30l70-22 70 22M1120 30v40" stroke="#0d0d0d" stroke-width="1.5"/>
+    <rect x="1110" y="70" width="20" height="18" stroke="#366135" stroke-width="2"/>
+    <!-- équipe (casques verts) -->
+    <g stroke="#0d0d0d" stroke-width="1.8" stroke-linecap="round">
+      <circle cx="330" cy="222" r="7"/><path d="M330 229v18M330 247l-7 15M330 247l7 15M320 236h20"/>
+      <circle cx="370" cy="222" r="7"/><path d="M370 229v18M370 247l-7 15M370 247l7 15M360 236l20-6"/>
+      <circle cx="905" cy="222" r="7"/><path d="M905 229v18M905 247l-7 15M905 247l7 15M895 236h20"/>
+    </g>
+    <path d="M321 219a9 9 0 0 1 18 0zM361 219a9 9 0 0 1 18 0zM896 219a9 9 0 0 1 18 0z" fill="#366135"/>
+    <!-- conteneur à rebuts -->
+    <path d="M1040 262l8-52h150l8 52zM1070 210v52M1100 210v52M1130 210v52M1160 210v52" stroke="#0d0d0d" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M1062 210l14-14 18 8 20-12 22 10 18-6 12 14" stroke="#0d0d0d" stroke-width="1.4"/>
+    <!-- nacelle / équipement -->
+    <path d="M1260 262h120M1270 262a10 10 0 1 0 20 0M1350 262a10 10 0 1 0 20 0M1280 248h90v-14h-90zM1300 234l40-80M1330 154h36v18h-36z" stroke="#0d0d0d" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- étiquettes -->
+    <g font-family="Work Sans,Arial" font-size="13" fill="#4a4a47" letter-spacing="1.5">
+      <text x="160" y="104" text-anchor="middle">DÉMOLITION</text>
+      <text x="650" y="50" text-anchor="middle">VOTRE OUVRAGE</text>
+      <text x="350" y="290" text-anchor="middle">MAIN-D’ŒUVRE</text>
+      <text x="1122" y="290" text-anchor="middle">REBUTS</text>
+      <text x="1320" y="290" text-anchor="middle">ÉQUIPEMENTS</text>
+    </g>
+  </svg>
+  <figcaption class="wrap">Autour de l’ouvrage, tout ce que Serviceco prend en charge : la démolition, les bras, les équipements de chantier et la sortie des rebuts.</figcaption>
+</figure>
+
+<!-- 4. PROBLÈME / RÉPONSE -->
+<section class="prob pad">
+  <div class="wrap">
+    <span class="eyebrow">Ce qui disperse un chantier</span>
+    <h2>Quatre besoins, quatre fournisseurs, une seule équipe qui court.</h2>
+    <div class="grid">
+      <ol class="obst">
+        <li><b>Des fournisseurs pour chaque besoin</b><span>La main-d’œuvre d’un côté, la location d’équipement de l’autre, le conteneur ailleurs : autant de soumissions, de factures et de suivis.</span></li>
+        <li><b>Des rebuts qui s’accumulent</b><span>Un chantier encombré ralentit les corps de métier et pèse sur la sécurité.</span></li>
+        <li><b>Des bras qui manquent au mauvais moment</b><span>Une démolition ou un nettoyage de fin de quart tombe souvent sur l’équipe qui devrait avancer l’ouvrage.</span></li>
+      </ol>
+      <div class="answer">
+        <span class="eyebrow">La réponse Serviceco</span>
+        <blockquote>« Serviceco est la seule et unique ressource dont vous aurez besoin. »</blockquote>
+        <p>Location d’équipements de chantier, collecte et gestion des rebuts, démolition, location de main-d’œuvre : grâce à une approche agile et intégrée, un seul interlocuteur coordonne ce qui entoure l’ouvrage.</p>
+        <cite>Serviceco, serviceco.ca</cite>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. SERVICES -->
+<section class="svc pad" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div>
+        <span class="eyebrow">Services</span>
+        <h2>Ce que Serviceco prend en charge sur votre chantier.</h2>
+      </div>
+      <p class="lead">Chaque service se commande seul ou avec les autres. Combinés, ils passent par la même coordination.</p>
+    </div>
+
+    <div class="cards">
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 56 56" fill="none"><path d="M12 36a16 16 0 0 1 32 0M8 36h40M28 20v-6M22 36v-9M34 36v-9" stroke="#0d0d0d" stroke-width="2.6" stroke-linecap="round"/><path d="M14 44h28" stroke="#366135" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <span class="lab">01 · Main-d’œuvre</span>
+        <h3>Location de main-d’œuvre</h3>
+        <p>Des manœuvres spécialisés qui viennent renforcer vos équipes, selon les plans, les devis et les normes de santé et sécurité.</p>
+        <ul>
+          <li>Carte CCQ, carte ASP Construction et SIMDUT 2015 exigées à l’embauche</li>
+          <li>Travaux de construction et rénovation, commercial et résidentiel</li>
+          <li>Chantier gardé propre, y compris à la fin de chaque quart</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 56 56" fill="none"><path d="M8 44h40M14 44V18h22v26M14 26h22M14 35h22M25 18V9M36 26l10-4v22" stroke="#0d0d0d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 9h14" stroke="#366135" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <span class="lab">02 · Équipements</span>
+        <h3>Location d’équipements de chantier</h3>
+        <p>L’équipement nécessaire au chantier, fourni par le même interlocuteur que la main-d’œuvre, pour éviter un fournisseur de plus.</p>
+        <ul>
+          <li>Équipements commandés selon l’étape et la durée du chantier</li>
+          <li>Livraison et reprise coordonnées avec les autres services</li>
+          <li>Commandés seuls ou avec la main-d’œuvre</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 56 56" fill="none"><path d="M8 20h40l-5 26H13zM20 20v26M28 20v26M36 20v26" stroke="#0d0d0d" stroke-width="2.6" stroke-linejoin="round"/><path d="M14 13l8-5 10 4 12-4" stroke="#366135" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <span class="lab">03 · Rebuts</span>
+        <h3>Collecte et gestion des rebuts</h3>
+        <p>La sortie des débris de construction prise en charge, pour garder le chantier dégagé et les corps de métier dans leur travail.</p>
+        <ul>
+          <li>Collecte des rebuts sur le chantier</li>
+          <li>Gestion de leur sortie au rythme des travaux</li>
+          <li>Coordonnée avec la démolition quand les deux vont ensemble</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="ico"><svg viewBox="0 0 56 56" fill="none"><path d="M12 46l22-22M30 10l16 16-7 7-16-16z" stroke="#0d0d0d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M8 26l5 5M14 16l3 6M6 38h8" stroke="#366135" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <span class="lab">04 · Démolition</span>
+        <h3>Démolition</h3>
+        <p>Les travaux de démolition qui préparent l’ouvrage, réalisés par une équipe qui travaille selon les plans, les devis et les normes de sécurité.</p>
+        <ul>
+          <li>Démolition préparatoire aux travaux de construction ou de rénovation</li>
+          <li>Débris pris en charge par le service de collecte des rebuts</li>
+          <li>Licence RBQ 5729-9265-01</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="logi">
+      <svg viewBox="0 0 64 64" fill="none"><path d="M14 32c0-8 6-14 13-14 5 0 8 3 11 6l4 5c3 3 5 5 9 5 6 0 10-5 10-11M14 32c0 8 6 14 13 14 5 0 8-3 11-6l4-5c3-3 5-5 9-5" stroke="#fff" stroke-width="4" stroke-linecap="round" transform="translate(-6 0)"/></svg>
+      <div>
+        <h3>Logistique et approvisionnement : le liant</h3>
+        <p>Au-delà des quatre services, Serviceco centralise la logistique et l’approvisionnement du chantier. Vos équipes ne gèrent plus les allers-retours entre fournisseurs : elles construisent.</p>
+      </div>
+      <a class="btn btn-line" href="#contact">Décrire mon chantier</a>
+    </div>
+  </div>
+</section>
+
+<!-- 6. DÉMARCHE (aplat vert) -->
+<section class="steps pad" id="demarche">
+  <div class="wrap">
+    <span class="eyebrow">Approche agile et intégrée</span>
+    <h2>Comment ça se passe.</h2>
+    <p class="lead">De la première demande au dernier conteneur, une seule ligne de communication.</p>
+    <ol>
+      <li><div class="n">01</div><h3>Vous décrivez le chantier</h3><p>Adresse, étape des travaux, dates et besoins : par le formulaire ou par courriel à info@serviceco.ca.</p></li>
+      <li><div class="n">02</div><h3>On regroupe les besoins</h3><p>Main-d’œuvre, équipements, rebuts et démolition sont réunis dans une même proposition.</p></li>
+      <li><div class="n">03</div><h3>Une seule coordination</h3><p>Un interlocuteur suit le chantier et ajuste quand le calendrier bouge.</p></li>
+      <li><div class="n">04</div><h3>Vos équipes avancent</h3><p>Elles mettent leur énergie sur ce qui compte vraiment : l’ouvrage.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 7. COMPARAISON -->
+<section class="cmp pad">
+  <div class="wrap">
+    <span class="eyebrow">En un coup d’œil</span>
+    <h2>Plusieurs fournisseurs, ou un seul.</h2>
+    <table>
+      <thead><tr><th>Sur le chantier</th><th>Fournisseurs séparés</th><th>Avec Serviceco</th></tr></thead>
+      <tbody>
+        <tr><th>Interlocuteurs</th><td>Un par besoin</td><td>Un seul pour les quatre services</td></tr>
+        <tr><th>Demandes de prix</th><td>Une par fournisseur</td><td>Une demande, une proposition</td></tr>
+        <tr><th>Calendrier qui change</th><td>Prévenir chaque fournisseur</td><td>Un seul message, la coordination suit</td></tr>
+        <tr><th>Rebuts et démolition</th><td>Deux équipes à arrimer</td><td>Pris en charge ensemble</td></tr>
+        <tr><th>Vos équipes</th><td>Gèrent la logistique</td><td>Se concentrent sur l’ouvrage</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- 8. AVIS + FAQ -->
+<section class="duo pad" id="questions">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Ce qu’on en dit</span>
+      <h2>La parole d’un client.</h2>
+      <div class="review">
+        <div class="q" aria-hidden="true">“</div>
+        <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+        <blockquote>Équipe fiable, réactive et bien organisée. Serviceco fourni rapidement et sans complication. Communication claire, engagements respectés. Je recommande.</blockquote>
+        <div class="who"><b>Viviane Lachapelle</b> · avis Google</div>
+      </div>
+    </div>
+    <div>
+      <span class="eyebrow">Questions</span>
+      <h2>Avant de nous écrire.</h2>
+      <details open><summary>À qui s’adresse Serviceco ?</summary><p>Aux entrepreneurs généraux et aux entrepreneurs spécialisés qui réalisent des projets de construction dans la grande région de Montréal.</p></details>
+      <details><summary>Peut-on commander un seul service ?</summary><p>Oui. Chaque service se commande seul. L’intérêt de Serviceco est toutefois de les regrouper : main-d’œuvre, équipements, rebuts et démolition passent alors par le même interlocuteur.</p></details>
+      <details><summary>Serviceco détient-elle une licence RBQ ?</summary><p>Oui, licence RBQ 5729-9265-01.</p></details>
+      <details><summary>Quel lien avec Avantage-plus ?</summary><p>Avantage-plus est l’entreprise sœur de Serviceco, pour vos besoins en gestion de projets et revalorisation immobilière.</p></details>
+      <details><summary>Comment obtenir une soumission ?</summary><p>Remplissez le formulaire ci-dessous ou écrivez à info@serviceco.ca en précisant l’adresse du chantier, l’étape des travaux, les dates et les services voulus.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 9. CONTACT -->
+<section class="contact pad" id="contact">
+  <div class="wrap grid">
+    <div>
+      <span class="eyebrow">Contact</span>
+      <h2>Parlez-nous de votre prochain chantier.</h2>
+      <p class="lead">Dites-nous ce qu’il vous faut et où : on revient vers vous avec une proposition qui regroupe vos besoins.</p>
+      <ul class="checks">
+        <li>Location de main-d’œuvre</li>
+        <li>Location d’équipements de chantier</li>
+        <li>Collecte et gestion des rebuts</li>
+        <li>Démolition</li>
+      </ul>
+      <div class="coords">
+        <div><small>Courriel</small><a href="mailto:info@serviceco.ca">info@serviceco.ca</a></div>
+        <div><small>Licence</small>RBQ 5729-9265-01</div>
+        <div><small>Adresse</small><a href="https://www.google.com/maps/search/?api=1&amp;query=5420+rue+Chapleau+Montr%C3%A9al+QC+H2G+2E4" target="_blank" rel="noopener">5420, rue Chapleau<br>Montréal (Québec) H2G 2E4</a></div>
+        <div><small>Territoire</small>Grande région de Montréal</div>
+      </div>
+    </div>
+
+    <form onsubmit="event.preventDefault();this.querySelector('.merci').style.display='block';this.querySelector('.merci').textContent='Merci, maquette de démonstration : ce formulaire n’envoie rien.';">
+      <h3>Demande de soumission</h3>
+      <p class="sub">Quelques renseignements suffisent pour commencer.</p>
+      <div class="row">
+        <label>Nom<input name="nom" autocomplete="name" required></label>
+        <label>Entreprise<input name="entreprise" autocomplete="organization"></label>
+      </div>
+      <div class="row">
+        <label>Courriel<input type="email" name="courriel" autocomplete="email" required></label>
+        <label>Téléphone<input type="tel" name="tel" autocomplete="tel"></label>
+      </div>
+      <fieldset>
+        <legend>Services voulus</legend>
+        <div class="chips">
+          <label><input type="checkbox" name="s" value="main-oeuvre">Main-d’œuvre</label>
+          <label><input type="checkbox" name="s" value="equipements">Équipements</label>
+          <label><input type="checkbox" name="s" value="rebuts">Rebuts</label>
+          <label><input type="checkbox" name="s" value="demolition">Démolition</label>
+        </div>
+      </fieldset>
+      <div class="row">
+        <label>Adresse du chantier<input name="adresse"></label>
+        <label>Début prévu<input type="date" name="debut"></label>
+      </div>
+      <label>Détails du chantier<textarea name="message" rows="4" placeholder="Étape des travaux, durée, nombre de personnes, contraintes d’accès…"></textarea></label>
+      <button class="btn btn-green" type="submit">Envoyer ma demande</button>
+      <div class="merci" role="status"></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="images/logo.png" alt="Serviceco" width="1200" height="271">
+    <span>© 2026 Serviceco · RBQ 5729-9265-01 · 5420, rue Chapleau, Montréal</span>
+    <span>Gestion de projets et revalorisation immobilière : <a href="https://www.avantage-plus.com/" target="_blank" rel="noopener">Avantage-plus</a></span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="m1" href="mailto:info@serviceco.ca">Écrire</a>
+  <a class="m2" href="#contact">Demander une soumission</a>
+</nav>
+
+</body>
+</html>
