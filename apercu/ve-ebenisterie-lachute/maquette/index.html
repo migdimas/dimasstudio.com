@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>VÉ Ébénisterie | Cuisines et mobilier sur mesure à Lachute</title>
+<meta name="description" content="VÉ Ébénisterie, Lachute : conception, design et fabrication de cuisines sur mesure, de mobilier de salle de bain et de mobilier intégré ou autoportant, avec vous, votre designer ou votre architecte.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "VÉ Ébénisterie",
+  "description": "Conception, design et fabrication de mobilier de cuisine et de salle de bain ainsi que de mobilier intégré et autoportant.",
+  "url": "https://veebenisterie.com/",
+  "telephone": "+1-450-430-1038",
+  "email": "info@veebenisterie.com",
+  "image": "images/hero.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "789 Chemin Laurin",
+    "addressLocality": "Lachute",
+    "addressRegion": "QC",
+    "postalCode": "J8H 3W7",
+    "addressCountry": "CA"
+  },
+  "employee": [
+    {"@type": "Person", "name": "Vincent Houle", "telephone": "+1-450-430-1038", "email": "vincent@veebenisterie.com"},
+    {"@type": "Person", "name": "Élise Boisvert", "telephone": "+1-514-265-8328", "email": "elise@veebenisterie.com"}
+  ]
+}
+</script>
+<style>
+:root{
+  --sage:#6F7B68; --sage-d:#5A6554; --sage-l:#E4E7DF;
+  --cream:#F6F3EE; --oak:#EDE4D8; --oak-d:#A9835B;
+  --ink:#1F221D; --ink-2:#5B5E57; --ink-3:#8A8C85; --line:#DAD5CC;
+  --serif:"Cormorant Garamond", Georgia, serif;
+  --sans:"Hanken Grotesk", -apple-system, "Segoe UI", Arial, sans-serif;
+  --wrap:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);font-size:17px;line-height:1.6;color:var(--ink);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 40px}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.01em;line-height:1.04}
+h2{font-size:clamp(38px,4.4vw,60px)}
+h3{font-size:28px;line-height:1.15}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:500;color:var(--ink-2);letter-spacing:.02em;margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.lead{font-size:19px;color:var(--ink-2);max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:2px;font:600 15px/1 var(--sans);text-decoration:none;border:1px solid transparent;transition:background .25s,color .25s,border-color .25s;cursor:pointer}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-light:hover{background:var(--cream)}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--sage-d)}
+
+/* bandeau de démonstration */
+.demo{height:32px;background:#0b0b0f;color:#fff;font:400 12px/32px var(--sans);text-align:center;padding:0 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.demo a{color:#fff;text-decoration:underline;text-underline-offset:2px;margin-left:6px}
+
+/* bandeau de marque (héros) */
+.band{background:var(--sage);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px;border-bottom:1px solid rgba(255,255,255,.18)}
+.nav img{height:56px;width:auto}
+.nav ul{display:flex;gap:34px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;opacity:.9}
+.nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.nav .btn{padding:11px 20px}
+.hero{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:end;padding:34px 0 40px}
+.hero h1{font-size:clamp(50px,5.6vw,80px);font-weight:500;line-height:.98;letter-spacing:-.02em}
+.hero h1 em{font-style:italic;color:#EFE6D6}
+.hero .eyebrow{color:rgba(255,255,255,.8)}
+.hero p{font-size:18px;color:rgba(255,255,255,.88);margin-bottom:22px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+.domains{display:grid;grid-template-columns:1fr 1fr;margin-top:34px;border-top:1px solid rgba(255,255,255,.25)}
+.domains span{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:15px;color:rgba(255,255,255,.92)}
+.domains span:nth-child(odd){padding-right:16px}
+.bleed{position:relative;height:min(82vh,740px);min-height:420px;background:#d9cfc1}
+.bleed img{width:100%;height:100%;object-fit:cover;object-position:50% 90%}
+.tag{position:absolute;left:40px;bottom:32px;background:#fff;color:var(--ink);padding:12px 18px;font-size:14px;border-radius:2px;box-shadow:0 8px 30px rgba(0,0,0,.12)}
+.tag b{font-weight:600}
+
+/* intro */
+.intro{padding:88px 0 80px;background:var(--cream)}
+.intro-grid{display:grid;grid-template-columns:5fr 6fr;gap:80px}
+.intro-grid p+p{margin-top:18px}
+.intro-grid p{color:var(--ink-2)}
+.intro-grid .sign{font-family:var(--serif);font-style:italic;font-size:28px;line-height:1.25;color:var(--ink);margin-top:28px}
+.table{margin-top:56px;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:2.2fr 3fr 2fr;gap:24px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row h3{font-size:30px}
+.row p{color:var(--ink-2);font-size:16px}
+.row small{font-size:14px;color:var(--ink-3);text-align:right}
+
+/* vedette */
+.feature{padding:100px 0 96px}
+.feature-grid{display:grid;grid-template-columns:5fr 4fr 3fr;gap:44px;align-items:end}
+.feature-grid figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.feature-grid .sdb img{aspect-ratio:3/4}
+.feature-side h2{margin-bottom:20px}
+.feature-side p{color:var(--ink-2)}
+.credits{margin-top:28px;border-top:1px solid var(--ink)}
+.credits div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.credits dt{color:var(--ink-3)}
+.credits dd{text-align:right;font-weight:500}
+figcaption{font-size:14px;color:var(--ink-3);margin-top:12px}
+
+/* galerie */
+.works{padding:0 0 96px}
+.works-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:48px;padding-top:88px;border-top:1px solid var(--line)}
+.works-head p{max-width:42ch;color:var(--ink-2)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:48px 40px}
+.work img{width:100%;object-fit:cover;border-radius:2px;transition:transform .6s ease}
+.work .ph{overflow:hidden;border-radius:2px;background:var(--oak)}
+.work:hover img{transform:scale(1.03)}
+.work h3{margin-top:22px}
+.work .who{font-size:14px;color:var(--oak-d);font-weight:600;margin:6px 0 8px}
+.work p{color:var(--ink-2);font-size:16px;max-width:52ch}
+.w1{grid-column:1/8}.w1 img{aspect-ratio:4/3}
+.w2{grid-column:8/13}.w2 img{aspect-ratio:4/5;object-position:50% 60%}
+.w5{grid-column:1/6}.w5 img{aspect-ratio:4/5}
+.w6{grid-column:6/13}.w6 img{aspect-ratio:4/3}
+.w3{grid-column:1/7}.w3 img{aspect-ratio:3/2}
+.w4{grid-column:7/13}.w4 img{aspect-ratio:3/2}
+.index{margin-top:64px;display:grid;grid-template-columns:4fr 8fr;gap:56px;border-top:1px solid var(--ink);padding-top:28px}
+.index h3{font-size:30px}
+.index ul{list-style:none;columns:3;column-gap:40px}
+.index li{padding:9px 0;border-bottom:1px solid var(--line);font-size:16px;break-inside:avoid;display:flex;justify-content:space-between;gap:10px}
+.index li span{color:var(--ink-3);font-size:13px;font-variant-numeric:tabular-nums}
+
+/* collaborations */
+.collab{background:var(--oak);padding:96px 0}
+.collab-grid{display:grid;grid-template-columns:5fr 7fr;gap:80px}
+.collab-grid .lead{margin-top:22px}
+.tv{margin-top:40px;padding:24px 26px;background:#fff;border-radius:2px}
+.tv b{display:block;font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.2;margin-bottom:6px}
+.tv p{font-size:15px;color:var(--ink-2)}
+.ctable{border-top:1px solid var(--ink)}
+.crow{display:grid;grid-template-columns:2.4fr 1.6fr 2.4fr;gap:20px;padding:18px 0;border-bottom:1px solid rgba(31,34,29,.18);font-size:15px;align-items:baseline}
+.crow b{font-family:var(--serif);font-size:23px;font-weight:600;line-height:1.2}
+.crow i{font-style:normal;color:var(--ink-2)}
+.crow span{color:var(--ink-2)}
+.chead{font-size:13px;color:var(--ink-3);padding:12px 0}
+
+/* à propos */
+.about{padding:100px 0 96px}
+.quote{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(36px,4.2vw,58px);line-height:1.1;max-width:18ch}
+.about-grid{display:grid;grid-template-columns:5fr 7fr;gap:72px;margin-top:52px;align-items:start}
+.about-grid img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.cols h3{font-size:30px;margin-bottom:12px}
+.cols p{color:var(--ink-2)}
+.engage{margin-top:56px;border-top:1px solid var(--ink)}
+.eng{display:grid;grid-template-columns:70px 1fr;gap:16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.eng span{font-family:var(--serif);font-size:30px;color:var(--sage);line-height:1}
+.eng h4{font-size:18px;font-weight:600;margin-bottom:6px}
+.eng p{color:var(--ink-2);font-size:16px}
+
+/* contact */
+.contact{background:var(--cream);padding:88px 0}
+.contact-grid{display:grid;grid-template-columns:6fr 5fr;gap:72px;margin-top:44px}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.person img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;border-radius:2px;background:#ddd}
+.person h3{font-size:27px;margin-top:16px}
+.person a{display:block;text-decoration:none;font-size:16px;color:var(--ink-2);padding:3px 0}
+.person a:hover{color:var(--ink);text-decoration:underline}
+.where{margin-top:40px;border-top:1px solid var(--ink);display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;padding-top:20px;font-size:15px}
+.where small{display:block;color:var(--ink-3);font-size:13px;margin-bottom:4px}
+.where a{text-decoration:none}
+.where a:hover{text-decoration:underline}
+form{background:#fff;padding:40px;border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+form h3{font-size:32px;margin-bottom:6px}
+form .note{font-size:15px;color:var(--ink-2);margin-bottom:24px}
+label{display:block;font-size:14px;font-weight:500;margin:16px 0 6px}
+input,select,textarea{width:100%;font:400 16px var(--sans);color:var(--ink);padding:13px 14px;border:1px solid var(--line);border-radius:2px;background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sage);outline-offset:1px;border-color:var(--sage)}
+textarea{min-height:120px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .btn{margin-top:24px;width:100%;justify-content:center;padding:16px}
+.merci{display:none;margin-top:16px;padding:14px;background:var(--sage-l);font-size:15px;border-radius:2px}
+
+footer{background:var(--ink);color:rgba(255,255,255,.78);padding:52px 0 36px;font-size:15px}
+.foot{display:grid;grid-template-columns:4fr 3fr 3fr 2fr;gap:40px;align-items:start}
+.foot img{height:70px;width:auto}
+.foot b{display:block;color:#fff;font-weight:600;margin-bottom:8px}
+.foot a{text-decoration:none}
+.foot a:hover{text-decoration:underline}
+.legal{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:13px;color:rgba(255,255,255,.55)}
+
+.mbar{display:none}
+
+@media (max-width:980px){
+  .wrap{padding:0 22px}
+  .nav{height:76px}.nav img{height:48px}
+  .nav ul{display:none}
+  .hero{grid-template-columns:1fr;gap:28px;padding:44px 0 48px}
+  .bleed{height:64vh;min-height:360px}
+  .tag{left:16px;right:16px;bottom:16px;font-size:14px}
+  .intro,.feature,.collab,.about,.contact{padding:80px 0}
+  .works{padding-bottom:80px}.works-head{padding-top:80px;flex-direction:column;align-items:start;gap:18px}
+  .intro-grid,.feature-grid,.collab-grid,.about-grid,.contact-grid,.index{grid-template-columns:1fr;gap:40px}
+  .row{grid-template-columns:1fr;gap:4px}.row small{text-align:left}
+  .grid{grid-template-columns:1fr;gap:56px}
+  .w1,.w2,.w3,.w4,.w5,.w6{grid-column:1/-1;margin-top:0}
+  .index ul{columns:1}
+  .crow{grid-template-columns:1fr;gap:2px}.chead{display:none}
+  .cols{grid-template-columns:1fr;gap:32px}
+  .where{grid-template-columns:1fr}
+  .foot{grid-template-columns:1fr 1fr}
+  form{padding:26px}
+  .two{grid-template-columns:1fr}
+  body{padding-bottom:64px}
+  .mbar{display:grid;grid-template-columns:1.3fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;height:64px;background:var(--ink);box-shadow:0 -4px 20px rgba(0,0,0,.15)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;text-decoration:none;font-weight:600;font-size:16px;border-left:1px solid rgba(255,255,255,.12)}
+  .mbar a:first-child{background:var(--sage);border-left:0}
+}
+@media (max-width:520px){
+  .demo{font-size:11px;line-height:15px;height:auto;min-height:32px;padding:4px 12px;white-space:normal}
+  .bleed{height:56vh;min-height:320px}
+  .bleed img{object-position:28% 80%}
+  .hero .actions .btn{flex:1 1 auto;justify-content:center}
+  .hero .actions .btn-line{display:none}
+  .hero{padding:32px 0 36px;gap:20px}
+  .hero .eyebrow{margin-bottom:14px}
+  .hero h1{font-size:46px}
+  .domains{display:none}
+  .hero p{font-size:17px;margin-bottom:22px}
+  .people{grid-template-columns:1fr 1fr;gap:16px}
+  .person h3{font-size:22px}
+  .person a{font-size:14px;word-break:break-all}
+  .foot{grid-template-columns:1fr}
+  .people .person a.mail{font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="demo">Maquette préparée par Dimas Studio pour VÉ Ébénisterie · aperçu non officiel <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=ve-ebenisterie-lachute">dimasstudio.com</a></div>
+
+<header class="band">
+  <div class="wrap">
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#haut" aria-label="VÉ Ébénisterie, accueil"><img src="images/logo-blanc.png" alt="VÉ Ébénisterie, cuisine et espaces" width="520" height="300"></a>
+      <ul>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#collaborations">Collaborations</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-light" href="tel:+14504301038">Appeler 450 430-1038</a>
+    </nav>
+    <div class="hero" id="haut">
+      <div>
+        <div class="eyebrow">Ébénisterie familiale à Lachute</div>
+        <h1>Créateur d’espaces de vie <em>inspirants.</em></h1>
+      </div>
+      <div>
+        <p>Conception, design et fabrication de cuisines, de mobilier de salle de bain et de mobilier intégré ou autoportant. Avec vous, votre designer ou votre architecte.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="#realisations">Voir nos réalisations</a>
+          <a class="btn btn-line" href="#contact">Parler de votre projet</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="bleed">
+  <img src="images/hero.jpg" alt="Cuisine en bois avec îlot et comptoirs blancs, fabriquée par VÉ Ébénisterie" width="2000" height="1500" fetchpriority="high">
+  <div class="tag"><b>Fabriqué par VÉ</b> · cuisine et îlot sur mesure</div>
+</div>
+
+<section class="intro">
+  <div class="wrap">
+    <div class="intro-grid">
+      <div>
+        <div class="eyebrow">Notre métier</div>
+        <h2>Une ébénisterie moderne pour un design fonctionnel.</h2>
+      </div>
+      <div>
+        <p class="lead">Vé offre son expertise dans la conception, le design et la fabrication de mobilier de cuisine et de salle de bain ainsi que de mobilier intégré et autoportant.</p>
+        <p>Nos réalisations sont le fruit d’un travail collaboratif étroit avec le client, qu’il soit un particulier, un designer ou encore un architecte. L’écoute, le souci du détail et la minutie nous permettent d’offrir un produit fini conforme aux attentes et à l’image du talent de ses concepteurs.</p>
+        <p class="sign">Nous créons avec vous et pour vous des espaces de vie inspirants.</p>
+      </div>
+    </div>
+    <div class="table" role="list">
+      <div class="row" role="listitem"><h3>Cuisines</h3><p>Conception, design et fabrication sur mesure, du plan à l’îlot.</p><small>Particuliers · designers · architectes</small></div>
+      <div class="row" role="listitem"><h3>Salles de bain</h3><p>Mobilier de salle de bain conçu et fabriqué à l’atelier.</p><small>Sur mesure</small></div>
+      <div class="row" role="listitem"><h3>Mobilier intégré</h3><p>Rangements et meubles pensés pour la pièce qui les reçoit.</p><small>Sur mesure</small></div>
+      <div class="row" role="listitem"><h3>Mobilier autoportant</h3><p>Meubles indépendants, dans les mêmes matériaux et le même soin.</p><small>Sur mesure</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="feature" id="realisations">
+  <div class="wrap">
+    <div class="feature-grid">
+      <figure>
+        <img src="images/3e-avenue-ilot.jpg" alt="Îlot aux formes arrondies en bois avec bibliothèque intégrée, Résidence 3e Avenue" width="1000" height="1333" loading="lazy">
+        <figcaption>L’îlot et sa bibliothèque intégrée</figcaption>
+      </figure>
+      <div class="feature-side">
+        <div class="eyebrow">Réalisation vedette</div>
+        <h2>Résidence 3e Avenue</h2>
+        <p>Pensée et dessinée par la designer Justine Gagné du studio de design Vives St-Laurent et fabriquée par VÉ, le résultat est époustouflant. L’îlot avec ses formes arrondies et le bois donne une chaleur sans pareil à cette pièce.</p>
+        <dl class="credits">
+          <div><dt>Design</dt><dd>Justine Gagné, Vives St-Laurent</dd></div>
+          <div><dt>Fabrication</dt><dd>VÉ Ébénisterie</dd></div>
+          <div><dt>Signature</dt><dd>Îlot arrondi en bois</dd></div>
+        </dl>
+      </div>
+      <figure class="sdb">
+        <img src="images/3e-avenue-sdb.jpg" alt="Vanité suspendue noire et miroir rond, Résidence 3e Avenue" width="1000" height="1333" loading="lazy">
+        <figcaption>Le mobilier de salle de bain</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="works">
+  <div class="wrap">
+    <div class="works-head">
+      <div>
+        <div class="eyebrow">Nos réalisations</div>
+        <h2>Six cuisines, six façons de faire.</h2>
+      </div>
+      <p>Chaque projet naît d’une collaboration différente : un couple, une designer, un architecte, une émission de télé. Voici une sélection ; la liste complète suit.</p>
+    </div>
+    <div class="grid">
+      <article class="work w1">
+        <div class="ph"><img src="images/cannerie.jpg" alt="Grande cuisine en bois avec îlot de granit et mur de pierre, Résidence de la Cannerie" width="800" height="800" loading="lazy"></div>
+        <h3>Résidence de la Cannerie</h3>
+        <div class="who">Avec Paule Bourbonnais · Quand les murs tombent, CASA</div>
+        <p>Cette cuisine présentait un défi particulier : rendre fonctionnel un espace de vie accueillant quotidiennement une famille de 12 personnes, avec des matériaux alliant esthétisme et résistance.</p>
+      </article>
+      <article class="work w2">
+        <div class="ph"><img src="images/ile-aux-chats.jpg" alt="Pièce lumineuse aux grandes fenêtres donnant sur la forêt, Résidence Île-aux-chats" width="900" height="1200" loading="lazy"></div>
+        <h3>Résidence Île-aux-chats</h3>
+        <div class="who">Entièrement pensée et conçue par VÉ</div>
+        <p>Magnifique cuisine située dans un décor enchanteur, entièrement pensée et conçue par l’équipe de VÉ.</p>
+      </article>
+      <article class="work w5">
+        <div class="ph"><img src="images/stuart.jpg" alt="Cuisine turquoise et bleue au grand vaisselier vitré, Résidence Stuart" width="800" height="800" loading="lazy"></div>
+        <h3>Résidence Stuart</h3>
+        <div class="who">Design de Point Supreme, architectes</div>
+        <p>Design fait entièrement par la firme d’architecture grecque Point Supreme, ces décors ont de quoi surprendre. On aime sortir des sentiers battus !</p>
+      </article>
+      <article class="work w6">
+        <div class="ph"><img src="images/beaumarchais.jpg" alt="Cuisine moderne en noyer avec îlot noir, Résidence Pierre-de-Beaumarchais" width="600" height="450" loading="lazy"></div>
+        <h3>Résidence Pierre-de-Beaumarchais</h3>
+        <div class="who">Avec Paule Bourbonnais · vue sur CASA</div>
+        <p>Résultat d’une belle collaboration avec la designer Paule Bourbonnais, on a pu voir cette splendide cuisine moderne dans l’émission Quand tombent les murs sur CASA.</p>
+      </article>
+      <article class="work w3">
+        <div class="ph"><img src="images/rozel.jpg" alt="Cuisine blanche avec long îlot et suspensions, Résidence de Rozel" width="700" height="525" loading="lazy"></div>
+        <h3>Résidence de Rozel</h3>
+        <div class="who">Avec l’architecte Nathaniel P. Joanisse</div>
+        <p>Ce décor moderne et fonctionnel est à faire rêver. On adore le coin déjeuner en chêne avec ses portes escamotables !</p>
+      </article>
+      <article class="work w4">
+        <div class="ph"><img src="images/chabot.jpg" alt="Cuisine blanche avec îlot en bois et tabourets, Résidence Chabot" width="700" height="525" loading="lazy"></div>
+        <h3>Résidence Chabot</h3>
+        <div class="who">Avec Table Architecture</div>
+        <p>Conçue par l’architecte Nathaniel P. Joanisse de l’atelier d’architecture et de design Table Architecture, cette cuisine allie modernité et intemporalité.</p>
+      </article>
+    </div>
+
+    <div class="index">
+      <div>
+        <h3>Toutes les résidences</h3>
+        <p style="color:var(--ink-2);margin-top:10px;font-size:16px">Quatorze projets présentés sur le site actuel de VÉ.</p>
+      </div>
+      <ul>
+        <li>Louis-Hébert <span>01</span></li>
+        <li>St-Vallier <span>02</span></li>
+        <li>de la Cannerie <span>03</span></li>
+        <li>3e Avenue <span>04</span></li>
+        <li>Chabot <span>05</span></li>
+        <li>Clark <span>06</span></li>
+        <li>D’Auteuil <span>07</span></li>
+        <li>de Rozel <span>08</span></li>
+        <li>du Trait Carré <span>09</span></li>
+        <li>Dunany <span>10</span></li>
+        <li>Fabre <span>11</span></li>
+        <li>Île-aux-chats <span>12</span></li>
+        <li>Pierre-de-Beaumarchais <span>13</span></li>
+        <li>Stuart <span>14</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="collab" id="collaborations">
+  <div class="wrap">
+    <div class="collab-grid">
+      <div>
+        <div class="eyebrow">Collaborations</div>
+        <h2>Avec vous, votre designer ou votre architecte.</h2>
+        <p class="lead">Les concepteurs qui ont signé des projets fabriqués par VÉ, tels que présentés sur notre site.</p>
+        <div class="tv">
+          <b>Vu à la télé : Quand les murs tombent, sur CASA</b>
+          <p>Résidence de la Cannerie et Résidence Pierre-de-Beaumarchais, deux cuisines conçues avec la designer Paule Bourbonnais.</p>
+        </div>
+      </div>
+      <div class="ctable">
+        <div class="crow chead"><span>Collaborateur</span><span>Rôle</span><span>Résidences</span></div>
+        <div class="crow"><b>Vives St-Laurent</b><i>Studio de design</i><span>3e Avenue, Clark, Louis-Hébert</span></div>
+        <div class="crow"><b>Paule Bourbonnais</b><i>Designer</i><span>de la Cannerie, D’Auteuil, Pierre-de-Beaumarchais</span></div>
+        <div class="crow"><b>Nathaniel P. Joanisse</b><i>Architecte, Table Architecture</i><span>Chabot, de Rozel, Fabre</span></div>
+        <div class="crow"><b>Lison Normandeau</b><i>Cuisiniste</i><span>du Trait Carré</span></div>
+        <div class="crow"><b>Cassia Construction</b><i>Gestion de chantier</i><span>Louis-Hébert, Clark</span></div>
+        <div class="crow"><b>Point Supreme</b><i>Architectes, Grèce</i><span>Stuart</span></div>
+        <div class="crow"><b>L’équipe de VÉ</b><i>Conception complète</i><span>Dunany, Île-aux-chats</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="apropos">
+  <div class="wrap">
+    <div class="eyebrow">À propos de nous</div>
+    <p class="quote">L’un est ébéniste et l’autre est cuisiniste. Ça allait de soi !</p>
+    <div class="about-grid">
+      <figure>
+        <img src="images/auteuil.jpg" alt="Cuisine lumineuse avec îlot et panneaux de bois, Résidence D’Auteuil" width="700" height="933" loading="lazy">
+        <figcaption>Résidence D’Auteuil · conçue par Paule Bourbonnais</figcaption>
+      </figure>
+      <div>
+        <div class="cols">
+          <div>
+            <h3>Qui sommes-nous ?</h3>
+            <p>VÉ Ébénisterie est une petite entreprise familiale qui est née de l’union des passions, des compétences et des expériences de ses fondateurs. Située en bordure de rivière, dans un environnement tranquille et serein, c’est en cet endroit que nous puisons notre inspiration et notre créativité.</p>
+          </div>
+          <div>
+            <h3>Notre vision</h3>
+            <p>Nous avons à cœur de vous offrir un environnement où il fait bon vivre, en harmonie avec votre style de vie, vos besoins, vos attentes et votre budget. Des espaces fonctionnels et agréables, intemporels et durables, en portant une attention toute particulière à l’esthétisme et aux tendances du moment.</p>
+          </div>
+        </div>
+        <div class="engage">
+          <div class="eng"><span>01</span><div><h4>Une équipe de professionnels passionnés</h4><p>Toujours à l’écoute et à l’affût des nouvelles tendances, nos professionnels sauront vous guider et vous accompagner tout au long du projet.</p></div></div>
+          <div class="eng"><span>02</span><div><h4>Un choix durable et écologique</h4><p>De l’ère du jetable à l’ère du durable ! Durable parce que nous fabriquons sur mesure, tel que vous l’aurez rêvé, et en utilisant les meilleures techniques du métier. Écologique, parce que durable.</p></div></div>
+          <div class="eng"><span>03</span><div><h4>Des matériaux de qualité supérieure</h4><p>Nous nous faisons un point d’honneur à n’utiliser que des matériaux de qualité supérieure. Notre équipe saura vous éclairer dans votre choix afin qu’il soit bien adapté à votre réalité.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="eyebrow">Contact</div>
+    <h2>Parlons de votre projet.</h2>
+    <div class="contact-grid">
+      <div>
+        <div class="people">
+          <div class="person">
+            <img src="images/vincent.jpg" alt="Vincent Houle, VÉ Ébénisterie" width="500" height="668" loading="lazy">
+            <h3>Vincent Houle</h3>
+            <a href="tel:+14504301038">450 430-1038</a>
+            <a class="mail" href="mailto:vincent@veebenisterie.com">vincent@veebenisterie.com</a>
+          </div>
+          <div class="person">
+            <img src="images/elise.jpg" alt="Élise Boisvert, VÉ Ébénisterie" width="500" height="668" loading="lazy">
+            <h3>Élise Boisvert</h3>
+            <a href="tel:+15142658328">514 265-8328</a>
+            <a class="mail" href="mailto:elise@veebenisterie.com">elise@veebenisterie.com</a>
+          </div>
+        </div>
+        <div class="where">
+          <div><small>Atelier</small>789 Chemin Laurin<br>Lachute (Québec) J8H 3W7<br><a href="https://www.google.com/maps/search/?api=1&amp;query=789+Chemin+Laurin+Lachute+QC+J8H+3W7" target="_blank" rel="noopener">Itinéraire ›</a></div>
+          <div><small>Téléphone</small><a href="tel:+14504301038">450 430-1038</a><br><a href="tel:+15142658328">514 265-8328</a></div>
+          <div><small>Courriel</small><a href="mailto:info@veebenisterie.com">info@veebenisterie.com</a></div>
+        </div>
+      </div>
+      <form onsubmit="event.preventDefault();this.querySelector('.merci').style.display='block';this.querySelector('button').disabled=true;">
+        <h3>Demande de rencontre</h3>
+        <p class="note">Décrivez la pièce et votre échéancier. Joignez le nom de votre designer ou architecte s’il y a lieu.</p>
+        <div class="two">
+          <div><label for="nom">Nom</label><input id="nom" name="nom" autocomplete="name" required></div>
+          <div><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+        </div>
+        <label for="courriel">Courriel</label><input id="courriel" name="courriel" type="email" autocomplete="email" required>
+        <label for="type">Votre projet</label>
+        <select id="type" name="type">
+          <option>Cuisine sur mesure</option>
+          <option>Mobilier de salle de bain</option>
+          <option>Mobilier intégré</option>
+          <option>Mobilier autoportant</option>
+        </select>
+        <label for="msg">Message</label><textarea id="msg" name="msg" placeholder="Pièce, dimensions, style recherché, échéancier…"></textarea>
+        <button class="btn btn-ink" type="submit">Envoyer la demande</button>
+        <div class="merci" role="status">Merci, maquette de démonstration : ce formulaire n’est pas encore branché.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <img src="images/logo-blanc.png" alt="VÉ Ébénisterie" width="520" height="300" loading="lazy">
+      <div><b>Atelier</b>789 Chemin Laurin<br>Lachute (Québec) J8H 3W7</div>
+      <div><b>Nous joindre</b><a href="tel:+14504301038">450 430-1038</a><br><a href="mailto:info@veebenisterie.com">info@veebenisterie.com</a></div>
+      <div><b>Page</b><a href="#realisations">Réalisations</a><br><a href="#apropos">À propos</a><br><a href="#contact">Contact</a></div>
+    </div>
+    <div class="legal">© VÉ Ébénisterie · Cuisine &amp; espaces · Maquette Dimas Studio</div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a href="tel:+14504301038">Appeler</a>
+  <a href="#contact">Écrire</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=789+Chemin+Laurin+Lachute+QC+J8H+3W7" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+</body>
+</html>
