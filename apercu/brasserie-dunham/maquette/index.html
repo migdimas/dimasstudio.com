@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Brasserie Dunham · Microbrasserie et resto-pub à Dunham, Cantons-de-l’Est</title>
+<meta name="description" content="Microbrasserie fondée en 2011 au Relais de la Diligence (1865), à Dunham. Bières à la pression, resto-pub, terrasse, boutique 7 jours sur 7 et visites guidées.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;600;700&family=Sofia+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brewery",
+  "name": "Brasserie Dunham",
+  "url": "https://www.brasseriedunham.com/",
+  "logo": "https://www.brasseriedunham.com/wp-content/uploads/2014/03/Logo-brasserie-dunham1.png",
+  "telephone": "+1-450-295-1500",
+  "email": "info@brasseriedunham.com",
+  "foundingDate": "2011-06-01",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "3809, rue Principale",
+    "addressLocality": "Dunham",
+    "addressRegion": "QC",
+    "postalCode": "J0E 1M0",
+    "addressCountry": "CA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 45.1304614, "longitude": -72.8001272 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday","Friday","Saturday"], "opens": "11:30", "closes": "21:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday","Monday"], "opens": "11:30", "closes": "20:00" }
+  ],
+  "acceptsReservations": "https://widgets.libroreserve.com/booking/23e664b720a806e/QC016167911080/seat",
+  "sameAs": [
+    "https://www.facebook.com/brasseriedunham1",
+    "https://instagram.com/dunhambrasserie/",
+    "https://www.youtube.com/watch?v=npZIEa4jYLo"
+  ]
+}
+</script>
+<style>
+:root{
+  --noir:#0d0c0b; --encre:#181614; --gris:#2a2724; --creme:#f4efe5; --papier:#fbf8f2;
+  --blanc:#fff; --rouge:#d2232a; --or:#cbaa5c; --or-f:#a8873a;
+  --t2:#5e5850; --t3:#8a8378; --ligne:#ddd5c6;
+  --titre:"Antonio","Arial Narrow",sans-serif; --texte:"Sofia Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--texte);font-size:18px;line-height:1.6;color:var(--noir);background:var(--papier);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--titre);font-weight:700;text-transform:uppercase;letter-spacing:.005em;line-height:.98}
+.eyebrow{font-family:var(--texte);font-weight:700;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--or-f);display:inline-flex;align-items:center;gap:12px}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.sombre .eyebrow{color:var(--or)}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;white-space:nowrap;overflow:hidden;font-family:system-ui,Arial,sans-serif}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+.dimas a{color:#fff;opacity:.85;text-decoration:underline}
+
+/* navigation */
+.nav{position:sticky;top:0;z-index:50;background:rgba(13,12,11,.88);backdrop-filter:saturate(160%) blur(16px);-webkit-backdrop-filter:saturate(160%) blur(16px);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.nav .logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.nav .logo img{height:58px;width:auto}
+.nav .logo b{font-family:var(--titre);font-size:20px;letter-spacing:.04em;font-weight:600}
+.nav ul{list-style:none;display:flex;gap:26px;margin-left:auto}
+.nav ul a{text-decoration:none;font-size:15px;font-weight:600;letter-spacing:.04em;opacity:.85}
+.nav ul a:hover{opacity:1;color:var(--or)}
+.nav .tel{font-weight:700;text-decoration:none;font-size:15px;color:var(--or);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--texte);font-weight:700;font-size:16px;letter-spacing:.02em;text-decoration:none;border-radius:999px;padding:15px 28px;border:2px solid transparent;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-or{background:var(--or);color:var(--noir)}
+.btn-or:hover{background:#d9bb72}
+.btn-blanc{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.btn-blanc:hover{background:#fff;color:var(--noir)}
+.btn-noir{background:var(--noir);color:#fff}
+.nav .btn{padding:11px 22px;font-size:15px}
+
+/* héros */
+.hero{position:relative;min-height:calc(100vh - 108px);min-height:calc(100svh - 108px);display:flex;align-items:flex-end;color:#fff;background:#000;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.55) 68%,rgba(0,0,0,.88) 100%),linear-gradient(90deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 45%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:64px;display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:end}
+.hero .eyebrow{text-shadow:0 1px 8px rgba(0,0,0,.9)}
+.hero h1{font-size:clamp(64px,9.5vw,148px);line-height:.88;margin:18px 0 0}
+.hero h1 em{font-style:normal;color:var(--or)}
+.hero p.chapeau{font-size:21px;line-height:1.5;max-width:30ch;color:rgba(255,255,255,.92)}
+.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .ouvert{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:600;background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 16px;margin-top:20px}
+.hero .ouvert i{width:9px;height:9px;border-radius:50%;background:var(--or)}
+
+/* chiffres */
+.chiffres{background:var(--noir);color:#fff}
+.chiffres .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.chiffres div.c{padding:38px 28px;border-left:1px solid rgba(255,255,255,.1)}
+.chiffres div.c:first-child{border-left:0;padding-left:0}
+.chiffres strong{display:block;font-family:var(--titre);font-size:58px;line-height:1;font-weight:600;color:var(--or)}
+.chiffres span{display:block;margin-top:8px;font-size:16px;color:rgba(255,255,255,.75);line-height:1.4}
+
+/* sections alternées */
+.alt{display:grid;grid-template-columns:1fr 1fr;min-height:640px}
+.alt .photo{position:relative;overflow:hidden;background:#111}
+.alt .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.alt .photo figcaption{position:absolute;left:20px;bottom:20px;background:rgba(13,12,11,.82);color:#fff;font-size:14px;padding:8px 14px;border-radius:6px}
+.alt .texte{padding:96px 72px;display:flex;flex-direction:column;justify-content:center}
+.alt h2{font-size:clamp(42px,4.6vw,68px);margin:16px 0 24px}
+.alt p{max-width:52ch;color:var(--t2);margin-bottom:16px}
+.alt.inverse .photo{order:2}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.tags span{border:1.5px solid var(--noir);border-radius:999px;padding:7px 16px;font-weight:700;font-size:15px}
+.tags span:nth-child(odd){background:var(--noir);color:#fff}
+.trinquez{font-family:var(--titre);font-size:30px;font-weight:600;text-transform:uppercase;margin-top:22px;color:var(--rouge)}
+
+/* sur nos pompes (section criée) */
+.pompes{background:var(--encre);color:#fff;padding:120px 0 110px;position:relative;overflow:hidden}
+.pompes .tete{display:grid;grid-template-columns:auto 1fr;gap:56px;align-items:end;margin-bottom:56px}
+.pompes h2{font-size:clamp(96px,15vw,232px);line-height:.82;letter-spacing:-.005em}
+.pompes h2 span{display:block;color:var(--or)}
+.pompes .tete p{color:rgba(255,255,255,.78);max-width:42ch;font-size:19px}
+.filtres{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px}
+.filtres button{font-family:var(--texte);font-weight:700;font-size:15px;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 18px;cursor:pointer}
+.filtres button[aria-pressed="true"]{background:var(--or);border-color:var(--or);color:var(--noir)}
+.carte{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}
+.biere{display:grid;grid-template-columns:52px 1fr auto;gap:18px;align-items:baseline;padding:22px 0;border-top:1px solid rgba(255,255,255,.12)}
+.biere .no{font-family:var(--titre);font-size:20px;color:rgba(255,255,255,.38)}
+.biere h3{font-size:32px;font-weight:600;letter-spacing:.01em}
+.biere .style{display:block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin:6px 0 6px}
+.biere p{color:rgba(255,255,255,.78);font-size:17px;line-height:1.5}
+.biere .abv{font-family:var(--titre);font-size:26px;font-weight:600;background:var(--rouge);color:#fff;border-radius:6px;padding:4px 10px;white-space:nowrap}
+.biere[hidden]{display:none}
+.pompes .note{margin-top:34px;color:rgba(255,255,255,.6);font-size:16px}
+
+/* rail */
+.rail-sec{padding:110px 0 100px;background:var(--papier)}
+.rail-tete{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:36px}
+.rail-tete h2{font-size:clamp(42px,4.6vw,68px);margin-top:14px}
+.fleches{display:flex;gap:10px}
+.fleches button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--noir);background:transparent;font-size:22px;cursor:pointer;color:var(--noir)}
+.fleches button:hover{background:var(--noir);color:#fff}
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(32px,calc((100vw - 1240px)/2 + 32px)) 16px;scroll-padding-left:max(32px,calc((100vw - 1240px)/2 + 32px));scrollbar-width:thin}
+.rail figure{flex:0 0 auto;width:420px;scroll-snap-align:start}
+.rail figure.large{width:620px}
+.rail img{width:100%;height:440px;object-fit:cover;border-radius:10px}
+.rail figcaption{margin-top:14px;font-size:16px;color:var(--t2)}
+.rail figcaption b{display:block;font-family:var(--titre);font-size:24px;font-weight:600;text-transform:uppercase;color:var(--noir);letter-spacing:.01em}
+
+/* pub + heures */
+.heures{width:100%;border-collapse:collapse;margin-top:10px;font-size:17px}
+.heures th,.heures td{text-align:left;padding:11px 10px 11px 0;border-bottom:1px solid var(--ligne)}
+.heures thead th{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--t3);font-weight:700}
+.heures td.f{color:var(--t3)}
+.heures tr.auj td,.heures tr.auj th{color:var(--noir);font-weight:700}
+.heures tr.auj th::after{content:" · aujourd’hui";font-weight:600;color:var(--rouge);font-size:14px}
+
+/* histoire */
+.histoire{background:var(--creme);padding:120px 0}
+.histoire .grille{display:grid;grid-template-columns:5fr 7fr;gap:72px;align-items:start}
+.histoire h2{font-size:clamp(42px,4.6vw,68px);margin:16px 0 22px}
+.histoire .intro p{color:var(--t2);margin-bottom:16px}
+.histoire figure img{width:100%;height:auto;border-radius:10px;aspect-ratio:3/2;object-fit:cover}
+.histoire figure figcaption{font-size:15px;color:var(--t3);margin-top:10px}
+.ligne-temps{list-style:none;position:relative}
+.ligne-temps li{display:grid;grid-template-columns:130px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--ligne)}
+.ligne-temps li:last-child{border-bottom:1px solid var(--ligne)}
+.ligne-temps time{font-family:var(--titre);font-size:52px;line-height:1;font-weight:600;color:var(--noir)}
+.ligne-temps li:last-child time{color:var(--rouge)}
+.ligne-temps h3{font-size:24px;font-weight:600;margin-bottom:6px}
+.ligne-temps p{color:var(--t2);font-size:17px}
+
+/* planifier */
+.planif{padding:110px 0;background:var(--papier)}
+.planif h2{font-size:clamp(42px,4.6vw,68px);margin:14px 0 40px}
+.cartes{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.cartes a{display:flex;flex-direction:column;justify-content:space-between;min-height:250px;background:#fff;border:1px solid var(--ligne);border-radius:10px;padding:26px 22px;text-decoration:none;transition:transform .2s,box-shadow .2s,border-color .2s}
+.cartes a:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.08);border-color:var(--or)}
+.cartes .n{font-family:var(--titre);font-size:18px;color:var(--or-f);font-weight:600}
+.cartes h3{font-size:28px;font-weight:600;margin:14px 0 10px}
+.cartes p{font-size:16px;color:var(--t2);line-height:1.45}
+.cartes .go{font-weight:700;font-size:15px;margin-top:18px}
+
+/* bande réservation (seul aplat rouge) */
+.reserve{background:var(--rouge);color:#fff;padding:64px 0}
+.reserve .wrap{display:flex;justify-content:space-between;align-items:center;gap:32px;flex-wrap:wrap}
+.reserve h2{font-size:clamp(40px,4.8vw,72px)}
+.reserve p{font-size:19px;opacity:.92;margin-top:8px}
+.reserve .btn-noir:hover{background:#000}
+
+/* contact */
+.contact{background:var(--noir);color:#fff;padding:110px 0}
+.contact .grille{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.contact h2{font-size:clamp(42px,4.6vw,68px);margin:14px 0 26px}
+.coord{display:grid;grid-template-columns:1fr 1fr;gap:26px 30px;margin-bottom:36px}
+.coord small{display:block;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--or);font-weight:700;margin-bottom:6px}
+.coord a,.coord span{font-size:18px;text-decoration:none;color:#fff}
+.coord a:hover{color:var(--or)}
+.equipe{list-style:none;border-top:1px solid rgba(255,255,255,.14)}
+.equipe li{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:17px}
+.equipe li span{color:rgba(255,255,255,.6)}
+.equipe a{color:#fff;text-decoration:none}
+.equipe a:hover{color:var(--or)}
+form.demande{background:#fff;color:var(--noir);border-radius:12px;padding:40px}
+form.demande h3{font-size:34px;font-weight:600;margin-bottom:6px}
+form.demande .sous{color:var(--t2);font-size:16px;margin-bottom:22px}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.champs label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700}
+.champs label.plein{grid-column:1/-1}
+.champs input,.champs select,.champs textarea{font:inherit;font-size:17px;font-weight:400;border:1.5px solid var(--ligne);border-radius:8px;padding:12px 14px;background:var(--papier);color:var(--noir);width:100%}
+.champs input:focus,.champs select:focus,.champs textarea:focus{outline:none;border-color:var(--or-f)}
+form.demande .btn{margin-top:18px;width:100%}
+.merci{display:none;margin-top:14px;font-weight:700;color:#1e7a3c}
+form.demande.envoye .merci{display:block}
+
+footer{background:#000;color:rgba(255,255,255,.6);padding:36px 0 40px;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:rgba(255,255,255,.8);text-decoration:none;margin-left:18px}
+footer a:hover{color:var(--or)}
+
+/* barre mobile */
+.mbar{display:none}
+
+@media (max-width:1100px){
+  .nav ul{display:none}
+  .nav .tel{margin-left:auto}
+  .cartes{grid-template-columns:repeat(3,1fr)}
+  .alt .texte{padding:72px 44px}
+}
+@media (max-width:820px){
+  body{font-size:17px}
+  .wrap{padding:0 20px}
+  .nav .wrap{height:64px;gap:14px}
+  .nav .logo img{height:46px}
+  .nav .logo b{display:none}
+  .nav .tel{display:none}
+  .nav .btn{margin-left:auto;padding:10px 18px}
+  .hero{min-height:0;display:block}
+  .hero img{position:relative;inset:auto;height:auto;aspect-ratio:1080/608;object-position:50% 50%}
+  .hero::after{inset:0 0 auto 0;height:calc(100vw * 608 / 1080);background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,1) 100%)}
+  .hero .wrap{grid-template-columns:1fr;gap:10px;padding-top:0;padding-bottom:44px;margin-top:-34px}
+  .hero h1{font-size:clamp(58px,17vw,96px)}
+  .hero p.chapeau{font-size:18px}
+  .hero .actions .btn{flex:1 1 auto}
+  .chiffres .wrap{grid-template-columns:1fr 1fr}
+  .chiffres div.c{padding:26px 16px;border-left:0;border-top:1px solid rgba(255,255,255,.1)}
+  .chiffres div.c:nth-child(-n+2){border-top:0}
+  .chiffres div.c:first-child{padding-left:16px}
+  .chiffres strong{font-size:44px}
+  .chiffres span{font-size:16px}
+  .alt{grid-template-columns:1fr;min-height:0}
+  .alt .photo{height:340px}
+  .alt.inverse .photo{order:0}
+  .alt .texte{padding:56px 20px}
+  .pompes{padding:80px 0}
+  .pompes .tete{grid-template-columns:1fr;gap:22px;margin-bottom:34px}
+  .pompes h2{font-size:clamp(76px,24vw,130px)}
+  .carte{grid-template-columns:1fr}
+  .biere{grid-template-columns:1fr auto;gap:10px 14px}
+  .biere .no{display:none}
+  .biere h3{font-size:28px}
+  .biere p{font-size:17px}
+  .biere .abv{font-size:22px}
+  .rail-sec{padding:80px 0}
+  .fleches{display:none}
+  .rail{padding:0 20px 12px;scroll-padding-left:20px}
+  .rail figure,.rail figure.large{width:82vw}
+  .rail img{height:320px}
+  .histoire{padding:80px 0}
+  .histoire .grille{grid-template-columns:1fr;gap:40px}
+  .ligne-temps li{grid-template-columns:1fr;gap:6px}
+  .ligne-temps time{font-size:44px}
+  .planif{padding:80px 0}
+  .cartes{grid-template-columns:1fr}
+  .cartes a{min-height:0}
+  .contact{padding:80px 0 110px}
+  .contact .grille{grid-template-columns:1fr;gap:44px}
+  .coord{grid-template-columns:1fr}
+  form.demande{padding:28px 20px}
+  .champs{grid-template-columns:1fr}
+  footer{padding-bottom:100px}
+  footer a{margin:0 16px 0 0}
+  .heures{font-size:16px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--noir);border-top:1px solid rgba(255,255,255,.12);padding:8px 8px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{display:flex;align-items:center;justify-content:center;height:48px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;color:#fff;border:1.5px solid rgba(255,255,255,.3)}
+  .mbar a.appel{background:var(--or);color:var(--noir);border-color:var(--or)}
+}
+@media (max-width:420px){
+  .dimas{font-size:11px;gap:6px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.cartes a{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour Brasserie Dunham · aperçu non officiel</span> <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=brasserie-dunham">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#haut" aria-label="Brasserie Dunham, accueil"><img src="images/logo.png" alt="Logo de la Brasserie Dunham" width="160" height="241"><b>Brasserie Dunham</b></a>
+    <ul>
+      <li><a href="#brasserie">La brasserie</a></li>
+      <li><a href="#pompes">Sur nos pompes</a></li>
+      <li><a href="#pub">Le resto-pub</a></li>
+      <li><a href="#histoire">Le Relais</a></li>
+      <li><a href="#visite">Planifier</a></li>
+      <li><a href="#contact">Nous joindre</a></li>
+    </ul>
+    <a class="tel" href="tel:+14502951500">450 295-1500</a>
+    <a class="btn btn-or" href="https://widgets.libroreserve.com/booking/23e664b720a806e/QC016167911080/seat">Réserver</a>
+  </div>
+</header>
+
+<main id="haut">
+
+<section class="hero">
+  <img src="images/canettes.jpg" alt="Canettes illustrées de la Brasserie Dunham autour d’un verre tulipe de bière blonde" width="1080" height="608">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow" style="color:var(--or)">Microbrasserie et resto-pub · Dunham, Cantons-de-l’Est</span>
+      <h1>Brasserie <em>Dunham</em></h1>
+    </div>
+    <div>
+      <p class="chapeau">Des bières inspirées des traditions européennes et tournées vers l’exploration, brassées depuis 2011 dans le Relais de la Diligence, bâti en 1865.</p>
+      <div class="actions">
+        <a class="btn btn-or" href="https://widgets.libroreserve.com/booking/23e664b720a806e/QC016167911080/seat">Réserver une table</a>
+        <a class="btn btn-blanc" href="#pompes">Voir la carte des bières</a>
+      </div>
+      <span class="ouvert" id="etat"><i></i>Pub et cuisine du jeudi au lundi dès 11 h 30</span>
+    </div>
+  </div>
+</section>
+
+<section class="chiffres sombre" aria-label="En bref">
+  <div class="wrap">
+    <div class="c"><strong>2011</strong><span>première brassée, le 1<sup>er</sup> juin</span></div>
+    <div class="c"><strong>1865</strong><span>construction du Relais de la Diligence</span></div>
+    <div class="c"><strong>40 + 40</strong><span>places au pub et autant sur la terrasse</span></div>
+    <div class="c"><strong>7 / 7</strong><span>la boutique est ouverte tous les jours</span></div>
+  </div>
+</section>
+
+<section class="alt" id="brasserie">
+  <figure class="photo">
+    <img src="images/brasseur.jpg" alt="Brasseur au travail entre les cuves d’inox de la Brasserie Dunham" width="1500" height="1002" loading="lazy">
+    <figcaption>Entre les cuves, à la brasserie</figcaption>
+  </figure>
+  <div class="texte">
+    <span class="eyebrow">La brasserie</span>
+    <h2>Le noble nectar du peuple, brassé à Dunham.</h2>
+    <p>La Brasserie Dunham a vu le jour le 1<sup>er</sup> juin 2011. Inspirés par les traditions brassicoles classiques européennes, nous avons un savoir-faire résolument tourné vers l’exploration et le renouveau des genres.</p>
+    <p>Notre démarche s’inscrit dans la vague du modernisme américain qui secoue la scène brassicole nord-américaine. À travers un menu éclaté, nous espérons séduire vos papilles et allumer vos sens.</p>
+    <div class="tags" aria-label="Nos explorations">
+      <span>Vieillie en barrique</span><span>Chargée en lupuline</span><span>Intensément fruitée</span><span>Délicatement sauvage</span>
+    </div>
+    <p class="trinquez">Assez de bavardage… trinquez !</p>
+  </div>
+</section>
+
+<section class="pompes sombre" id="pompes">
+  <div class="wrap">
+    <div class="tete">
+      <h2>Sur nos <span>pompes</span></h2>
+      <div>
+        <span class="eyebrow">La carte à la pression</span>
+        <p style="margin-top:14px">Nos bières à la pression, triées par famille. La carte change au gré des brassins.</p>
+      </div>
+    </div>
+    <div class="filtres" role="group" aria-label="Filtrer par famille">
+      <button type="button" data-f="tout" aria-pressed="true">Toutes</button>
+      <button type="button" data-f="blonde" aria-pressed="false">Lagers et blondes</button>
+      <button type="button" data-f="houblon" aria-pressed="false">Houblonnées</button>
+      <button type="button" data-f="saison" aria-pressed="false">Saisons</button>
+      <button type="button" data-f="noire" aria-pressed="false">Noires et fortes</button>
+    </div>
+    <div class="carte">
+      <article class="biere" data-f="blonde"><span class="no">01</span><div><h3>Sovy</h3><span class="style">Lager blonde tchèque</span><p>Lager blonde légère d’inspiration tchèque, légère amertume. Servie au robinet Lukr, au bock. Belle mousse !</p></div><span class="abv">4 %</span></article>
+      <article class="biere" data-f="blonde"><span class="no">02</span><div><h3>Czech Plus Ultra</h3><span class="style">Pils</span><p>Premium pils bien houblonnée d’inspiration tchèque, servie au robinet Lukr, au bock.</p></div><span class="abv">6 %</span></article>
+      <article class="biere" data-f="houblon"><span class="no">03</span><div><h3>Cyclope IPA</h3><span class="style">IPA</span><p>IPA aux houblons aromatiques et quelque peu amère. Classique !</p></div><span class="abv">5,7 %</span></article>
+      <article class="biere" data-f="blonde"><span class="no">04</span><div><h3>Bière de table</h3><span class="style">Blonde à la belge</span><p>Blonde à la belge, légère et citronnée.</p></div><span class="abv">4,3 %</span></article>
+      <article class="biere" data-f="houblon"><span class="no">05</span><div><h3>Black IPA</h3><span class="style">IPA noire</span><p>IPA noire, torréfiée et herbacée.</p></div><span class="abv">5,7 %</span></article>
+      <article class="biere" data-f="noire"><span class="no">06</span><div><h3>Nitro Stout</h3><span class="style">Stout à l’avoine</span><p>Stout à l’avoine servie à l’azote.</p></div><span class="abv">4,9 %</span></article>
+      <article class="biere" data-f="noire"><span class="no">07</span><div><h3>Tohu</h3><span class="style">Black wine</span><p>Assemblage de Barley Wine et de Petite Mort.</p></div><span class="abv">9 %</span></article>
+      <article class="biere" data-f="saison"><span class="no">08</span><div><h3>Saison Rustique</h3><span class="style">Saison fermière</span><p>Notes de grains et d’amertume heureuse.</p></div><span class="abv">6 %</span></article>
+      <article class="biere" data-f="saison"><span class="no">09</span><div><h3>Saison Fleurs Sauvages</h3><span class="style">Saison au miel</span><p>Saison au miel et aux fleurs de framboisier, de berce et de sureau.</p></div><span class="abv">6,5 %</span></article>
+      <article class="biere" data-f="saison"><span class="no">10</span><div><h3>Saison à la cerise de terre</h3><span class="style">Saison au physalis</span><p>Saison au physalis, ou coqueret du Pérou. C’est bon bon bon !</p></div><span class="abv">6 %</span></article>
+      <article class="biere" data-f="houblon"><span class="no">11</span><div><h3>Dilettante</h3><span class="style">Session IPA</span><p>Légère, mais bien aromatique.</p></div><span class="abv">3,5 %</span></article>
+      <article class="biere" data-f="blonde"><span class="no">12</span><div><h3>Lazy Susan</h3><span class="style">Lager blonde</span><p>Lager blonde au thé d’épilobe et à la mandarine chinoise. Belle mousse !</p></div><span class="abv">5 %</span></article>
+      <article class="biere" data-f="saison"><span class="no">13</span><div><h3>Saison Cerise</h3><span class="style">Saison aux cerises</span><p>Bière à la cerise griotte du Domaine Tougas, à Dunham. Classique !</p></div><span class="abv">6 %</span></article>
+    </div>
+    <p class="note">Le pub sert aussi vins, cidres, cocktails et une cuisine maison ; la carte complète est affichée au comptoir.</p>
+  </div>
+</section>
+
+<section class="alt inverse" id="pub">
+  <figure class="photo">
+    <img src="images/verres.jpg" alt="Quatre verres de bières de la Brasserie Dunham servis sur un plateau" width="1500" height="1000" loading="lazy">
+    <figcaption>À même la source, au pub</figcaption>
+  </figure>
+  <div class="texte">
+    <span class="eyebrow">Le resto-pub</span>
+    <h2>Une pinte au soleil, sur la terrasse.</h2>
+    <p>Le pub est adjacent à la brasserie : l’endroit idéal pour déguster nos bières à même la source, casser la croûte et profiter du soleil. Une quarantaine de places à l’intérieur, autant sur la terrasse, dans le décor du Relais de la Diligence.</p>
+    <table class="heures" aria-label="Heures d’ouverture">
+      <thead><tr><th>Jour</th><th>Pub et cuisine</th><th>Boutique</th></tr></thead>
+      <tbody>
+        <tr data-j="1"><th>Lundi</th><td>11 h 30 à 20 h</td><td>11 h 30 à 20 h</td></tr>
+        <tr data-j="2"><th>Mardi</th><td class="f">Fermé</td><td>11 h 30 à 18 h</td></tr>
+        <tr data-j="3"><th>Mercredi</th><td class="f">Fermé</td><td>11 h 30 à 18 h</td></tr>
+        <tr data-j="4"><th>Jeudi</th><td>11 h 30 à 21 h</td><td>11 h 30 à 21 h</td></tr>
+        <tr data-j="5"><th>Vendredi</th><td>11 h 30 à 21 h</td><td>11 h 30 à 21 h</td></tr>
+        <tr data-j="6"><th>Samedi</th><td>11 h 30 à 21 h</td><td>11 h 30 à 21 h</td></tr>
+        <tr data-j="0"><th>Dimanche</th><td>11 h 30 à 20 h</td><td>11 h 30 à 20 h</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="rail-sec" aria-labelledby="t-rail">
+  <div class="wrap rail-tete">
+    <div><span class="eyebrow">En images</span><h2 id="t-rail">De la cuve au verre</h2></div>
+    <div class="fleches"><button type="button" data-d="-1" aria-label="Photo précédente">‹</button><button type="button" data-d="1" aria-label="Photo suivante">›</button></div>
+  </div>
+  <div class="rail" id="rail">
+    <figure><img src="images/barriques.jpg" alt="Barriques de chêne empilées dans le chai de la brasserie" width="1500" height="1002" loading="lazy"><figcaption><b>Les barriques</b>Pour les bières vieillies en barrique.</figcaption></figure>
+    <figure class="large"><img src="images/canettes.jpg" alt="Canettes illustrées Sovy et Cyclope IPA" width="1080" height="608" loading="lazy"><figcaption><b>Les canettes</b>Des étiquettes qu’on garde.</figcaption></figure>
+    <figure class="large"><img src="images/verres.jpg" alt="Verres de bière ambrée, blonde et rousse sur un plateau" width="1500" height="1000" loading="lazy"><figcaption><b>Le plateau</b>Quatre bières, un seul plateau.</figcaption></figure>
+    <figure><img src="images/casquette.jpg" alt="Casquette brodée du logo Brasserie Dunham" width="1000" height="598" loading="lazy"><figcaption><b>La boutique</b>Canettes et marchandise, 7 jours sur 7.</figcaption></figure>
+    <figure class="large"><img src="images/brasseur.jpg" alt="Brasseur qui ouvre une cuve fumante" width="1500" height="1002" loading="lazy"><figcaption><b>Le brassin</b>Chaque bière part d’ici, à Dunham.</figcaption></figure>
+  </div>
+</section>
+
+<section class="histoire" id="histoire">
+  <div class="wrap grille">
+    <div class="intro">
+      <span class="eyebrow">Le Relais de la Diligence</span>
+      <h2>Une brasserie dans un relais de poste de 1865.</h2>
+      <p>Les diligences s’y arrêtaient pour loger leurs passagers dans ce qui était devenu l’Hôtel Seely, fréquenté par la haute société de l’époque et réputé pour les soirées de sa salle de bal du troisième étage.</p>
+      <p>Aujourd’hui, le Relais abrite quelques bureaux et se veut un repère d’artistes de tous genres : microbrasserie, pharmacie, salon de coiffure, artisanes, pâtissiers.</p>
+      <figure style="margin-top:28px"><img src="images/terrasse.jpg" alt="Intérieur du pub, ouvert sur la rue, dans le bâtiment historique" width="1000" height="667" loading="lazy"><figcaption>Le pub, dans les murs du Relais.</figcaption></figure>
+    </div>
+    <ol class="ligne-temps">
+      <li><time>1796</time><div><h3>Le premier canton</h3><p>Dunham est le premier des cantons érigés dans le Bas-Canada, par un groupe de loyalistes mené par Thomas Dunn. D’où les trèfles irlandais des armoiries de la ville.</p></div></li>
+      <li><time>1865</time><div><h3>Le relais de poste</h3><p>Le Relais de la Diligence est érigé comme relais de poste vers Saint-Albans, au Vermont. Il devient ensuite l’Hôtel Seely.</p></div></li>
+      <li><time>1893</time><div><h3>La Small Brothers</h3><p>Une usine d’équipement pour la production de sirop d’érable, la « Small Brothers », ouvre ses portes.</p></div></li>
+      <li><time>1982</time><div><h3>Pays de pommiers et de vignes</h3><p>Le premier vignoble commercial du Québec, le Domaine de L’Orpailleur, est fondé à Dunham.</p></div></li>
+      <li><time>2011</time><div><h3>La Brasserie Dunham</h3><p>Le 1<sup>er</sup> juin, la brasserie voit le jour dans le Relais.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="planif" id="visite">
+  <div class="wrap">
+    <span class="eyebrow">Planifier votre visite</span>
+    <h2>Tout ce qu’il faut, en un toucher.</h2>
+    <div class="cartes">
+      <a href="https://widgets.libroreserve.com/booking/23e664b720a806e/QC016167911080/seat"><div><span class="n">01</span><h3>Réservation</h3><p>Une table au pub ou sur la terrasse, réservée en ligne avec Libro.</p></div><span class="go">Réserver ›</span></a>
+      <a href="https://widget.libroreserve.com/23e664b720a806e/QC016509853926/seat"><div><span class="n">02</span><h3>Visite guidée</h3><p>Découvrir la brasserie de l’intérieur, sur réservation en ligne.</p></div><span class="go">Choisir une date ›</span></a>
+      <a href="http://www.brasseriedunham.com/evenements/"><div><span class="n">03</span><h3>Bar et évènements</h3><p>Le calendrier des soirées et des évènements au pub.</p></div><span class="go">Voir le calendrier ›</span></a>
+      <a href="https://www.brasseriedunham.com/points-de-vente-2/"><div><span class="n">04</span><h3>Points de vente</h3><p>Trouver nos bières près de chez vous.</p></div><span class="go">Trouver ›</span></a>
+      <a href="https://www.bohohostels.com/"><div><span class="n">05</span><h3>Dormir à la brasserie</h3><p>Prolonger la soirée : l’hébergement avec Boho Hostels.</p></div><span class="go">Voir l’hébergement ›</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="reserve">
+  <div class="wrap">
+    <div><h2>Une table ce jeudi ?</h2><p>Pub et cuisine du jeudi au lundi, dès 11 h 30.</p></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-noir" href="https://widgets.libroreserve.com/booking/23e664b720a806e/QC016167911080/seat">Réserver en ligne</a>
+      <a class="btn btn-blanc" href="tel:+14502951500">Appeler le 450 295-1500</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact sombre" id="contact">
+  <div class="wrap grille">
+    <div>
+      <span class="eyebrow">Nous joindre</span>
+      <h2>3809, rue Principale, Dunham.</h2>
+      <div class="coord">
+        <div><small>Téléphone</small><a href="tel:+14502951500">450 295-1500</a></div>
+        <div><small>Courriel</small><a href="mailto:info@brasseriedunham.com">info@brasseriedunham.com</a></div>
+        <div><small>Adresse</small><a href="https://www.google.com/maps/dir/?api=1&amp;destination=3809+rue+Principale+Dunham+QC+J0E+1M0">3809, rue Principale<br>Dunham (Québec) J0E 1M0</a></div>
+        <div><small>Suivez-nous</small><a href="https://instagram.com/dunhambrasserie/">Instagram</a> · <a href="https://www.facebook.com/brasseriedunham1">Facebook</a></div>
+      </div>
+      <ul class="equipe">
+        <li><span>Directeur</span><a href="mailto:sebastien@brasseriedunham.com">Sébastien Gagnon</a></li>
+        <li><span>Maître brasseur</span><a href="mailto:eloi@brasseriedunham.com">Éloi Deit</a></li>
+        <li><span>Gérant</span><a href="mailto:eric@brasseriedunham.com">Éric Beaulac</a></li>
+      </ul>
+    </div>
+    <form class="demande" onsubmit="event.preventDefault();this.classList.add('envoye');this.querySelector('.merci').textContent='Merci, maquette de démonstration';">
+      <h3>Écrivez-nous</h3>
+      <p class="sous">Une question sur la carte, une visite, un point de vente : on vous répond.</p>
+      <div class="champs">
+        <label>Nom<input name="nom" autocomplete="name" required></label>
+        <label>Téléphone<input name="tel" type="tel" autocomplete="tel"></label>
+        <label class="plein">Courriel<input name="courriel" type="email" autocomplete="email" required></label>
+        <label class="plein">Sujet<select name="sujet"><option>Question générale</option><option>Bar et évènements</option><option>Visite guidée</option><option>Points de vente</option></select></label>
+        <label class="plein">Message<textarea name="message" rows="4"></textarea></label>
+      </div>
+      <button class="btn btn-or" type="submit">Envoyer</button>
+      <p class="merci" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© Brasserie Dunham · 3809, rue Principale, Dunham (Québec)</span>
+    <span><a href="#pompes">Sur nos pompes</a><a href="#visite">Planifier</a><a href="#contact">Nous joindre</a></span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="appel" href="tel:+14502951500">Appeler</a>
+  <a href="https://widgets.libroreserve.com/booking/23e664b720a806e/QC016167911080/seat">Réserver</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=3809+rue+Principale+Dunham+QC+J0E+1M0">Itinéraire</a>
+</nav>
+
+<script>
+(function(){
+  // filtres de la carte
+  var btns=document.querySelectorAll('.filtres button'), bieres=document.querySelectorAll('.biere');
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    var f=b.getAttribute('data-f');
+    btns.forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});
+    bieres.forEach(function(el){el.hidden=!(f==='tout'||el.getAttribute('data-f')===f)});
+  })});
+  // rail
+  var rail=document.getElementById('rail');
+  document.querySelectorAll('.fleches button').forEach(function(b){b.addEventListener('click',function(){
+    rail.scrollBy({left:parseInt(b.getAttribute('data-d'),10)*(rail.clientWidth*0.6),behavior:'smooth'});
+  })});
+  // jour courant dans les heures
+  var j=new Date().getDay(), row=document.querySelector('.heures tr[data-j="'+j+'"]');
+  if(row) row.classList.add('auj');
+  var etat=document.getElementById('etat');
+  if(etat && (j===2||j===3)) etat.lastChild.textContent='Boutique ouverte aujourd’hui dès 11 h 30';
+})();
+</script>
+</body>
+</html>
