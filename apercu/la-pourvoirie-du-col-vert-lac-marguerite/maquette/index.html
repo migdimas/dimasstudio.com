@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pourvoirie Col-Vert | Chalet, camping, pêche et chasse au réservoir Baskatong</title>
+<meta name="description" content="Pourvoirie ouverte à l’année sur la rivière Gatineau du réservoir Baskatong, Hautes-Laurentides : chalet pour 8 personnes, 35 terrains de camping saisonniers, plage de sable, pêche, chasse et pêche blanche.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Campground",
+  "name": "Pourvoirie Col-Vert",
+  "url": "https://www.pourvoiriecolvert.com/",
+  "logo": "https://www.pourvoiriecolvert.com/images/logo.png",
+  "telephone": "+1-819-660-3218",
+  "email": "info@pourvoiriecolvert.com",
+  "description": "Pourvoirie ouverte à l’année sur la rivière Gatineau du réservoir Baskatong : chalet pour 8 personnes, 35 terrains de camping saisonniers, plage, pêche, chasse et pêche blanche.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Route 17 C.I.P., Bras Nord, rivière Gatineau, réservoir Baskatong",
+    "addressLocality": "Ferme-Neuve",
+    "addressRegion": "QC",
+    "addressCountry": "CA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 46.90745, "longitude": -75.77888 },
+  "openingHours": "Mo-Su",
+  "amenityFeature": [
+    { "@type": "LocationFeatureSpecification", "name": "Plage de sable", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Rampe de mise à l’eau", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Location de cabane à pêche", "value": true }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#1c130e; --bg-2:#251912; --card:#2e2017; --line:rgba(246,236,226,.12);
+  --ink:#f6ece2; --ink-2:#cdb7a4; --ink-3:#9c8573;
+  --accent:#ea8a45; --accent-ink:#1c130e; --rust:#b4561e;
+  --green:#025922; --green-2:#5fae6b;
+  --r:20px;
+  --display:"Arvo", Georgia, serif; --text:"Outfit", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--text);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+.eyebrow{font:500 13px/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.02em;line-height:1.08}
+h2{font-size:clamp(32px,4.2vw,52px)}
+h3{font-size:22px;line-height:1.2}
+p.lead{font-size:19px;color:var(--ink-2);max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:980px;padding:14px 26px;font:600 16px/1 var(--text);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--accent);color:var(--accent-ink)}
+.btn-ghost{background:rgba(246,236,226,.1);color:var(--ink);backdrop-filter:blur(8px);border:1px solid rgba(246,236,226,.25)}
+section{position:relative}
+.pad{padding:120px 0}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font:400 12px/32px var(--text);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px}
+.dimas a{color:#fff;text-decoration:underline;margin-left:6px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(28,19,14,.82);backdrop-filter:saturate(160%) blur(18px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.brand{display:flex;align-items:center;background:#f6ece2;border-radius:14px;padding:6px 12px;height:56px}
+.brand img{height:44px;width:auto}
+.links{display:flex;gap:28px;font:500 15px var(--text)}
+.links a{text-decoration:none;color:var(--ink-2)}
+.links a:hover{color:var(--ink)}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* héros */
+.hero{min-height:min(88vh,860px);display:grid;align-items:end;overflow:hidden}
+.hero-strip{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:3px;background:var(--bg)}
+.hero-strip img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,19,14,.15) 0%,rgba(28,19,14,0) 35%,rgba(28,19,14,.55) 62%,rgba(28,19,14,.96) 100%)}
+.hero-in{position:relative;z-index:2;padding:0 0 72px}
+.hero h1{font-size:clamp(40px,5.2vw,72px);max-width:17ch;margin:18px 0 20px;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero p{font-size:20px;color:#efe0d2;max-width:620px;margin-bottom:30px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.tag{display:inline-flex;align-items:center;gap:8px;background:var(--green);color:#e9f5ea;border-radius:980px;padding:8px 14px;font:500 13px/1 var(--text);letter-spacing:.08em;text-transform:uppercase}
+.tag i{width:7px;height:7px;border-radius:50%;background:#8fe39c;display:inline-block}
+
+/* chiffres */
+.facts{padding:90px 0 40px}
+.facts-grid{display:grid;grid-template-columns:1.3fr repeat(4,1fr);gap:16px;align-items:stretch}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 24px}
+.fact b{display:block;white-space:nowrap;font:700 44px/1 var(--display);color:var(--ink);letter-spacing:-.03em}
+.fact span{display:block;margin-top:10px;color:var(--ink-2);font-size:15px}
+.facts-intro h2{font-size:clamp(28px,3vw,38px);margin:14px 0 14px}
+.facts-intro p{color:var(--ink-2)}
+
+/* chalet */
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:start}
+.photo-stack{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.photo-stack img{border-radius:var(--r);width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.photo-stack .big{grid-column:1/-1;aspect-ratio:3/2}
+.price-card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;margin-top:28px}
+.price-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.price-row:last-of-type{border-bottom:0}
+.price-row strong{font:700 28px/1 var(--display);color:var(--accent);white-space:nowrap}
+.price-row span{color:var(--ink-2);font-size:16px}
+.note{font-size:14px;color:var(--ink-3);margin-top:14px}
+.list{list-style:none;display:grid;gap:10px;margin-top:22px}
+.list li{position:relative;padding-left:26px;color:var(--ink-2)}
+.list li::before{content:"";position:absolute;left:0;top:10px;width:12px;height:12px;border-radius:3px;background:var(--green);box-shadow:inset 0 0 0 3px #3f8f50}
+
+/* camping pleine largeur */
+.bleed{height:min(64vh,620px);display:grid;grid-template-columns:1.4fr 1fr;gap:3px}
+.bleed img{width:100%;height:100%;object-fit:cover}
+.camping{background:var(--bg-2)}
+.camping .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:44px}
+.camp-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.camp-card strong{display:block;font:700 40px/1 var(--display);color:var(--accent);margin:14px 0 10px}
+.camp-card p{color:var(--ink-2);font-size:16px}
+
+/* activités bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:240px;gap:12px;margin-top:48px}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;background:var(--card)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.tile:hover img{transform:scale(1.03)}
+.tile figcaption{position:absolute;inset:auto 0 0 0;padding:60px 22px 20px;background:linear-gradient(180deg,transparent,rgba(20,13,9,.9))}
+.tile figcaption h3{font-size:22px}
+.tile figcaption p{font-size:15px;color:#e8d8ca;margin-top:4px}
+.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}.r2{grid-row:span 2}
+.services{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:980px;padding:10px 18px;font-size:15px;color:var(--ink-2)}
+
+/* vidéo */
+.video{background:var(--bg-2)}
+.yt{position:relative;display:block;width:100%;aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:0;cursor:pointer;background:#000;margin-top:40px}
+.yt img{width:100%;height:100%;object-fit:cover}
+.yt .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:92px;height:92px;border-radius:50%;background:var(--accent);display:grid;place-items:center;box-shadow:0 10px 40px rgba(0,0,0,.4);transition:transform .2s}
+.yt:hover .play{transform:translate(-50%,-50%) scale(1.06)}
+.yt .play::after{content:"";border-left:26px solid var(--accent-ink);border-top:16px solid transparent;border-bottom:16px solid transparent;margin-left:6px}
+.yt .cap{position:absolute;left:24px;bottom:22px;background:rgba(28,19,14,.75);backdrop-filter:blur(8px);border-radius:980px;padding:10px 18px;font-size:15px;color:var(--ink)}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* couchers de soleil, rail */
+.rail-head{display:flex;justify-content:space-between;align-items:end;gap:24px}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 24px 10px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail img{flex:0 0 auto;width:min(460px,80vw);aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);scroll-snap-align:start}
+.arrows{display:flex;gap:8px}
+.arrows button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+
+/* aplat accent */
+.cta-band{background:var(--accent);color:var(--accent-ink);padding:90px 0}
+.cta-band .wrap{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.cta-band h2{max-width:16ch}
+.cta-band .tel{font:700 clamp(34px,4.6vw,60px)/1 var(--display);text-decoration:none;letter-spacing:-.02em}
+.cta-band p{margin-top:12px;font-size:17px;max-width:520px}
+
+/* contact */
+.contact .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:28px;margin-top:44px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:36px}
+.panel h3{margin-bottom:12px}
+.info dt{font:500 13px/1 var(--text);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-top:24px}
+.info dt:first-child{margin-top:0}
+.info dd{margin-top:8px;color:var(--ink-2)}
+.info dd a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+form{display:grid;gap:14px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;color:var(--ink-2)}
+input,select,textarea{font:400 16px var(--text);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:13px 14px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.merci{display:none;background:var(--green);color:#eaf6ec;border-radius:12px;padding:14px 16px}
+.duck{margin-top:28px;padding:20px 22px;border-radius:16px;background:rgba(2,89,34,.22);border:1px solid rgba(95,174,107,.3);color:#d7e9d9;font-size:15px}
+
+footer{border-top:1px solid var(--line);padding:48px 0 60px;color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .brand{height:52px}
+footer .brand img{height:40px}
+
+.mbar{display:none}
+
+@media (max-width:980px){
+  .links{display:none}
+  .facts-grid{grid-template-columns:1fr 1fr}
+  .facts-intro{grid-column:1/-1}
+  .split,.contact .grid{grid-template-columns:1fr}
+  .camping .grid{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:200px}
+  .s2,.s3,.s4{grid-column:span 1}.r2{grid-row:span 1}
+  .bento .wide{grid-column:1/-1}
+}
+@media (max-width:640px){
+  body{font-size:17px;padding-bottom:72px}
+  .wrap{width:calc(100% - 36px)}
+  .pad{padding:80px 0}
+  .nav .wrap{height:64px}
+  .brand{height:48px;padding:5px 10px}.brand img{height:37px}
+  .nav .btn{display:none}
+  .hero{min-height:82vh}
+  .hero-strip{grid-template-columns:1fr}
+  .hero-strip img:not(.main){display:none}
+  .hero p{font-size:18px}
+  .hero-in{padding-bottom:48px}
+  .fact b{font-size:40px}
+  .bleed{grid-template-columns:1fr;height:auto}
+  .bleed img{aspect-ratio:3/2;height:auto}
+  .bleed img+img{display:none}
+  .bento{grid-template-columns:1fr;grid-auto-rows:230px}
+  .price-card,.panel{padding:24px}
+  .price-row{flex-direction:column;gap:6px}
+  .row2{grid-template-columns:1fr}
+  .rail-head .arrows{display:none}
+  .rail{padding:28px 18px 10px}
+  .yt .cap{display:none}
+  .dimas{font-size:11px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(28,19,14,.95);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:10px;gap:8px}
+  .mbar a{display:flex;justify-content:center;align-items:center;height:48px;border-radius:12px;text-decoration:none;font:600 16px var(--text);background:var(--card);color:var(--ink)}
+  .mbar a.call{background:var(--accent);color:var(--accent-ink)}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas">Maquette préparée par Dimas Studio pour La Pourvoirie du Col-Vert · aperçu non officiel <a href="https://dimasstudio.com/?utm_source=apercu&amp;utm_campaign=la-pourvoirie-du-col-vert-lac-marguerite">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Pourvoirie Col-Vert, accueil"><img src="images/logo.png" alt="Logo Pourvoirie Col-Vert, un canard colvert en vol"></a>
+    <nav class="links" aria-label="Navigation principale">
+      <a href="#chalet">Chalet</a><a href="#camping">Camping</a><a href="#activites">Activités</a><a href="#photos">Photos</a><a href="#contact">Nous joindre</a>
+    </nav>
+    <a class="btn btn-primary" href="tel:+18196603218">Appeler 819 660-3218</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-strip" aria-hidden="true">
+    <img src="images/p1.jpg" alt="">
+    <img class="main" src="images/p9.jpg" alt="">
+    <img src="images/p2.jpg" alt="">
+  </div>
+  <div class="wrap hero-in">
+    <span class="tag"><i></i>Ouvert à l’année · Réservoir Baskatong</span>
+    <h1>Pêche, plage et couchers de soleil au Baskatong.</h1>
+    <p>La Pourvoirie Col-Vert est sur la rivière Gatineau du réservoir Baskatong, dans les Hautes-Laurentides : un paradis pour les pêcheurs, les chasseurs et les amateurs de plein air en quête de tranquillité.</p>
+    <div class="ctas">
+      <a class="btn btn-primary" href="tel:+18196603218">Appeler pour réserver</a>
+      <a class="btn btn-ghost" href="#chalet">Voir les tarifs ›</a>
+    </div>
+  </div>
+</section>
+
+<section class="facts">
+  <div class="wrap facts-grid">
+    <div class="facts-intro">
+      <span class="eyebrow">Bienvenue à notre pourvoirie</span>
+      <h2>Un décor qui vous dépayse totalement.</h2>
+      <p>Le majestueux réservoir Baskatong, ses immenses plages de sable et ses superbes couchers de soleil. On vous attend !</p>
+    </div>
+    <div class="fact"><b>300 km</b><span>de Montréal</span></div>
+    <div class="fact"><b>250 km</b><span>de Gatineau</span></div>
+    <div class="fact"><b>35</b><span>terrains de camping saisonniers</span></div>
+    <div class="fact"><b>8</b><span>personnes dans le chalet à louer</span></div>
+  </div>
+</section>
+
+<section class="pad" id="chalet">
+  <div class="wrap split">
+    <div class="photo-stack">
+      <img class="big" src="images/p5.jpg" alt="Le chalet à louer de la Pourvoirie Col-Vert, en été" loading="lazy">
+      <img src="images/p6.jpg" alt="Salon et salle à manger du chalet avec foyer au bois" loading="lazy">
+      <img src="images/p14.jpg" alt="Cuisine du chalet avec poêle au gaz propane" loading="lazy">
+      <img src="images/p26.jpg" alt="Salon du chalet, fauteuils et grandes fenêtres" loading="lazy">
+      <img src="images/p13.jpg" alt="Le chalet sous la neige, l’hiver" loading="lazy">
+    </div>
+    <div>
+      <span class="eyebrow">Chalet à louer</span>
+      <h2 style="margin-top:14px">Le chalet pour 8 personnes.</h2>
+      <p class="lead" style="margin-top:16px">Deux chambres, un foyer au bois et l’électricité des panneaux solaires, à deux pas du réservoir. Été comme hiver.</p>
+      <div class="price-card">
+        <div class="price-row"><span>par personne (2) / par nuitée *</span><strong>55,00 $</strong></div>
+        <div class="price-row"><span>par personne (3) / par nuitée *</span><strong>40,00 $</strong></div>
+        <div class="price-row"><span>par personne (4+) / par nuitée *</span><strong>35,00 $</strong></div>
+        <div class="price-row"><span>par semaine (samedi au vendredi) *</span><strong>500,00 $</strong></div>
+        <div class="price-row"><span>de plus / 2 familles</span><strong>100,00 $</strong></div>
+        <p class="note">* Taxes en sus</p>
+      </div>
+      <h3 style="margin-top:34px">Commodités</h3>
+      <ul class="list">
+        <li>2 chambres, 2 lits double superposés par chambre</li>
+        <li>Divan-lit dans le salon</li>
+        <li>Salle de bain complète avec bain-douche</li>
+        <li>Réfrigérateur et poêle au gaz propane</li>
+        <li>Électricité produite par des panneaux solaires</li>
+        <li>Foyer au bois</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="camping" id="camping">
+  <div class="bleed">
+    <img src="images/p3.jpg" alt="La rive boisée du Baskatong au coucher du soleil" loading="lazy">
+    <img src="images/p4.jpg" alt="La plage de sable de la pourvoirie au bord du réservoir Baskatong" loading="lazy">
+  </div>
+  <div class="wrap pad" style="padding-top:90px">
+    <span class="eyebrow">Terrains de camping et plage</span>
+    <h2 style="margin-top:14px;max-width:18ch">Votre terrain, à quelques pas d’une plage de sable.</h2>
+    <div class="grid">
+      <div class="camp-card"><span class="eyebrow">Tente</span><strong>25,00 $</strong><p>par jour par tente *</p></div>
+      <div class="camp-card"><span class="eyebrow">Avec eau</span><strong>35,00 $</strong><p>par jour, eau fournie et station de vidange (fosse septique), sans électricité *</p></div>
+      <div class="camp-card"><span class="eyebrow">Saisonniers</span><strong>35</strong><p>Notre pourvoirie compte 35 terrains de camping saisonniers.</p></div>
+    </div>
+    <p class="note">* Taxes en sus</p>
+  </div>
+</section>
+
+<section class="pad" id="activites">
+  <div class="wrap">
+    <span class="eyebrow">Activités, 12 mois par année</span>
+    <h2 style="margin-top:14px;max-width:20ch">Sur l’eau, en forêt et sur la glace.</h2>
+    <div class="bento">
+      <figure class="tile s3 r2 wide"><img src="images/p12.jpg" alt="Un pêcheur en chaloupe montre sa prise sur le Baskatong" loading="lazy"><figcaption><h3>Pêche</h3><p>Doré jaune et noir, grand brochet, perchaude, corégone, esturgeon, lotte.</p></figcaption></figure>
+      <figure class="tile s3"><img src="images/p20.jpg" alt="Un chasseur en dossard orange avec ses lièvres" loading="lazy"><figcaption><h3>Chasse</h3><p>Perdrix, lièvre, chevreuil, orignal (arc ou arbalète seulement), variétés de canards.</p></figcaption></figure>
+      <figure class="tile s3"><img src="images/p17.jpg" alt="Cabane à pêche rouge sur le réservoir gelé" loading="lazy"><figcaption><h3>Pêche blanche</h3><p>Location de cabane à pêche sur le réservoir.</p></figcaption></figure>
+      <figure class="tile s2"><img src="images/p19.jpg" alt="Deux pêcheurs sur la glace avec leurs prises" loading="lazy"><figcaption><h3>Prises d’hiver</h3></figcaption></figure>
+      <figure class="tile s2"><img src="images/p15.jpg" alt="Motoneige dans la forêt enneigée au bord du réservoir" loading="lazy"><figcaption><h3>En hiver</h3><p>Quad (VTT) et randonnées pédestres.</p></figcaption></figure>
+      <figure class="tile s2 wide"><img src="images/p11.jpg" alt="Le Baskatong vu d’un bateau, rive boisée" loading="lazy"><figcaption><h3>Canot et kayak</h3><p>Observation de la faune.</p></figcaption></figure>
+    </div>
+    <div class="services" aria-label="Services">
+      <span class="chip">Droits de pêche du réservoir Baskatong</span>
+      <span class="chip">Rampe de mise à l’eau</span>
+      <span class="chip">Location de cabane à pêche</span>
+      <span class="chip">Communication en cas d’urgence</span>
+      <span class="chip">Ouvert à l’année</span>
+    </div>
+  </div>
+</section>
+
+<section class="video pad" id="ciel">
+  <div class="wrap">
+    <span class="eyebrow">Vue du ciel</span>
+    <h2 style="margin-top:14px">Découvrez notre pourvoirie d’en haut.</h2>
+    <button class="yt" type="button" data-id="6c353MWyqZo" aria-label="Lire la vidéo aérienne colvert 2016">
+      <img src="images/video.jpg" alt="Vue aérienne de la plage et des terrains de la pourvoirie au bord du Baskatong" loading="lazy">
+      <span class="play"></span>
+      <span class="cap">colvert 2016 · vidéo aérienne</span>
+    </button>
+  </div>
+</section>
+
+<section class="pad" id="photos" style="padding-bottom:100px">
+  <div class="wrap rail-head">
+    <div>
+      <span class="eyebrow">Photos</span>
+      <h2 style="margin-top:14px">Les couchers de soleil du Baskatong.</h2>
+    </div>
+    <div class="arrows"><button type="button" data-dir="-1" aria-label="Photos précédentes">‹</button><button type="button" data-dir="1" aria-label="Photos suivantes">›</button></div>
+  </div>
+  <div class="rail" id="rail">
+    <img src="images/p9.jpg" alt="Coucher de soleil sur le réservoir Baskatong, un bateau passe" loading="lazy">
+    <img src="images/p2.jpg" alt="La forêt dorée au bord de la plage en fin de journée" loading="lazy">
+    <img src="images/p1.jpg" alt="Le soleil se couche derrière les pins" loading="lazy">
+    <img src="images/p21.jpg" alt="Un doré tenu à bout de bras au crépuscule" loading="lazy">
+    <img src="images/p8.jpg" alt="Le réservoir vu du haut de la rive" loading="lazy">
+    <img src="images/p10.jpg" alt="La grande plage de sable au printemps" loading="lazy">
+    <img src="images/p24.jpg" alt="La salle à manger du chalet" loading="lazy">
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <div>
+      <h2>Réservez votre séjour au Baskatong.</h2>
+      <p>Chalet, terrain de camping, pêche ou chasse : un appel suffit.</p>
+    </div>
+    <a class="tel" href="tel:+18196603218">819 660-3218</a>
+  </div>
+</section>
+
+<section class="contact pad" id="contact">
+  <div class="wrap">
+    <span class="eyebrow">Nous joindre</span>
+    <h2 style="margin-top:14px">Comment se rendre.</h2>
+    <div class="grid">
+      <div class="panel">
+        <dl class="info">
+          <dt>Pourvoirie</dt>
+          <dd>Route 17 C.I.P. Ferme-Neuve (50 km)<br>Bras Nord, rivière Gatineau, réservoir Baskatong, Québec</dd>
+          <dt>Téléphone</dt>
+          <dd><a href="tel:+18196603218">819 660-3218</a> · autre tél. <a href="tel:+18195853776">819 585-3776</a></dd>
+          <dt>Courriel</dt>
+          <dd><a href="mailto:info@pourvoiriecolvert.com">info@pourvoiriecolvert.com</a></dd>
+          <dt>Directions routières (68 km de Mont-Laurier)</dt>
+          <dd>À Mont-Laurier (route 117), prendre la 309 Nord direction Ferme-Neuve. Tourner à gauche sur la montée Leblanc en entrant dans le village de Ferme-Neuve et continuer 40 km. Tourner ensuite à gauche (suivre la pancarte Colvert) pendant 10 km.</dd>
+          <dt>Coordonnées GPS</dt>
+          <dd>Latitude 46.90745 · Longitude -75.77888 · <a href="https://www.google.com/maps/dir/?api=1&amp;destination=46.90745,-75.77888" target="_blank" rel="noopener">Itinéraire ›</a></dd>
+          <dt>Adresse de correspondance</dt>
+          <dd>Sylvie Poirier / Mario Lévesque<br>104, Alexandre-Charette, Lac-des-Écorces QC J0W 1H0</dd>
+        </dl>
+        <div class="duck">Notre nom vient du canard colvert, ou canard mallard, aisément reconnaissable à sa tête d’un vert brillant.</div>
+      </div>
+      <div class="panel">
+        <h3>Demande de séjour</h3>
+        <p style="color:var(--ink-2);margin-bottom:22px;font-size:16px">Écrivez-nous le soir ou la fin de semaine, on vous revient.</p>
+        <form onsubmit="event.preventDefault();this.querySelector('.merci').style.display='block';this.querySelector('button').disabled=true;">
+          <div class="row2">
+            <label>Nom<input name="nom" required autocomplete="name"></label>
+            <label>Téléphone<input name="tel" type="tel" autocomplete="tel"></label>
+          </div>
+          <label>Courriel<input name="courriel" type="email" required autocomplete="email"></label>
+          <div class="row2">
+            <label>Séjour
+              <select name="sejour"><option>Chalet (8 personnes)</option><option>Terrain de camping</option><option>Pêche</option><option>Chasse</option><option>Pêche blanche</option></select>
+            </label>
+            <label>Dates souhaitées<input name="dates" placeholder="ex. du 3 au 9 juillet"></label>
+          </div>
+          <label>Message<textarea name="message" placeholder="Nombre de personnes, questions…"></textarea></label>
+          <button class="btn btn-primary" type="submit" style="justify-self:start">Envoyer la demande</button>
+          <p class="merci" role="status">Merci, maquette de démonstration.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="images/logo.png" alt="Pourvoirie Col-Vert"></a>
+    <span>Pourvoirie Col-Vert · Réservoir Baskatong, Hautes-Laurentides · Ouvert à l’année · © 2026</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="call" href="tel:+18196603218">Appeler</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=46.90745,-75.77888" target="_blank" rel="noopener">Itinéraire</a>
+  <a href="#contact">Écrire</a>
+</nav>
+
+<script>
+document.querySelectorAll('.yt').forEach(function(b){
+  b.addEventListener('click',function(){
+    var f=document.createElement('iframe');
+    f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';
+    f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='colvert 2016';
+    b.innerHTML='';b.appendChild(f);
+  },{once:true});
+});
+var rail=document.getElementById('rail');
+document.querySelectorAll('.arrows button').forEach(function(b){
+  b.addEventListener('click',function(){rail.scrollBy({left:(+b.dataset.dir)*480,behavior:'smooth'});});
+});
+</script>
+</body>
+</html>
