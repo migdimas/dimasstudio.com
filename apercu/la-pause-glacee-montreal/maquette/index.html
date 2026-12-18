@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>La Pause Glacée · Glaces, slush et cafés, rue de Marseille à Montréal</title>
+<meta name="description" content="La Pause Glacée, 6737 rue de Marseille à Montréal : crème glacée molle et dure, slush, coupes glacées, laits fouettés, tourbillons et cafés. Carte de fidélité, heures d’ouverture et itinéraire.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "IceCreamShop",
+  "name": "La Pause Glacée",
+  "url": "https://lapauseglacee.ca/",
+  "image": "https://lapauseglacee.ca/assets/logo.jpg",
+  "telephone": "+1-514-252-0571",
+  "email": "info@LaPauseGlacee.ca",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6737 Rue de Marseille",
+    "addressLocality": "Montréal",
+    "addressRegion": "QC",
+    "postalCode": "H1N 1M4",
+    "addressCountry": "CA"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "13:00", "closes": "19:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "12:00", "closes": "19:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "12:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "12:00", "closes": "19:00"}
+  ],
+  "sameAs": [
+    "https://www.facebook.com/lapauseglacee.mtl",
+    "https://www.instagram.com/lapauseglacee.mtl",
+    "https://www.tiktok.com/@lapauseglacee.mtl"
+  ]
+}
+</script>
+<style>
+:root{
+  --creme:#fffaf4;
+  --blanc:#ffffff;
+  --encre:#3b2a33;
+  --encre2:#6f5c66;
+  --rose:#d6336c;
+  --rose-clair:#ffe1ea;
+  --rose-moyen:#ffc4d6;
+  --turquoise:#1a7e8c;
+  --menthe:#dcf4ee;
+  --ciel:#dff1fa;
+  --beurre:#fff0bf;
+  --lilas:#ece5fb;
+  --peche:#ffe6d3;
+  --ligne:#f0e2e6;
+  --r:26px;
+  --titre:"Fredoka", "Trebuchet MS", sans-serif;
+  --texte:"Nunito", "Segoe UI", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--creme);color:var(--encre);font-family:var(--texte);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titre);font-weight:600;line-height:1.08;margin:0;letter-spacing:-.01em}
+p{margin:0}
+.wrap{width:min(1200px,100% - 48px);margin-inline:auto}
+svg.ico{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font:12px/32px var(--texte);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px}
+.dimas a{color:#fff;margin-left:8px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,250,244,.86);backdrop-filter:saturate(160%) blur(16px);-webkit-backdrop-filter:saturate(160%) blur(16px);border-bottom:1px solid var(--ligne)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.marque{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--titre);font-weight:600;font-size:22px;color:var(--encre)}
+.marque img{width:52px;height:52px;border-radius:50%;background:#fff;box-shadow:0 2px 10px rgba(214,51,108,.18)}
+.marque span b{color:var(--rose);font-weight:600}
+.liens{display:flex;gap:26px;margin-left:auto;font-weight:700;font-size:16px}
+.liens a{text-decoration:none;color:var(--encre2)}
+.liens a:hover{color:var(--rose)}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 26px;font:700 17px var(--texte);text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-rose{background:var(--rose);color:#fff;box-shadow:0 10px 24px -10px rgba(214,51,108,.7)}
+.btn-blanc{background:#fff;color:var(--encre);box-shadow:inset 0 0 0 2px var(--ligne)}
+.btn-blanc:hover{box-shadow:inset 0 0 0 2px var(--rose-moyen)}
+.nav .btn{padding:11px 20px;font-size:16px}
+
+/* héros */
+.heros{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:740px;background:
+  radial-gradient(520px 380px at 8% 12%, var(--rose-clair) 0, transparent 70%),
+  radial-gradient(460px 360px at 38% 96%, var(--beurre) 0, transparent 70%),
+  var(--creme)}
+.heros-texte{align-self:center;padding:64px 32px 72px max(24px, calc((100vw - 1200px)/2))}
+.sur{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--turquoise)}
+.sur::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--rose)}
+.heros h1{font-size:clamp(44px,5vw,72px);font-weight:700;margin:18px 0 22px;color:var(--encre)}
+.heros h1 em{font-style:normal;color:var(--rose);display:block;white-space:nowrap}
+.heros p.chapo{font-size:20px;color:var(--encre2);max-width:520px}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.petit-rappel{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;font-weight:700;font-size:16px;color:var(--encre2)}
+.petit-rappel span{display:inline-flex;align-items:center;gap:8px}
+.petit-rappel svg{color:var(--turquoise);font-size:20px}
+.heros-photo{position:relative;min-height:740px}
+.heros-photo > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%;border-bottom-left-radius:120px}
+.vignette{position:absolute;left:-70px;bottom:54px;width:210px;aspect-ratio:3/4;border-radius:28px;overflow:hidden;box-shadow:0 24px 50px -18px rgba(59,42,51,.55);transform:rotate(-5deg);background:#fff}
+.vignette img{width:100%;height:100%;object-fit:cover;object-position:40% 70%}
+.pastille{position:absolute;right:36px;top:36px;width:158px;height:158px;border-radius:50%;background:var(--beurre);color:var(--encre);display:grid;place-content:center;text-align:center;font-family:var(--titre);font-weight:600;font-size:17px;line-height:1.15;transform:rotate(8deg);box-shadow:0 16px 34px -14px rgba(59,42,51,.5);padding:14px;text-decoration:none}
+.pastille b{display:block;font-size:44px;line-height:1;color:var(--rose);font-weight:700}
+
+/* bande bord à bord */
+.bande{position:relative;height:520px;overflow:hidden}
+.bande img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.bande figcaption{position:absolute;left:max(24px, calc((100vw - 1200px)/2));bottom:28px;background:#fff;border-radius:999px;padding:12px 22px;font-weight:700;font-size:16px;box-shadow:0 12px 30px -14px rgba(0,0,0,.5);max-width:calc(100% - 48px)}
+figure{margin:0}
+
+section{padding:96px 0}
+.tete{max-width:720px;margin-bottom:44px}
+.tete h2{font-size:clamp(34px,4vw,52px);margin:12px 0 14px}
+.tete p{color:var(--encre2);font-size:19px}
+
+/* trois plaisirs */
+.plaisirs{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.plaisir{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:0 1px 0 var(--ligne), 0 18px 40px -30px rgba(59,42,51,.45);display:flex;flex-direction:column}
+.plaisir .ph{aspect-ratio:4/3;overflow:hidden}
+.plaisir .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.plaisir:hover .ph img{transform:scale(1.04)}
+.plaisir .tx{padding:26px 26px 30px}
+.plaisir h3{font-size:26px;margin-bottom:10px}
+.plaisir p{color:var(--encre2)}
+.plaisir:nth-child(1) h3{color:var(--rose)}
+.plaisir:nth-child(2) h3{color:var(--turquoise)}
+.plaisir:nth-child(3) h3{color:#8a5a2b}
+
+/* menu */
+#menu{background:#fff;border-block:1px solid var(--ligne)}
+.filtres{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.filtres button{font:700 16px var(--texte);padding:11px 20px;border-radius:999px;border:0;background:var(--creme);color:var(--encre);box-shadow:inset 0 0 0 2px var(--ligne);cursor:pointer;transition:background .15s, color .15s}
+.filtres button[aria-pressed="true"]{background:var(--encre);color:#fff;box-shadow:none}
+.grille{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;grid-auto-flow:dense}
+.carte{border-radius:var(--r);padding:26px 24px 28px;background:var(--c, var(--rose-clair));display:flex;flex-direction:column;gap:14px;min-height:270px;transition:transform .2s ease, box-shadow .2s ease}
+.carte:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(59,42,51,.6)}
+.carte.large{grid-column:span 2}
+.carte[hidden]{display:none}
+.carte .haut{display:flex;align-items:center;gap:14px}
+.carte .rond{width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-content:center;font-size:28px;color:var(--k, var(--rose))}
+.carte h3{font-size:25px}
+.carte .no{margin-left:auto;font-family:var(--titre);font-weight:500;font-size:15px;color:var(--encre2);opacity:.8}
+.carte ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;font-weight:700}
+.carte ul li{padding-left:18px;position:relative;line-height:1.4}
+.carte ul li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--k, var(--rose))}
+.carte ul li small{display:block;font-weight:600;font-size:15px;color:var(--encre2)}
+.carte.large ul.deux{display:grid;grid-template-columns:1fr 1fr;gap:7px 18px}
+.puces{display:flex;flex-wrap:wrap;gap:7px}
+.puces span{background:#fff;border-radius:999px;padding:5px 13px;font-weight:700;font-size:15px}
+.carte .note{margin-top:auto;font-size:15px;color:var(--encre2);font-weight:600;padding-top:6px}
+.sans-prix{margin-top:26px;color:var(--encre2);font-size:16px}
+
+/* garnitures */
+.compose{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:16px}
+.duo figure{border-radius:var(--r);overflow:hidden;position:relative}
+.duo figure:first-child{grid-column:1 / -1;aspect-ratio:2.3/1}
+.duo figure:nth-child(2){aspect-ratio:4/3}
+.duo figure:nth-child(3){aspect-ratio:4/3}
+.duo img{width:100%;height:100%;object-fit:cover}
+.duo figcaption{position:absolute;left:14px;bottom:14px;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.compose h2{font-size:clamp(32px,3.6vw,46px);margin:12px 0 16px}
+.compose p{color:var(--encre2);font-size:19px}
+.compose h3{font-size:18px;font-family:var(--texte);font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--turquoise);margin:28px 0 12px}
+.compose .puces span{background:var(--menthe)}
+.compose .puces.b span{background:var(--beurre)}
+
+/* fidélité */
+.fidelite{background:var(--rose);color:#fff;padding:96px 0}
+.fidelite .tete h2{color:#fff}
+.fidelite .tete p{color:#ffe7ef}
+.fidelite .sur{color:#fff}
+.fidelite .sur::before{background:var(--beurre)}
+.cartes-f{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cf{background:var(--creme);color:var(--encre);border-radius:30px;padding:32px 34px 34px;box-shadow:0 30px 60px -30px rgba(80,10,40,.7);transform:rotate(-1.2deg)}
+.cf:nth-child(2){transform:rotate(1.2deg)}
+.cf .et{font-weight:800;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--turquoise)}
+.cf h3{font-size:32px;margin:6px 0 8px}
+.cf p{color:var(--encre2);font-size:18px}
+.tampons{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:24px}
+.tampons i{aspect-ratio:1;border-radius:50%;border:2px dashed var(--rose-moyen);display:grid;place-content:center;font:600 17px var(--titre);font-style:normal;color:var(--encre2)}
+.tampons i.ok{border:0;background:var(--rose-clair);color:var(--rose)}
+.cf:nth-child(2) .tampons i.ok{background:var(--peche);color:#8a5a2b}
+.tampons i.cadeau{grid-column:span 2;aspect-ratio:auto;border-radius:999px;border:0;background:var(--beurre);color:var(--encre);font-size:16px}
+
+/* visite */
+.visite{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.bloc{background:#fff;border-radius:var(--r);padding:36px;box-shadow:0 1px 0 var(--ligne), 0 18px 40px -30px rgba(59,42,51,.45)}
+.bloc h3{font-size:28px;margin-bottom:18px}
+.heures{width:100%;border-collapse:collapse;font-size:18px}
+.heures td{padding:14px 0;border-bottom:1px dashed var(--ligne)}
+.heures tr:last-child td{border-bottom:0}
+.heures td:last-child{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.heures tr.auj td{color:var(--rose)}
+.heures tr.auj td:first-child::after{content:"aujourd’hui";margin-left:10px;font-size:13px;font-weight:800;background:var(--rose-clair);border-radius:999px;padding:3px 10px;vertical-align:middle}
+.coord{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px;font-weight:700}
+.coord li{display:flex;gap:12px;align-items:flex-start}
+.coord svg{font-size:22px;color:var(--turquoise);margin-top:3px}
+.coord a{text-decoration:none}
+.coord a:hover{color:var(--rose)}
+.carte-map{border-radius:var(--r);overflow:hidden;min-height:420px;background:var(--ciel);display:flex;flex-direction:column}
+.carte-map img{width:100%;flex:1;min-height:300px;height:0;object-fit:cover;object-position:60% 35%}
+.carte-map .pied{background:#fff;padding:18px 22px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;font-weight:700}
+.tableaux{margin-top:28px;border-radius:var(--r);overflow:hidden;position:relative;aspect-ratio:21/9}
+.tableaux img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.tableaux figcaption{position:absolute;left:18px;bottom:18px;background:#fff;border-radius:999px;padding:8px 18px;font-weight:700;font-size:15px}
+
+/* écrire */
+.ecrire{background:var(--ciel)}
+.ecrire .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.ecrire h2{font-size:clamp(32px,3.6vw,46px);margin:12px 0 14px}
+.ecrire p{color:var(--encre2);font-size:19px}
+form{background:#fff;border-radius:30px;padding:34px;display:grid;gap:16px;box-shadow:0 26px 50px -34px rgba(26,126,140,.7)}
+label{display:grid;gap:6px;font-weight:800;font-size:16px}
+input,textarea{font:600 17px var(--texte);padding:14px 16px;border-radius:14px;border:2px solid var(--ligne);background:var(--creme);color:var(--encre);width:100%}
+input:focus,textarea:focus{outline:0;border-color:var(--turquoise)}
+textarea{min-height:120px;resize:vertical}
+.merci{display:none;background:var(--menthe);border-radius:14px;padding:14px 16px;font-weight:800;color:#0f5b53}
+.merci.vu{display:block}
+
+footer{padding:56px 0 64px;background:var(--creme)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between}
+footer .res{display:flex;gap:10px}
+footer .res a{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 2px var(--ligne);text-decoration:none;font-weight:700;font-size:16px}
+footer .res a:hover{box-shadow:inset 0 0 0 2px var(--rose-moyen);color:var(--rose)}
+footer small{display:block;width:100%;color:var(--encre2);font-size:15px}
+
+.mbar{display:none}
+
+@media (max-width:980px){
+  .liens{display:none}
+  .nav .btn{margin-left:auto}
+  .heros{grid-template-columns:1fr;min-height:0}
+  .heros-texte{padding:34px 24px 40px}
+  .heros-photo{min-height:0;height:82vw;max-height:560px;order:-1}
+  .heros-photo > img{border-bottom-left-radius:0;object-position:50% 70%}
+  .vignette{left:18px;bottom:18px;width:120px;border-radius:20px}
+  .pastille{right:16px;top:16px;width:122px;height:122px;font-size:14px}
+  .pastille b{font-size:34px}
+  .bande{height:300px}
+  .bande figcaption{bottom:16px;font-size:16px;border-radius:18px}
+  section,.fidelite{padding:64px 0}
+  .plaisirs,.cartes-f,.visite,.compose,.ecrire .wrap{grid-template-columns:1fr}
+  .compose,.ecrire .wrap{gap:32px}
+  .grille{grid-template-columns:1fr 1fr}
+  .cf,.cf:nth-child(2){transform:none;padding:26px 22px}
+  .tampons{gap:7px}
+  .tableaux{aspect-ratio:16/10}
+}
+@media (max-width:620px){
+  body{padding-bottom:72px}
+  .wrap{width:calc(100% - 36px)}
+  .nav .wrap{height:64px}
+  .marque{font-size:19px}
+  .marque img{width:44px;height:44px}
+  .nav .btn{display:none}
+  .heros h1{font-size:42px}
+  .heros h1 em{white-space:normal}
+  .heros p.chapo{font-size:18px}
+  .actions .btn{flex:1 1 100%;justify-content:center}
+  .grille{grid-template-columns:1fr}
+  .carte.large{grid-column:auto}
+  .carte{min-height:0}
+  .bloc{padding:26px 22px}
+  form{padding:24px 20px}
+  .filtres{flex-wrap:nowrap;overflow-x:auto;margin-inline:-18px;padding:0 18px 6px;scrollbar-width:none}
+  .filtres button{flex:none}
+  .mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,250,244,.96);border-top:1px solid var(--ligne);backdrop-filter:blur(12px)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;height:50px;border-radius:999px;font-weight:800;font-size:16px;text-decoration:none;background:#fff;box-shadow:inset 0 0 0 2px var(--ligne)}
+  .mbar a.p{background:var(--rose);color:#fff;box-shadow:none}
+  footer .res{flex-wrap:wrap}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-cornet" viewBox="0 0 24 24"><path d="M7 10a5 5 0 0 1 10 0"/><path d="M6 10h12l-6 12z"/><path d="M9.5 14.5l4 4M14.5 14.5l-4 4"/></symbol>
+    <symbol id="i-verre" viewBox="0 0 24 24"><path d="M6 8h12l-1.5 13h-9z"/><path d="M5 8h14"/><path d="M12 8l3-6"/></symbol>
+    <symbol id="i-coupe" viewBox="0 0 24 24"><path d="M4 11h16a8 8 0 0 1-16 0z"/><path d="M12 19v3M8 22h8"/><path d="M8 11a4 4 0 0 1 8 0"/><circle cx="12" cy="4.5" r="1.3"/></symbol>
+    <symbol id="i-tasse" viewBox="0 0 24 24"><path d="M4 9h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 11h2a2 2 0 0 1 0 4h-2"/><path d="M8 3v3M12 3v3"/></symbol>
+    <symbol id="i-gateau" viewBox="0 0 24 24"><path d="M4 21v-8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8z"/><path d="M4 16c2.5 2 5.5-2 8 0s5.5-2 8 0"/><path d="M12 11V7"/><circle cx="12" cy="5" r="1.4"/></symbol>
+    <symbol id="i-tourbillon" viewBox="0 0 24 24"><path d="M6 8h12l-2 13H8z"/><path d="M9 13c2-2 4 2 6 0"/><path d="M7 8a5 5 0 0 1 10 0"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></symbol>
+    <symbol id="i-carte" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><circle cx="8" cy="12" r="1.600"/><circle cx="12.500" cy="12" r="1.600"/><circle cx="17" cy="12" r="1.600"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M5 6h14M5 12h14M5 18h9"/></symbol>
+  </defs>
+</svg>
+
+<div class="dimas">Maquette préparée par Dimas Studio pour La Pause Glacée · aperçu non officiel <a href="https://dimasstudio.com/?utm_source=apercu&utm_campaign=la-pause-glacee-montreal">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="marque" href="#haut"><img src="images/logo.jpg" alt="Logo de La Pause Glacée" width="52" height="52"><span>La Pause <b>Glacée</b></span></a>
+    <nav class="liens" aria-label="Sections">
+      <a href="#menu">Le menu</a>
+      <a href="#garnitures">Garnitures</a>
+      <a href="#fidelite">Carte de fidélité</a>
+      <a href="#visite">Heures et adresse</a>
+    </nav>
+    <a class="btn btn-rose" href="tel:+15142520571"><svg class="ico"><use href="#i-tel"/></svg>(514) 252-0571</a>
+  </div>
+</header>
+
+<main id="haut">
+
+<div class="heros">
+  <div class="heros-texte">
+    <span class="sur">Glaces, slush et cafés · rue de Marseille, Montréal</span>
+    <h1>Savourez l’été à <em>La Pause Glacée.</em></h1>
+    <p class="chapo">Un univers de fraîcheur où l’artisanat rencontre la gourmandise. Pour une pause douceur ou pour vous désaltérer sous le soleil, c’est votre rendez-vous estival incontournable.</p>
+    <div class="actions">
+      <a class="btn btn-rose" href="#menu">Voir le menu</a>
+      <a class="btn btn-blanc" href="https://www.google.com/maps/dir/?api=1&destination=6737+Rue+de+Marseille%2C+Montr%C3%A9al%2C+QC+H1N+1M4" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Obtenir l’itinéraire</a>
+    </div>
+    <div class="petit-rappel">
+      <span><svg class="ico"><use href="#i-cornet"/></svg>Molle, dure, trempée</span>
+      <span><svg class="ico"><use href="#i-verre"/></svg>Slush et laits fouettés</span>
+      <span><svg class="ico"><use href="#i-tasse"/></svg>Cafés chauds et glacés</span>
+    </div>
+  </div>
+  <div class="heros-photo">
+    <img src="images/cornet-chocolat.jpg" alt="Cornet de crème glacée molle trempé dans le chocolat, tenu devant le mur jaune de La Pause Glacée" width="1100" height="1954" fetchpriority="high">
+    <div class="vignette"><img src="images/cornets-gaufres.jpg" alt="Pile de cornets gaufrés derrière la vitre du comptoir" width="900" height="1599"></div>
+    <a class="pastille" href="#fidelite"><span><b>10</b>achats, la prochaine est pour nous</span></a>
+  </div>
+</div>
+
+<figure class="bande">
+  <img src="images/comptoir.jpg" alt="Le comptoir de La Pause Glacée avec ses tableaux de menu à la craie" width="1600" height="901">
+  <figcaption>Le comptoir, ses tableaux à la craie et le menu café · 6737, rue de Marseille</figcaption>
+</figure>
+
+<section id="plaisirs">
+  <div class="wrap">
+    <div class="tete">
+      <span class="sur">Trois raisons de passer</span>
+      <h2>Un plaisir simple, authentique et toujours irrésistible.</h2>
+    </div>
+    <div class="plaisirs">
+      <article class="plaisir">
+        <div class="ph"><img src="images/cornets-gaufres.jpg" alt="Cornets gaufrés croustillants empilés" loading="lazy" width="900" height="1599" style="object-position:50% 62%"></div>
+        <div class="tx">
+          <h3>Nos glaces et sorbets</h3>
+          <p>Des glaces dures ultra-crémeuses et des glaces molles légères comme un nuage, servies dans nos cornets croustillants, bols généreux ou gaufres maison dorées.</p>
+        </div>
+      </article>
+      <article class="plaisir">
+        <div class="ph"><img src="images/fruits.jpg" alt="Bacs de fruits : kiwis, mangue, fraises, bleuets, ananas, pêches, bananes" loading="lazy" width="1100" height="619"></div>
+        <div class="tx">
+          <h3>Personnalisation</h3>
+          <p>Ici, votre dessert devient votre création. Ajoutez vos accompagnements préférés, nappez le tout de nos coulis et composez une douceur qui vous ressemble.</p>
+        </div>
+      </article>
+      <article class="plaisir">
+        <div class="ph"><img src="images/menu-cafe.jpg" alt="Tableau « Menu café » dessiné à la craie au-dessus de la machine à espresso" loading="lazy" width="900" height="1067" style="object-position:50% 12%"></div>
+        <div class="tx">
+          <h3>Pause détente</h3>
+          <p>Besoin d’un moment pour souffler ? Un café riche, un thé parfumé ou une friandise maison. En solo ou en famille, on s’occupe de vous avec chaleur et simplicité.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="tete">
+      <span class="sur">Notre menu</span>
+      <h2>Sans compromis sur la fraîcheur.</h2>
+      <p>Glaces, slush, cafés, smoothies, desserts gourmands et boissons chaudes. Tout est fait sur place, avec soin et bonne humeur.</p>
+    </div>
+
+    <div class="filtres" role="group" aria-label="Filtrer le menu">
+      <button type="button" data-f="tout" aria-pressed="true">Tout le menu</button>
+      <button type="button" data-f="glace" aria-pressed="false">Crème glacée</button>
+      <button type="button" data-f="dessert" aria-pressed="false">Desserts glacés</button>
+      <button type="button" data-f="frais" aria-pressed="false">Slush et boissons froides</button>
+      <button type="button" data-f="cafe" aria-pressed="false">Cafés et boissons chaudes</button>
+    </div>
+
+    <div class="grille" id="grille">
+
+      <article class="carte large" data-c="frais" style="--c:var(--ciel);--k:var(--turquoise)">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-verre"/></svg></div><h3>Slush et rafraîchissements</h3><span class="no">01</span></div>
+        <ul class="deux">
+          <li>Slush<small>Nombreuses saveurs</small></li>
+          <li>Mont-Blanc<small>Slush + crème molle</small></li>
+          <li>Mousseline<small>Slush + crème molle brassée</small></li>
+          <li>Smoothies aux fruits congelés<small>Mangue, pêche, ananas, fraises, bleuets, etc.</small></li>
+        </ul>
+        <p class="note">Formats de slush : enfant, petit, moyen, grand</p>
+      </article>
+
+      <article class="carte" data-c="glace" style="--c:var(--rose-clair);--k:var(--rose)">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-cornet"/></svg></div><h3>Crème glacée molle</h3><span class="no">02</span></div>
+        <div class="puces"><span>Vanille</span><span>Chocolat</span><span>Marbré</span></div>
+        <ul><li>Cornets croustillants, bols ou gaufres maison</li></ul>
+        <p class="note">Formats : bébé, enfant, petit, moyen, grand</p>
+      </article>
+
+      <article class="carte" data-c="glace" style="--c:var(--beurre);--k:#b97a00">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-cornet"/></svg></div><h3>Crème glacée dure</h3><span class="no">03</span></div>
+        <ul><li>Plusieurs saveurs disponibles</li></ul>
+        <p class="note">Formats : enfant, 1 boule, 2 boules, 3 boules</p>
+      </article>
+
+      <article class="carte" data-c="dessert" style="--c:var(--lilas);--k:#6b4fb3">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-coupe"/></svg></div><h3>Coupes glacées</h3><span class="no">04</span></div>
+        <div class="puces"><span>Hot fudge</span><span>Fraise</span><span>Caramel</span><span>Cerise</span><span>Ananas</span><span>Sucre à la crème</span><span>Bleuets</span><span>Framboises</span></div>
+        <p class="note">Arachides et cerise en option</p>
+      </article>
+
+      <article class="carte" data-c="glace dessert" style="--c:var(--menthe);--k:#12806f">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-coupe"/></svg></div><h3>Yogourt glacé</h3><span class="no">05</span></div>
+        <div class="puces"><span>Mangue</span><span>Pêche</span><span>Ananas</span><span>Banane</span><span>Fraises</span><span>Bleuets</span><span>Mûres</span><span>Framboises</span><span>Kiwis</span></div>
+        <p class="note">Mélangé avec fruits congelés</p>
+      </article>
+
+      <article class="carte" data-c="frais" style="--c:var(--rose-clair);--k:var(--rose)">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-verre"/></svg></div><h3>Laits fouettés</h3><span class="no">06</span></div>
+        <div class="puces"><span>Chocolat</span><span>Vanille</span><span>Fraise</span><span>Caramel</span><span>Cerise</span><span>Bleuets</span><span>Café</span><span>Banane</span><span>Framboises</span></div>
+      </article>
+
+      <article class="carte" data-c="dessert" style="--c:var(--peche);--k:#a8562a">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-tourbillon"/></svg></div><h3>Tourbillons</h3><span class="no">07</span></div>
+        <div class="puces"><span>KitKat</span><span>Reese</span><span>Smarties</span><span>Oréo</span><span>Coffee Crisp</span><span>Skors</span><span>Brownies</span><span>Saveur du moment</span></div>
+      </article>
+
+      <article class="carte large" data-c="dessert" style="--c:var(--beurre);--k:#b97a00">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-gateau"/></svg></div><h3>Gros desserts</h3><span class="no">08</span></div>
+        <ul class="deux">
+          <li>Choco-Peanut</li><li>Parfait</li><li>Suprême</li><li>Banane Royale</li><li>Fiesta</li><li>Sablé aux fraises</li><li>Carré au chocolat</li>
+        </ul>
+      </article>
+
+      <article class="carte" data-c="cafe" style="--c:var(--peche);--k:#8a5a2b">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-tasse"/></svg></div><h3>Boissons chaudes</h3><span class="no">09</span></div>
+        <ul>
+          <li>Espresso simple ou double</li><li>Café latté</li><li>Cappuccino</li><li>Américano</li><li>Chai latté</li><li>Chocolat chaud</li><li>Mochaccino</li><li>Café flotteur (affogato)</li>
+        </ul>
+      </article>
+
+      <article class="carte" data-c="cafe frais" style="--c:var(--ciel);--k:var(--turquoise)">
+        <div class="haut"><div class="rond"><svg class="ico"><use href="#i-verre"/></svg></div><h3>Boissons froides</h3><span class="no">10</span></div>
+        <ul>
+          <li>Café glacé sucré</li><li>Latté glacé</li><li>Cappuccino glacé</li>
+        </ul>
+      </article>
+
+    </div>
+    <p class="sans-prix">Les prix et les saveurs du moment sont affichés au comptoir, sur nos tableaux.</p>
+  </div>
+</section>
+
+<section id="garnitures">
+  <div class="wrap compose">
+    <div class="duo">
+      <figure><img src="images/garnitures.jpg" alt="Comptoir de garnitures : brownies, Reese, KitKat, Oréo, Coffee Crisp, noix et coulis" loading="lazy" width="1300" height="488"><figcaption>Le comptoir des garnitures</figcaption></figure>
+      <figure><img src="images/fruits.jpg" alt="Bacs de fruits pour les yogourts glacés et les smoothies" loading="lazy" width="1100" height="619"><figcaption>Les fruits</figcaption></figure>
+      <figure><img src="images/cornet-chocolat.jpg" alt="Cornet trempé dans le chocolat" loading="lazy" width="1100" height="1954" style="object-position:50% 60%"><figcaption>Le cornet trempé au chocolat</figcaption></figure>
+    </div>
+    <div>
+      <span class="sur">À votre goût</span>
+      <h2>Votre dessert devient votre création.</h2>
+      <p>Fraise, caramel, ananas, chocolat… laissez parler votre gourmandise. Choisissez vos accompagnements, on nappe le tout devant vous.</p>
+      <h3>Nos coulis</h3>
+      <div class="puces"><span>Hot fudge</span><span>Fraise</span><span>Caramel</span><span>Cerise</span><span>Ananas</span><span>Sucre à la crème</span><span>Bleuets</span><span>Framboises</span></div>
+      <h3>Dans les tourbillons</h3>
+      <div class="puces b"><span>KitKat</span><span>Reese</span><span>Smarties</span><span>Oréo</span><span>Coffee Crisp</span><span>Skors</span><span>Brownies</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="fidelite" id="fidelite">
+  <div class="wrap">
+    <div class="tete">
+      <span class="sur">Carte de fidélité</span>
+      <h2>On récompense votre fidélité !</h2>
+      <p>Rien ne nous fait plus plaisir que de voir vos sourires revenir au fil de l’été. Demandez votre carte de fidélité et faites-la tamponner à chaque achat.</p>
+    </div>
+    <div class="cartes-f">
+      <div class="cf">
+        <span class="et">Carte glaces</span>
+        <h3>Amateur de froid ?</h3>
+        <p>Cumulez 10 achats de glaces et la prochaine est pour nous !</p>
+        <div class="tampons" aria-hidden="true"><i class="ok">1</i><i class="ok">2</i><i class="ok">3</i><i class="ok">4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>10</i><i class="cadeau">Offerte</i></div>
+      </div>
+      <div class="cf">
+        <span class="et">Carte cafés</span>
+        <h3>Besoin de réconfort ?</h3>
+        <p>Après 10 cafés, votre boisson favorite vous est offerte.</p>
+        <div class="tampons" aria-hidden="true"><i class="ok">1</i><i class="ok">2</i><i class="ok">3</i><i class="ok">4</i><i class="ok">5</i><i class="ok">6</i><i>7</i><i>8</i><i>9</i><i>10</i><i class="cadeau">Offerte</i></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="visite">
+  <div class="wrap">
+    <div class="tete">
+      <span class="sur">Passez nous voir</span>
+      <h2>Heures d’ouverture et adresse.</h2>
+    </div>
+    <div class="visite">
+      <div class="bloc">
+        <h3>Heures d’ouverture</h3>
+        <table class="heures">
+          <tr data-j="1 2 3 4"><td>Lundi au jeudi</td><td>13 h à 19 h</td></tr>
+          <tr data-j="5"><td>Vendredi</td><td>12 h à 19 h</td></tr>
+          <tr data-j="6"><td>Samedi</td><td>12 h à 20 h</td></tr>
+          <tr data-j="0"><td>Dimanche</td><td>12 h à 19 h</td></tr>
+        </table>
+        <ul class="coord">
+          <li><svg class="ico"><use href="#i-pin"/></svg><span>6737, rue de Marseille, Montréal, QC H1N 1M4</span></li>
+          <li><svg class="ico"><use href="#i-tel"/></svg><a href="tel:+15142520571">(514) 252-0571</a></li>
+          <li><svg class="ico"><use href="#i-mail"/></svg><a href="mailto:info@LaPauseGlacee.ca">info@LaPauseGlacee.ca</a></li>
+        </ul>
+      </div>
+      <div class="carte-map">
+        <img src="images/tableaux.jpg" alt="Les tableaux du menu au-dessus du comptoir de La Pause Glacée" loading="lazy" width="1300" height="732">
+        <div class="pied">
+          <span>Au comptoir, tout est au tableau</span>
+          <a class="btn btn-rose" href="https://www.google.com/maps/dir/?api=1&destination=6737+Rue+de+Marseille%2C+Montr%C3%A9al%2C+QC+H1N+1M4" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Obtenir l’itinéraire</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="ecrire" id="ecrire">
+  <div class="wrap">
+    <div>
+      <span class="sur">Une question ?</span>
+      <h2>Écrivez-nous, on vous répond.</h2>
+      <p>Une saveur que vous cherchez, une question sur le menu ou sur la carte de fidélité : laissez-nous un mot, ou appelez-nous au <a href="tel:+15142520571"><strong>(514) 252-0571</strong></a>.</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.merci').classList.add('vu');">
+      <label>Votre nom<input type="text" name="nom" autocomplete="name" required></label>
+      <label>Votre courriel<input type="email" name="courriel" autocomplete="email" required></label>
+      <label>Votre message<textarea name="message" required></textarea></label>
+      <button class="btn btn-rose" type="submit" style="justify-content:center">Envoyer le message</button>
+      <p class="merci" role="status">Merci, maquette de démonstration.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="marque" href="#haut"><img src="images/logo.jpg" alt="" width="52" height="52"><span>La Pause <b>Glacée</b></span></a>
+    <div class="res">
+      <a href="https://www.facebook.com/lapauseglacee.mtl" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/lapauseglacee.mtl" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@lapauseglacee.mtl" target="_blank" rel="noopener">TikTok</a>
+    </div>
+    <small>La Pause Glacée · 6737, rue de Marseille, Montréal, QC H1N 1M4 · (514) 252-0571</small>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="p" href="tel:+15142520571"><svg class="ico"><use href="#i-tel"/></svg>Appeler</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=6737+Rue+de+Marseille%2C+Montr%C3%A9al%2C+QC+H1N+1M4" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Itinéraire</a>
+  <a href="#menu"><svg class="ico"><use href="#i-menu"/></svg>Menu</a>
+</nav>
+
+<script>
+(function(){
+  var boutons = document.querySelectorAll('.filtres button');
+  var cartes = document.querySelectorAll('#grille .carte');
+  boutons.forEach(function(b){
+    b.addEventListener('click', function(){
+      var f = b.dataset.f;
+      boutons.forEach(function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+      cartes.forEach(function(c){
+        c.hidden = !(f === 'tout' || c.dataset.c.split(' ').indexOf(f) > -1);
+      });
+    });
+  });
+  var j = String(new Date().getDay());
+  document.querySelectorAll('.heures tr').forEach(function(tr){
+    if (tr.dataset.j.split(' ').indexOf(j) > -1) tr.classList.add('auj');
+  });
+})();
+</script>
+</body>
+</html>
