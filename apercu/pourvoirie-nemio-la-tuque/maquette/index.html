@@ -1,0 +1,646 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pourvoirie Némio | Pêche au doré et au grand brochet, réservoir Gouin</title>
+<meta name="description" content="Pourvoirie Némio, sur le réservoir Gouin, accessible par la route via Parent : pêche au doré et au grand brochet, chasse à l’orignal, à l’ours et au petit gibier, chalets 3 étoiles, salle à manger.">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600&family=Zilla+Slab:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "LodgingBusiness"],
+  "name": "Pourvoirie Némio",
+  "legalName": "Pourvoirie Rivière Némio (Rés. Gouin enr.)",
+  "description": "Pourvoirie sur le réservoir Gouin : pêche au doré et au grand brochet, chasse à l’orignal, à l’ours et au petit gibier, chalets, salle à manger.",
+  "url": "https://www.nemio.com/",
+  "telephone": "+1-819-340-3048",
+  "email": "nemio@xplornet.com",
+  "image": "images/lac-ile.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Chemin Pourvoirie de la Rivière Némio, CP 68",
+    "addressLocality": "Parent",
+    "addressRegion": "QC",
+    "postalCode": "G0X 3P0",
+    "addressCountry": "CA"
+  }
+}
+</script>
+<style>
+:root{
+  --bg:#ffffff; --paper:#f3f7f6; --ink:#132a2b; --ink2:#4a5f60; --line:#d5e0df;
+  --teal:#339999; --teal-d:#1c7373; --lake:#0f2a2d;
+  --serif:"Zilla Slab", Georgia, serif; --sans:"Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.62;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--teal-d)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.1;margin:0;letter-spacing:-.005em}
+h2{font-size:clamp(30px,3.2vw,44px);text-wrap:balance}
+h3{font-size:clamp(23px,2vw,28px);line-height:1.18}
+p{margin:0 0 1em}
+.wrap{width:min(1240px,100% - 48px);margin-inline:auto}
+section{scroll-margin-top:70px}
+.pad{padding:44px 0}
+.kicker{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--teal-d);margin-bottom:14px}
+.kicker::before{content:"";width:34px;height:2px;background:var(--teal)}
+.lead{font-size:clamp(18px,1.45vw,21px);color:var(--ink2);max-width:62ch}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;white-space:nowrap;overflow:hidden}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+.dimas a{color:#fff;flex:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:26px;height:64px;width:min(1320px,100% - 40px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);flex:none}
+.brand img{height:46px;width:auto}
+.brand b{font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.05}
+.brand small{display:block;font-family:var(--sans);font-weight:400;font-size:12px;color:var(--ink2)}
+.nav nav{display:flex;gap:22px;margin-left:auto}
+.nav nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent}
+.nav nav a:hover{border-color:var(--teal)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:12px 24px;border-radius:6px;background:var(--teal-d);color:#fff;font-weight:600;font-size:16px;text-decoration:none;border:1px solid var(--teal-d);cursor:pointer;font-family:var(--sans);transition:background .2s,transform .2s}
+.btn:hover{background:#155c5c;transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.light{background:#fff;color:var(--lake);border-color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+.nav .btn{min-height:42px;padding:8px 18px;font-size:15px;flex:none}
+
+/* héros en mosaïque bord à bord */
+.hero{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:4px;height:clamp(480px,43vw,700px);background:#fff;max-width:2080px;margin-inline:auto}
+.tile{position:relative;overflow:hidden;margin:0;background:var(--lake)}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile.big{grid-row:1 / 3}
+.tile figcaption{position:absolute;left:12px;bottom:12px;background:rgba(15,42,45,.82);color:#fff;font-size:13px;font-weight:500;padding:5px 10px;border-radius:4px}
+.tile.big::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,28,30,0) 30%,rgba(9,28,30,.55) 62%,rgba(9,28,30,.9) 100%)}
+.hero-txt{position:absolute;z-index:2;left:clamp(22px,3.4vw,52px);right:clamp(22px,3vw,44px);bottom:clamp(24px,3.2vw,46px);color:#fff}
+.hero-txt .where{font-size:15px;font-weight:600;margin-bottom:12px;display:flex;gap:10px;align-items:center}
+.hero-txt .where::before{content:"";width:30px;height:2px;background:#6fd0d0}
+.hero-txt h1{font-size:clamp(34px,3.7vw,58px);text-wrap:balance;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero-txt p{margin:14px 0 0;font-size:clamp(17px,1.3vw,19px);max-width:46ch;color:#eaf4f3}
+
+.opening{border-bottom:1px solid var(--line)}
+.opening .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:26px 0;flex-wrap:wrap}
+.opening p{margin:0;font-family:var(--serif);font-size:clamp(21px,1.9vw,27px);line-height:1.25;max-width:30ch}
+.opening p em{font-style:italic;color:var(--teal-d)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+/* bienvenue */
+.welcome{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(32px,5vw,72px);align-items:start}
+.welcome h2{margin-bottom:22px}
+.facts{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink)}
+.fact{padding:22px 18px 22px 0;border-bottom:1px solid var(--line)}
+.fact:nth-child(odd){border-right:1px solid var(--line)}
+.fact:nth-child(even){padding-left:22px}
+.fact b{display:block;font-family:var(--serif);font-weight:600;font-size:clamp(30px,2.8vw,40px);line-height:1;color:var(--teal-d);margin-bottom:8px}
+.fact span{font-size:15.5px;color:var(--ink2);line-height:1.45;display:block}
+
+/* planches alternées */
+.alt{background:var(--paper)}
+.plank{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.plank + .plank{margin-top:clamp(40px,3.6vw,52px)}
+.plank.rev .ph{order:2}
+.plank.wide{grid-template-columns:1.2fr .8fr}
+.ph{margin:0;position:relative}
+.ph img{width:100%;border-radius:4px}
+.ph figcaption{font-size:14px;color:var(--ink2);margin-top:10px;padding-left:14px;border-left:2px solid var(--teal)}
+.ph.portrait{max-width:370px;justify-self:center;width:100%}
+.plank h2,.plank h3{margin-bottom:16px}
+.incl{list-style:none;margin:18px 0 0;padding:0;border-top:1px solid var(--line)}
+.incl li{display:flex;justify-content:space-between;gap:18px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.incl li span:first-child{color:var(--ink2)}
+.incl li b{font-family:var(--serif);font-weight:600;font-size:20px;white-space:nowrap}
+.sec-head{max-width:760px;margin-bottom:clamp(26px,2.6vw,36px)}
+.sec-head h2{margin-bottom:16px}
+.gibier{margin-top:clamp(36px,3.4vw,48px);padding:26px 30px;background:#fff;border-left:3px solid var(--teal);display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;border-radius:0 4px 4px 0}
+.gibier h3{margin-bottom:8px}
+.gibier p{margin:0;color:var(--ink2)}
+.gibier .incl{margin:0}
+
+/* hiver : duo bord à bord */
+.duo{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4px;max-width:2080px;margin-inline:auto;background:#fff}
+.duo figure{margin:0;height:100%;min-height:27vw;overflow:hidden}
+.duo img{width:100%;height:100%;object-fit:cover}
+.winter{background:var(--paper);padding:clamp(26px,3vw,48px);display:flex;flex-direction:column;justify-content:center}
+.winter h2{margin-bottom:14px}
+
+/* chalets */
+.equip{columns:2;column-gap:32px;list-style:none;margin:20px 0 0;padding:0}
+.equip li{padding:9px 0 9px 22px;border-bottom:1px solid var(--line);position:relative;break-inside:avoid;font-size:16px}
+.equip li::before{content:"";position:absolute;left:0;top:19px;width:10px;height:2px;background:var(--teal)}
+.services{margin-top:clamp(40px,3.6vw,52px);border-top:2px solid var(--ink);padding-top:28px;display:grid;grid-template-columns:.8fr 2fr;gap:clamp(24px,4vw,56px)}
+.services .equip{columns:3;margin-top:0}
+
+/* forfaits */
+.tarifs{width:100%;border-collapse:collapse;border-top:2px solid var(--ink)}
+.tarifs th{font-family:var(--sans);text-align:left;font-size:14px;font-weight:600;color:var(--ink2);padding:12px 14px 12px 0;border-bottom:1px solid var(--line)}
+.tarifs td{padding:8px 14px 8px 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:16px}
+.tarifs td:first-child{font-family:var(--serif);font-weight:600;font-size:20px;line-height:1.2;width:28%}
+.tarifs td:first-child small{display:block;font-family:var(--sans);font-weight:400;font-size:14px;color:var(--ink2);margin-top:3px}
+.tarifs td.px{font-family:var(--serif);font-weight:600;font-size:21px;white-space:nowrap;color:var(--teal-d);width:24%}
+.tarifs td.px small{font-family:var(--sans);font-weight:400;font-size:14px;color:var(--ink2)}
+.tarifs td:last-child{color:var(--ink2)}
+.cond{display:grid;grid-template-columns:1fr 1fr;gap:10px 44px;list-style:none;padding:0;margin:30px 0 0;font-size:15.5px;color:var(--ink2)}
+.cond li{padding-left:20px;position:relative}
+.cond li::before{content:"";position:absolute;left:0;top:11px;width:9px;height:2px;background:var(--teal)}
+
+/* saisons : le seul aplat d'accent */
+.saisons{background:var(--teal-d);color:#fff}
+.saisons.pad{padding:44px 0 40px}
+.saisons .kicker{color:#d9f1f0}.saisons .kicker::before{background:#d9f1f0}
+.saisons .top{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:34px}
+.cal{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.45)}
+.cal div{padding:24px 22px 6px 0;border-right:1px solid rgba(255,255,255,.28)}
+.cal div + div{padding-left:22px}
+.cal div:last-child{border-right:0}
+.cal b{display:block;font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.15;margin-bottom:10px}
+.cal span{display:block;font-size:16px;line-height:1.45;color:#e9f6f5}
+
+/* galerie */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.grid figure{margin:0;position:relative;overflow:hidden;border-radius:4px;aspect-ratio:3/2;background:var(--paper)}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grid figure:hover img{transform:scale(1.04)}
+.grid figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 11px;font-size:14px;color:#fff;background:linear-gradient(180deg,rgba(9,28,30,0),rgba(9,28,30,.78))}
+
+/* s'y rendre */
+.route{list-style:none;margin:26px 0 0;padding:0;position:relative}
+.route::before{content:"";position:absolute;left:8px;top:10px;bottom:14px;width:2px;background:var(--teal)}
+.route li{position:relative;padding:0 0 22px 36px}
+.route li::before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;border-radius:50%;background:#fff;border:2px solid var(--teal)}
+.route li:last-child::before{background:var(--teal-d);border-color:var(--teal-d)}
+.route b{font-family:var(--serif);font-weight:600;font-size:20px;display:block;line-height:1.2}
+.route span{font-size:15.5px;color:var(--ink2)}
+.pratique{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.note{background:#fff;padding:18px 22px;border-radius:4px;margin-top:16px}
+.note h3{font-size:21px;margin-bottom:8px}
+.note p{margin:0;font-size:16px;color:var(--ink2)}
+
+/* contact */
+.contact{background:var(--lake);color:#eaf3f2}
+.contact h2{color:#fff;margin-bottom:16px}
+.contact .kicker{color:#8fdcdc}.contact .kicker::before{background:#8fdcdc}
+.contact .cols{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,72px);align-items:start}
+.coord{margin:26px 0 0;border-top:1px solid rgba(255,255,255,.22)}
+.coord div{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.22);display:grid;grid-template-columns:130px 1fr;gap:14px;font-size:16px}
+.coord dt{color:#a9c4c3;margin:0}.coord dd{margin:0}
+.coord a{color:#fff}
+form{background:#fff;color:var(--ink);padding:clamp(22px,3vw,34px);border-radius:6px}
+form h3{margin-bottom:18px}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;padding:12px 13px;border:1px solid #b9c9c8;border-radius:5px;font:inherit;font-size:16px;font-weight:400;color:var(--ink);background:#fff}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+textarea{min-height:72px;resize:vertical}
+form .btn{width:100%}
+.ok{display:none;margin:14px 0 0;padding:12px 14px;background:#e4f3f2;border-left:3px solid var(--teal);font-size:16px;font-weight:600}
+footer{background:#0a1e20;color:#a9c4c3;font-size:14.5px;padding:28px 0 30px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px 40px;flex-wrap:wrap}
+footer a{color:#d6e8e7}
+.mbar{display:none}
+
+@media (max-width:1080px){
+  .nav nav{display:none}
+  .nav .btn{margin-left:auto}
+}
+@media (max-width:860px){
+  .wrap{width:calc(100% - 40px)}
+  .hero{grid-template-columns:1fr 1fr;grid-template-rows:auto;height:auto}
+  .tile.big{grid-column:1 / 3;grid-row:auto;height:118vw;max-height:520px}
+  .tile:not(.big){aspect-ratio:4/3}
+  .duo figure{min-height:0;height:auto;aspect-ratio:4/3}
+  .tile figcaption{left:8px;bottom:8px;padding:4px 8px}
+  .kicker,.ph figcaption,.grid figcaption,.tile figcaption,.fact span,.route span,.cond,.tarifs small,.tarifs td small,.tarifs td:first-child small,.tarifs td.px small,.hero-txt .where,label,footer,.note p,.coord div{font-size:16px}
+  .welcome,.plank,.plank.wide,.duo,.pratique,.contact .cols,.services,.gibier{grid-template-columns:1fr}
+  .plank.rev .ph{order:0}
+  .services .equip{columns:2}
+  .grid{grid-template-columns:1fr 1fr;gap:6px}
+  .cal{grid-template-columns:1fr 1fr}
+  .cal div{padding:20px 14px 16px 0;border-bottom:1px solid rgba(255,255,255,.28)}
+  .cal div:nth-child(2n){border-right:0;padding-left:16px}
+  .cal div:nth-child(2n+1){padding-left:0}
+  .cond{grid-template-columns:1fr}
+  /* tableau des forfaits en fiches */
+  .tarifs thead{display:none}
+  .tarifs,.tarifs tbody,.tarifs tr,.tarifs td{display:block;width:100% !important}
+  .tarifs tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .tarifs td{border:0;padding:0}
+  .tarifs td.px{margin:4px 0 6px}
+  .opening .wrap{padding:22px 0}
+  .cta,.cta .btn{width:100%}
+  body{padding-bottom:64px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 22px rgba(15,42,45,.12)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:8px;height:60px;font-size:16px;font-weight:600;text-decoration:none;color:var(--ink)}
+  .mbar a:first-child{background:var(--teal-d);color:#fff}
+  .mbar a + a{border-left:1px solid var(--line)}
+  .mbar svg{width:18px;height:18px}
+}
+@media (max-width:520px){
+  .dimas{font-size:11px;justify-content:flex-start}
+  .brand small{display:none}
+  .nav .btn span{display:none}
+  .nav .btn{padding:8px 14px}
+  .equip,.services .equip{columns:1}
+  .f2{grid-template-columns:1fr;gap:0}
+  .facts{grid-template-columns:1fr 1fr}
+  .fact{padding:18px 12px 18px 0}.fact:nth-child(even){padding-left:14px}
+  .coord div{grid-template-columns:1fr;gap:2px}
+  .incl li{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.grid img,.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour Pourvoirie Némio · aperçu non officiel</span><a href="https://dimasstudio.com/?utm_source=apercu&utm_campaign=pourvoirie-nemio-la-tuque">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#haut" aria-label="Pourvoirie Némio, accueil">
+      <img src="images/logo.jpg" alt="Logo de la Pourvoirie Némio" width="119" height="97">
+      <b>Pourvoirie Némio<small>Réservoir Gouin, Haute-Mauricie</small></b>
+    </a>
+    <nav aria-label="Sections de la page">
+      <a href="#peche">Pêche</a>
+      <a href="#chasse">Chasse</a>
+      <a href="#hiver">Hiver</a>
+      <a href="#chalets">Chalets</a>
+      <a href="#forfaits">Forfaits</a>
+      <a href="#rendre">S’y rendre</a>
+    </nav>
+    <a class="btn" href="tel:+18193403048" aria-label="Appeler la pourvoirie au 819 340-3048">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.800 2z"/></svg>
+      Appeler<span>&nbsp;(819) 340-3048</span>
+    </a>
+  </div>
+</header>
+
+<main id="haut">
+
+<!-- 1. Héros : mosaïque bord à bord de leurs photos, à leur taille réelle -->
+<section class="hero" aria-label="La pourvoirie en images">
+  <figure class="tile big">
+    <img src="images/lac-ile.jpg" alt="Pointe boisée et plage de galets se reflétant dans l’eau calme, près de la Pourvoirie Némio" width="800" height="600" fetchpriority="high">
+    <div class="hero-txt">
+      <div class="where">Réservoir Gouin, via Parent</div>
+      <h1>Pêche au doré et au grand brochet sur le réservoir Gouin</h1>
+      <p>Chalets au bord de la rivière Némio, chasse à l’orignal et à l’ours, salle à manger sur place.</p>
+    </div>
+  </figure>
+  <figure class="tile"><img src="images/dore.jpg" alt="Pêcheur souriant qui présente un doré pris sur le réservoir Gouin" width="800" height="600"><figcaption>Le doré</figcaption></figure>
+  <figure class="tile"><img src="images/coucher-soleil.jpg" alt="Coucher de soleil orangé sur le plan d’eau" width="800" height="600"><figcaption>Fin de journée</figcaption></figure>
+  <figure class="tile"><img src="images/plage-chaloupes.jpg" alt="Chaloupes à moteur tirées sur une plage de sable, bordée d’épinettes" width="800" height="600"><figcaption>Chaloupes sur la plage</figcaption></figure>
+  <figure class="tile"><img src="images/chalet.jpg" alt="Chalet blanc à galerie couverte, avec rond de feu devant" width="800" height="600"><figcaption>Un des chalets</figcaption></figure>
+</section>
+
+<div class="opening">
+  <div class="wrap">
+    <p>Un endroit connu et reconnu pour la qualité de sa pêche. <em>Un rêve, une réalité.</em></p>
+    <div class="cta">
+      <a class="btn" href="#reserver">Demander une réservation</a>
+      <a class="btn ghost" href="#forfaits">Voir les forfaits</a>
+    </div>
+  </div>
+</div>
+
+<!-- 2. Bienvenue -->
+<section class="pad" id="bienvenue">
+  <div class="wrap welcome">
+    <div>
+      <div class="kicker">Bienvenue à la pourvoirie Némio</div>
+      <h2>Fatigué, stressé ? Venez vous ressourcer.</h2>
+      <p class="lead">Ou tout simplement le goût de vacances inoubliables, en famille ou entre amis : venez vivre un séjour mémorable dans un territoire grandiose et naturel.</p>
+      <p>La pourvoirie Némio est située sur le réservoir Gouin, à l’embouchure de la rivière Némio (baie du Nord, baie de l’Est). Elle est accessible par la route, via le village de Parent.</p>
+      <p>Les chalets sont construits en bordure de la rivière Némio. Celle-ci est composée de trois lacs qui se déversent dans le réservoir Gouin : à quelques minutes seulement des chalets, vous accédez à des endroits de pêche tout à fait exceptionnels, et ce, même par grand vent.</p>
+    </div>
+    <div class="facts" aria-label="Le territoire en quelques repères">
+      <div class="fact"><b>3 500</b><span>milles carrés et plus : l’étendue du réservoir Gouin, d’est en ouest</span></div>
+      <div class="fact"><b>8 km</b><span>et plus de rivière Némio navigable, devant les chalets</span></div>
+      <div class="fact"><b>3 lacs</b><span>composent la rivière et se déversent dans le réservoir</span></div>
+      <div class="fact"><b>3 étoiles</b><span>tous les chalets sont classifiés par la Fédération des pourvoiries du Québec</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Pêche -->
+<section class="pad alt" id="peche">
+  <div class="wrap plank">
+    <figure class="ph">
+      <img src="images/brochet.jpg" alt="Pêcheur tenant à deux mains un grand brochet du Nord au bord de l’eau" width="800" height="600" loading="lazy">
+      <figcaption>Grand brochet du Nord, pris à la pourvoirie.</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">La pêche</div>
+      <h2>Le doré et le grand brochet du Nord</h2>
+      <p class="lead">Le réservoir Gouin est un des plans d’eau les plus recherchés pour la qualité de sa pêche au doré et au grand brochet.</p>
+      <p>Sur la plage, près des quais, un bâtiment avec eau courante sert au nettoyage de vos prises. Vous attrapez un trophée et voulez le conserver en entier ? Nous avons un congélateur à cet effet. Appâts et accessoires de pêche en vente sur place, guide sur demande.</p>
+      <ul class="incl">
+        <li><span>Forfait pêche : chalet, par personne</span><b>120 $ / jour</b></li>
+        <li><span>Grand luxe : chalet, chaloupe 16 pi et moteur 20 forces, par personne</span><b>135 $ / jour</b></li>
+        <li><span>Saison de pêche 2026</span><b>23 mai au 20 sept.</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. Chasse -->
+<section class="pad" id="chasse">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">La chasse</div>
+      <h2>Orignal, ours noir et petit gibier</h2>
+          </div>
+
+    <div class="plank rev wide">
+      <figure class="ph">
+        <img src="images/orignal.jpg" alt="Chasseur en habit de camouflage auprès d’un orignal abattu dans un marais, en lumière d’automne" width="800" height="600" loading="lazy">
+        <figcaption>Chasse à l’orignal, dans un marais du territoire.</figcaption>
+      </figure>
+      <div>
+        <h3>Chasse à l’orignal</h3>
+        <p>Certains des plus gros orignaux du Québec ont été aperçus dans le secteur de la Némio. Le territoire est une forêt vierge, rude, accessible seulement par bateau et par hydravion.</p>
+        <p>L’équipe met à votre disposition des caches placées à des endroits stratégiques, assure le transport aller-retour et la récupération de l’orignal. La plupart des caches sont sur des îles assez grandes pour contenir plusieurs petits lacs ; chaque chasseur reçoit l’exclusivité d’une ou de plusieurs îles. Des sentiers balisés mènent aux lacs intérieurs.</p>
+        <p>L’orignal est ramené au camp principal, où vous pouvez le préparer pour le transport. Si vous récoltez le dernier jour, vous pouvez rester un jour ou deux de plus, sans frais, pour terminer.</p>
+        <ul class="incl">
+          <li><span>Une semaine, plan européen, par personne : chalet, bateau, moteur et cache</span><b>1 035 $</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="plank">
+      <figure class="ph portrait">
+        <img src="images/ours.jpg" alt="Chasseur debout près d’un ours noir posé sur un rocher, avec le réservoir en arrière-plan" width="450" height="600" loading="lazy">
+        <figcaption>Ours noir, au printemps.</figcaption>
+      </figure>
+      <div>
+        <h3>Chasse à l’ours noir</h3>
+        <p>Plus d’une vingtaine de sites appâtés, dans un secteur isolé où les ours circulent de l’aube au crépuscule. L’équipe de la pourvoirie vous conseille pour bien évaluer l’animal devant vous.</p>
+        <p>Pour que vous profitiez de tout votre temps de chasse, nous vous conduisons à votre cache et vous ramenons, matin, après-midi et soir, avant le retour à votre chalet chaud et confortable. Après la récolte, l’équipe récupère l’ours ; la peau et la viande sont préparées pour le transport à votre départ.</p>
+        <ul class="incl">
+          <li><span>Une semaine, plan américain, par personne : guide, chalet, bateau et moteur, site appâté, épluchage inclus</span><b>2 000 $</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="gibier">
+      <div>
+        <h3>Chasse au petit gibier</h3>
+        <p>Forfait avec chalet, par personne (minimum 2 personnes).</p>
+      </div>
+      <ul class="incl">
+        <li><span>Par jour</span><b>105 $</b></li>
+        <li><span>Par semaine</span><b>700 $</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Hiver -->
+<section id="hiver">
+  <div class="duo">
+    <div class="winter">
+      <div class="kicker">L’hiver</div>
+      <h2>Motoneige et pêche sur glace</h2>
+      <p>Quand le réservoir gèle, on y vient en motoneige et on pêche sur la glace. Pour un séjour d’hiver, appelez-nous : nous vous dirons les disponibilités.</p>
+      <div><a class="btn ghost" href="tel:+18193403048">Appeler (819) 340-3048</a></div>
+    </div>
+    <figure><img src="images/hiver-motoneige.jpg" alt="Deux motoneiges arrêtées sur le réservoir gelé, sous un ciel bleu" width="800" height="600" loading="lazy"></figure>
+    <figure><img src="images/hiver-peche.jpg" alt="Motoneigiste montrant un brochet pris sous la glace, un chien à ses côtés" width="800" height="600" loading="lazy"></figure>
+  </div>
+</section>
+
+<!-- 6. Chalets, salle à manger, services -->
+<section class="pad" id="chalets">
+  <div class="wrap">
+    <div class="plank">
+      <figure class="ph">
+        <img src="images/terrasse.jpg" alt="Terrasse de bois avec table à pique-nique, à côté d’un chalet, face au réservoir" width="800" height="600" loading="lazy">
+        <figcaption>Terrasse d’un chalet, face au plan d’eau.</figcaption>
+      </figure>
+      <div>
+        <div class="kicker">Nos camps</div>
+        <h2>Des chalets avec vue sur le lac</h2>
+        <p>Les chalets sont tous accessibles en auto, avec stationnement privé, et classifiés 3 étoiles par la Fédération des pourvoiries du Québec. Des barbecues au propane et des tables de pique-nique sont à votre disposition à différents endroits sur le site.</p>
+        <ul class="equip">
+          <li>Électricité et eau courante</li>
+          <li>Toilette intérieure</li>
+          <li>Douche à l’eau chaude</li>
+          <li>Chauffage au bois</li>
+          <li>Cuisinière au propane</li>
+          <li>Réfrigérateur avec congélateur</li>
+          <li>Accessoires de cuisine</li>
+          <li>Stationnement privé</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="plank rev">
+      <figure class="ph" style="max-width:540px;justify-self:center;width:100%">
+        <img src="images/salle-a-manger.jpg" alt="Comptoir rouge de la salle à manger, cuisine ouverte sous un plafond de bois" width="640" height="480" loading="lazy">
+        <figcaption>Le comptoir de la salle à manger.</figcaption>
+      </figure>
+      <div>
+        <div class="kicker">Salle à manger</div>
+        <h2>Déjeuners, dîners et soupers</h2>
+        <p>Une salle à manger est mise à votre disposition, ouverte du matin au soir. On y trouve aussi un téléviseur avec réception par satellite.</p>
+        <p>Informez-vous sur notre plan américain, le forfait qui inclut les repas. S’il vous plaît, avisez-nous de toute allergie alimentaire.</p>
+        <ul class="incl">
+          <li><span>Forfait américain : 2 repas par jour</span><b>48 $ / jour</b></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="services">
+      <h3>Sur place, à proximité des chalets</h3>
+      <ul class="equip">
+        <li>Location de chalets, bateaux et moteurs</li>
+        <li>Embarcations : bateaux, ponton</li>
+        <li>Essence et huile à moteur</li>
+        <li>Glace</li>
+        <li>Appâts et accessoires de pêche</li>
+        <li>Service de guide, sur demande</li>
+        <li>Rampe de mise à l’eau et quais</li>
+        <li>Atelier pour réparations mineures (hors-bord, remorque)</li>
+        <li>Génératrice pour la charge des batteries</li>
+        <li>Téléphone et Internet par satellite</li>
+        <li>Transport depuis Parent, sur demande</li>
+        <li>Pistes de VTT menant à des lacs, bateaux sur place</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7. Forfaits -->
+<section class="pad alt" id="forfaits">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Nos forfaits 2026</div>
+      <h2>Tous les tarifs, sur une seule page</h2>
+      <p class="lead">Prix en argent canadien. Forfait minimum de 3 jours.</p>
+    </div>
+    <table class="tarifs">
+      <thead><tr><th>Forfait</th><th>Prix</th><th>Ce qui est compris</th></tr></thead>
+      <tbody>
+        <tr><td>Forfait pêche</td><td class="px">120,00 $ <small>/ jour</small></td><td>Chalet, par personne</td></tr>
+        <tr><td>Forfait pêche grand luxe</td><td class="px">135,00 $ <small>/ jour</small></td><td>Chalet, chaloupe 16 pi, moteur 20 forces, par personne</td></tr>
+        <tr><td>Voyageur ATV</td><td class="px">115,00 $ <small>/ jour</small></td><td>Chalet, plan américain, par personne</td></tr>
+        <tr><td>Petit gibier</td><td class="px">105,00 $ <small>/ jour</small><br>700,00 $ <small>/ semaine</small></td><td>Chalet, par personne (minimum 2 personnes)</td></tr>
+        <tr><td>Chasse à l’ours<small>Épluchage inclus</small></td><td class="px">2 000,00 $ <small>/ semaine</small></td><td>Chalet, bateau, moteur, cache, guide</td></tr>
+        <tr><td>Chasse à l’orignal</td><td class="px">1 035,00 $ <small>/ semaine</small></td><td>Chalet, bateau, moteur, plan européen</td></tr>
+        <tr><td>Forfait familial</td><td class="px">1 100,00 $ <small>/ semaine</small></td><td>Chalet, bateau 16 pi, moteur 20 forces. À compter du 1<sup>er</sup> juillet, du samedi au samedi. 2 adultes et 2 enfants de moins de 13 ans</td></tr>
+        <tr><td>Forfait américain</td><td class="px">48,00 $ <small>/ jour</small></td><td>2 repas par jour</td></tr>
+        <tr><td>Location de bateau</td><td class="px">50,00 $ <small>/ jour</small></td><td>Princecraft Starfish de 16 pi</td></tr>
+        <tr><td>Location de moteur</td><td class="px">60,00 $ <small>/ jour</small></td><td>20 forces</td></tr>
+      </tbody>
+    </table>
+    <ul class="cond">
+      <li>Dépôt non remboursable de 35 % requis à la réservation ; paiement en entier à l’arrivée (argent comptant, Visa, Mastercard ou chèque certifié).</li>
+      <li>Le dépôt peut être crédité à une date ultérieure si nécessaire, sous réserve de disponibilité.</li>
+      <li>Enfants de moins de 12 ans : tarifs à moitié prix.</li>
+      <li>Les prix n’incluent pas les permis de pêche, les droits d’accès au réservoir Gouin ni les taxes.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 8. Saisons : aplat turquoise -->
+<section class="pad saisons" id="saisons">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="kicker">Périodes de chasse et de pêche</div>
+        <h2>Le calendrier 2026</h2>
+      </div>
+      <a class="btn light" href="#reserver">Vérifier une date</a>
+    </div>
+    <div class="cal">
+      <div><b>Saison de pêche</b><span>Du samedi 23 mai au dimanche 20 septembre 2026</span></div>
+      <div><b>Chasse à l’ours noir</b><span>Du samedi 23 mai au mardi 30 juin 2026</span></div>
+      <div><b>Orignal, arc seulement</b><span>Du samedi 19 septembre au dimanche 4 octobre 2026</span></div>
+      <div><b>Orignal, carabine et arc</b><span>Du samedi 10 octobre au dimanche 25 octobre 2026</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Galerie -->
+<section class="pad" id="galerie">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">En images</div>
+      <h2>Le territoire en images</h2>
+    </div>
+    <div class="grid">
+      <figure><img src="images/g-aube.jpg" alt="Ciel rose et orangé se reflétant sur le réservoir" width="800" height="533" loading="lazy"><figcaption>Ciel du soir sur le réservoir</figcaption></figure>
+      <figure><img src="images/g-brochet.jpg" alt="Pêcheur en chaloupe tenant un brochet, sous un ciel bleu" width="800" height="600" loading="lazy"><figcaption>Brochet, par beau temps</figcaption></figure>
+      <figure><img src="images/g-quai.jpg" alt="Quai flottant et forêt d’épinettes reflétés dans l’eau immobile" width="800" height="531" loading="lazy"><figcaption>Eau miroir, devant le quai</figcaption></figure>
+      <figure><img src="images/g-dores.jpg" alt="Quatre pêcheurs sur le quai présentant leur prise de dorés" width="800" height="600" loading="lazy"><figcaption>Retour de pêche, sur le quai</figcaption></figure>
+      <figure><img src="images/g-hydravion.jpg" alt="Hydravion amarré près des chaloupes" width="800" height="600" loading="lazy"><figcaption>Hydravion au quai</figcaption></figure>
+      <figure><img src="images/g-rive.jpg" alt="Dîner sur la plage de sable, au pied des épinettes" width="800" height="600" loading="lazy"><figcaption>Dîner sur la plage</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 10. S'y rendre, quoi apporter -->
+<section class="pad alt" id="rendre">
+  <div class="wrap pratique">
+    <div>
+      <div class="kicker">Pour se rendre</div>
+      <h2 style="margin-bottom:14px">Par la route, jusqu’à votre chalet</h2>
+      <p>La pourvoirie est accessible en auto, via le village de Parent.</p>
+      <ol class="route">
+        <li><b>Montréal ou Gatineau</b><span>Route 117 depuis Montréal, route 309 depuis Gatineau</span></li>
+        <li><b>Mont-Laurier</b><span>puis Mont-Saint-Michel</span></li>
+        <li><b>Parent</b><span>Un CLSC y offre un service d’urgence 24 heures, à moins d’une heure en auto de la pourvoirie</span></li>
+        <li><b>Pourvoirie Némio</b><span>Réservoir Gouin, à l’embouchure de la baie de l’Est et de la baie du Nord, à environ 70 km de Parent</span></li>
+      </ol>
+    </div>
+    <div>
+      <figure class="ph" style="max-width:640px">
+        <img src="images/vue-du-large.jpg" alt="La pourvoirie vue du plan d’eau : bâtiments, plage et quais au pied de la forêt" width="640" height="480" loading="lazy">
+        <figcaption>La pourvoirie, vue du large.</figcaption>
+      </figure>
+      <div class="note">
+        <h3>Un site gardienné et éclairé</h3>
+        <p>Le site est gardienné en tout temps. En soirée, il est éclairé, y compris les quais et les routes ou sentiers qui mènent à votre chalet.</p>
+      </div>
+      <div class="note">
+        <h3>Ce que vous devez apporter</h3>
+        <p>Sac de couchage, oreiller, serviettes, gilets de flottaison et effets personnels.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. Réservation -->
+<section class="pad contact" id="reserver">
+  <div class="wrap cols">
+    <div>
+      <div class="kicker">Faites votre réservation</div>
+      <h2>Écrivez ou appelez</h2>
+      <p>Dites-nous vos dates, le nombre de personnes et l’activité qui vous intéresse.</p>
+      <div class="cta" style="margin-top:20px">
+        <a class="btn light" href="tel:+18193403048">Appeler (819) 340-3048</a>
+      </div>
+      <dl class="coord">
+        <div><dt>Téléphone</dt><dd><a href="tel:+18193403048">(819) 340-3048</a></dd></div>
+        <div><dt>Bureau central</dt><dd><a href="tel:+18196697161">(819) 669-7161</a></dd></div>
+        <div><dt>Courriel</dt><dd><a href="mailto:nemio@xplornet.com">nemio@xplornet.com</a></dd></div>
+        <div><dt>Adresse postale</dt><dd>Pourvoirie Rivière Némio (Rés. Gouin enr.)<br>Chemin Pourvoirie de la Rivière Némio<br>CP 68, Parent (Québec) G0X 3P0</dd></div>
+      </dl>
+    </div>
+    <form onsubmit="event.preventDefault();document.getElementById('ok').style.display='block';">
+      <h3>Demande de réservation</h3>
+      <div class="f2">
+        <label>Nom<input type="text" name="nom" autocomplete="name" required></label>
+        <label>Téléphone<input type="tel" name="tel" autocomplete="tel"></label>
+      </div>
+      <div class="f2">
+        <label>Activité
+          <select name="activite">
+            <option>Pêche</option>
+            <option>Chasse à l’orignal</option>
+            <option>Chasse à l’ours</option>
+            <option>Chasse au petit gibier</option>
+            <option>Forfait familial</option>
+            <option>Motoneige et pêche sur glace</option>
+          </select>
+        </label>
+        <label>Nombre de personnes<input type="number" name="personnes" min="1" inputmode="numeric"></label>
+      </div>
+      <div class="f2">
+        <label>Dates souhaitées<input type="text" name="dates" placeholder="Ex. : du 6 au 13 juin"></label>
+        <label>Courriel<input type="email" name="courriel" autocomplete="email" required></label>
+      </div>
+      <label>Message<textarea name="message"></textarea></label>
+      <button class="btn" type="submit">Envoyer ma demande</button>
+      <p class="ok" id="ok" role="status">Merci, maquette de démonstration.</p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Pourvoirie Némio, réservoir Gouin, embouchure de la baie de l’Est et de la baie du Nord. Établissement n<sup>o</sup> 850148</span>
+    <span>Liens utiles : <a href="http://www.fpq.com/" rel="noopener">Fédération des pourvoiries du Québec</a> · <a href="http://weatheroffice.ec.gc.ca/city/pages/qc-a1_metric_f.html" rel="noopener">Météo du réservoir Gouin</a></span>
+  </div>
+</footer>
+
+<div class="mbar" role="navigation" aria-label="Actions rapides">
+  <a href="tel:+18193403048"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.200 2 2 0 0 1 4.100 2h3a2 2 0 0 1 2 1.700c.1 1 .4 1.900.7 2.800a2 2 0 0 1-.5 2.100L8 9.900a16 16 0 0 0 6 6l1.300-1.300a2 2 0 0 1 2.100-.4c.9.3 1.800.6 2.800.7a2 2 0 0 1 1.800 2z"/></svg>Appeler</a>
+  <a href="mailto:nemio@xplornet.com">Écrire</a>
+  <a href="#reserver">Réserver</a>
+</div>
+
+</body>
+</html>
