@@ -1,0 +1,631 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Pourvoirie du Lac Husky : chasse, pêche, motoneige et quad au 50e parallèle</title>
+<meta name="description" content="Pourvoirie du Lac Husky, à 200 km au nord de Dolbeau-Mistassini au Lac-Saint-Jean : séjours en plan américain ou européen, pêche, chasse, motoneige et quad en forêt boréale.">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"LodgingBusiness",
+ "name":"Pourvoirie du Lac Husky",
+ "description":"Pourvoirie de chasse, pêche, motoneige et quad au 50e parallèle, à 200 km au nord de Dolbeau-Mistassini au Lac-Saint-Jean.",
+ "url":"https://www.lac-husky.com/",
+ "telephone":"+1-418-276-7551",
+ "faxNumber":"+1-418-276-8302",
+ "email":"info@lac-husky.com",
+ "address":{"@type":"PostalAddress","streetAddress":"112, av. de l’Église, bureau 204","addressLocality":"Dolbeau-Mistassini","addressRegion":"QC","postalCode":"G8L 4W4","addressCountry":"CA"},
+ "geo":{"@type":"GeoCoordinates","latitude":50.45417,"longitude":-71.93389},
+ "parentOrganization":{"@type":"Organization","name":"Groupe Aventure Waskahegen"},
+ "memberOf":{"@type":"Organization","name":"Fédération des pourvoiries du Québec"}
+}
+</script>
+<style>
+:root{
+  --paper:#fbf8f1; --paper2:#f2ecdf; --white:#fff;
+  --ink:#1f2011; --ink2:#57573f; --ink3:#7d7c66;
+  --line:#ddd6c3;
+  --olive:#5a5f2e; --olive-d:#262a13; --olive-l:#e6e8cf;
+  --orange:#b54d16; --orange-h:#983f10; --sun:#fcc24f; --logo:#f07d1a;
+  --r:4px;
+  --w:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Karla,system-ui,sans-serif;font-size:18px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Epilogue,system-ui,sans-serif;font-weight:600;letter-spacing:-.022em;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,3.6vw,46px)}
+h3{font-size:22px;letter-spacing:-.012em;line-height:1.2}
+p{margin:0 0 1em}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 32px}
+.eyebrow{font-family:Karla,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--olive);margin:0 0 18px;display:flex;align-items:center;gap:10px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--logo)}
+.lead{font-size:20px;color:var(--ink2);max-width:60ch}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:Karla,sans-serif;font-weight:700;font-size:16px;text-decoration:none;padding:14px 24px;border-radius:var(--r);border:1.5px solid transparent;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.btn-p{background:var(--orange);color:#fff}
+.btn-p:hover{background:var(--orange-h);transform:translateY(-1px)}
+.btn-g{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-g:hover{background:var(--ink);color:var(--paper)}
+section{padding:68px 0}
+
+/* bandeau Dimas */
+.ds{background:#0b0b0f;color:#fff;font-size:12px;height:32px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;white-space:nowrap;overflow:hidden;font-family:system-ui,sans-serif}
+.ds a{color:#fff;text-decoration:underline}
+.ds span{overflow:hidden;text-overflow:ellipsis}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(251,248,241,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
+.nav .logo img{height:58px;width:auto}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;font-size:16px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--ink)}
+.nav ul a:hover{color:var(--orange)}
+.nav .tel{font-weight:700;text-decoration:none;font-size:16px;padding:11px 18px;border-radius:var(--r);background:var(--orange);color:#fff;white-space:nowrap}
+.nav .tel:hover{background:var(--orange-h)}
+
+/* héros */
+.hero{padding:44px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:72px;align-items:end;padding-bottom:48px}
+.hero h1{font-size:clamp(36px,4.5vw,62px);letter-spacing:-.032em;line-height:1.02}
+.hero h1 em{font-style:normal;color:var(--olive)}
+.hero .lead{margin-bottom:28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.mosaic{position:relative;display:grid;grid-template-columns:1.38fr 1fr 1fr 1.2fr;gap:4px;background:var(--paper)}
+.mosaic figure{margin:0;position:relative;height:410px;overflow:hidden;background:var(--paper2)}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.mosaic figure:hover img{transform:scale(1.035)}
+.mosaic figcaption{position:absolute;left:0;bottom:0;right:0;padding:36px 16px 12px;font-size:14px;font-weight:500;color:#fff;background:linear-gradient(transparent,rgba(20,22,8,.72))}
+.tag{position:absolute;z-index:3;top:-22px;left:max(32px,calc((100vw - var(--w))/2 + 32px));background:var(--orange);color:#fff;font-family:Epilogue,sans-serif;font-weight:500;font-size:15px;padding:11px 18px;border-radius:var(--r);letter-spacing:.01em}
+
+/* bandeau de marque : faits */
+.facts{background:var(--olive);color:#fff;padding:0}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.facts .wrap>div{padding:34px 28px 32px 0;border-right:1px solid rgba(255,255,255,.2);margin-right:28px}
+.facts .wrap>div:last-child{border:0;margin:0}
+.facts b{display:block;font-family:Epilogue,sans-serif;font-weight:600;font-size:34px;letter-spacing:-.02em;line-height:1.1;margin-bottom:6px}
+.facts span{font-size:16px;color:#eef0dc;line-height:1.4;display:block}
+
+/* le lieu */
+.lieu-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:72px;align-items:center}
+.lieu-grid figure{margin:0}
+.lieu-grid figure img{width:100%;border-radius:var(--r)}
+figcaption.leg{font-size:14px;color:var(--ink3);margin-top:10px}
+.lieu p{color:var(--ink2)}
+.saisons{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:28px;border-top:1px solid var(--line)}
+.saisons div{padding:18px 18px 0 0}
+.saisons div+div{padding-left:22px;border-left:1px solid var(--line)}
+.saisons b{font-family:Epilogue,sans-serif;font-weight:600;font-size:17px;display:block;margin-bottom:2px}
+.saisons span{font-size:16px;color:var(--ink2)}
+
+/* hébergement */
+.heb{background:var(--paper2)}
+.head{display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:end;margin-bottom:40px}
+.head .lead{margin:0}
+.fiches{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.fiche{background:var(--white);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.fiche .ph{aspect-ratio:16/9;overflow:hidden}
+.fiche .ph img{width:100%;height:100%;object-fit:cover}
+.fiche .in{padding:30px 32px 32px}
+.fiche .plan{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--orange);margin-bottom:8px}
+.fiche h3{font-size:28px;margin-bottom:12px}
+.fiche p{color:var(--ink2);font-size:17px}
+.cols{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.cols h4{font-family:Karla,sans-serif;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);margin:0 0 10px}
+.cols ul{list-style:none;margin:0;padding:0;font-size:16px}
+.cols li{padding:5px 0 5px 22px;position:relative;line-height:1.35}
+.cols li::before{content:"";position:absolute;left:0;top:12px;width:10px;height:2px;background:var(--olive)}
+.cols .app li::before{background:var(--logo)}
+
+/* tarifs */
+.tarifs table{width:100%;border-collapse:collapse;font-size:17px;background:var(--white);border:1px solid var(--line);border-radius:var(--r)}
+.tarifs th,.tarifs td{padding:13px 22px;text-align:left;border-bottom:1px solid var(--line)}
+.tarifs thead th{font-family:Epilogue,sans-serif;font-weight:600;font-size:18px;background:var(--olive-l);vertical-align:bottom}
+.tarifs thead th small{display:block;font-family:Karla,sans-serif;font-weight:400;font-size:14px;color:var(--ink2);margin-top:2px}
+.tarifs tbody th{font-weight:500}
+.tarifs tbody th small{display:block;color:var(--ink3);font-size:14px;font-weight:400}
+.tarifs td{font-family:Epilogue,sans-serif;font-weight:500;font-size:22px;letter-spacing:-.01em;white-space:nowrap}
+.tarifs td small{font-family:Karla,sans-serif;font-size:14px;color:var(--ink3);font-weight:400;letter-spacing:0;margin-left:4px}
+.tarifs tr:last-child th,.tarifs tr:last-child td{border-bottom:0}
+.tnote{font-size:15px;color:var(--ink3);margin-top:14px}
+.extras{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;margin-top:28px}
+.box{border:1px solid var(--line);border-radius:var(--r);padding:28px 30px;background:var(--white)}
+.box h3{margin-bottom:14px;font-size:20px}
+.box dl{margin:0;display:grid;grid-template-columns:1fr auto;gap:0;font-size:17px}
+.box dt,.box dd{margin:0;padding:10px 0;border-top:1px solid var(--line)}
+.box dt small{color:var(--ink3);font-size:14px}
+.box dd{font-weight:700;text-align:right;padding-left:18px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.chips li{font-size:16px;padding:7px 14px;border:1px solid var(--line);border-radius:100px;background:var(--paper)}
+
+/* activités */
+.act{background:var(--paper2)}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:6px}
+.bento figure{margin:0;position:relative;overflow:hidden;border-radius:var(--r);background:#ddd}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.bento figure:hover img{transform:scale(1.035)}
+.bento figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 18px 14px;color:#fff;background:linear-gradient(transparent,rgba(20,22,8,.78));font-size:15px;line-height:1.3}
+.bento figcaption b{display:block;font-family:Epilogue,sans-serif;font-weight:600;font-size:19px;letter-spacing:-.01em}
+.b1{grid-column:span 5;height:320px}.b2{grid-column:span 4;height:320px}.b3{grid-column:span 3;height:320px}
+.b4{grid-column:span 3;height:280px}.b5{grid-column:span 4;height:280px}.b6{grid-column:span 5;height:280px}
+.lists{display:grid;grid-template-columns:1.25fr .8fr 1fr;gap:28px;margin-top:36px}
+.lists h3{font-size:19px;padding-bottom:12px;border-bottom:2px solid var(--ink);margin-bottom:6px}
+.lists ul{list-style:none;margin:10px 0 0;padding:0;font-size:16px;display:flex;flex-wrap:wrap;gap:8px}
+.lists li{padding:6px 14px;border:1px solid #cfc7b3;border-radius:100px;background:var(--paper)}
+
+/* traditions */
+.trad{background:var(--olive-d);color:#f3f1e4}
+.trad .eyebrow{color:#c9cd9a}
+.trad-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:72px;align-items:start}
+.trad p{color:#d5d6bf}
+.trad figure{margin:32px 0 0}
+.trad figure img{border-radius:var(--r);width:100%}
+.trad figcaption{font-size:14px;color:#a9ab8c;margin-top:10px}
+.trad details{border-top:1px solid rgba(255,255,255,.2);padding:0}
+.trad details:last-of-type{border-bottom:1px solid rgba(255,255,255,.2)}
+.trad summary{cursor:pointer;list-style:none;padding:24px 44px 24px 0;position:relative}
+.trad summary::-webkit-details-marker{display:none}
+.trad summary small{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--sun);margin-bottom:6px}
+.trad summary span{font-family:Epilogue,sans-serif;font-weight:500;font-size:26px;letter-spacing:-.015em}
+.trad summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:30px;font-weight:400;color:var(--sun)}
+.trad details[open] summary::after{content:"–"}
+.trad details p{font-size:17px;max-width:62ch}
+.trad details div{padding-bottom:20px}
+.trad .wask{margin-top:32px;font-size:16px;color:#a9ab8c}
+
+/* s’y rendre */
+.route-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:56px;align-items:start}
+.itin{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px}
+.itin h3{font-size:20px;margin-bottom:14px}
+.itin ol{list-style:none;margin:0;padding:0;counter-reset:r;font-size:17px}
+.itin ol li{counter-increment:r;padding:10px 0 10px 40px;position:relative;border-top:1px solid var(--line);line-height:1.4}
+.itin ol li::before{content:counter(r);position:absolute;left:0;top:10px;width:26px;height:26px;border-radius:50%;background:var(--olive-l);color:var(--olive);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center}
+.itin ol b{font-weight:700}
+.itin .arr{font-size:16px;color:var(--ink2);margin-top:14px;padding:16px 18px;background:var(--paper2);border-radius:var(--r)}
+.itin .arr b{color:var(--ink)}
+.navette{margin-top:22px;padding:22px 24px;border-left:3px solid var(--logo);background:var(--white);font-size:17px;color:var(--ink2)}
+.navette b{color:var(--ink);font-family:Epilogue,sans-serif;font-weight:600;display:block;margin-bottom:4px}
+.carte{margin:0}
+.carte .frame{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;height:430px;background:#fff}
+.carte img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.gps{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:baseline;margin-top:16px;font-size:16px}
+.gps b{font-family:Epilogue,sans-serif;font-weight:600;font-size:19px}
+.gps a{color:var(--orange);font-weight:700}
+
+/* galerie */
+.gal{padding:0 0 68px}
+.rail{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 32px 14px;scrollbar-width:thin}
+.rail figure{margin:0;flex:0 0 auto;width:min(440px,82vw);scroll-snap-align:center}
+.rail img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r)}
+.rail figcaption{font-size:15px;color:var(--ink2);margin-top:10px}
+.rail figcaption b{color:var(--ink)}
+.gal .head{margin-bottom:32px}
+
+/* réservation */
+.res{background:var(--orange);color:#fff}
+.res-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:start}
+.res .eyebrow{color:#fff}.res .eyebrow::before{background:var(--sun)}
+.res .lead{color:#ffe9d9}
+.coord{margin-top:34px;border-top:1px solid rgba(255,255,255,.35)}
+.coord div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.35);font-size:17px}
+.coord dt{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#ffdcc5;padding-top:4px}
+.coord dd{margin:0}
+.coord a{color:#fff;font-weight:700}
+.coord dl{margin:0}
+.pol{margin-top:26px;font-size:16px;color:#ffe9d9}
+.pol b{color:#fff}
+form{background:var(--paper);color:var(--ink);border-radius:var(--r);padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:16px 18px}
+form h3{grid-column:1/-1;font-size:24px;margin-bottom:2px}
+form .full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:700;color:var(--ink2);margin-bottom:6px}
+input,select,textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;border:1px solid #cfc7b3;border-radius:var(--r);background:#fff;color:var(--ink)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--olive);outline-offset:1px}
+textarea{min-height:96px;resize:vertical}
+form .btn{justify-content:center;width:100%;font-size:17px}
+form .hint{font-size:14px;color:var(--ink3);margin:0}
+.ok{display:none;grid-column:1/-1;background:var(--olive-l);color:var(--olive-d);padding:14px 16px;border-radius:var(--r);font-weight:700}
+
+/* pied */
+footer{background:var(--olive-d);color:#c9cab4;padding:52px 0 36px;font-size:16px}
+.foot{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px}
+.foot .lg{background:#fff;padding:10px 14px;border-radius:var(--r);display:inline-block;margin-bottom:18px}
+.foot .lg img{height:64px}
+footer h4{font-family:Karla,sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin:0 0 14px}
+footer a{color:#fff;text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{padding:4px 0}
+.fpq{display:flex;align-items:center;gap:14px;margin-top:6px}
+.fpq img{background:#fff;border-radius:var(--r);padding:6px;width:86px}
+.legal{margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);font-size:14px;color:#9d9f84;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+/* barre mobile */
+.mbar{display:none}
+
+@media (max-width:980px){
+  section{padding:60px 0}
+  .gal{padding-bottom:60px}
+  .nav ul{display:none}
+  .hero-grid,.lieu-grid,.head,.fiches,.extras,.trad-grid,.route-grid,.res-grid,.foot{grid-template-columns:1fr;gap:32px}
+  .head{margin-bottom:36px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .facts .wrap>div{border-right:0;margin:0;padding:24px 12px 22px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+  .facts .wrap>div:nth-last-child(-n+2){border-bottom:0}
+  .lists{grid-template-columns:1fr;gap:28px}
+  .carte{position:static}
+  .carte .frame{height:420px}
+  .b1,.b2,.b3,.b4,.b5,.b6{grid-column:span 6;height:240px}
+}
+@media (max-width:640px){
+  body{font-size:17px;padding-bottom:64px}
+  .wrap{padding:0 20px}
+  .ds{font-size:11px;justify-content:flex-start}
+  .nav .wrap{height:64px}
+  .nav .logo img{height:46px}
+  .nav .tel{padding:10px 14px}
+  .hero{padding-top:26px}
+  .hero h1{font-size:34px}
+  .hero .lead{font-size:17px;margin-bottom:20px}
+  .hero .eyebrow{margin-bottom:12px}
+  .hero-grid{gap:16px}
+  .hero .btn{padding:12px 18px}
+  .hero-grid{padding-bottom:40px}
+  .lead{font-size:18px}
+  .mosaic{grid-template-columns:1fr 1fr;gap:3px}
+  .mosaic figure{height:170px}
+  .mosaic figcaption{font-size:13px;padding:28px 10px 8px}
+  .tag{left:20px;font-size:13px;padding:9px 12px;top:-18px}
+  .facts b{font-size:26px}
+  .cols,.itin,.saisons{grid-template-columns:1fr}
+  .saisons div+div{padding-left:0;border-left:0}
+  .fiche .in{padding:24px 20px}
+  .tarifs table,.tarifs thead,.tarifs tbody,.tarifs tr,.tarifs th,.tarifs td{display:block}
+  .tarifs thead{display:none}
+  .tarifs tbody tr{padding:16px 18px;border-bottom:1px solid var(--line)}
+  .tarifs tbody tr:last-child{border-bottom:0}
+  .tarifs th,.tarifs td{padding:0;border:0}
+  .tarifs tbody th{font-weight:700;margin-bottom:8px}
+  .tarifs td{display:flex;justify-content:space-between;align-items:baseline;font-size:20px;padding:4px 0}
+  .tarifs td::before{content:attr(data-l);font-family:Karla,sans-serif;font-size:16px;font-weight:400;color:var(--ink2)}
+  .tarifs td small{display:none}
+  .box{padding:22px 20px}
+  .bento{gap:4px}
+  .b1,.b2,.b3,.b4,.b5,.b6{grid-column:span 12;height:230px}
+  .rail{padding:0 20px 12px}
+  form{grid-template-columns:1fr;padding:24px 20px}
+  .coord div{grid-template-columns:1fr;gap:2px}
+  .trad summary span{font-size:22px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--paper);border-top:1px solid var(--line);padding:8px;gap:8px}
+  .mbar a{display:flex;align-items:center;justify-content:center;height:48px;border-radius:var(--r);font-weight:700;text-decoration:none;font-size:16px}
+  .mbar .c{background:var(--orange);color:#fff}
+  .mbar .r{border:1.5px solid var(--ink);color:var(--ink)}
+}
+</style>
+</head>
+<body>
+
+<div class="ds"><span>Maquette préparée par Dimas Studio pour Pourvoirie du Lac Husky · aperçu non officiel</span> <a href="https://dimasstudio.com/?utm_source=apercu&utm_campaign=pourvoirie-du-lac-husky-passes-dangereuses">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Pourvoirie du Lac Husky, accueil"><img src="images/logo.svg" alt="Logo de la Pourvoirie du Lac Husky" width="87" height="58"></a>
+    <ul>
+      <li><a href="#hebergement">Hébergement</a></li>
+      <li><a href="#tarifs">Tarifs</a></li>
+      <li><a href="#activites">Activités</a></li>
+      <li><a href="#traditions">Traditions autochtones</a></li>
+      <li><a href="#localisation">S’y rendre</a></li>
+      <li><a href="#reservation">Réservation</a></li>
+    </ul>
+    <a class="tel" href="tel:+14182767551">418 276-7551</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 1. HÉROS -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Chasse · pêche · motoneige · quad</p>
+      <h1>Pourvoirie du lac Husky, l’aventure nordique <em>au 50<sup style="font-size:.5em">e</sup> parallèle.</em></h1>
+    </div>
+    <div>
+      <p class="lead">Des centaines de kilomètres carrés de forêt à l’état sauvage, d’innombrables lacs, et un chalet qui vous attend à 200 km au nord du Lac-Saint-Jean. En été comme en hiver.</p>
+      <div class="cta">
+        <a class="btn btn-p" href="#reservation">Demander un séjour</a>
+        <a class="btn btn-g" href="#tarifs">Voir les tarifs</a>
+      </div>
+    </div>
+  </div>
+  <div class="mosaic">
+    <span class="tag">Nord 50° 27′ 15″ · Ouest 71° 56′ 02″</span>
+    <figure><img src="images/campement.jpg" alt="Le campement de la Pourvoirie du Lac Husky au bord de l’eau" width="688" height="474"><figcaption>Le campement, au bord du lac</figcaption></figure>
+    <figure><img src="images/gilles.jpg" alt="Un pêcheur tient une truite mouchetée du lac Husky" width="688" height="452" style="object-position:38% 50%"><figcaption>Truite mouchetée du lac Husky</figcaption></figure>
+    <figure><img src="images/orignal.jpg" alt="Un orignal traverse un cours d’eau" width="688" height="452" style="object-position:62% 50%"><figcaption>Orignal</figcaption></figure>
+    <figure><img src="images/chalet.jpg" alt="Motoneiges alignées devant le chalet en hiver" width="688" height="466"><figcaption>Forfait motoneige, une journée ensoleillée</figcaption></figure>
+  </div>
+</section>
+
+<!-- 2. FAITS -->
+<section class="facts" aria-label="En bref">
+  <div class="wrap">
+    <div><b>50<sup style="font-size:.5em">e</sup> parallèle</b><span>Accessible en véhicule, par chemin forestier</span></div>
+    <div><b>200 km</b><span>au nord de Dolbeau-Mistassini, au Lac-Saint-Jean</span></div>
+    <div><b>8 km de long</b><span>Lac de tête alimentant la rivière Mistassibi</span></div>
+    <div><b>2 plans</b><span>Américain, repas inclus, ou européen, en toute intimité</span></div>
+  </div>
+</section>
+
+<!-- 3. LE LIEU -->
+<section class="lieu">
+  <div class="wrap lieu-grid">
+    <figure>
+      <img src="images/avion.jpg" alt="Vue aérienne des lacs et de la forêt boréale autour du lac Husky" width="688" height="466" loading="lazy">
+      <figcaption class="leg">Lacs entourant le lac Husky</figcaption>
+    </figure>
+    <div>
+      <p class="eyebrow">Avant de perdre le nord</p>
+      <h2>Pour un séjour inoubliable.</h2>
+      <p class="lead" style="margin-top:22px">La Pourvoirie du lac Husky vous convie à vivre une expérience inoubliable. Avec ses centaines de kilomètres carrés de forêt à l’état sauvage et ses innombrables lacs, l’endroit vous enchantera à coup sûr.</p>
+      <p>En été comme en hiver, nous pouvons vous accueillir et vous guider parmi la panoplie d’activités qui vous sont offertes. Faites votre choix parmi nos forfaits ou optez pour un séjour personnalisé. Chez nous, vous vivrez l’aventure nordique en plein cœur de la forêt boréale québécoise.</p>
+      <div class="saisons">
+        <div><b>Forfaits offerts</b><span>Chasse, pêche, famille, nature, VTT (quads) et motoneige</span></div>
+        <div><b>Séjour personnalisé</b><span>Une estimation sur mesure du coût de votre séjour, sur demande</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. HÉBERGEMENT -->
+<section class="heb" id="hebergement">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Hébergement en auberge et chalet</p><h2>Deux chalets, deux façons de séjourner.</h2></div>
+      <p class="lead">Tout servi dans le chalet principal, ou votre propre chalet tout équipé pour la famille ou le groupe.</p>
+    </div>
+    <div class="fiches">
+      <article class="fiche">
+        <div class="ph"><img src="images/salon.jpg" alt="Salle de séjour du chalet principal, le Mitcikogan" width="688" height="452" loading="lazy"></div>
+        <div class="in">
+          <div class="plan">Plan américain · repas inclus</div>
+          <h3>Le Mitcikogan</h3>
+          <p>Le plan américain vous permet de loger à l’intérieur de notre chalet principal. Spacieux et convivial, chacun des moments passés dans celui-ci est une source inépuisable de souvenirs à raconter. Repas inclus, il ne vous reste qu’à profiter pleinement de votre séjour.</p>
+          <div class="cols">
+            <div><h4>Le plan comprend</h4><ul><li>Repas</li><li>Salle de bain complète avec eau chaude</li><li>Électricité et chauffage</li><li>Foyer</li><li>Télévision par satellite</li></ul></div>
+            <div class="app"><h4>À apporter</h4><ul><li>Sac de couchage</li><li>Literie et serviettes</li></ul></div>
+          </div>
+        </div>
+      </article>
+      <article class="fiche">
+        <div class="ph"><img src="images/billard.jpg" alt="Table de billard dans un chalet de la pourvoirie" width="800" height="480" loading="lazy"></div>
+        <div class="in">
+          <div class="plan">Plan européen · minimum 6 personnes</div>
+          <h3>Le Jishkogan</h3>
+          <p>Notre chalet secondaire est tout équipé afin de vous accueillir en plan européen. Pouvant loger une famille complète ou un groupe, il vous assure liberté et plaisir en toute intimité.</p>
+          <div class="cols">
+            <div><h4>Le plan comprend</h4><ul><li>Cuisine avec équipement complet</li><li>Salle de bain complète avec eau chaude</li><li>Électricité et chauffage</li><li>Poêle à bois</li><li>Télévision par satellite</li><li>Table de billard</li></ul></div>
+            <div class="app"><h4>À apporter</h4><ul><li>Sac de couchage</li><li>Literie et serviettes</li><li>Nourriture</li></ul></div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 5. TARIFS -->
+<section class="tarifs" id="tarifs">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Forfaits et tarifs</p><h2>Un tarif à la journée, par personne.</h2></div>
+      <p class="lead">Chasse, pêche, famille, nature, VTT ou motoneige : tous les forfaits sont offerts en plan européen et en plan américain.</p>
+    </div>
+    <table>
+      <thead><tr><th scope="col">Par jour, par personne</th><th scope="col">Plan européen<small>Chalet tout équipé, min. 6 personnes</small></th><th scope="col">Plan américain<small>Chalet principal, repas inclus</small></th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Adulte<small>Vendredi et samedi</small></th><td data-l="Plan européen">137 $</td><td data-l="Plan américain">222 $</td></tr>
+        <tr><th scope="row">Adulte<small>Dimanche au jeudi</small></th><td data-l="Plan européen">113 $</td><td data-l="Plan américain">188 $</td></tr>
+        <tr><th scope="row">Enfant de 11 ans et moins<small>Vendredi et samedi</small></th><td data-l="Plan européen">97 $</td><td data-l="Plan américain">161 $</td></tr>
+        <tr><th scope="row">Enfant de 11 ans et moins<small>Dimanche au jeudi</small></th><td data-l="Plan européen">81 $</td><td data-l="Plan américain">147 $</td></tr>
+      </tbody>
+    </table>
+    <div class="extras">
+      <div class="box">
+        <h3>Locations et suppléments</h3>
+        <dl>
+          <dt>Chaloupe et moteur <small>(essence en sus)</small></dt><dd>50 $ / jour</dd>
+          <dt>Petit ponton</dt><dd>60 $ / jour</dd>
+          <dt>Gros ponton</dt><dd>88 $ / jour</dd>
+          <dt>Droit de pêche</dt><dd>35 $</dd>
+          <dt>Fondue</dt><dd>5 $ de plus / pers.</dd>
+        </dl>
+      </div>
+      <div class="box">
+        <h3>Gratuit sur le site</h3>
+        <ul class="chips"><li>Kayaks</li><li>Pédalos</li><li>Bicyclettes marines</li><li>Trampoline flottant</li></ul>
+        <p style="margin:22px 0 16px;font-size:16px;color:var(--ink2)">Pour une estimation sur mesure du coût de votre séjour, écrivez-nous.</p>
+        <a class="btn btn-p" href="#reservation">Demander une estimation</a>
+      </div>
+    </div>
+    <p class="tnote">Tarifs tels qu’affichés sur forfaits.lac-husky.com. À confirmer au moment de la réservation.</p>
+  </div>
+</section>
+
+<!-- 6. ACTIVITÉS -->
+<section class="act" id="activites">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Activités</p><h2>Quatre saisons de grands espaces.</h2></div>
+      <p class="lead">Sur l’eau, en forêt ou sur la neige : choisissez, nous louons ce qu’il vous manque.</p>
+    </div>
+    <div class="bento">
+      <figure class="b1"><img src="images/montagnes.jpg" alt="Paroi rocheuse enneigée au-dessus d’un lac gelé" width="688" height="466" loading="lazy"><figcaption><b>Montagnes et grands espaces</b>Excursion en motoneige</figcaption></figure>
+      <figure class="b2"><img src="images/motoneiges.jpg" alt="Motoneigistes à l’arrêt dans la forêt" width="688" height="452" loading="lazy"><figcaption><b>Forfait motoneige</b>Une pause afin d’admirer le paysage</figcaption></figure>
+      <figure class="b3"><img src="images/ponton.jpg" alt="Ponton amarré au quai" width="670" height="395" loading="lazy" style="object-position:60% 50%"><figcaption><b>Ponton</b>En location à la journée</figcaption></figure>
+      <figure class="b4"><img src="images/quai.jpg" alt="Le quai et sa cabane au bord du lac" width="688" height="452" loading="lazy" style="object-position:70% 50%"><figcaption><b>Le quai</b></figcaption></figure>
+      <figure class="b5"><img src="images/ile.jpg" alt="Île boisée se reflétant dans le lac" width="688" height="474" loading="lazy"><figcaption><b>Canot et pêche</b>Une île du lac</figcaption></figure>
+      <figure class="b6"><img src="images/lacnoir.jpg" alt="Le lac Husky sous un ciel couvert" width="688" height="466" loading="lazy"><figcaption><b>Le lac Husky</b>8 km de long</figcaption></figure>
+    </div>
+    <div class="lists">
+      <div><h3>Sur l’eau et en forêt</h3><ul><li>Pêche</li><li>Chasse</li><li>Randonnée pédestre</li><li>Canot</li><li>Randonnée de quad</li></ul></div>
+      <div><h3>L’hiver</h3><ul><li>Excursion en motoneige</li><li>Raquette</li></ul></div>
+      <div><h3>En location</h3><ul><li>Motoneiges</li><li>VTT (quads)</li><li>Chaloupes et moteurs</li><li>Pontons</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. TRADITIONS -->
+<section class="trad" id="traditions">
+  <div class="wrap trad-grid">
+    <div>
+      <p class="eyebrow">Traditions autochtones</p>
+      <h2>Légendes et culture, à lire au coin du feu.</h2>
+      <p style="margin-top:22px">La Pourvoirie du lac Husky est une société du Groupe Aventure Waskahegen. Elle partage ici une légende et un récit de la culture autochtone.</p>
+      <figure>
+        <img src="images/paysage.jpg" alt="Coucher de soleil sur le lac, un hydravion au bord de l’eau" width="688" height="466" loading="lazy">
+        <figcaption>Face au chalet principal, le Mitcikogan</figcaption>
+      </figure>
+    </div>
+    <div>
+      <details open>
+        <summary><small>Légende autochtone</small><span>L’Arbre sacré</span></summary>
+        <div>
+          <p>Le créateur a planté, pour tous les habitants de la terre, un Arbre sacré sous lequel ils peuvent trouver ensemble l’apaisement, la force, la sagesse et la sécurité. Les racines de cet arbre s’enfoncent profondément dans notre Mère la Terre. Ses branches s’élèvent vers le firmament comme des mains tendues pour une prière à notre Père le Ciel. Ses fruits représentent les dons du Créateur : des enseignements qui montrent le chemin de l’amour, de la compassion, de la générosité, de la patience, de la sagesse, de la justice, du courage, du respect, de l’humilité et de tant d’autres vertus.</p>
+          <p>Les anciens nous ont appris que la vie de l’Arbre est intimement liée à celle des êtres. […] Il avait été prédit que l’Arbre ne mourrait jamais. Et tant que l’Arbre conserve la vie, les êtres la conservent aussi.</p>
+        </div>
+      </details>
+      <details>
+        <summary><small>Culture autochtone</small><span>L’origine des plantes médicinales</span></summary>
+        <div>
+          <p>Il y a fort longtemps, un homme et une femme ont été enlevés par des ours qui les ont conduits très loin dans la forêt des Montagnes rouges. Cherchant constamment à s’enfuir de sa captivité, l’homme s’infligea maintes fois de graves blessures. Mais toujours les ours le ramenaient dans leur repaire.</p>
+          <p>À chaque fois, l’homme revenait à la santé grâce aux bons soins de sa femme, qui profitait des enseignements que lui prodiguaient les ours sur toutes les plantes médicinales présentes dans la forêt.</p>
+          <p>Lorsque l’homme et la femme furent libérés, ils regagnèrent leur village avec joie. Depuis ce temps, les connaissances sur les plantes médicinales apprises du peuple Ours se transmettent de mère en fille.</p>
+        </div>
+      </details>
+      <p class="wask">Le texte complet des deux récits figure sur le site de la pourvoirie.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. S’Y RENDRE -->
+<section id="localisation">
+  <div class="wrap route-grid">
+    <div>
+      <p class="eyebrow">Localisation</p>
+      <h2>Tout droit jusqu’au kilomètre 189.</h2>
+      <p class="lead" style="margin-top:22px">Accessible en véhicule, le lac Husky est situé au 50<sup>e</sup> parallèle, soit à 200 km au nord de Dolbeau-Mistassini au Lac-Saint-Jean. Une fois sur le chemin forestier, tout droit jusqu’au kilomètre 189, puis suivez les indications de la pourvoirie.</p>
+      <div class="itin">
+        <div>
+          <h3>De Montréal</h3>
+          <ol>
+            <li><b>40 Est</b>, direction Trois-Rivières</li>
+            <li><b>55 Nord</b>, direction Shawinigan</li>
+            <li><b>155 Nord</b>, direction La Tuque, Chambord</li>
+            <li><b>169 Nord</b>, direction Saint-Félicien</li>
+            <li><b>373 Nord</b>, direction Dolbeau-Mistassini</li>
+          </ol>
+          <p class="arr"><b>À Dolbeau-Mistassini :</b> de la 373 Nord, qui devient le boul. Vézina, se rendre à la 8<sup>e</sup> Avenue (jonction de la route 169). Suivre la 169 Sud, qui deviendra le boulevard De Quen après les 2 ponts, et tourner à gauche sur le chemin forestier juste avant le poste d’essence Belzile.</p>
+        </div>
+        <div>
+          <h3>De Québec</h3>
+          <ol>
+            <li><b>175 Nord</b>, direction Chicoutimi, Alma</li>
+            <li><b>169 Nord</b>, vers Alma</li>
+            <li><b>169 Nord</b>, vers Dolbeau-Mistassini</li>
+          </ol>
+          <p class="arr"><b>À Dolbeau-Mistassini :</b> sur la 169 Nord, qui devient le boulevard De Quen, tourner immédiatement à droite sur le chemin forestier après le poste d’essence Belzile.</p>
+        </div>
+      </div>
+    </div>
+    <figure class="carte">
+      <div class="frame"><img src="images/carte.jpg" alt="Carte du secteur du lac Husky" width="780" height="1102" loading="lazy"></div>
+      <div class="gps"><b>N 50° 27′ 15″ · O 71° 56′ 02″</b><a href="https://www.lac-husky.com/images/carte.pdf" target="_blank" rel="noopener">Carte des chemins forestiers (PDF)</a></div>
+      <div class="navette"><b>Transport et navette</b>Service de transport disponible pour les groupes provenant de l’extérieur : nous pouvons aller vous chercher à l’aéroport et vous conduire directement à la pourvoirie. Nous offrons aussi la navette de Dolbeau-Mistassini jusqu’à la pourvoirie.</div>
+    </figure>
+  </div>
+</section>
+
+<!-- 9. GALERIE -->
+<section class="gal" aria-label="Photos souvenirs">
+  <div class="wrap head">
+    <div><p class="eyebrow">Photos souvenirs</p><h2>Après la journée, la soirée.</h2></div>
+  </div>
+  <div class="rail">
+    <figure><img src="images/souper.jpg" alt="Souper de groupe autour d’une grande table" width="890" height="525" loading="lazy"><figcaption><b>Restauration.</b> Souper de groupe après une journée de motoneige</figcaption></figure>
+    <figure><img src="images/accordeon.jpg" alt="Un accordéoniste joue dans le chalet" width="688" height="466" loading="lazy"><figcaption><b>Soirée.</b> Un peu d’ambiance avec un accordéoniste</figcaption></figure>
+    <figure><img src="images/paysage.jpg" alt="Coucher de soleil sur le lac avec un hydravion" width="688" height="466" loading="lazy"><figcaption><b>Paysage.</b> Face au chalet principal, le Mitcikogan</figcaption></figure>
+    <figure><img src="images/campement.jpg" alt="Le campement vu du lac" width="688" height="474" loading="lazy"><figcaption><b>Campement.</b> Les chalets vus du lac</figcaption></figure>
+  </div>
+</section>
+
+<!-- 10. RÉSERVATION -->
+<section class="res" id="reservation">
+  <div class="wrap res-grid">
+    <div>
+      <p class="eyebrow">Réservation</p>
+      <h2>Dites-nous quand vous montez.</h2>
+      <p class="lead" style="margin-top:22px">Un responsable vous contactera dans les plus brefs délais afin de finaliser votre demande.</p>
+      <dl class="coord">
+        <div><dt>Réservations</dt><dd>Nina Leclerc, responsable des réservations</dd></div>
+        <div><dt>Téléphone</dt><dd><a href="tel:+14182767551">418 276-7551</a></dd></div>
+        <div><dt>Courriel</dt><dd><a href="mailto:info@lac-husky.com">info@lac-husky.com</a></dd></div>
+        <div><dt>Bureau</dt><dd>112, av. de l’Église, bureau 204<br>Dolbeau-Mistassini (Québec) G8L 4W4</dd></div>
+        <div><dt>Télécopieur</dt><dd>418 276-8302</dd></div>
+      </dl>
+      <p class="pol"><b>Politique de réservation et d’annulation.</b> Un dépôt de 35 % est nécessaire pour réserver, non remboursable lors d’une annulation faite à moins de 30 jours de la date de départ. Ce dépôt est transférable pour un voyage ultérieur, dans les 12 mois suivant la réservation initiale, si la demande de modification est faite plus de 30 jours avant le départ.</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';">
+      <h3>Demande de séjour</h3>
+      <div><label for="f1">Prénom</label><input id="f1" autocomplete="given-name" required></div>
+      <div><label for="f2">Nom</label><input id="f2" autocomplete="family-name" required></div>
+      <div><label for="f3">Téléphone</label><input id="f3" type="tel" autocomplete="tel"></div>
+      <div><label for="f4">Courriel</label><input id="f4" type="email" autocomplete="email" required></div>
+      <div><label for="f5">Date d’arrivée</label><input id="f5" type="date"></div>
+      <div><label for="f6">Date de départ</label><input id="f6" type="date"></div>
+      <div><label for="f7">Nombre de personnes</label><input id="f7" type="number" min="1" inputmode="numeric"></div>
+      <div><label for="f8">Type de plan</label><select id="f8"><option>Américain, repas inclus</option><option>Européen, chalet équipé</option></select></div>
+      <div class="full"><label for="f9">Commentaires</label><textarea id="f9" placeholder="Pêche, chasse, motoneige, quad, locations souhaitées…"></textarea></div>
+      <div class="full"><button class="btn btn-p" type="submit">Envoyer ma demande</button></div>
+      <p class="hint full">Ce formulaire ne constitue pas une réservation officielle.</p>
+      <div class="ok" role="status">Merci, maquette de démonstration</div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <span class="lg"><img src="images/logo.svg" alt="Pourvoirie du Lac Husky" width="96" height="64"></span>
+        <p style="max-width:36ch">Pourvoirie du lac Husky, une société du Groupe Aventure Waskahegen.</p>
+        <div class="fpq"><img src="images/fpq.jpg" alt="Membre de la Fédération des pourvoiries du Québec" width="106" height="84" loading="lazy"><span>Membre de la Fédération des pourvoiries du Québec</span></div>
+      </div>
+      <div>
+        <h4>La pourvoirie</h4>
+        <ul><li><a href="#hebergement">Hébergement</a></li><li><a href="#tarifs">Forfaits et tarifs</a></li><li><a href="#activites">Activités</a></li><li><a href="#traditions">Traditions autochtones</a></li><li><a href="#localisation">Localisation</a></li></ul>
+      </div>
+      <div>
+        <h4>Nous joindre</h4>
+        <ul><li><a href="tel:+14182767551">418 276-7551</a></li><li><a href="mailto:info@lac-husky.com">info@lac-husky.com</a></li><li>112, av. de l’Église, bureau 204</li><li>Dolbeau-Mistassini (Québec) G8L 4W4</li><li>GPS : N 50° 27′ 15″ O 71° 56′ 02″</li></ul>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Pourvoirie du lac Husky</span><span>Aucun témoin de mesure n’est déposé sans votre consentement (Loi 25).</span></div>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="c" href="tel:+14182767551">Appeler</a>
+  <a class="r" href="#reservation">Réserver</a>
+</nav>
+
+</body>
+</html>

@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ryoko Sushi | Restaurant de sushis à Vaudreuil-Dorion</title>
+<meta name="description" content="Ryoko Sushi, restaurant de sushis au 110D, rue Joseph-Carrier à Vaudreuil-Dorion. Sur place, pour emporter et service de traiteur. Réservations de groupe : 450 424-1298.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Restaurant",
+ "name":"Ryoko Sushi",
+ "servesCuisine":["Sushi","Japonaise"],
+ "url":"https://www.ryokosushi.com/",
+ "telephone":"+1-450-424-1298",
+ "email":"info@ryokosushi.com",
+ "image":"images/hero.jpg",
+ "hasMenu":"https://www.ryokosushi.com/files/menu.pdf",
+ "address":{"@type":"PostalAddress","streetAddress":"110D, rue Joseph-Carrier","addressLocality":"Vaudreuil-Dorion","addressRegion":"QC","postalCode":"J7V 5V5","addressCountry":"CA"},
+ "openingHoursSpecification":[
+  {"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday"],"opens":"11:30","closes":"14:00"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":["Wednesday","Thursday"],"opens":"17:00","closes":"21:00"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"11:30","closes":"14:30"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"17:00","closes":"21:30"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"16:00","closes":"21:00"},
+  {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"17:00","closes":"21:00"}
+ ]
+}
+</script>
+<style>
+:root{
+  --bg:#2b0e09; --bg-2:#371209; --panel:#44170c; --line:rgba(255,222,196,.16);
+  --ink:#fff5ea; --ink-2:#e9cdb9; --ink-3:#c39d86;
+  --accent:#ff8a00; --gold:#ffba00; --rouge:#c2260c;
+  --cream:#fbf0df; --cream-2:#f3e2c8; --dark-ink:#2b0e09; --dark-ink-2:#6b4534;
+  --r:18px; --wrap:1200px;
+  --title:"Geologica",system-ui,sans-serif; --text:"Inter",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.6;overflow-x:hidden}
+img,video{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--title);font-weight:600;letter-spacing:-.025em;line-height:1.06;margin:0}
+p{margin:0}
+.wrap{width:min(var(--wrap),100% - 48px);margin-inline:auto}
+section{scroll-margin-top:90px}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 12px;white-space:nowrap;overflow:hidden}
+.dimas span{overflow:hidden;text-overflow:ellipsis}
+.dimas a{color:#fff;flex:none}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(43,14,9,.86);backdrop-filter:saturate(160%) blur(16px);-webkit-backdrop-filter:saturate(160%) blur(16px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+.nav .logo img{height:54px;width:auto}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--ink-2);transition:color .2s}
+.nav ul a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--title);font-weight:600;font-size:16px;text-decoration:none;border-radius:999px;padding:14px 26px;border:1.5px solid transparent;cursor:pointer;transition:transform .15s,background .2s,border-color .2s;line-height:1.1}
+.btn:active{transform:scale(.97)}
+.btn-accent{background:var(--accent);color:#2b0e09}
+.btn-accent:hover{background:var(--gold)}
+.btn-line{border-color:rgba(255,245,234,.55);color:#fff}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-dark{background:var(--dark-ink);color:#fff5ea}
+.btn-dark:hover{background:#44170c}
+.btn svg{width:18px;height:18px;flex:none}
+.nav .btn{padding:11px 20px;font-size:15px}
+
+/* héros */
+.hero{position:relative;min-height:min(780px,calc(100vh - 104px));display:flex;align-items:flex-end;overflow:hidden;background:#3a0f0a}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(43,14,9,.94) 0%,rgba(43,14,9,.78) 30%,rgba(43,14,9,.18) 62%,rgba(43,14,9,0) 100%),linear-gradient(0deg,rgba(43,14,9,.9) 0%,rgba(43,14,9,0) 34%)}
+.hero .wrap{position:relative;z-index:2;padding:110px 0 44px}
+.eyebrow{font-family:var(--title);font-weight:500;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:clamp(44px,4.8vw,70px);max-width:8em;margin:18px 0 22px;font-weight:600}
+.hero h1 small{display:block;font-size:.36em;font-weight:400;letter-spacing:-.01em;color:var(--ink-2);margin-bottom:10px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{max-width:26em;font-size:19px;color:var(--ink-2)}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.status{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-size:15px;color:var(--ink-2)}
+.status i{width:10px;height:10px;border-radius:50%;background:var(--ink-3);flex:none}
+.status.on i{background:#6fdc6f;box-shadow:0 0 0 5px rgba(111,220,111,.18)}
+.hero-info{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;border-top:1px solid rgba(255,245,234,.28)}
+.hero-info div{padding:20px 24px 0 0}
+.hero-info b{display:block;font-family:var(--title);font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+.hero-info a{text-decoration:none}
+.hero-info span{font-size:17px;color:#fff}
+
+/* chiffres */
+.facts{background:var(--bg);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:54px 28px 50px 0}
+.fact + .fact{padding-left:28px;border-left:1px solid var(--line)}
+.fact strong{display:block;font-family:var(--title);font-weight:300;font-size:clamp(52px,5.4vw,78px);line-height:1;letter-spacing:-.04em;color:#fff}
+.fact strong sup{font-size:.36em;font-weight:500;letter-spacing:0;color:var(--accent);margin-left:6px;vertical-align:top;position:relative;top:.5em}
+.fact span{display:block;margin-top:12px;color:var(--ink-2);font-size:16px;max-width:15em}
+
+/* titres de section */
+.sec{padding:110px 0}
+.head{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;margin-bottom:54px}
+.head h2{font-size:clamp(34px,4.2vw,58px)}
+.head p{color:var(--ink-2);max-width:32em}
+
+/* trois façons */
+.ways{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.way{background:var(--bg-2);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.way .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:#1d0805}
+.way .ph img,.way .ph video{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.way:hover .ph img{transform:scale(1.04)}
+.way .tag{position:absolute;left:14px;bottom:14px;background:rgba(43,14,9,.82);color:#fff;font-size:13px;padding:6px 12px;border-radius:999px}
+.way .tx{padding:28px 28px 30px;display:flex;flex-direction:column;gap:12px;flex:1}
+.way .num{font-family:var(--title);font-size:13px;letter-spacing:.14em;color:var(--gold);font-weight:500}
+.way h3{font-size:28px}
+.way p{color:var(--ink-2);font-size:16px}
+.way .lk{margin-top:auto;padding-top:10px;font-family:var(--title);font-weight:600;color:var(--accent);text-decoration:none;font-size:16px}
+.way .lk:hover{color:var(--gold)}
+
+/* menu (papier crème) */
+.menu{background:var(--cream);color:var(--dark-ink)}
+.menu .head p{color:var(--dark-ink-2)}
+.menu .eyebrow{color:var(--rouge)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+.tab{font-family:var(--title);font-weight:500;font-size:16px;padding:12px 22px;border-radius:999px;border:1.5px solid rgba(43,14,9,.25);background:transparent;color:var(--dark-ink);cursor:pointer;transition:background .2s,color .2s}
+.tab:hover{border-color:var(--dark-ink)}
+.tab[aria-selected="true"]{background:var(--dark-ink);border-color:var(--dark-ink);color:var(--cream)}
+.menu-grid{display:grid;grid-template-columns:1fr 380px;gap:56px;align-items:start}
+.panel{display:none}
+.panel.on{display:block}
+.panel .note{font-size:15px;color:var(--dark-ink-2);margin-bottom:10px}
+.items{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+.items.one{grid-template-columns:1fr}
+.item{padding:18px 0;border-bottom:1px solid rgba(43,14,9,.16)}
+.item .top{display:flex;align-items:baseline;gap:10px}
+.item .n{font-family:var(--title);font-weight:600;font-size:19px;letter-spacing:-.01em}
+.item .q{font-size:13px;color:var(--dark-ink-2);white-space:nowrap}
+.item .dots{flex:1;border-bottom:1.5px dotted rgba(43,14,9,.3);transform:translateY(-4px);min-width:16px}
+.item .p{font-family:var(--title);font-weight:500;font-size:18px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.item .d{font-size:15px;color:var(--dark-ink-2);margin-top:4px;line-height:1.5}
+.menu-side{position:sticky;top:100px;display:flex;flex-direction:column;gap:16px}
+.menu-side figure{margin:0;border-radius:var(--r);overflow:hidden}
+.menu-side img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.pdfs{background:var(--cream-2);border-radius:var(--r);padding:24px}
+.pdfs h3{font-size:20px;margin-bottom:6px}
+.pdfs p{font-size:15px;color:var(--dark-ink-2);margin-bottom:14px}
+.pdfs a{display:flex;justify-content:space-between;align-items:center;padding:13px 0;border-top:1px solid rgba(43,14,9,.16);text-decoration:none;font-family:var(--title);font-weight:500;font-size:16px}
+.pdfs a span{font-size:13px;color:var(--rouge);font-weight:600;letter-spacing:.06em}
+.pdfs a:hover{color:var(--rouge)}
+.menu .legal{margin-top:26px;font-size:14px;color:var(--dark-ink-2)}
+
+/* galerie */
+.gal{padding:110px 0 0}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:150px;gap:10px;padding:0 10px}
+.bento button{all:unset;cursor:zoom-in;position:relative;overflow:hidden;border-radius:10px;background:#1d0805;display:block}
+.bento img{width:100%;height:100%;object-fit:cover;transition:transform .7s}
+.bento button:hover img{transform:scale(1.05)}
+.bento button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.bento span{position:absolute;left:14px;bottom:12px;font-size:13px;background:rgba(43,14,9,.78);color:#fff;padding:5px 11px;border-radius:999px}
+.bento{grid-template-rows:repeat(4,170px);grid-auto-rows:170px}
+.bento .b1{grid-column:1/6;grid-row:1/4}.bento .b2{grid-column:6/10;grid-row:1/3}.bento .b3{grid-column:10/13;grid-row:1/3}
+.bento .b4{grid-column:6/9;grid-row:3/5}.bento .b5{grid-column:9/13;grid-row:3/5}.bento .b6{grid-column:1/6;grid-row:4/5}
+dialog{border:0;padding:0;background:transparent;max-width:min(1200px,94vw)}
+dialog::backdrop{background:rgba(20,6,3,.9)}
+dialog img{max-height:88vh;width:auto;border-radius:10px}
+dialog form{position:absolute;top:10px;right:10px}
+dialog button{border:0;border-radius:999px;background:rgba(43,14,9,.85);color:#fff;font-size:15px;padding:9px 16px;cursor:pointer}
+
+/* mot de Linh */
+.mot .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.mot figure{margin:0;border-radius:var(--r);overflow:hidden}
+.mot figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.mot blockquote{margin:22px 0 0;font-family:var(--title);font-weight:300;font-size:clamp(26px,2.9vw,40px);line-height:1.22;letter-spacing:-.02em}
+.mot cite{display:block;margin-top:26px;font-style:normal;color:var(--ink-2);font-size:16px}
+.mot cite b{color:#fff;font-family:var(--title);font-weight:600}
+.mot .promesse{margin-top:34px;padding-top:26px;border-top:1px solid var(--line);color:var(--ink-2);max-width:34em}
+.mot .promesse b{color:var(--gold);font-family:var(--title);font-weight:500;display:block;margin-bottom:6px}
+
+/* groupes (seul aplat orange) */
+.groupes{background:var(--accent);color:var(--dark-ink)}
+.groupes .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.groupes .eyebrow{color:var(--dark-ink)}
+.groupes h2{font-size:clamp(34px,4.4vw,62px);margin:16px 0 20px}
+.groupes p{max-width:30em;font-size:18px}
+.groupes ul{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0}
+.groupes li{padding:16px 0;border-top:1.5px solid rgba(43,14,9,.28);display:flex;gap:16px;align-items:baseline}
+.groupes li b{font-family:var(--title);font-weight:600;min-width:7.5em}
+.groupes .direct{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px}
+.form{background:var(--bg);color:var(--ink);border-radius:22px;padding:34px}
+.form h3{font-size:26px;margin-bottom:6px}
+.form>p{font-size:15px;color:var(--ink-2);margin-bottom:22px;max-width:none}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:14px;color:var(--ink-2);margin-bottom:14px}
+input,select,textarea{display:block;width:100%;margin-top:6px;font:inherit;font-size:16px;color:#fff;background:var(--bg-2);border:1.5px solid rgba(255,222,196,.22);border-radius:12px;padding:13px 14px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--accent)}
+textarea{min-height:96px;resize:vertical}
+.form .btn{width:100%;justify-content:center;margin-top:4px;font-size:17px}
+.merci{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:rgba(111,220,111,.14);color:#c9f5c9;font-size:15px}
+.merci.on{display:block}
+
+/* heures et adresse */
+.infos .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:stretch}
+.infos h2{font-size:clamp(34px,4.2vw,58px);margin:16px 0 30px}
+.hours{width:100%;border-collapse:collapse;font-size:17px}
+.hours td{padding:14px 0;border-top:1px solid var(--line);vertical-align:top}
+.hours td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:#fff}
+.hours td:first-child{font-family:var(--title);font-weight:500;color:var(--ink-2)}
+.hours tr.off td:last-child{color:var(--ink-3)}
+.hours tr.today td{color:var(--gold)}
+.hours tr.today td:first-child::after{content:"aujourd’hui";margin-left:10px;font-family:var(--text);font-size:12px;background:var(--gold);color:var(--dark-ink);padding:3px 9px;border-radius:999px;vertical-align:2px}
+.coord{margin-top:30px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.coord b{display:block;font-family:var(--title);font-weight:500;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+.coord a{text-decoration:none;border-bottom:1px solid var(--accent)}
+.map{border-radius:22px;overflow:hidden;min-height:520px;background:var(--bg-2);display:flex;flex-direction:column;border:1px solid var(--line)}
+.map .fr{position:relative;flex:1;min-height:400px;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;background:radial-gradient(circle at 50% 45%,#5a1d0e 0,#371209 70%)}
+.map .fr p{font-family:var(--title);font-weight:300;font-size:30px;line-height:1.2;letter-spacing:-.02em}
+.map .fr p b{display:block;font-weight:600;color:var(--accent);font-size:15px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.map .bar{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 22px;flex-wrap:wrap}
+.map .bar span{font-size:15px;color:var(--ink-2)}
+
+footer{border-top:1px solid var(--line);padding:44px 0 54px;color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+footer img{height:56px;width:auto}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer nav a{text-decoration:none;color:var(--ink-2)}
+
+.mbar{display:none}
+
+@media (max-width:980px){
+  .nav ul{display:none}
+  .head{grid-template-columns:1fr;gap:18px;margin-bottom:38px}
+  .ways{grid-template-columns:1fr}
+  .menu-grid{grid-template-columns:1fr;gap:36px}
+  .menu-side{position:static}
+  .mot .wrap,.groupes .wrap,.infos .wrap{grid-template-columns:1fr;gap:40px}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .fact{padding:34px 16px 32px 0}
+  .fact + .fact{padding-left:0;border-left:0}
+  .fact:nth-child(even){padding-left:20px;border-left:1px solid var(--line)}
+  .fact:nth-child(n+3){border-top:1px solid var(--line)}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:150px}
+  .bento .b1,.bento .b2,.bento .b3,.bento .b4,.bento .b5,.bento .b6{grid-column:span 1;grid-row:span 1}
+  .bento .b1,.bento .b6{grid-column:span 2;grid-row:span 2}
+}
+@media (max-width:640px){
+  body{font-size:17px;padding-bottom:68px}
+  .wrap{width:calc(100% - 40px)}
+  .dimas{justify-content:flex-start}
+  .nav .wrap{height:62px}
+  .nav .logo img{height:44px}
+  .nav .btn{padding:10px 16px;font-size:14px}
+  .hero{display:block;min-height:0}
+  .hero-img{position:relative;height:auto;aspect-ratio:4/3;object-position:70% 50%}
+  .hero::before{background:linear-gradient(0deg,var(--bg) 0%,rgba(43,14,9,0) 22%);bottom:auto;height:75vw}
+  .hero .wrap{padding:26px 0 40px}
+  .hero{background:var(--bg)}
+  .hero h1{font-size:46px;margin:14px 0 16px}
+  .hero h1 small{font-size:18px}
+  .hero p.lead{font-size:17px}
+  .hero .cta .btn{flex:1 1 100%;justify-content:center}
+  .hero-info{grid-template-columns:1fr;margin-top:34px}
+  .hero-info div{padding:14px 0;border-bottom:1px solid var(--line)}
+  .sec{padding:72px 0}
+  .gal{padding-top:72px}
+  .items{grid-template-columns:1fr}
+  .tab{padding:11px 16px;font-size:15px}
+  .row{grid-template-columns:1fr;gap:0}
+  .form{padding:24px 20px}
+  .coord{grid-template-columns:1fr}
+  .hours{font-size:16px}
+  .hours tr.today td:first-child::after{display:none}
+  .map{min-height:400px}
+  .map .fr{min-height:300px}
+  .groupes li{flex-direction:column;gap:2px}
+  footer .wrap{flex-direction:column;align-items:flex-start}
+  .mbar{display:grid;grid-template-columns:1.3fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(29,8,5,.96);border-top:1px solid var(--line);padding:8px;gap:8px}
+  .mbar a{display:flex;align-items:center;justify-content:center;height:50px;border-radius:999px;font-family:var(--title);font-weight:600;font-size:16px;text-decoration:none;color:#fff;border:1.5px solid rgba(255,245,234,.3)}
+  .mbar a:first-child{background:var(--accent);color:var(--dark-ink);border-color:var(--accent)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour Ryoko Sushi · aperçu non officiel</span><a href="https://dimasstudio.com/?utm_source=apercu&utm_campaign=ryoko-sushi-vaudreuil-dorion">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#accueil" aria-label="Ryoko Sushi, accueil"><img src="images/logo.png" alt="Ryoko Sushi" width="300" height="168"></a>
+    <ul>
+      <li><a href="#services">Sur place et pour emporter</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#photos">Photos</a></li>
+      <li><a href="#groupes">Groupes et traiteur</a></li>
+      <li><a href="#heures">Heures et adresse</a></li>
+    </ul>
+    <a class="btn btn-accent" href="tel:+14504241298">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      450 424-1298
+    </a>
+  </div>
+</header>
+
+<main id="accueil">
+
+<section class="hero">
+  <img class="hero-img" src="images/hero.jpg" alt="Rouleau de sushi enrobé de thon rouge, garni d’œufs de poisson, servi chez Ryoko Sushi" width="1600" height="1067" fetchpriority="high">
+  <div class="wrap">
+    <p class="eyebrow">Restaurant de sushis · Vaudreuil-Dorion</p>
+    <h1><small>Ryoko Sushi</small>Bien manger. <em>Notre&nbsp;promesse.</em></h1>
+    <p class="lead">Après la visite de notre restaurant, vous serez satisfaits du service et de la qualité de nos plats. Sur place, pour emporter ou en service de traiteur.</p>
+    <div class="cta">
+      <a class="btn btn-accent" href="#menu">Voir le menu</a>
+      <a class="btn btn-line" href="tel:+14504241298">Appeler pour commander</a>
+    </div>
+    <p class="status" id="statut"><i></i><span>Ouvert du mercredi au dimanche · fermé lundi et mardi</span></p>
+    <div class="hero-info">
+      <div><b>Adresse</b><span>110D, rue Joseph-Carrier, Vaudreuil-Dorion</span></div>
+      <div><b>Téléphone</b><a href="tel:+14504241298"><span>450 424-1298</span></a></div>
+      <div><b>Courriel</b><a href="mailto:info@ryokosushi.com"><span>info@ryokosushi.com</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="facts" aria-label="En bref">
+  <div class="wrap">
+    <div class="fact"><strong>5<sup>jours</sup></strong><span>Ouvert du mercredi au dimanche</span></div>
+    <div class="fact"><strong>3<sup>midis</sup></strong><span>Mercredi, jeudi et vendredi, dès 11:30</span></div>
+    <div class="fact"><strong>3<sup>combos</sup></strong><span>Pour emporter, de 16 à 20 morceaux</span></div>
+    <div class="fact"><strong>48<sup>heures</sup></strong><span>De préavis pour les commandes importantes de traiteur</span></div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Trois façons de bien manger</p><h2 style="margin-top:16px">À notre table, chez vous ou à votre événement.</h2></div>
+      <p>Nous tenons nos menus à jour en ligne : vous consultez toujours notre dernière version, que vous veniez manger sur place ou que vous passiez prendre votre commande.</p>
+    </div>
+    <div class="ways">
+      <article class="way">
+        <div class="ph">
+          <video autoplay muted loop playsinline poster="images/aquarium.jpg" width="720" height="276" aria-label="L’aquarium du restaurant Ryoko Sushi"><source src="images/aquarium.mp4" type="video/mp4"></video>
+          <span class="tag">L’aquarium du restaurant</span>
+        </div>
+        <div class="tx">
+          <span class="num">01</span>
+          <h3>Sur place</h3>
+          <p>Nous avons amélioré nos emplacements pour mieux vous servir. Facile d’accès, à Vaudreuil-Dorion. Consultez le menu du restaurant avant de venir pour choisir plus vite à table.</p>
+          <a class="lk" href="#heures">Voir les heures ›</a>
+        </div>
+      </article>
+      <article class="way">
+        <div class="ph"><img src="images/assiette-roule.jpg" alt="Assiette de rouleaux enrobés de thon rouge" width="1100" height="734" loading="lazy"></div>
+        <div class="tx">
+          <span class="num">02</span>
+          <h3>Pour emporter</h3>
+          <p>Un système très facile : consultez le menu pour emporter, puis appelez pour passer votre commande.</p>
+          <a class="lk" href="tel:+14504241298">Commander au 450 424-1298 ›</a>
+        </div>
+      </article>
+      <article class="way">
+        <div class="ph"><img src="images/assiette-tempura.jpg" alt="Assiette de tempura de crevettes et de légumes" width="1100" height="734" loading="lazy"></div>
+        <div class="tx">
+          <span class="num">03</span>
+          <h3>Service de traiteur</h3>
+          <p>Mêmes menus que les plats pour emporter. Prévoyez vos besoins d’avance : un minimum de 48 heures est nécessaire pour préparer les commandes importantes.</p>
+          <a class="lk" href="#groupes">Faire une demande ›</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec menu" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Le menu</p><h2 style="margin-top:16px">Nigiri, sashimi, maki et spécialités Ryoko.</h2></div>
+      <p>Un aperçu de notre menu pour emporter. Les menus complets (pour emporter, restaurant et carte des vins) sont offerts en PDF.</p>
+    </div>
+    <div class="menu-grid">
+      <div>
+        <div class="tabs" role="tablist" aria-label="Sections du menu">
+          <button class="tab" role="tab" aria-selected="true" data-p="p-spec">Spécialités Ryoko</button>
+          <button class="tab" role="tab" aria-selected="false" data-p="p-maki">Maki</button>
+          <button class="tab" role="tab" aria-selected="false" data-p="p-nigiri">Nigiri et sashimi</button>
+          <button class="tab" role="tab" aria-selected="false" data-p="p-combo">Combos pour emporter</button>
+        </div>
+
+        <div class="panel on" id="p-spec" role="tabpanel">
+          <div class="items">
+            <div class="item"><div class="top"><span class="n">Keiko Sashimi Roll</span><span class="dots"></span><span class="p">9,50 $</span></div><p class="d">Saumon frais, mangue, avocat, tobiko, concombre et pousses d’oignon.</p></div>
+            <div class="item"><div class="top"><span class="n">Geisha Roll</span><span class="dots"></span><span class="p">9,50 $</span></div><p class="d">Pétoncle tempura, crevette, bâtonnet de crabe, omelette japonaise, mangue, concombre, tobiko, saumon frais, sauce au gingembre.</p></div>
+            <div class="item"><div class="top"><span class="n">Tango Mango Roll</span><span class="dots"></span><span class="p">9,50 $</span></div><p class="d">Rouget tempura, pétoncle épicé, mangue, concombre, tobiko, roulé en feuille de soya.</p></div>
+            <div class="item"><div class="top"><span class="n">Gucci Roll</span><span class="dots"></span><span class="p">11,25 $</span></div><p class="d">Homard, thon rouge épicé, tobiko, tempura, laitue, avocat, glace miso, roulé en papier de riz.</p></div>
+            <div class="item"><div class="top"><span class="n">Bi Roll</span><span class="dots"></span><span class="p">7,25 $</span></div><p class="d">Anguille BBQ, bâtonnet de crabe, mangue, tobiko et avocat.</p></div>
+            <div class="item"><div class="top"><span class="n">Tempura assorti</span><span class="dots"></span><span class="p">8,50 $</span></div><p class="d">Légumes frits et crevette en pâte tempura.</p></div>
+          </div>
+        </div>
+
+        <div class="panel" id="p-maki" role="tabpanel">
+          <div class="items">
+            <div class="item"><div class="top"><span class="n">Ryoko Maki</span><span class="q">4 mcx</span><span class="dots"></span><span class="p">9,50 $</span></div><p class="d">Thon tartare, caviar de poisson volant, concombre, pâte à tempura, mangue et glace miso.</p></div>
+            <div class="item"><div class="top"><span class="n">Rainbow 2000</span><span class="q">4 mcx</span><span class="dots"></span><span class="p">9,50 $</span></div><p class="d">Intérieur : thon riche et épicé, concombre. Extérieur : thon rouge, saumon, poisson blanc et avocat.</p></div>
+            <div class="item"><div class="top"><span class="n">Ruby Roll</span><span class="q">5 mcx</span><span class="dots"></span><span class="p">9,95 $</span></div><p class="d">Homard, avocat, tobiko, pâte à tempura, sauce spéciale, roulé en papier de soya.</p></div>
+            <div class="item"><div class="top"><span class="n">Dragon’s Eye</span><span class="q">5 mcx</span><span class="dots"></span><span class="p">9,95 $</span></div><p class="d">Saumon, calmar, caviar de poisson volant et échalotes.</p></div>
+            <div class="item"><div class="top"><span class="n">Spider Roll</span><span class="q">4 mcx</span><span class="dots"></span><span class="p">8,95 $</span></div><p class="d">Crabe à carapace molle, avocat, caviar de poisson volant, concombre et sauce à la moutarde.</p></div>
+            <div class="item"><div class="top"><span class="n">Dynamite</span><span class="q">4 mcx</span><span class="dots"></span><span class="p">7,95 $</span></div><p class="d">Saumon frais, tamago, bâtonnet de crabe, sauce épicée, tobiko, tempura, avocat.</p></div>
+            <div class="item"><div class="top"><span class="n">Kamikaze</span><span class="q">4 mcx</span><span class="dots"></span><span class="p">6,50 $</span></div><p class="d">Saumon épicé, œufs d’éperlan, avocat, pâte à tempura et sauce spéciale Ryoko.</p></div>
+            <div class="item"><div class="top"><span class="n">Philly</span><span class="q">4 mcx</span><span class="dots"></span><span class="p">5,95 $</span></div><p class="d">Saumon fumé, tomate, concombre, fromage à la crème, avocat et bec d’oignon.</p></div>
+            <div class="item"><div class="top"><span class="n">Montréal</span><span class="q">4 mcx</span><span class="dots"></span><span class="p">5,50 $</span></div><p class="d">Bâtonnet de crabe, œufs d’éperlan, concombre, orange et mayonnaise japonaise.</p></div>
+            <div class="item"><div class="top"><span class="n">Végétarien</span><span class="q">4 mcx</span><span class="dots"></span><span class="p">4,75 $</span></div><p class="d">Concombre, daikon, salade d’algue marine et avocat.</p></div>
+          </div>
+        </div>
+
+        <div class="panel" id="p-nigiri" role="tabpanel">
+          <p class="note">Offerts en sushi (2 morceaux) ou en sashimi (3 morceaux).</p>
+          <div class="items">
+            <div class="item"><div class="top"><span class="n">Maguro</span><span class="q">thon rouge</span><span class="dots"></span><span class="p">5,75 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Toro</span><span class="q">thon riche</span><span class="dots"></span><span class="p">6,50 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Sake</span><span class="q">saumon frais</span><span class="dots"></span><span class="p">5,25 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Kunsei Sake</span><span class="q">saumon fumé</span><span class="dots"></span><span class="p">5,50 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Suzuki</span><span class="q">loup de mer</span><span class="dots"></span><span class="p">4,95 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Saba</span><span class="q">maquereau</span><span class="dots"></span><span class="p">4,95 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Ebi</span><span class="q">crevette</span><span class="dots"></span><span class="p">4,95 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Ama ebi</span><span class="q">crevette sucrée</span><span class="dots"></span><span class="p">5,25 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Unagi</span><span class="q">anguille d’eau douce</span><span class="dots"></span><span class="p">5,50 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Ikura</span><span class="q">caviar de saumon</span><span class="dots"></span><span class="p">5,50 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Tobiko</span><span class="q">caviar de poisson volant</span><span class="dots"></span><span class="p">5,25 $</span></div></div>
+            <div class="item"><div class="top"><span class="n">Tamago</span><span class="q">omelette japonaise</span><span class="dots"></span><span class="p">3,50 $</span></div></div>
+          </div>
+        </div>
+
+        <div class="panel" id="p-combo" role="tabpanel">
+          <div class="items one">
+            <div class="item"><div class="top"><span class="n">Combo A</span><span class="q">16 morceaux</span><span class="dots"></span><span class="p">21,95 $</span></div><p class="d">Repas sushi : 8 nigiri et 8 maki.</p></div>
+            <div class="item"><div class="top"><span class="n">Combo B</span><span class="q">20 morceaux</span><span class="dots"></span><span class="p">23,95 $</span></div><p class="d">Repas sushi et sashimi : 8 nigiri, 8 maki et 4 sashimi.</p></div>
+            <div class="item"><div class="top"><span class="n">Combo C</span><span class="q">20 morceaux</span><span class="dots"></span><span class="p">25,95 $</span></div><p class="d">Repas sashimi.</p></div>
+          </div>
+        </div>
+
+        <p class="legal">Prix tirés du menu pour emporter publié sur ryokosushi.com, à confirmer au moment de commander.</p>
+      </div>
+
+      <aside class="menu-side">
+        <figure><img src="images/sashimi-rose.jpg" alt="Sashimi de thon et de saumon dressé en fleurs" width="1100" height="734" loading="lazy"></figure>
+        <div class="pdfs">
+          <h3>Menus complets</h3>
+          <p>Consultez-les avant de venir ou d’appeler.</p>
+          <a href="https://www.ryokosushi.com/files/take.pdf" target="_blank" rel="noopener">Menu pour emporter <span>PDF</span></a>
+          <a href="https://www.ryokosushi.com/files/menu.pdf" target="_blank" rel="noopener">Menu du restaurant <span>PDF</span></a>
+          <a href="https://www.ryokosushi.com/files/wine.pdf" target="_blank" rel="noopener">Carte des vins <span>PDF</span></a>
+        </div>
+        <a class="btn btn-dark" style="justify-content:center" href="tel:+14504241298">Commander au 450 424-1298</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="gal" id="photos">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow">Dans l’assiette</p><h2 style="margin-top:16px">Quelques-uns de nos plats, de près.</h2></div>
+      <p>Les photos de nos plats, enfin à leur pleine grandeur. Cliquez sur une photo pour l’agrandir.</p>
+    </div>
+  </div>
+  <div class="bento">
+    <button class="b1" data-src="images/roule-thon.jpg"><img src="images/roule-thon.jpg" alt="Rouleaux enrobés de thon rouge, œufs de poisson" width="1000" height="667" loading="lazy"><span>Maki</span></button>
+    <button class="b2" data-src="images/sashimi-gros-plan.jpg"><img src="images/sashimi-gros-plan.jpg" alt="Sashimi dressé en rose, gros plan" width="1000" height="667" loading="lazy"><span>Sashimi</span></button>
+    <button class="b3" data-src="images/assiette-maki.jpg"><img src="images/assiette-maki.jpg" alt="Assiette de maki à l’omelette japonaise" width="1400" height="934" loading="lazy"></button>
+    <button class="b4" data-src="images/tempura-sauce.jpg"><img src="images/tempura-sauce.jpg" alt="Tempura de légumes et sa sauce" width="1000" height="667" loading="lazy"><span>Tempura</span></button>
+    <button class="b5" data-src="images/maki-omelette.jpg"><img src="images/maki-omelette.jpg" alt="Maki enrobés d’omelette japonaise, gros plan" width="1000" height="667" loading="lazy"><span>Maki</span></button>
+    <button class="b6" data-src="images/tempura-gros-plan.jpg"><img src="images/tempura-gros-plan.jpg" alt="Tempura de légumes, gros plan" width="1100" height="734" loading="lazy"></button>
+  </div>
+  <dialog id="zoom"><img src="" alt=""><form method="dialog"><button>Fermer</button></form></dialog>
+</section>
+
+<section class="sec mot">
+  <div class="wrap">
+    <figure><img src="images/assiette-sashimi.jpg" alt="Assiette de sashimi de thon et de saumon, décorée de fleurs" width="1000" height="667" loading="lazy"></figure>
+    <div>
+      <p class="eyebrow">Mille mercis à notre fidèle clientèle</p>
+      <blockquote>Nous tenons à remercier nos fidèles clients pour le soutien continu tout au long des dernières années. Notre passion pour le sushi a été nourrie par votre soutien.</blockquote>
+      <cite><b>Linh N.</b> · Ryoko Sushi</cite>
+      <p class="promesse"><b>Notre slogan, notre promesse</b>Nous nous améliorons constamment pour faire de votre visite une expérience inoubliable. À la prochaine !</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec groupes" id="groupes">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Groupes et traiteur</p>
+      <h2>Réservations de groupe : demandez-nous les détails.</h2>
+      <p>Un souper d’équipe, une fête de famille, un buffet de sushis au bureau ? Écrivez-nous ou appelez-nous, nous vous répondrons avec les détails.</p>
+      <ul>
+        <li><b>Groupes</b><span>Réservations de groupe au restaurant, sur demande.</span></li>
+        <li><b>Traiteur</b><span>Mêmes menus que les plats pour emporter.</span></li>
+        <li><b>Délai</b><span>Minimum de 48 heures pour les commandes importantes.</span></li>
+      </ul>
+      <div class="direct">
+        <a class="btn btn-dark" href="tel:+14504241298">Appeler 450 424-1298</a>
+        <a class="btn" style="border-color:rgba(43,14,9,.6)" href="mailto:info@ryokosushi.com?subject=Demande%20d%27info">info@ryokosushi.com</a>
+      </div>
+    </div>
+    <form class="form" onsubmit="event.preventDefault();document.getElementById('merci').classList.add('on');">
+      <h3>Faire une demande</h3>
+      <p>Réservation de groupe, traiteur ou simple question.</p>
+      <div class="row">
+        <label>Nom<input type="text" name="nom" autocomplete="name" required></label>
+        <label>Téléphone<input type="tel" name="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="row">
+        <label>Type de demande
+          <select name="type"><option>Réservation de groupe</option><option>Service de traiteur</option><option>Question</option></select>
+        </label>
+        <label>Nombre de personnes<input type="number" name="personnes" min="1" inputmode="numeric"></label>
+      </div>
+      <label>Date souhaitée<input type="date" name="date"></label>
+      <label>Message<textarea name="message" placeholder="Dites-nous ce que vous avez en tête."></textarea></label>
+      <button class="btn btn-accent" type="submit">Envoyer la demande</button>
+      <p class="merci" id="merci" role="status">Merci, maquette de démonstration.</p>
+    </form>
+  </div>
+</section>
+
+<section class="sec infos" id="heures">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Heures et adresse</p>
+      <h2>Passez nous voir.</h2>
+      <table class="hours">
+        <tr class="off" data-j="1"><td>Lundi</td><td>Fermé</td></tr>
+        <tr class="off" data-j="2"><td>Mardi</td><td>Fermé</td></tr>
+        <tr data-j="3"><td>Mercredi</td><td>11:30 - 14:00 et 17:00 - 21:00</td></tr>
+        <tr data-j="4"><td>Jeudi</td><td>11:30 - 14:00 et 17:00 - 21:00</td></tr>
+        <tr data-j="5"><td>Vendredi</td><td>11:30 - 14:30 et 17:00 - 21:30</td></tr>
+        <tr data-j="6"><td>Samedi</td><td>16:00 - 21:00</td></tr>
+        <tr data-j="0"><td>Dimanche</td><td>17:00 - 21:00</td></tr>
+      </table>
+      <div class="coord">
+        <div><b>Adresse</b>110D, rue Joseph-Carrier<br>Vaudreuil-Dorion (Québec) J7V 5V5</div>
+        <div><b>Nous joindre</b><a href="tel:+14504241298">450 424-1298</a><br><a href="mailto:info@ryokosushi.com">info@ryokosushi.com</a></div>
+      </div>
+    </div>
+    <div class="map">
+      <div class="fr"><p><b>Ryoko Sushi</b>110D, rue Joseph-Carrier<br>Vaudreuil-Dorion</p><iframe title="Carte : Ryoko Sushi, 110D rue Joseph-Carrier, Vaudreuil-Dorion" src="https://www.google.com/maps?q=110D+Rue+Joseph-Carrier,+Vaudreuil-Dorion,+QC+J7V+5V5&z=15&output=embed"></iframe></div>
+      <div class="bar"><span>110D, rue Joseph-Carrier, Vaudreuil-Dorion</span><a class="btn btn-accent" href="https://www.google.com/maps/dir/?api=1&destination=110D+Rue+Joseph-Carrier,+Vaudreuil-Dorion,+QC+J7V+5V5" target="_blank" rel="noopener">Itinéraire</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="images/logo.png" alt="Ryoko Sushi" width="300" height="168" loading="lazy">
+    <nav aria-label="Pied de page"><a href="#menu">Menu</a><a href="#groupes">Groupes et traiteur</a><a href="#heures">Heures et adresse</a><a href="tel:+14504241298">450 424-1298</a></nav>
+    <span>© 2026 Ryoko Sushi inc. Tous droits réservés.</span>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a href="tel:+14504241298">Appeler</a>
+  <a href="#menu">Menu</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=110D+Rue+Joseph-Carrier,+Vaudreuil-Dorion,+QC+J7V+5V5" target="_blank" rel="noopener">Itinéraire</a>
+</nav>
+
+<script>
+(function(){
+  // onglets du menu
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false')});
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('on',p.id===t.dataset.p)});
+  })});
+  // agrandissement des photos
+  var dlg=document.getElementById('zoom');
+  if(dlg&&dlg.showModal){document.querySelectorAll('.bento button').forEach(function(b){b.addEventListener('click',function(){
+    var im=dlg.querySelector('img');im.src=b.dataset.src;im.alt=b.querySelector('img').alt;dlg.showModal();
+  })});dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});}
+  // ouvert ou fermé, heure de Montréal
+  try{
+    var H={3:[[690,840],[1020,1260]],4:[[690,840],[1020,1260]],5:[[690,870],[1020,1290]],6:[[960,1260]],0:[[1020,1260]]};
+    var p=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Toronto',weekday:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());
+    var o={};p.forEach(function(x){o[x.type]=x.value});
+    var j={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[o.weekday],m=(+o.hour)*60+(+o.minute);
+    var row=document.querySelector('.hours tr[data-j="'+j+'"]');if(row)row.classList.add('today');
+    var f=function(x){return Math.floor(x/60)+':'+('0'+x%60).slice(-2)};
+    var s=document.getElementById('statut'),txt='',on=false;
+    (H[j]||[]).forEach(function(r){
+      if(m>=r[0]&&m<r[1]){on=true;txt='Ouvert en ce moment, jusqu’à '+f(r[1]);}
+      else if(!on&&!txt&&m<r[0]){txt='Ouvre aujourd’hui à '+f(r[0]);}
+    });
+    if(!txt){txt=H[j]?'Fermé pour ce soir · de retour selon l’horaire':'Fermé aujourd’hui · ouvert du mercredi au dimanche';}
+    s.querySelector('span').textContent=txt;if(on)s.classList.add('on');
+  }catch(e){}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Patate Ben-Venue | Casse-croûte à Mont-Tremblant, une tradition de plus de 50 ans</title>
+<meta name="description" content="Patate Ben-Venue, casse-croûte au 1365, route 117 à Mont-Tremblant : poutines sans gluten, frites, hamburgers, hot-dogs et pogos. Ouvert à l’année. 819 425-8592.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Patate Ben-Venue",
+  "slogan": "La meilleure poutine du Mont-Tremblant",
+  "url": "https://patatebenvenue.com/",
+  "telephone": "+1-819-425-8592",
+  "email": "info@patatebenvenue.com",
+  "servesCuisine": ["Casse-croûte", "Poutine", "Hamburgers"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1365, route 117",
+    "addressLocality": "Mont-Tremblant",
+    "addressRegion": "QC",
+    "addressCountry": "CA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 46.212718, "longitude": -74.587966 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "08:00",
+    "closes": "20:00"
+  }]
+}
+</script>
+<style>
+:root{
+  --rouge:#c7281c;
+  --rouge-fonce:#a31d13;
+  --creme:#f8f0e0;
+  --creme-2:#efe3cb;
+  --papier:#fffaf0;
+  --dore:#c47a26;
+  --dore-clair:#e9b45c;
+  --brun:#2a180d;
+  --brun-2:#5b4433;
+  --filet:#dccdb0;
+  --titre:"Bebas Neue","Arial Narrow",Impact,sans-serif;
+  --texte:"Hind","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--brun);font-family:var(--texte);font-size:18px;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titre);font-weight:400;line-height:.95;margin:0;letter-spacing:.01em;text-transform:uppercase}
+p{margin:0 0 1em}
+.contenu{width:min(1240px,100% - 48px);margin-inline:auto}
+.surtitre{font-family:var(--texte);font-weight:600;font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:var(--dore);margin:0 0 14px}
+.h2{font-size:clamp(44px,5.2vw,76px)}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--texte);font-weight:600;font-size:17px;text-decoration:none;padding:15px 26px;border-radius:4px;border:2px solid transparent;transition:transform .18s ease,background .18s ease,color .18s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-rouge{background:var(--rouge);color:#fff}
+.btn-rouge:hover{background:var(--rouge-fonce)}
+.btn-clair{border-color:rgba(255,255,255,.75);color:#fff}
+.btn-clair:hover{background:#fff;color:var(--brun)}
+.btn-brun{border-color:var(--brun);color:var(--brun)}
+.btn-brun:hover{background:var(--brun);color:var(--creme)}
+
+/* bandeau Dimas Studio */
+.bandeau{height:32px;background:#0b0b0f;color:#fff;font-size:12px;line-height:32px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px;font-family:Arial,sans-serif}
+.bandeau a{color:#fff;margin-left:8px}
+
+/* heros */
+.heros{position:relative;height:calc(100vh - 32px);min-height:620px;max-height:980px;color:#fff;overflow:hidden;background:#1a0e07}
+.heros>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+.heros::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(26,13,5,.8) 0%,rgba(26,13,5,.56) 28%,rgba(26,13,5,.12) 52%,rgba(26,13,5,0) 66%),
+  linear-gradient(180deg,rgba(26,13,5,.55) 0%,rgba(26,13,5,0) 22%,rgba(26,13,5,0) 70%,rgba(26,13,5,.7) 100%)}
+.nav{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;align-items:center;justify-content:space-between;padding:22px 40px}
+.marque{font-family:var(--titre);font-size:30px;letter-spacing:.06em;text-decoration:none;color:#fff;line-height:1}
+.marque span{color:var(--dore-clair)}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0;padding:0;align-items:center}
+.nav li a{text-decoration:none;font-weight:500;font-size:16px;color:#fff;opacity:.92}
+.nav li a:hover{opacity:1;text-decoration:underline;text-underline-offset:6px}
+.nav .tel{font-family:var(--titre);font-size:24px;letter-spacing:.04em;background:var(--rouge);padding:9px 16px 6px;border-radius:4px;opacity:1}
+.nav .tel:hover{text-decoration:none;background:var(--rouge-fonce)}
+.heros-texte{position:absolute;z-index:2;left:40px;bottom:150px;max-width:720px}
+.heros-texte .surtitre{color:var(--dore-clair)}
+.heros h1{font-size:clamp(76px,9.6vw,156px);line-height:.86;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.heros h1 small{display:block;font-family:var(--texte);font-weight:600;font-size:clamp(17px,1.5vw,21px);letter-spacing:.16em;margin-bottom:18px;color:#fff}
+.heros h1 em{font-style:normal;color:var(--dore-clair)}
+.heros-texte p{font-size:21px;max-width:520px;margin:22px 0 26px;color:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:14px}
+.reperes{position:absolute;z-index:2;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.28)}
+.reperes div{padding:20px 40px 22px;border-right:1px solid rgba(255,255,255,.28);font-size:17px}
+.reperes div:last-child{border-right:0}
+.reperes b{display:block;font-family:var(--titre);font-weight:400;font-size:28px;letter-spacing:.04em;line-height:1.1}
+
+/* slogan : le seul aplat rouge */
+.slogan{background:var(--rouge);color:#fff;padding:54px 0 50px;text-align:center}
+.slogan p{margin:0}
+.slogan .cite{font-family:var(--titre);font-size:clamp(38px,5vw,70px);line-height:1;text-transform:uppercase;letter-spacing:.02em}
+.slogan .de{font-size:17px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;margin-top:12px;opacity:.92}
+
+/* menu */
+.menu{padding:110px 0 100px;background:var(--creme)}
+.menu-tete{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:end;margin-bottom:54px}
+.menu-tete p{font-size:19px;color:var(--brun-2);margin:0;max-width:520px}
+.menu-grille{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:start}
+.carte{list-style:none;margin:0;padding:0;border-top:2px solid var(--brun)}
+.carte li{display:grid;grid-template-columns:54px 1fr;gap:6px 18px;align-items:baseline;padding:22px 0 18px;border-bottom:1px solid var(--filet)}
+.carte .no{font-family:var(--titre);font-size:22px;color:var(--dore)}
+.carte h3{font-size:clamp(34px,3.4vw,50px);line-height:1}
+.carte h3 .puce{display:inline-block;vertical-align:middle;font-family:var(--texte);font-weight:600;font-size:14px;letter-spacing:.1em;background:var(--rouge);color:#fff;padding:5px 10px 3px;border-radius:3px;margin-left:12px;position:relative;top:-5px}
+.carte p{grid-column:2;margin:0;color:var(--brun-2);font-size:17px}
+.menu-photos{display:grid;gap:18px}
+.menu-photos figure{margin:0;position:relative;overflow:hidden;border-radius:4px}
+.menu-photos img{width:100%;aspect-ratio:4/3.2;object-fit:cover;transition:transform .6s ease}
+.menu-photos figure:hover img{transform:scale(1.03)}
+figcaption{font-size:16px;color:var(--brun-2);padding-top:10px}
+.boissons{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--filet);background:var(--papier);border-radius:4px}
+.boissons div{padding:22px 24px;border-right:1px solid var(--filet);font-size:17px}
+.boissons div:last-child{border-right:0}
+.boissons b{display:block;font-family:var(--titre);font-weight:400;font-size:24px;letter-spacing:.03em;color:var(--brun)}
+
+/* ferme : photo bord a bord */
+.ferme{position:relative;color:#fff;min-height:640px;display:flex;align-items:flex-end;overflow:hidden;background:#1a0e07}
+.ferme>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.ferme::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,13,5,0) 30%,rgba(26,13,5,.86) 100%)}
+.ferme .contenu{position:relative;z-index:2;padding:0 0 60px;display:grid;grid-template-columns:auto 1fr;gap:44px;align-items:end}
+.ferme .chiffre{font-family:var(--titre);font-size:clamp(120px,15vw,220px);line-height:.78;color:var(--dore-clair)}
+.ferme .chiffre small{display:block;font-family:var(--texte);font-weight:600;font-size:17px;letter-spacing:.16em;text-transform:uppercase;color:#fff;margin-top:16px}
+.ferme h2{font-size:clamp(40px,4.4vw,64px);max-width:760px}
+.ferme p{font-size:19px;max-width:620px;margin:16px 0 0}
+
+/* histoire */
+.histoire{padding:110px 0;background:var(--papier)}
+.histoire .contenu{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.histoire-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.histoire-photos figure{margin:0}
+.histoire-photos .grande{grid-column:1/-1}
+.histoire-photos img{width:100%;object-fit:cover;border-radius:4px}
+.histoire-photos .grande img{aspect-ratio:3/2}
+.histoire-photos .petite img{aspect-ratio:1/1}
+.histoire h2{margin-bottom:24px}
+.histoire p{font-size:19px;color:var(--brun-2)}
+.histoire p strong{color:var(--brun);font-weight:600}
+.faits{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:34px 0 0;border-top:2px solid var(--brun)}
+.faits div{padding:18px 18px 0 0;font-size:16px;color:var(--brun-2);line-height:1.4}
+.faits b{display:block;font-family:var(--titre);font-weight:400;font-size:46px;line-height:1;color:var(--brun)}
+
+/* reportage : la section sombre */
+.reportage{background:var(--brun);color:var(--creme);padding:110px 0}
+.reportage .contenu{display:grid;grid-template-columns:1fr 1.15fr;gap:70px;align-items:center}
+.reportage .surtitre{color:var(--dore-clair)}
+.reportage h2{margin-bottom:22px}
+.reportage p{font-size:19px;color:#e6d8c2;max-width:480px}
+.reportage .actions{margin-top:28px}
+.ecran{position:relative;margin:0}
+.ecran img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.ecran .lecture{position:absolute;left:24px;bottom:24px;display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;font-weight:600;font-size:17px;background:rgba(26,13,5,.78);padding:10px 20px 10px 10px;border-radius:60px}
+.ecran .lecture i{width:46px;height:46px;border-radius:50%;background:var(--rouge);display:grid;place-items:center}
+.ecran .lecture i::before{content:"";border-left:14px solid #fff;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.ecran .lecture:hover i{background:var(--rouge-fonce)}
+
+/* galerie : rail horizontal */
+.galerie{padding:110px 0 100px;background:var(--creme)}
+.galerie-tete{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:36px}
+.fleches{display:flex;gap:10px}
+.fleches button{width:52px;height:52px;border-radius:50%;border:2px solid var(--brun);background:transparent;color:var(--brun);font-size:22px;cursor:pointer;font-family:var(--texte);line-height:1}
+.fleches button:hover{background:var(--brun);color:var(--creme)}
+.rail{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(24px,calc((100vw - 1240px)/2)) 18px;scroll-padding-left:max(24px,calc((100vw - 1240px)/2));scrollbar-width:thin;scrollbar-color:var(--dore) transparent}
+.rail figure{margin:0;flex:0 0 auto;scroll-snap-align:start;width:min(520px,82vw)}
+.rail img{width:100%;height:380px;object-fit:cover;border-radius:4px}
+
+/* pratique : horaires et certificats */
+.pratique{padding:20px 0 110px;background:var(--creme)}
+.pratique .contenu{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:stretch}
+.panneau{background:var(--papier);border:1px solid var(--filet);border-radius:4px;padding:44px}
+.panneau h2{font-size:clamp(40px,4vw,58px);margin-bottom:8px}
+.ouvert{display:inline-block;font-weight:600;font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--rouge);margin-bottom:20px}
+.heures{width:100%;border-collapse:collapse;font-size:18px}
+.heures th,.heures td{padding:11px 0;border-bottom:1px solid var(--filet);text-align:left;font-weight:400}
+.heures th{font-weight:600}
+.heures td{text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:16px;color:var(--brun-2);margin:20px 0 0;padding-left:16px;border-left:3px solid var(--dore)}
+.cadeau{background:var(--dore);color:#231307;border:0;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.cadeau .surtitre{color:#231307}
+.cadeau .montant{font-family:var(--titre);font-size:clamp(84px,9vw,132px);line-height:.85;margin:22px 0 14px}
+.cadeau .montant small{font-size:.42em;display:block;letter-spacing:.06em;margin-bottom:6px}
+.cadeau p{font-size:19px;max-width:360px}
+.cadeau .joindre{font-size:16px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border-top:1px solid rgba(35,19,7,.35);padding-top:12px;margin:18px 0 0;max-width:none}
+.cadeau .joindre a{display:block;font-family:var(--titre);font-weight:400;font-size:30px;letter-spacing:.03em;text-transform:none;text-decoration:none;line-height:1.2}
+.cadeau .btn{align-self:flex-start;margin-top:14px;border-color:#231307;color:#231307}
+.cadeau .btn:hover{background:#231307;color:var(--creme)}
+
+/* contact */
+.contact{background:var(--creme-2);padding:110px 0}
+.contact .contenu{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.contact h2{margin-bottom:26px}
+.coord{list-style:none;margin:0 0 28px;padding:0;border-top:2px solid var(--brun)}
+.coord li{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #d3c2a0;font-size:18px}
+.coord span{font-weight:600;font-size:15px;letter-spacing:.12em;text-transform:uppercase;color:var(--brun-2);padding-top:3px}
+.coord a{text-decoration:none;border-bottom:1px solid currentColor}
+.coord a:hover{color:var(--rouge)}
+.coord .gros{font-family:var(--titre);font-size:34px;line-height:1.05;letter-spacing:.03em;border:0}
+.ciel{margin:0}
+.ciel img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+form{background:var(--papier);border-radius:4px;padding:40px;border:1px solid #d3c2a0}
+form h3{font-size:40px;margin-bottom:6px}
+form>p{color:var(--brun-2);font-size:17px;margin-bottom:22px}
+label{display:block;font-weight:600;font-size:16px;margin:0 0 6px}
+input,select,textarea{width:100%;font:inherit;font-size:17px;padding:13px 14px;border:1px solid #cdbb98;border-radius:4px;background:#fff;color:var(--brun);margin-bottom:16px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--dore);outline-offset:1px}
+textarea{min-height:120px;resize:vertical}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .btn{border:0;cursor:pointer;width:100%;justify-content:center}
+.merci{display:none;margin:16px 0 0;font-weight:600;color:var(--rouge-fonce);font-size:17px}
+
+footer{background:var(--brun);color:#dccdb0;padding:50px 0 46px;font-size:16px}
+footer .contenu{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:end}
+footer .marque{font-size:40px;display:block;margin-bottom:8px}
+footer a{color:#fff}
+footer p{margin:0}
+
+.barre{display:none}
+
+@media (max-width:960px){
+  body{font-size:17px}
+  .nav{padding:16px 20px}
+  .nav ul li:not(:last-child){display:none}
+  .heros{height:calc(100svh - 32px);min-height:640px}
+  .heros>img{height:66%;object-position:40% 100%}
+  .heros::after{background:linear-gradient(180deg,rgba(26,13,5,.55) 0%,rgba(26,13,5,0) 14%,rgba(26,13,5,0) 34%,rgba(26,13,5,.78) 54%,#1a0e07 66%)}
+  .heros-texte{left:20px;right:20px;bottom:150px}
+  .marque{font-size:26px}
+  .nav .tel{font-size:21px;padding:8px 12px 5px}
+  .heros h1{font-size:clamp(60px,17.5vw,104px)}
+  .heros h1 small{font-size:16px;margin-bottom:10px;letter-spacing:.08em}
+  .heros-texte p{font-size:18px;margin:14px 0 18px}
+  .heros .btn{padding:13px 20px;font-size:16px}
+  .reperes{grid-template-columns:1fr 1fr;bottom:56px}
+  .reperes div{padding:10px 20px 10px;font-size:16px;line-height:1.3}
+  .reperes b{font-size:22px}
+  .reperes div:nth-child(2){border-right:0}
+  .reperes div:last-child{display:none}
+  .slogan{padding:40px 0 36px}
+  .slogan .de{font-size:16px}
+  .menu,.histoire,.reportage,.galerie,.contact{padding:72px 0}
+  .menu-tete,.menu-grille,.histoire .contenu,.reportage .contenu,.pratique .contenu,.contact .contenu{grid-template-columns:1fr;gap:34px}
+  .menu-tete{margin-bottom:30px}
+  .carte li{grid-template-columns:38px 1fr;gap:4px 10px}
+  .carte h3 .puce{display:table;margin:8px 0 0;top:0;font-size:16px}
+  .boissons{grid-template-columns:1fr}
+  .boissons div{border-right:0;border-bottom:1px solid var(--filet)}
+  .boissons div:last-child{border-bottom:0}
+  .ferme{min-height:620px}
+  .ferme .contenu{grid-template-columns:1fr;gap:18px;padding-bottom:44px}
+  .faits b{font-size:38px}
+  .faits div{font-size:16px}
+  .galerie-tete{align-items:start;flex-direction:column}
+  .fleches{display:none}
+  .rail img{height:270px}
+  .pratique{padding:0 0 72px}
+  .panneau{padding:30px 22px}
+  form{padding:28px 20px}
+  .deux{grid-template-columns:1fr;gap:0}
+  .coord li{grid-template-columns:1fr;gap:2px}
+  .coord span,.surtitre,.ouvert{font-size:16px;letter-spacing:.12em}
+  footer{padding-bottom:110px}
+  .barre{display:grid;grid-template-columns:1.3fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--brun);box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+  .barre a{color:#fff;text-decoration:none;text-align:center;padding:17px 6px 15px;font-weight:600;font-size:16px;border-right:1px solid rgba(255,255,255,.16)}
+  .barre a:first-child{background:var(--rouge)}
+  .barre a:last-child{border-right:0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.menu-photos img{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="bandeau">Maquette préparée par Dimas Studio pour Patate Ben-Venue · aperçu non officiel <a href="https://dimasstudio.com/?utm_source=apercu&utm_campaign=patate-ben-venue">dimasstudio.com</a></div>
+
+<header class="heros" id="haut">
+  <img src="images/hero-frites.jpg" alt="Frites dorées de Patate Ben-Venue dans leur contenant" width="1400" height="1400" fetchpriority="high">
+  <nav class="nav" aria-label="Navigation principale">
+    <a class="marque" href="#haut">Patate <span>Ben-Venue</span></a>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#histoire">Notre histoire</a></li>
+      <li><a href="#reportage">Reportage</a></li>
+      <li><a href="#horaires">Horaires</a></li>
+      <li><a href="#contact">Nous joindre</a></li>
+      <li><a class="tel" href="tel:+18194258592">819 425-8592</a></li>
+    </ul>
+  </nav>
+  <div class="heros-texte">
+    <h1><small>Patate Ben-Venue · Mont-Tremblant</small>Une tradition<br>de plus de<br><em>50 ans</em></h1>
+    <p>Poutine, frites, hamburgers, hot-dogs et pogos, servis au bord de la route 117.</p>
+    <div class="actions">
+      <a class="btn btn-rouge" href="#menu">Voir le menu</a>
+      <a class="btn btn-clair" href="tel:+18194258592">Appeler le resto</a>
+    </div>
+  </div>
+  <div class="reperes">
+    <div><b>Ouvert à l’année</b>Tous les jours, de 8 h à 20 h</div>
+    <div><b>1365, route 117</b>Mont-Tremblant, Québec</div>
+    <div><b>Poutine sans gluten</b>La recette originale de la maison</div>
+  </div>
+</header>
+
+<section class="slogan" aria-label="Notre slogan">
+  <div class="contenu">
+    <p class="cite">« La meilleure poutine du Mont-Tremblant »</p>
+    <p class="de">Le slogan de la maison</p>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="contenu">
+    <div class="menu-tete">
+      <div>
+        <p class="surtitre">Notre menu</p>
+        <h2 class="h2">Le casse-croûte comme on l’aime</h2>
+      </div>
+      <p>Les classiques du casse-croûte. La poutine originale et le cheeseburger ont fait la renommée de Ben-Venue.</p>
+    </div>
+    <div class="menu-grille">
+      <div>
+        <ul class="carte">
+          <li><span class="no">01</span><h3>Poutines <span class="puce">SANS GLUTEN</span></h3><p>La fameuse poutine originale de Ben-Venue.</p></li>
+          <li><span class="no">02</span><h3>Frites, frites sauce</h3><p>Des pommes de terre de la même ferme depuis plus de 25 ans.</p></li>
+          <li><span class="no">03</span><h3>Hamburgers</h3><p>Dont notre fameux cheeseburger.</p></li>
+          <li><span class="no">04</span><h3>Pogos, hot-dogs</h3><p>Les incontournables du comptoir.</p></li>
+          <li><span class="no">05</span><h3>Rondelles d’oignon</h3><p>À partager, ou pas.</p></li>
+        </ul>
+        <div class="boissons">
+          <div><b>Bien frais</b>Liqueurs, lait, jus</div>
+          <div><b>Pour la route</b>Gatorade, Perrier, eau</div>
+          <div><b>Bien chaud</b>Café, thé, chocolat chaud</div>
+        </div>
+      </div>
+      <div class="menu-photos">
+        <figure><img src="images/friteuse.jpg" alt="Frites fraîchement sorties de la friteuse" width="1400" height="1200" loading="lazy"><figcaption>Les frites, à la sortie de la friteuse.</figcaption></figure>
+        <figure><img src="images/pains.jpg" alt="Pains à hamburger garnis sur le comptoir de la cuisine" width="1400" height="1187" loading="lazy"><figcaption>Les pains garnis, en cuisine.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="ferme" aria-label="Nos pommes de terre">
+  <img src="images/pommes-de-terre.jpg" alt="Deux personnes tenant des pommes de terre devant des poches empilées" width="1400" height="933" loading="lazy">
+  <div class="contenu">
+    <div class="chiffre">25<small>ans et plus</small></div>
+    <div>
+      <h2>La même ferme, de père en fils</h2>
+      <p>Nos pommes de terre viennent de la même ferme d’agriculteurs, de père en fils, depuis plus de 25 ans. C’est le point de départ de chaque casseau de frites.</p>
+    </div>
+  </div>
+</section>
+
+<section class="histoire" id="histoire">
+  <div class="contenu">
+    <div class="histoire-photos">
+      <figure class="grande"><img src="images/equipe.jpg" alt="Trois membres de l’équipe dans la cuisine de Patate Ben-Venue" width="1400" height="933" loading="lazy"></figure>
+      <figure class="petite"><img src="images/facade.jpg" alt="Le pignon rouge de Patate Ben-Venue et ses parasols" width="1400" height="1200" loading="lazy"></figure>
+      <figure class="petite"><img src="images/poche.jpg" alt="Un employé avec une poche de pommes de terre" width="1400" height="1401" loading="lazy"></figure>
+    </div>
+    <div>
+      <p class="surtitre">À propos de nous</p>
+      <h2 class="h2">Le pignon rouge de la&nbsp;117</h2>
+      <p><strong>Guy Bazinet et Guylaine Emond</strong>, les propriétaires de Patate Ben-Venue, continuent la tradition de la fameuse poutine originale sans gluten et du fameux cheeseburger qui ont fait la renommée de Ben-Venue.</p>
+      <p>Une tradition de plus de 50 ans, ouverte à l’année.</p>
+      <div class="faits">
+        <div><b>50 ans +</b>de tradition</div>
+        <div><b>25 ans +</b>avec la même ferme</div>
+        <div><b>12 mois</b>ouvert à l’année</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reportage" id="reportage">
+  <div class="contenu">
+    <div>
+      <p class="surtitre">Vu à la télé</p>
+      <h2 class="h2">Ben-Venue à « Sur le pouce »</h2>
+      <p>L’émission <em>Sur le pouce</em>, au canal Évasion, s’est arrêtée chez nous. Le reportage télé se regarde en ligne.</p>
+      <div class="actions">
+        <a class="btn btn-rouge" href="https://patatebenvenue.com/video.html" target="_blank" rel="noopener">Voir le reportage</a>
+      </div>
+    </div>
+    <figure class="ecran">
+      <img src="images/tournage.jpg" alt="Équipe de tournage dans la salle à manger de Patate Ben-Venue" width="1400" height="1050" loading="lazy">
+      <a class="lecture" href="https://patatebenvenue.com/video.html" target="_blank" rel="noopener"><i></i>Regarder la vidéo</a>
+    </figure>
+  </div>
+</section>
+
+<section class="galerie" id="photos">
+  <div class="contenu galerie-tete">
+    <div>
+      <p class="surtitre">Notre petite collection de photographies</p>
+      <h2 class="h2">Un tour chez Ben-Venue</h2>
+    </div>
+    <div class="fleches">
+      <button type="button" aria-label="Photos précédentes" data-sens="-1">‹</button>
+      <button type="button" aria-label="Photos suivantes" data-sens="1">›</button>
+    </div>
+  </div>
+  <div class="rail" id="rail">
+    <figure><img src="images/salle.jpg" alt="La salle à manger aux tables vertes, avec vue sur les montagnes" width="1400" height="1200" loading="lazy"><figcaption>La salle à manger et ses grandes fenêtres.</figcaption></figure>
+    <figure><img src="images/vue-du-ciel.jpg" alt="Le restaurant et son stationnement vus du ciel en automne" width="1400" height="1050" loading="lazy"><figcaption>Le resto vu du ciel, à l’automne.</figcaption></figure>
+    <figure><img src="images/comptoir.jpg" alt="Cinq personnes souriantes devant le comptoir" width="1400" height="1050" loading="lazy"><figcaption>Bonne humeur au comptoir.</figcaption></figure>
+    <figure><img src="images/facade.jpg" alt="Le pignon rouge Patate Ben-Venue" width="1400" height="1200" loading="lazy"><figcaption>Le pignon rouge, repère de la route 117.</figcaption></figure>
+    <figure><img src="images/friteuse.jpg" alt="La friteuse de la cuisine" width="1400" height="1200" loading="lazy"><figcaption>En cuisine.</figcaption></figure>
+  </div>
+</section>
+
+<section class="pratique" id="horaires">
+  <div class="contenu">
+    <div class="panneau">
+      <p class="surtitre">Les heures d’ouverture du resto</p>
+      <h2>Nos horaires</h2>
+      <span class="ouvert">Ouvert à l’année</span>
+      <table class="heures">
+        <tr><th scope="row">Lundi</th><td>8 h à 20 h</td></tr>
+        <tr><th scope="row">Mardi</th><td>8 h à 20 h</td></tr>
+        <tr><th scope="row">Mercredi</th><td>8 h à 20 h</td></tr>
+        <tr><th scope="row">Jeudi</th><td>8 h à 20 h</td></tr>
+        <tr><th scope="row">Vendredi</th><td>8 h à 20 h</td></tr>
+        <tr><th scope="row">Samedi</th><td>8 h à 20 h</td></tr>
+        <tr><th scope="row">Dimanche</th><td>8 h à 20 h</td></tr>
+      </table>
+      <p class="note">Nos horaires d’été ne sont pas les mêmes que nos horaires d’hiver. Les dates et les informations sont à suivre sur notre site web.</p>
+    </div>
+    <div class="panneau cadeau">
+      <div>
+        <p class="surtitre">Certificats cadeaux</p>
+        <div class="montant"><small>De</small>10 $ à 50 $</div>
+        <p>Informez-vous sur nos certificats cadeaux, d’une valeur de 10 $ à 50 $.</p>
+        <p class="joindre">Par téléphone<a href="tel:+18194258592">819 425-8592</a></p>
+        <p class="joindre">Par courriel<a href="mailto:info@patatebenvenue.com">info@patatebenvenue.com</a></p>
+      </div>
+      <a class="btn" href="#contact">S’informer</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contenu">
+    <div>
+      <p class="surtitre">Nous joindre</p>
+      <h2 class="h2">On vous attend sur la&nbsp;117</h2>
+      <ul class="coord">
+        <li><span>Adresse</span><div>1365, route 117, Mont-Tremblant (Québec)</div></li>
+        <li><span>Téléphones</span><div><a class="gros" href="tel:+18194258592">819 425-8592</a><br><a class="gros" href="tel:+18194211151">819 421-1151</a></div></li>
+        <li><span>Courriel</span><div><a href="mailto:info@patatebenvenue.com">info@patatebenvenue.com</a></div></li>
+      </ul>
+      <div class="actions" style="margin-bottom:30px">
+        <a class="btn btn-rouge" href="tel:+18194258592">Appeler</a>
+        <a class="btn btn-brun" href="https://www.google.com/maps/dir/?api=1&destination=Patate+Ben-Venue%2C+1365+Route+117%2C+Mont-Tremblant" target="_blank" rel="noopener">Itinéraire</a>
+      </div>
+      <figure class="ciel"><img src="images/vue-du-ciel.jpg" alt="Patate Ben-Venue et son stationnement vus du ciel" width="1400" height="1050" loading="lazy"><figcaption>Grand stationnement et tables à l’extérieur.</figcaption></figure>
+    </div>
+    <form onsubmit="event.preventDefault();document.getElementById('merci').style.display='block';this.reset();">
+      <h3>Courriel et commentaires</h3>
+      <p>Une question, un commentaire, un certificat cadeau ? Écrivez-nous.</p>
+      <div class="deux">
+        <div><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="name" required></div>
+        <div><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel"></div>
+      </div>
+      <label for="courriel">Courriel</label><input id="courriel" name="courriel" type="email" autocomplete="email" required>
+      <label for="sujet">Sujet</label>
+      <select id="sujet" name="sujet">
+        <option>Certificat cadeau</option>
+        <option>Question</option>
+        <option>Commentaire</option>
+      </select>
+      <label for="message">Message</label><textarea id="message" name="message" required></textarea>
+      <button class="btn btn-rouge" type="submit">Envoyer</button>
+      <p class="merci" id="merci" role="status">Merci, maquette de démonstration.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="contenu">
+    <div>
+      <a class="marque" href="#haut">Patate <span>Ben-Venue</span></a>
+      <p>Poutines, frites, hamburgers, hot-dogs et pogos à Mont-Tremblant.</p>
+    </div>
+    <p>1365, route 117, Mont-Tremblant · <a href="tel:+18194258592">819 425-8592</a> · <a href="mailto:info@patatebenvenue.com">info@patatebenvenue.com</a></p>
+  </div>
+</footer>
+
+<div class="barre" role="navigation" aria-label="Actions rapides">
+  <a href="tel:+18194258592">Appeler</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=Patate+Ben-Venue%2C+1365+Route+117%2C+Mont-Tremblant" target="_blank" rel="noopener">Itinéraire</a>
+  <a href="#menu">Menu</a>
+</div>
+
+<script>
+(function(){
+  var rail=document.getElementById('rail');
+  document.querySelectorAll('.fleches button').forEach(function(b){
+    b.addEventListener('click',function(){rail.scrollBy({left:Number(b.dataset.sens)*540,behavior:'smooth'});});
+  });
+})();
+</script>
+</body>
+</html>
