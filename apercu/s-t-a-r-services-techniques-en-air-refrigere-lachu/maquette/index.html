@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>S.T.A.R. Services | Climatisation, réfrigération, ventilation et chauffage à Lachute</title>
+<meta name="description" content="S.T.A.R. Services, entreprise familiale de Lachute : entretien préventif, réparation et installation de systèmes de climatisation, réfrigération, ventilation et chauffage. Commercial, industriel et résidentiel. Urgence 24 h, 7 jours sur 7.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Rethink+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"HVACBusiness",
+ "name":"S.T.A.R. Services Techniques en Air Réfrigéré inc.",
+ "alternateName":"S.T.A.R. Services",
+ "url":"https://www.starserviceinc.ca/",
+ "description":"Entreprise familiale spécialisée dans l’entretien préventif, la réparation et l’installation de systèmes de climatisation, réfrigération, ventilation et chauffage.",
+ "telephone":"+1-450-566-5777",
+ "email":"info@starserviceinc.ca",
+ "address":{"@type":"PostalAddress","streetAddress":"41, rue de la Dame Neuve","addressLocality":"Lachute","addressRegion":"QC","postalCode":"J8H 1A2","addressCountry":"CA"},
+ "geo":{"@type":"GeoCoordinates","latitude":45.6345849,"longitude":-74.3531085},
+ "areaServed":"Lachute et les Laurentides",
+ "contactPoint":[
+  {"@type":"ContactPoint","telephone":"+1-450-566-5777","contactType":"customer service","availableLanguage":"fr"},
+  {"@type":"ContactPoint","telephone":"+1-866-372-5777","contactType":"customer service","contactOption":"TollFree","availableLanguage":"fr"}
+ ]
+}
+</script>
+<style>
+:root{
+  --bg:#ffffff; --bg-alt:#f5f5f7; --ink:#1d1d1f; --ink-2:#55555c; --ink-3:#86868b; --line:#d9d9e0;
+  --bleu:#2d3092; --bleu-fonce:#1c1e63; --bleu-pale:#eef0fb; --ciel:#1c6fc0;
+  --radius:22px; --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:"Golos Text",-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--ink);background:var(--bg);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Rethink Sans",-apple-system,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;line-height:1.06;font-weight:700}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+/* bandeau Dimas */
+.dimas{height:32px;background:#0b0b0f;color:#fff;font-size:12px;line-height:32px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 12px}
+.dimas a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.8);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.nav .logo img{height:48px;width:auto}
+.nav ul{display:flex;gap:30px;list-style:none;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;color:var(--ink)}
+.nav ul a:hover{color:var(--bleu)}
+
+.btn{display:inline-flex;align-items:center;gap:9px;border-radius:980px;padding:14px 26px;font-family:"Rethink Sans",sans-serif;font-weight:700;font-size:17px;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,background .2s ease;line-height:1.2}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--bleu);color:#fff;box-shadow:0 8px 22px rgba(45,48,146,.25)}
+.btn-primary:hover{background:var(--bleu-fonce)}
+.btn-ghost{background:var(--bg-alt);color:var(--ink)}
+.btn-blanc{background:#fff;color:var(--bleu)}
+.btn-contour{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.btn-petit{padding:10px 20px;font-size:15px}
+.btn svg{width:18px;height:18px;flex:none}
+
+.eyebrow{font-family:"Rethink Sans",sans-serif;font-weight:700;font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--bleu)}
+
+/* heros */
+.hero{padding:52px 0 44px;text-align:center}
+.hero h1{font-size:clamp(36px,4.6vw,64px);font-weight:800;letter-spacing:-.035em;line-height:1.04;max-width:1080px;margin:16px auto 0;text-wrap:balance}
+.hero h1 span{color:var(--bleu)}
+.hero p.sous{font-size:clamp(18px,1.6vw,21px);color:var(--ink-2);max-width:720px;margin:20px auto 0;line-height:1.5;text-wrap:balance}
+.hero .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.hero .urgence{display:inline-flex;align-items:center;gap:10px;margin-top:22px;font-size:16px;color:var(--ink-2);font-weight:500}
+.pastille{width:10px;height:10px;border-radius:50%;background:#1fa35b;box-shadow:0 0 0 0 rgba(31,163,91,.5);animation:pouls 2.2s infinite}
+@keyframes pouls{0%{box-shadow:0 0 0 0 rgba(31,163,91,.5)}70%{box-shadow:0 0 0 10px rgba(31,163,91,0)}100%{box-shadow:0 0 0 0 rgba(31,163,91,0)}}
+@media (prefers-reduced-motion:reduce){.pastille{animation:none}html{scroll-behavior:auto}}
+
+/* diptyque bord a bord */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#fff}
+.duo figure{position:relative;overflow:hidden;height:clamp(240px,27.8vw,400px)}
+.duo img{width:100%;height:100%;object-fit:cover}
+.duo .camion img{object-position:0% 50%}
+.duo figcaption{position:absolute;left:20px;bottom:18px;background:rgba(255,255,255,.92);color:var(--ink);font-size:14px;font-weight:500;padding:7px 14px;border-radius:980px}
+
+/* sections */
+section{padding:96px 0}
+.alt{background:var(--bg-alt)}
+.tete{max-width:760px;margin-bottom:44px}
+.tete h2{font-size:clamp(30px,3.6vw,46px);margin-top:12px}
+.tete p{color:var(--ink-2);margin-top:16px;font-size:18px}
+
+/* faits */
+.faits{padding:56px 0 0}
+.faits .grille{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.fait{background:var(--bg-alt);border-radius:var(--radius);padding:26px 26px 24px}
+.fait b{display:block;font-family:"Rethink Sans",sans-serif;font-size:52px;font-weight:800;letter-spacing:-.04em;line-height:1;color:var(--bleu)}
+.fait span{display:block;margin-top:10px;color:var(--ink-2);font-size:16px;line-height:1.4}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.tuile{position:relative;border-radius:var(--radius);overflow:hidden;background:#fff;min-height:330px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.tuile.s4{grid-column:span 4}.tuile.s2{grid-column:span 2}.tuile.s3{grid-column:span 3}
+.tuile.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.tuile.photo:hover img{transform:scale(1.03)}
+.tuile.photo::after{content:"";position:absolute;inset:auto 0 0 0;height:62%;background:linear-gradient(to top,rgba(12,13,45,.86),rgba(12,13,45,0))}
+.tuile .txt{position:absolute;left:0;right:0;bottom:0;padding:26px 28px;z-index:2;color:#fff}
+.tuile .txt h3{font-size:28px}
+.tuile .txt p{font-size:16px;margin-top:6px;opacity:.92;max-width:520px;line-height:1.45}
+.tuile.plein{background:var(--bleu-pale);display:flex;flex-direction:column;justify-content:space-between;padding:28px}
+.tuile.plein h3{font-size:28px;color:var(--bleu)}
+.tuile.plein p{font-size:16px;color:var(--ink-2);margin-top:8px;line-height:1.45}
+.tuile.plein svg{width:56px;height:56px;color:var(--bleu)}
+.verbes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.verbe{background:#fff;border-radius:var(--radius);padding:26px 28px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
+.verbe .no{font-family:"Rethink Sans",sans-serif;font-weight:700;color:var(--ink-3);font-size:14px;letter-spacing:.08em}
+.verbe h3{font-size:22px;margin-top:8px}
+.verbe p{color:var(--ink-2);font-size:16px;margin-top:6px;line-height:1.5}
+
+/* entretien */
+.deux{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.deux .image{border-radius:var(--radius);overflow:hidden}
+.deux .image img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:62% 50%}
+.liste{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.liste li{display:flex;gap:14px;align-items:flex-start;padding:16px 0;border-bottom:1px solid var(--line);font-size:17px}
+.liste svg{width:24px;height:24px;flex:none;color:var(--bleu);margin-top:2px}
+
+/* urgence : le seul aplat d'accent */
+.urgence-s{background:var(--bleu);color:#fff;padding:0}
+.urgence-s .wrap{display:grid;grid-template-columns:auto 1fr;gap:64px;align-items:center;padding-top:88px;padding-bottom:88px}
+.gros{font-family:"Rethink Sans",sans-serif;font-weight:800;font-size:clamp(96px,13vw,180px);letter-spacing:-.05em;line-height:.86}
+.gros small{display:block;font-size:.2em;letter-spacing:0;font-weight:700;margin-top:16px;opacity:.85}
+.urgence-s h2{font-size:clamp(28px,3.2vw,42px)}
+.urgence-s p{font-size:18px;opacity:.92;margin-top:16px;max-width:560px}
+.urgence-s .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* secteurs */
+.secteurs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.secteur{background:var(--bg-alt);border-radius:var(--radius);padding:30px 28px 32px}
+.secteur svg{width:40px;height:40px;color:var(--bleu)}
+.secteur h3{font-size:24px;margin-top:18px}
+.secteur p{color:var(--ink-2);font-size:16px;margin-top:8px;line-height:1.5}
+.secteur .note{display:inline-block;margin-top:14px;font-size:14px;font-weight:600;color:var(--bleu);background:var(--bleu-pale);padding:5px 12px;border-radius:980px}
+
+/* a propos */
+.apropos .image img{aspect-ratio:5/4;object-position:30% 50%}
+.apropos p{color:var(--ink-2);margin-top:16px}
+.apropos .metiers{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.apropos .metiers span{font-size:15px;font-weight:500;border:1px solid var(--line);border-radius:980px;padding:7px 15px;background:#fff}
+
+/* contact */
+.contact-carte{background:#fff;border-radius:28px;display:grid;grid-template-columns:1fr 1.05fr;overflow:hidden;box-shadow:0 20px 60px rgba(20,22,70,.08)}
+.infos{padding:44px 44px 40px}
+.infos h2{font-size:clamp(28px,3vw,40px)}
+.infos dl{margin-top:26px}
+.infos dt{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);margin-top:20px}
+.infos dd{font-size:18px;margin-top:4px}
+.infos dd a{text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line)}
+.infos dd a.tel{font-family:"Rethink Sans",sans-serif;font-weight:700;font-size:26px;color:var(--bleu);border:0;letter-spacing:-.02em}
+.formulaire{background:var(--bleu-pale);padding:44px}
+.formulaire h3{font-size:26px}
+.formulaire p{color:var(--ink-2);font-size:16px;margin-top:6px}
+.champ{margin-top:16px}
+.champ label{display:block;font-size:15px;font-weight:600;margin-bottom:6px}
+.champ input,.champ select,.champ textarea{width:100%;font:inherit;font-size:16px;padding:13px 15px;border:1px solid #cfd2ea;border-radius:12px;background:#fff;color:var(--ink)}
+.champ input:focus,.champ select:focus,.champ textarea:focus{outline:2px solid var(--bleu);outline-offset:1px;border-color:var(--bleu)}
+.rang{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.formulaire .btn{margin-top:22px;width:100%;justify-content:center}
+.merci{display:none;margin-top:16px;background:#fff;border-radius:12px;padding:14px 16px;font-weight:600;color:var(--bleu)}
+.carte{margin-top:16px;border-radius:var(--radius);overflow:hidden;height:340px;background:#e9e9ee}
+.carte iframe{width:100%;height:100%;border:0;display:block}
+
+footer{padding:48px 0 56px;font-size:15px;color:var(--ink-2)}
+footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-start}
+footer img{height:64px;width:auto}
+footer strong{color:var(--ink)}
+footer a{color:var(--ink-2)}
+footer .bas{width:100%;border-top:1px solid var(--line);padding-top:18px;margin-top:8px;font-size:14px;color:var(--ink-3)}
+
+.mbar{display:none}
+
+@media (max-width:900px){
+  .dimas{height:auto;min-height:32px;white-space:normal;line-height:1.35;padding:6px 12px}
+  .nav ul{display:none}
+  .nav .wrap{height:60px}
+  .nav .logo img{height:42px}
+  section{padding:64px 0}
+  .hero{padding:44px 0 36px}
+  .hero .actions .btn{width:100%;justify-content:center}
+  .duo{grid-template-columns:1fr}
+  .duo figure{height:210px}
+  .faits{padding-top:36px}
+  .faits .grille{grid-template-columns:1fr 1fr;gap:12px}
+  .fait{padding:20px}
+  .fait b{font-size:40px}
+  .bento{grid-template-columns:1fr;gap:12px}
+  .tuile.s4,.tuile.s3,.tuile.s2{grid-column:auto}
+  .tuile{min-height:270px}
+  .tuile.plein{min-height:0;gap:22px}
+  .verbes{grid-template-columns:1fr;gap:12px}
+  .deux{grid-template-columns:1fr;gap:28px}
+  .urgence-s .wrap{grid-template-columns:1fr;gap:28px;padding-top:60px;padding-bottom:60px}
+  .urgence-s .actions .btn{width:100%;justify-content:center}
+  .secteurs{grid-template-columns:1fr;gap:12px}
+  .contact-carte{grid-template-columns:1fr;border-radius:22px}
+  .infos,.formulaire{padding:28px 22px}
+  .rang{grid-template-columns:1fr}
+  .carte{height:260px}
+  footer{padding-bottom:110px}
+  .mbar{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:8px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-top:1px solid rgba(0,0,0,.08)}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;border-radius:14px;font-family:"Rethink Sans",sans-serif;font-weight:700;font-size:16px;text-decoration:none;background:var(--bg-alt);color:var(--ink)}
+  .mbar a.appel{background:var(--bleu);color:#fff}
+  .mbar svg{width:18px;height:18px}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas">Maquette préparée par Dimas Studio pour S.T.A.R. Services · aperçu non officiel · <a href="https://dimasstudio.com/?utm_source=apercu&utm_campaign=s-t-a-r-services-techniques-en-air-refrigere-lachu">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#haut" aria-label="S.T.A.R. Services, accueil"><img src="images/logo.png" alt="S.T.A.R. Services Techniques en Air Réfrigéré inc." width="289" height="160"></a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#entretien">Entretien</a></li>
+      <li><a href="#urgence">Urgence 24 h</a></li>
+      <li><a href="#apropos">À propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary btn-petit" href="tel:+14505665777"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>450 566-5777</a>
+  </div>
+</header>
+
+<main id="haut">
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Entreprise familiale · Lachute, Laurentides</p>
+    <h1>Climatisation, réfrigération, ventilation et chauffage, <span>bien entretenus.</span></h1>
+    <p class="sous">Entretien préventif, réparation et installation pour les commerces, les industries et les résidences de la région.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="tel:+14505665777"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Appeler le 450 566-5777</a>
+      <a class="btn btn-ghost" href="#contact">Demander une soumission</a>
+    </div>
+    <p class="urgence"><span class="pastille" aria-hidden="true"></span>Service d’urgence 24 heures, 7 jours sur 7</p>
+  </div>
+</section>
+
+<div class="duo">
+  <figure class="camion"><img src="images/camion.jpg" alt="Camion lettré S.T.A.R. Services Techniques en Air Réfrigéré, avec les numéros 450 566-5777 et 1 866 372-5777" width="1000" height="400"><figcaption>Notre flotte de camions bien équipés</figcaption></figure>
+  <figure><img src="images/toit.jpg" alt="Unités de toit, ventilateur d’extraction et conduites sur le toit d’un bâtiment commercial" width="1000" height="400"><figcaption>Sur les toits des commerces et des industries</figcaption></figure>
+</div>
+
+<section class="faits">
+  <div class="wrap">
+    <div class="grille">
+      <div class="fait"><b>4</b><span>spécialités : chauffage, climatisation, réfrigération, ventilation</span></div>
+      <div class="fait"><b>3</b><span>techniciens professionnels spécialisés</span></div>
+      <div class="fait"><b>24 h</b><span>pour répondre en dehors des heures de travail</span></div>
+      <div class="fait"><b>7 / 7</b><span>jours de service d’urgence par semaine</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="tete">
+      <p class="eyebrow">Nos services</p>
+      <h2>Quatre spécialités, une seule équipe à appeler.</h2>
+      <p>S.T.A.R. Services se spécialise dans l’entretien préventif, la réparation et l’installation de vos systèmes.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="bento">
+      <article class="tuile photo s4">
+        <img src="images/unite-toit.jpg" alt="Grande unité de climatisation installée sur un toit" width="1000" height="400" loading="lazy">
+        <div class="txt"><h3>Climatisation</h3><p>Entretien, réparation et installation de vos systèmes, jusqu’aux unités de toit.</p></div>
+      </article>
+      <article class="tuile plein s2">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5c2 7 10 10 10 20a10 10 0 0 1-20 0c0-4 2-6 4-9 1 3 2 4 4 5 0-6 0-11 2-16z"/><path d="M24 43a5 5 0 0 0 5-5c0-3-3-4-5-8-2 4-5 5-5 8a5 5 0 0 0 5 5z"/></svg>
+        <div><h3>Chauffage</h3><p>Des équipements entretenus pour fonctionner dans des conditions optimales, saison après saison.</p></div>
+      </article>
+      <article class="tuile photo s3">
+        <img src="images/compresseurs.jpg" alt="Rangée de compresseurs de réfrigération dans une salle mécanique" width="1000" height="400" loading="lazy">
+        <div class="txt"><h3>Réfrigération</h3><p>Systèmes de réfrigération commerciaux et industriels.</p></div>
+      </article>
+      <article class="tuile photo s3">
+        <img src="images/ventilation.jpg" alt="Technicien de S.T.A.R. Services qui travaille sur un ventilateur de toit" width="1000" height="400" loading="lazy" style="object-position:28% 50%">
+        <div class="txt"><h3>Ventilation</h3><p>Ventilateurs et systèmes de ventilation vérifiés par un technicien spécialisé.</p></div>
+      </article>
+    </div>
+    <div class="verbes">
+      <div class="verbe"><span class="no">01</span><h3>Entretien préventif</h3><p>Un service adapté aux installations en place.</p></div>
+      <div class="verbe"><span class="no">02</span><h3>Réparation</h3><p>Une équipe à l’écoute, avec des camions bien équipés.</p></div>
+      <div class="verbe"><span class="no">03</span><h3>Installation</h3><p>Climatisation, réfrigération, ventilation et chauffage.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="entretien" class="alt">
+  <div class="wrap deux">
+    <div class="image"><img src="images/lavage.jpg" alt="Technicien qui nettoie au jet le serpentin d’une unité de toit" width="1000" height="400" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">Service d’entretien</p>
+      <h2 style="font-size:clamp(30px,3.6vw,46px);margin-top:12px">Des contrats d’entretien qui s’ajustent à vos besoins.</h2>
+      <p style="color:var(--ink-2);margin-top:16px;font-size:18px">Nous offrons un service d’entretien adapté aux installations en place, afin que vos équipements fonctionnent toujours dans des conditions optimales. Ce service comprend :</p>
+      <ul class="liste">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Le changement de filtres</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>L’ajustement de la tension des courroies</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>La vérification des composantes électriques</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>La séquence de contrôle des diverses fonctions de votre équipement</li>
+      </ul>
+      <a class="btn btn-primary" href="#contact" style="margin-top:28px">Parler d’un contrat d’entretien</a>
+    </div>
+  </div>
+</section>
+
+<section id="urgence" class="urgence-s">
+  <div class="wrap">
+    <div class="gros" aria-hidden="true">24 h<small>7 jours sur 7</small></div>
+    <div>
+      <h2>Une panne en dehors des heures de travail ? On répond.</h2>
+      <p>Un service 24 heures vous est offert pour répondre efficacement en dehors des heures de travail, et ce, 7 jours sur 7.</p>
+      <div class="actions">
+        <a class="btn btn-blanc" href="tel:+14505665777">Appeler le 450 566-5777</a>
+        <a class="btn btn-contour" href="tel:+18663725777">Sans frais 1 866 372-5777</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="secteurs">
+  <div class="wrap">
+    <div class="tete">
+      <p class="eyebrow">Pour qui</p>
+      <h2>Commerces et industries d’abord, résidences aussi.</h2>
+    </div>
+    <div class="secteurs">
+      <div class="secteur">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 20 10 8h28l4 12"/><path d="M6 20a6 6 0 0 0 12 0 6 6 0 0 0 12 0 6 6 0 0 0 12 0"/><path d="M9 25v15h30V25"/><path d="M20 40V30h8v10"/></svg>
+        <h3>Commercial</h3>
+        <p>Les secteurs commerciaux sont un volet important de notre entreprise.</p>
+        <span class="note">Volet important</span>
+      </div>
+      <div class="secteur">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 41V21l12 7v-7l12 7V9h8l2 32z"/><path d="M5 41h38"/><path d="M13 34h4M23 34h4"/></svg>
+        <h3>Industriel</h3>
+        <p>Entretien, réparation et installation des systèmes de vos bâtiments industriels.</p>
+        <span class="note">Volet important</span>
+      </div>
+      <div class="secteur">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 23 24 8l18 15"/><path d="M11 20v20h26V20"/><path d="M20 40V29h8v11"/></svg>
+        <h3>Résidentiel</h3>
+        <p>Un service résidentiel est aussi offert dans la région de Lachute.</p>
+        <span class="note">Dans la région</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="apropos" class="alt apropos">
+  <div class="wrap deux">
+    <div>
+      <p class="eyebrow">À propos de nous</p>
+      <h2 style="font-size:clamp(30px,3.6vw,46px);margin-top:12px">Une entreprise familiale, à l’écoute de sa clientèle.</h2>
+      <p style="font-size:18px">S.T.A.R. Services inc. (Services Techniques en Air Réfrigéré) est une entreprise familiale qui se spécialise dans l’entretien préventif, la réparation et l’installation de systèmes de climatisation, de réfrigération, de ventilation et de chauffage.</p>
+      <p>Située à Lachute, dans les Laurentides, la compagnie œuvre dans les secteurs commerciaux et industriels. Notre flotte de camions bien équipés est conduite par une équipe de 3 techniciens professionnels spécialisés. S.T.A.R. Services mise sur un service de qualité.</p>
+      <div class="metiers"><span>Chauffage</span><span>Climatisation</span><span>Réfrigération</span><span>Ventilation</span><span>RBQ : 8286-9843-56</span></div>
+    </div>
+    <div class="image"><img src="images/salle-mecanique.jpg" alt="Salle mécanique avec compresseurs et tuyauterie isolée" width="1000" height="400" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-carte">
+      <div class="infos">
+        <p class="eyebrow">Contactez-nous</p>
+        <h2 style="margin-top:12px">Un appel, et on s’en occupe.</h2>
+        <dl>
+          <dt>Téléphone</dt>
+          <dd><a class="tel" href="tel:+14505665777">450 566-5777</a></dd>
+          <dt>Sans frais</dt>
+          <dd><a class="tel" href="tel:+18663725777">1 866 372-5777</a></dd>
+          <dt>Adresse</dt>
+          <dd>41, rue de la Dame Neuve<br>Lachute (Québec) J8H 1A2<br><a href="https://www.google.com/maps/dir/?api=1&destination=41+Rue+de+la+Dame+Neuve%2C+Lachute%2C+QC+J8H+1A2" style="font-size:16px;color:var(--bleu);font-weight:600">Voir l’itinéraire</a></dd>
+          <dt>Courriel</dt>
+          <dd><a href="mailto:info@starserviceinc.ca">info@starserviceinc.ca</a></dd>
+          <dd style="margin-top:8px;font-size:16px;color:var(--ink-2)">Louis-Philip Tremblay : <a href="mailto:louis-philip@starserviceinc.ca">louis-philip@starserviceinc.ca</a></dd>
+        </dl>
+      </div>
+      <form class="formulaire" onsubmit="event.preventDefault();document.getElementById('merci').style.display='block';">
+        <h3>Demande de soumission</h3>
+        <p>Écrivez-nous le soir ou la fin de semaine, on vous revient.</p>
+        <div class="rang">
+          <div class="champ"><label for="nom">Nom</label><input id="nom" name="nom" type="text" autocomplete="name" required></div>
+          <div class="champ"><label for="tel">Téléphone</label><input id="tel" name="tel" type="tel" autocomplete="tel" required></div>
+        </div>
+        <div class="rang">
+          <div class="champ"><label for="besoin">Besoin</label><select id="besoin" name="besoin"><option>Entretien préventif</option><option>Réparation</option><option>Installation</option><option>Contrat d’entretien</option></select></div>
+          <div class="champ"><label for="secteur">Secteur</label><select id="secteur" name="secteur"><option>Commercial</option><option>Industriel</option><option>Résidentiel</option></select></div>
+        </div>
+        <div class="champ"><label for="message">Votre équipement et votre besoin</label><textarea id="message" name="message" rows="4"></textarea></div>
+        <button class="btn btn-primary" type="submit">Envoyer la demande</button>
+        <p class="merci" id="merci" role="status">Merci, maquette de démonstration.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><img src="images/logo.png" alt="S.T.A.R. Services" width="289" height="160" loading="lazy"></div>
+    <div><strong>S.T.A.R. Services Techniques en Air Réfrigéré inc.</strong><br>41, rue de la Dame Neuve<br>Lachute (Québec) J8H 1A2</div>
+    <div><strong>Nous joindre</strong><br><a href="tel:+14505665777">450 566-5777</a><br>Sans frais <a href="tel:+18663725777">1 866 372-5777</a><br><a href="mailto:info@starserviceinc.ca">info@starserviceinc.ca</a></div>
+    <div><strong>Services</strong><br>Chauffage · Climatisation<br>Réfrigération · Ventilation<br>Urgence 24 h, 7 jours sur 7</div>
+    <p class="bas">RBQ : 8286-9843-56 · Cette page ne dépose aucun témoin de mesure sans votre consentement. · Maquette de démonstration préparée par Dimas Studio.</p>
+  </div>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides">
+  <a class="appel" href="tel:+14505665777"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Appeler</a>
+  <a href="#contact">Soumission</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=41+Rue+de+la+Dame+Neuve%2C+Lachute%2C+QC+J8H+1A2">Itinéraire</a>
+</nav>
+
+</body>
+</html>
