@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Gîte la Tourelle du Cap · B & B à La Malbaie, Charlevoix</title>
+<meta name="description" content="Gîte touristique de quatre chambres à Cap-à-l’Aigle, La Malbaie : vue sur le fleuve Saint-Laurent, foyers, meubles antiques et petit déjeuner inclus. Réservation au 418 665-3495.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BedAndBreakfast",
+  "name": "Gîte la Tourelle du Cap",
+  "description": "Gîte touristique de quatre chambres à flanc de montagne, avec vue sur le fleuve Saint-Laurent, dans Charlevoix. Petit déjeuner inclus.",
+  "url": "https://tourelleducap.com/",
+  "telephone": "+1-418-665-3495",
+  "email": "info@tourelleducap.com",
+  "image": "https://tourelleducap.com/images/tourelleducap.jpg",
+  "priceRange": "145 $ à 185 $ la nuitée pour 2 personnes",
+  "paymentAccepted": "Visa, MasterCard",
+  "checkinTime": "16:00",
+  "checkoutTime": "11:00",
+  "numberOfRooms": 4,
+  "availableLanguage": ["fr", "en"],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "1515, boulevard Malcolm-Fraser (route 138)",
+    "addressLocality": "La Malbaie",
+    "addressRegion": "QC",
+    "postalCode": "G5A 2N1",
+    "addressCountry": "CA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 47.6814, "longitude": -70.0603 },
+  "founder": [
+    { "@type": "Person", "name": "Annick Boudreault" },
+    { "@type": "Person", "name": "André Groleau" }
+  ]
+}
+</script>
+<style>
+:root{
+  --bordeaux:#821d38; --bordeaux-2:#6a162d; --or:#c39b25; --or-clair:#e6c765;
+  --creme:#faf5ec; --creme-2:#f2e9da; --blanc:#fffdf9;
+  --encre:#2b1b1a; --encre-2:#5e4b47; --filet:#e2d5c0; --nuit:#241516;
+  --serif:"Fraunces", Georgia, serif; --sans:"Mulish", "Helvetica Neue", Arial, sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{margin:0; background:var(--creme); color:var(--encre); font-family:var(--sans); font-size:17px; line-height:1.65; overflow-x:hidden}
+img{display:block; max-width:100%; height:auto}
+a{color:var(--bordeaux)}
+h1,h2,h3{font-family:var(--serif); font-weight:500; line-height:1.12; letter-spacing:-.01em; margin:0}
+p{margin:0 0 1em}
+.wrap{max-width:1160px; margin:0 auto; padding:0 28px}
+section{scroll-margin-top:70px}
+
+/* bandeau Dimas */
+.dimas{height:32px; background:#0b0b0f; color:#fff; font-size:12px; display:flex; align-items:center; justify-content:center; gap:6px; padding:0 12px; white-space:nowrap; overflow:hidden}
+.dimas span{overflow:hidden; text-overflow:ellipsis}
+.dimas a{color:#fff; text-decoration:underline; flex:none}
+
+/* nav */
+.nav{position:sticky; top:0; z-index:50; background:rgba(250,245,236,.94); backdrop-filter:blur(12px); border-bottom:1px solid var(--filet)}
+.nav .wrap{display:flex; align-items:center; justify-content:space-between; height:66px; gap:20px}
+.marque{display:flex; align-items:center; gap:11px; text-decoration:none; color:var(--bordeaux)}
+.marque img{width:38px; height:38px; border-radius:50%}
+.marque b{font-family:var(--serif); font-weight:600; font-size:21px; letter-spacing:-.01em; line-height:1}
+.marque small{display:block; font-family:var(--sans); font-size:11.5px; font-weight:600; letter-spacing:.09em; color:var(--encre-2); margin-top:4px}
+.liens{display:flex; gap:26px; align-items:center}
+.liens a{color:var(--encre); text-decoration:none; font-size:15px; font-weight:600}
+.liens a:hover{color:var(--bordeaux)}
+.liens a.btn, .liens a.btn:hover{color:#fff}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:13px 24px; border-radius:4px; font-family:var(--sans); font-weight:700; font-size:16px; text-decoration:none; border:1.5px solid transparent; cursor:pointer; transition:transform .15s, background .15s}
+.btn:active{transform:scale(.97)}
+.btn-or{background:var(--or-clair); color:#3a2408}
+.btn-or:hover{background:#efd47c}
+.btn-bord{background:var(--bordeaux); color:#fff}
+.btn-bord:hover{background:var(--bordeaux-2)}
+.btn-ligne{border-color:rgba(255,255,255,.55); color:#fff}
+.btn-ligne:hover{background:rgba(255,255,255,.1)}
+.btn-ligne2{border-color:var(--bordeaux); color:var(--bordeaux)}
+.nav .btn{padding:10px 18px; font-size:15px}
+
+/* héros */
+.heros{background:var(--bordeaux); color:#fff; position:relative}
+.heros .wrap{display:grid; grid-template-columns:1fr 592px; gap:56px; align-items:center; padding-top:64px; padding-bottom:72px}
+.sur{font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--or-clair); margin-bottom:20px}
+.heros h1{font-size:clamp(36px,3.6vw,52px); font-weight:500; color:#fff}
+.heros h1 em{font-style:italic; font-weight:400; color:var(--or-clair)}
+.heros .chapo{font-size:19px; color:#f3e4e2; max-width:520px; margin:24px 0 30px}
+.actions{display:flex; flex-wrap:wrap; gap:12px}
+.gages{display:flex; flex-wrap:wrap; gap:8px 22px; margin-top:34px; padding-top:22px; border-top:1px solid rgba(255,255,255,.22); font-size:15px; color:#f3e4e2}
+.gages span::before{content:""; display:inline-block; width:7px; height:7px; background:var(--or-clair); transform:rotate(45deg); margin-right:10px; vertical-align:2px}
+.mosaique{display:grid; grid-template-columns:240fr 340fr; gap:12px}
+.mosaique img{width:100%; border-radius:4px; object-fit:cover}
+.mosaique .col{display:flex; flex-direction:column; gap:12px}
+.mosaique .etiq{flex:1; background:var(--nuit); border-radius:4px; padding:12px 16px; font-size:14px; line-height:1.45; color:#efe2d3; display:flex; align-items:center}
+.mosaique .etiq .court{display:none}
+.mosaique .etiq b{color:var(--or-clair); font-weight:700}
+.mosaique .bas{grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; gap:12px}
+
+/* bande des chambres, bord à bord */
+.bande{display:grid; grid-template-columns:repeat(4,1fr); max-width:1976px; margin:0 auto; background:var(--nuit)}
+.bande a{position:relative; display:block; overflow:hidden; color:#fff; text-decoration:none}
+.bande img{width:100%; aspect-ratio:494/332; object-fit:cover; transition:transform .5s}
+.bande a:hover img{transform:scale(1.04)}
+.bande .leg{position:absolute; left:0; right:0; bottom:0; padding:44px 18px 14px; background:linear-gradient(transparent, rgba(30,14,14,.82)); font-family:var(--serif); font-size:20px; font-weight:500; display:flex; justify-content:space-between; align-items:baseline; gap:10px}
+.bande .leg small{font-family:var(--sans); font-size:14px; font-weight:600; color:var(--or-clair); white-space:nowrap}
+
+/* titres de section */
+.bloc{padding:92px 0}
+.entete{max-width:720px; margin-bottom:46px}
+.entete .sur{color:var(--bordeaux)}
+.entete h2{font-size:clamp(30px,3.4vw,44px)}
+.entete p{color:var(--encre-2); margin-top:16px; font-size:18px}
+
+/* le gîte */
+.gite{display:grid; grid-template-columns:1fr 430px; gap:64px; align-items:start}
+.gite .texte p{font-size:18px}
+.gite .lettrine::first-letter{font-family:var(--serif); font-size:64px; float:left; line-height:.85; padding:6px 10px 0 0; color:var(--bordeaux)}
+.hotes{margin-top:28px; padding:20px 24px; background:var(--blanc); border:1px solid var(--filet); border-left:3px solid var(--or); border-radius:4px}
+.hotes b{font-family:var(--serif); font-size:21px; font-weight:500; display:block; color:var(--bordeaux)}
+.hotes span{font-size:15px; color:var(--encre-2)}
+.gite .photos{display:grid; gap:14px; justify-items:start}
+.gite figure{margin:0}
+.gite figcaption, .fiche figcaption{font-size:14px; color:var(--encre-2); margin-top:8px}
+.gite .photos img{border-radius:4px}
+.duo img{width:430px}
+
+/* repères */
+.reperes{background:var(--creme-2); border-top:1px solid var(--filet); border-bottom:1px solid var(--filet)}
+.reperes .wrap{display:grid; grid-template-columns:repeat(4,1fr) auto; gap:0; align-items:stretch}
+.repere{padding:34px 26px 34px 0; margin-right:26px; border-right:1px solid var(--filet)}
+.repere b{font-family:var(--serif); font-weight:500; font-size:40px; line-height:1; color:var(--bordeaux); display:block; margin-bottom:8px; font-variant-numeric:tabular-nums}
+.repere span{font-size:15px; color:var(--encre-2); line-height:1.45; display:block}
+.prix-badge{display:flex; align-items:center; gap:14px; padding:24px 0}
+.prix-badge img{width:175px; height:86px; background:#fff; border-radius:4px}
+
+/* chambres */
+.chambres{background:var(--blanc); border-top:1px solid var(--filet)}
+.fiche{display:grid; grid-template-columns:494px 1fr; gap:60px; align-items:start; padding:52px 0; border-top:1px solid var(--filet)}
+.fiche:first-of-type{border-top:0; padding-top:8px}
+.fiche.inv{grid-template-columns:1fr 494px}
+.fiche.inv .media{order:2}
+.fiche .media{max-width:494px}
+.fiche .grande{width:100%; aspect-ratio:494/332; object-fit:cover; border-radius:4px; background:var(--creme-2)}
+.vignettes{display:flex; gap:10px; margin-top:10px}
+.vignettes button{flex:1; padding:0; border:0; background:none; cursor:pointer; border-radius:4px; overflow:hidden; opacity:.72; outline:2px solid transparent; outline-offset:1px; transition:opacity .15s}
+.vignettes button img{width:100%; aspect-ratio:3/2; object-fit:cover}
+.vignettes button:hover, .vignettes button[aria-current="true"]{opacity:1}
+.vignettes button[aria-current="true"]{outline-color:var(--or)}
+.fiche .num{font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--or); margin-bottom:10px}
+.fiche h3{font-size:34px; color:var(--bordeaux)}
+.fiche .desc{margin:16px 0 20px; color:var(--encre); font-size:17.5px}
+.fiche ul{list-style:none; padding:0; margin:0 0 24px; display:grid; grid-template-columns:1fr 1fr; gap:8px 20px; font-size:16px}
+.fiche li{padding-left:18px; position:relative; line-height:1.4}
+.fiche li::before{content:""; position:absolute; left:0; top:.5em; width:7px; height:7px; background:var(--or); transform:rotate(45deg)}
+.pied{display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; padding-top:20px; border-top:1px solid var(--filet)}
+.tarif b{font-family:var(--serif); font-size:32px; font-weight:500; color:var(--encre); font-variant-numeric:tabular-nums}
+.tarif span{font-size:15px; color:var(--encre-2); margin-left:6px}
+
+/* tarifs */
+.tarifs .grille{display:grid; grid-template-columns:1.5fr 1fr; gap:48px; align-items:start}
+table{width:100%; border-collapse:collapse; background:var(--blanc); border:1px solid var(--filet); border-radius:4px; overflow:hidden; font-size:16.5px}
+th,td{text-align:left; padding:16px 18px; border-bottom:1px solid var(--filet); vertical-align:top}
+thead th{font-size:13px; letter-spacing:.1em; text-transform:uppercase; color:var(--encre-2); background:var(--creme-2); font-weight:700}
+tbody tr:last-child td{border-bottom:0}
+td.nom{font-family:var(--serif); font-size:19px; font-weight:500; color:var(--bordeaux)}
+td.px{font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; text-align:right}
+th.px{text-align:right}
+.inclus{background:var(--blanc); border:1px solid var(--filet); border-top:3px solid var(--or); border-radius:4px; padding:26px 28px}
+.inclus h3{font-size:23px; margin-bottom:14px}
+.inclus ul{margin:0; padding:0; list-style:none}
+.inclus li{padding:9px 0 9px 24px; border-bottom:1px solid var(--filet); position:relative; font-size:16px; line-height:1.45}
+.inclus li:last-child{border-bottom:0}
+.inclus li::before{content:""; position:absolute; left:2px; top:15px; width:10px; height:5px; border-left:2px solid var(--bordeaux); border-bottom:2px solid var(--bordeaux); transform:rotate(-45deg)}
+.note{font-size:15px; color:var(--encre-2); margin-top:14px}
+
+/* autour */
+.autour{background:var(--creme-2); border-top:1px solid var(--filet); border-bottom:1px solid var(--filet)}
+.cartes{display:grid; grid-template-columns:repeat(4,1fr); gap:14px}
+.carte{background:var(--blanc); border:1px solid var(--filet); border-radius:4px; padding:22px 22px 20px}
+.carte h3{font-size:20px; margin-bottom:8px; color:var(--bordeaux)}
+.carte p{font-size:15.5px; color:var(--encre-2); margin:0; line-height:1.5}
+.carte.fort{background:var(--nuit); border-color:var(--nuit)}
+.carte.fort h3{color:var(--or-clair)}
+.carte.fort p{color:#e9dccd}
+
+/* réservation */
+.resa .grille{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start}
+.horaires{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:8px 0 24px}
+.horaires div{background:var(--blanc); border:1px solid var(--filet); border-radius:4px; padding:16px 18px}
+.horaires b{font-family:var(--serif); font-size:28px; font-weight:500; display:block; color:var(--bordeaux); line-height:1.1}
+.horaires span{font-size:14.5px; color:var(--encre-2)}
+details{border-bottom:1px solid var(--filet)}
+details:first-of-type{border-top:1px solid var(--filet)}
+summary{cursor:pointer; list-style:none; padding:17px 34px 17px 0; font-weight:700; font-size:17px; position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+"; position:absolute; right:4px; top:11px; font-family:var(--serif); font-size:26px; color:var(--bordeaux); font-weight:400}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--encre-2); font-size:16.5px; padding-right:20px}
+form{background:var(--blanc); border:1px solid var(--filet); border-radius:6px; padding:30px; box-shadow:0 18px 40px -28px rgba(80,30,30,.45)}
+form h3{font-size:26px; margin-bottom:6px}
+form .aide{font-size:15px; color:var(--encre-2); margin-bottom:18px}
+.champs{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+.champs .plein{grid-column:1/-1}
+label{display:block; font-size:14px; font-weight:700; margin-bottom:6px; color:var(--encre)}
+input,select,textarea{width:100%; font:inherit; font-size:16px; padding:12px 13px; border:1px solid #cfc0a8; border-radius:4px; background:#fff; color:var(--encre)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--or); outline-offset:1px; border-color:var(--or)}
+textarea{min-height:92px; resize:vertical}
+form .btn{width:100%; margin-top:18px}
+#merci{display:none; margin-top:14px; padding:13px 16px; background:#f3ead2; border-left:3px solid var(--or); border-radius:4px; font-weight:700; font-size:16px}
+
+/* s'y rendre */
+.route{background:var(--blanc); border-top:1px solid var(--filet)}
+.route .grille{display:grid; grid-template-columns:238px 1fr; gap:56px; align-items:start}
+.route figure{margin:0}
+.route figure img{border-radius:4px}
+.route figcaption{font-size:14px; color:var(--encre-2); margin-top:8px}
+.onglets{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:20px}
+.onglets button{font:inherit; font-size:15.5px; font-weight:700; padding:11px 18px; border-radius:4px; border:1.5px solid var(--filet); background:var(--creme); color:var(--encre); cursor:pointer}
+.onglets button[aria-selected="true"]{background:var(--bordeaux); border-color:var(--bordeaux); color:#fff}
+.trajet{display:none; font-size:17.5px; max-width:680px}
+.trajet.actif{display:block}
+.adresse{margin-top:26px; padding-top:22px; border-top:1px solid var(--filet); display:flex; flex-wrap:wrap; gap:14px 40px; align-items:center}
+.adresse p{margin:0; font-size:16.5px}
+.adresse .gps{color:var(--encre-2); font-size:15px}
+
+/* pied */
+footer{background:var(--nuit); color:#e9dccd; padding:64px 0 40px}
+footer .haut{display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:48px}
+footer h2{font-size:34px; color:#fff; margin-bottom:14px}
+footer h2 em{color:var(--or-clair); font-weight:400}
+footer h3{font-family:var(--sans); font-size:13px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--or-clair); margin-bottom:12px}
+footer p{font-size:16px; margin:0 0 6px}
+footer a{color:#fff}
+footer .actions{margin-top:22px}
+footer .bas{margin-top:48px; padding-top:22px; border-top:1px solid rgba(255,255,255,.16); font-size:14px; color:#bfae9f; display:flex; flex-wrap:wrap; gap:8px 28px; justify-content:space-between}
+
+/* barre mobile */
+.mbar{display:none}
+
+@media (max-width:1100px){
+  .heros .wrap{grid-template-columns:1fr; gap:40px; padding-top:48px; padding-bottom:52px}
+  .mosaique{max-width:592px}
+  .liens a:not(.btn){display:none}
+  .gite{grid-template-columns:1fr; gap:36px}
+  .reperes .wrap{grid-template-columns:1fr 1fr}
+  .repere{border-right:0; border-bottom:1px solid var(--filet); margin-right:0; padding:24px 16px 24px 0}
+  .prix-badge{grid-column:1/-1}
+  .fiche, .fiche.inv{grid-template-columns:1fr; gap:26px; padding:40px 0}
+  .fiche.inv .media{order:0}
+  .tarifs .grille, .resa .grille{grid-template-columns:1fr; gap:32px}
+  .cartes{grid-template-columns:1fr 1fr}
+  footer .haut{grid-template-columns:1fr; gap:32px}
+}
+@media (max-width:700px){
+  body{font-size:17px; padding-bottom:64px}
+  .wrap{padding:0 20px}
+  .dimas{font-size:11px; justify-content:flex-start}
+  .nav .wrap{height:58px}
+  .marque b{font-size:18px}
+  .marque small{display:none}
+  .nav .btn{display:none}
+  .heros h1{font-size:36px}
+  .heros .wrap{padding-top:20px; gap:28px}
+  .mosaique{order:-1}
+  .mosaique .bas, .mosaique .etiq .long{display:none}
+  .mosaique .etiq .court{display:inline}
+  .mosaique .etiq{padding:4px 12px; font-size:16px; justify-content:center}
+  .heros .chapo{font-size:18px}
+  .actions .btn{width:100%}
+  .gages{font-size:16px; flex-direction:column}
+  .mosaique .etiq{font-size:16px; padding:10px 12px}
+  .bande{grid-template-columns:1fr 1fr}
+  .bande .leg{font-size:17px; padding:30px 12px 10px; flex-direction:column; gap:0}
+  .bande .leg small{font-size:16px}
+  .bloc{padding:60px 0}
+  .entete{margin-bottom:30px}
+  .entete h2{font-size:30px}
+  .repere b{font-size:32px}
+  .repere span, .gite figcaption, .fiche figcaption, .hotes span, .tarif span, .note, .horaires span, form .aide, .route figcaption, .adresse .gps, footer .bas, label, .carte p{font-size:16px}
+  .fiche h3{font-size:29px}
+  .fiche ul{grid-template-columns:1fr}
+  .cartes{grid-template-columns:1fr}
+  .champs{grid-template-columns:1fr}
+  form{padding:22px 18px}
+  table, thead, tbody, tr, td{display:block}
+  thead{display:none}
+  table{border:0; background:none}
+  tbody tr{background:var(--blanc); border:1px solid var(--filet); border-radius:4px; margin-bottom:10px; padding:14px 16px; display:grid; grid-template-columns:1fr auto; gap:2px 12px}
+  td{padding:0; border:0}
+  td.nom{font-size:20px}
+  td.bain{grid-column:1/-1; order:3; color:var(--encre-2); font-size:16px}
+  .route .grille{grid-template-columns:1fr; gap:28px}
+  .route figure{max-width:238px}
+  .onglets button{flex:1 1 100%; text-align:left}
+  .sur, .fiche .num, footer h3{font-size:13px}
+  .mbar{display:grid; grid-template-columns:1fr 1fr 1fr; position:fixed; left:0; right:0; bottom:0; z-index:60; background:var(--nuit); border-top:1px solid rgba(255,255,255,.14)}
+  .mbar a{color:#fff; text-decoration:none; font-weight:700; font-size:16px; text-align:center; padding:19px 4px}
+  .mbar a.p{background:var(--or-clair); color:#3a2408}
+}
+</style>
+</head>
+<body>
+
+<div class="dimas"><span>Maquette préparée par Dimas Studio pour Gîte la Tourelle du Cap · aperçu non officiel</span> <a href="https://dimasstudio.com/?utm_source=apercu&utm_campaign=gite-la-tourelle-du-cap-la-malbaie">dimasstudio.com</a></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="marque" href="#haut" aria-label="Gîte la Tourelle du Cap, accueil">
+      <span><b>La Tourelle du Cap</b><small>GÎTE · CHARLEVOIX</small></span>
+    </a>
+    <nav class="liens" aria-label="Navigation principale">
+      <a href="#gite">Le gîte</a>
+      <a href="#chambres">Chambres</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#autour">À faire</a>
+      <a href="#route">S’y rendre</a>
+      <a class="btn btn-bord" href="#reservation">Réserver</a>
+    </nav>
+  </div>
+</header>
+
+<main id="haut">
+
+<section class="heros">
+  <div class="wrap">
+    <div>
+      <div class="sur">Gîte touristique · Cap-à-l’Aigle, Charlevoix</div>
+      <h1>La Tourelle du Cap, entre l’immensité du fleuve et le <em>mystère de la montagne</em>.</h1>
+      <p class="chapo">Quatre chambres champêtres aux meubles antiques, à flanc de montagne, avec vue sur le Saint-Laurent. Le petit déjeuner, différent chaque matin, est inclus.</p>
+      <div class="actions">
+        <a class="btn btn-or" href="#reservation">Demander une réservation</a>
+        <a class="btn btn-ligne" href="tel:+14186653495">Appeler le 418 665-3495</a>
+      </div>
+      <div class="gages">
+        <span>Classifié 4 soleils</span>
+        <span>Coup de cœur du public 2009</span>
+        <span>We speak English</span>
+      </div>
+    </div>
+    <div class="mosaique">
+      <img src="images/tourelle-ete.jpg" alt="La tourelle du gîte, toit conique et volets blancs, entourée de verdure" width="238" height="278">
+      <div class="col">
+        <img src="images/gite-exterieur.jpg" alt="Le Gîte la Tourelle du Cap à l’automne, à flanc de montagne" width="338" height="198">
+        <div class="etiq"><span class="court"><b>Cap-à-l’Aigle</b></span><span class="long"><b>1515, boulevard Malcolm-Fraser.</b> La maison est cachée derrière les arbres, au bout d’un chemin privé.</span></div>
+      </div>
+      <div class="bas">
+        <img src="images/st-laurent-2.jpg" alt="Foyer de pierre et bain sur pied de la Suite St-Laurent" width="494" height="332">
+        <img src="images/st-laurent-3.jpg" alt="Le fleuve Saint-Laurent vu des fenêtres de la Suite St-Laurent" width="494" height="332">
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="bande" aria-label="Les quatre chambres">
+  <a href="#chatelaine"><img src="images/chatelaine-1.jpg" alt="Chambre La Châtelaine, lit double et rotin blanc" width="495" height="332"><span class="leg">La Châtelaine <small>145 $ la nuitée</small></span></a>
+  <a href="#charlevoisienne"><img src="images/charlevoisienne-1.jpg" alt="Suite Charlevoisienne, lit de fer forgé et bain antique" width="494" height="332"><span class="leg">La Suite Charlevoisienne <small>175 $ la nuitée</small></span></a>
+  <a href="#st-laurent"><img src="images/st-laurent-1.jpg" alt="Suite St-Laurent, murs de bois franc et lit de laiton" width="494" height="332"><span class="leg">La Suite St-Laurent <small>185 $ la nuitée</small></span></a>
+  <a href="#tourelle"><img src="images/tourelle-1.jpg" alt="Chambre ronde de La Tourelle, lit Queen" width="494" height="332"><span class="leg">La Tourelle <small>175 $ la nuitée</small></span></a>
+</nav>
+
+<section class="bloc" id="gite">
+  <div class="wrap gite">
+    <div class="texte">
+      <div class="entete" style="margin-bottom:28px">
+        <div class="sur">Le gîte</div>
+        <h2>Un salon de bois franc, un piano et un poêle à bois de 1919.</h2>
+      </div>
+      <p class="lettrine">Bienvenue à la Tourelle du Cap. Situé à flanc de montagne, avec vue sur le fleuve, sur un vaste terrain naturel, notre charmant gîte est l’endroit idéal pour profiter pleinement de votre séjour dans la belle région de Charlevoix.</p>
+      <p>Pour vous détendre, un grand salon tout en bois franc d’où émanent les douces mélodies de notre piano. L’authentique poêle à bois 1919 agrémente nos matins d’hiver frisquets, dans l’ambiance chaleureuse propre à la région.</p>
+      <p>Escapade en amoureux, sortie familiale, voyage d’affaires, activité de plein air, occasion spéciale ou simple moment pour soi en toute quiétude : vous retrouvez ici l’ambiance parfaite pour vos vacances au cœur de Charlevoix.</p>
+      <div class="hotes">
+        <b>Annick Boudreault et André Groleau</b>
+        <span>Vos hôtes · Établissement no 221767</span>
+      </div>
+    </div>
+    <div class="photos">
+      <figure>
+        <img src="images/salle-a-manger.jpg" alt="La salle à manger du gîte, table ronde et poêle à bois" width="338" height="184">
+        <figcaption>La salle à manger, où le petit déjeuner est servi chaque matin.</figcaption>
+      </figure>
+      <figure class="duo">
+        <img src="images/tourelle-2.jpg" alt="Escalier en colimaçon du salon de La Tourelle" width="494" height="332">
+        <figcaption>L’escalier en colimaçon qui mène à la chambre ronde de la tourelle.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="reperes" aria-label="Repères">
+  <div class="wrap">
+    <div class="repere"><b>4</b><span>chambres spacieuses, chacune avec sa salle de bain privée</span></div>
+    <div class="repere"><b>4 soleils</b><span>classification : confort et qualité supérieure</span></div>
+    <div class="repere"><b>1919</b><span>l’année de l’authentique poêle à bois de la maison</span></div>
+    <div class="repere"><b>7 m</b><span>et plus : la hauteur du plafond conique de la suite La Tourelle</span></div>
+    <div class="prix-badge"><img src="images/prix-2009.gif" alt="Prix de l’excellence 2009, Coup de cœur du public régional" width="175" height="86"></div>
+  </div>
+</section>
+
+<section class="bloc chambres" id="chambres">
+  <div class="wrap">
+    <div class="entete">
+      <div class="sur">Nos chambres</div>
+      <h2>Quatre chambres qui invitent à la romance et à la rêverie.</h2>
+      <p>Style champêtre, meubles antiques, foyers, balcon et vue sur le fleuve. Chaque chambre possède sa salle de bain privée, un séchoir et des robes de chambre.</p>
+    </div>
+
+    <article class="fiche" id="chatelaine">
+      <div class="media">
+        <img class="grande" src="images/chatelaine-1.jpg" alt="La Châtelaine : lit double et meubles en rotin blanc" width="495" height="332">
+        <div class="vignettes">
+          <button type="button" aria-current="true" aria-label="Photo 1, La Châtelaine"><img src="images/chatelaine-1.jpg" alt="" width="495" height="332"></button>
+          <button type="button" aria-label="Photo 2, La Châtelaine"><img src="images/chatelaine-2.jpg" alt="" width="494" height="332"></button>
+          <button type="button" aria-label="Photo 3, La Châtelaine"><img src="images/chatelaine-3.jpg" alt="" width="494" height="332"></button>
+        </div>
+      </div>
+      <div>
+        <div class="num">Chambre 01</div>
+        <h3>La Châtelaine</h3>
+        <p class="desc">Toute coquette, la Châtelaine, avec ses meubles en rotin blanc et son charmant lit double, vous plongera dans l’atmosphère d’un rêve champêtre. C’est l’unique chambre qui offre une vue sur la splendide montagne boisée à l’arrière du gîte.</p>
+        <ul>
+          <li>Lit double</li>
+          <li>Vue sur la montagne boisée</li>
+          <li>Salle de bain privée avec douche</li>
+          <li>Meubles en rotin blanc</li>
+        </ul>
+        <div class="pied">
+          <div class="tarif"><b>145 $</b><span>la nuitée, 2 personnes</span></div>
+          <a class="btn btn-ligne2" href="#reservation" data-chambre="La Châtelaine">Réserver cette chambre</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="fiche inv" id="charlevoisienne">
+      <div class="media">
+        <img class="grande" src="images/charlevoisienne-1.jpg" alt="La Suite Charlevoisienne : lit de fer forgé, murs de bois et bain antique" width="494" height="332">
+        <div class="vignettes">
+          <button type="button" aria-current="true" aria-label="Photo 1, Suite Charlevoisienne"><img src="images/charlevoisienne-1.jpg" alt="" width="494" height="332"></button>
+          <button type="button" aria-label="Photo 2, Suite Charlevoisienne"><img src="images/charlevoisienne-2.jpg" alt="" width="494" height="332"></button>
+          <button type="button" aria-label="Photo 3, Suite Charlevoisienne"><img src="images/charlevoisienne-3.jpg" alt="" width="494" height="332"></button>
+        </div>
+      </div>
+      <div>
+        <div class="num">Chambre 02</div>
+        <h3>La Suite Charlevoisienne</h3>
+        <p class="desc">Là où les anges côtoient les bergères, glissez-vous dans le confort de cette suite spacieuse et intime. La chaude ambiance du bois franc vous envoûtera, de même que la vue saisissante sur le fleuve par la grande porte-patio, les meubles antiques et la décoration raffinée.</p>
+        <ul>
+          <li>Vue sur le fleuve</li>
+          <li>Patio privé</li>
+          <li>Foyer électrique</li>
+          <li>Douche et bain antique</li>
+        </ul>
+        <div class="pied">
+          <div class="tarif"><b>175 $</b><span>la nuitée, 2 personnes</span></div>
+          <a class="btn btn-ligne2" href="#reservation" data-chambre="La Suite Charlevoisienne">Réserver cette suite</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="fiche" id="st-laurent">
+      <div class="media">
+        <img class="grande" src="images/st-laurent-1.jpg" alt="La Suite St-Laurent : lit de laiton, murs et plafond de bois franc" width="494" height="332">
+        <div class="vignettes">
+          <button type="button" aria-current="true" aria-label="Photo 1, Suite St-Laurent"><img src="images/st-laurent-1.jpg" alt="" width="494" height="332"></button>
+          <button type="button" aria-label="Photo 2, Suite St-Laurent"><img src="images/st-laurent-2.jpg" alt="" width="494" height="332"></button>
+          <button type="button" aria-label="Photo 3, Suite St-Laurent"><img src="images/st-laurent-3.jpg" alt="" width="494" height="332"></button>
+          <button type="button" aria-label="Photo 4, Suite St-Laurent"><img src="images/st-laurent-4.jpg" alt="" width="494" height="332"></button>
+        </div>
+      </div>
+      <div>
+        <div class="num">Chambre 03</div>
+        <h3>La Suite St-Laurent</h3>
+        <p class="desc">Entre vents et marées, savourez la fraîcheur du fleuve Saint-Laurent sur le balcon de cette suite du deuxième étage, où s’entremêlent les symboles de la mer et les souvenirs du passé. Un immense foyer à cheminée y trône entre des murs, un plancher et un plafond de bois franc, près d’un petit salon d’où admirer les flots.</p>
+        <ul>
+          <li>Balcon sur le fleuve</li>
+          <li>Immense foyer à cheminée</li>
+          <li>Douche et bain sur pied</li>
+          <li>Lit d’appoint : jusqu’à 3 personnes</li>
+        </ul>
+        <div class="pied">
+          <div class="tarif"><b>185 $</b><span>la nuitée, 2 personnes</span></div>
+          <a class="btn btn-ligne2" href="#reservation" data-chambre="La Suite St-Laurent">Réserver cette suite</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="fiche inv" id="tourelle">
+      <div class="media">
+        <img class="grande" src="images/tourelle-1.jpg" alt="La Tourelle : lit Queen dans la chambre ronde" width="494" height="332">
+        <div class="vignettes">
+          <button type="button" aria-current="true" aria-label="Photo 1, La Tourelle"><img src="images/tourelle-1.jpg" alt="" width="494" height="332"></button>
+          <button type="button" aria-label="Photo 2, La Tourelle"><img src="images/tourelle-2.jpg" alt="" width="494" height="332"></button>
+          <button type="button" aria-label="Photo 3, La Tourelle"><img src="images/tourelle-3.jpg" alt="" width="494" height="332"></button>
+        </div>
+      </div>
+      <div>
+        <div class="num">Chambre 04</div>
+        <h3>La Tourelle</h3>
+        <p class="desc">Romance et rêverie sont au rendez-vous : deux étages réservés exclusivement pour vous. Au premier, un salon vous attend pour savourer les tendres soirées charlevoisiennes. Au deuxième, vous dormirez sous le plafond conique de plus de 7 mètres de haut, entouré de meubles antiques et de trois fenêtres donnant sur le fleuve.</p>
+        <ul>
+          <li>Deux étages privés</li>
+          <li>Lit Queen</li>
+          <li>Salon avec téléviseur</li>
+          <li>Bain sur pied</li>
+        </ul>
+        <div class="pied">
+          <div class="tarif"><b>175 $</b><span>la nuitée, 2 personnes</span></div>
+          <a class="btn btn-ligne2" href="#reservation" data-chambre="La Tourelle">Réserver cette suite</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="bloc tarifs" id="tarifs">
+  <div class="wrap">
+    <div class="entete">
+      <div class="sur">Tarification</div>
+      <h2>La grille, en un coup d’œil.</h2>
+    </div>
+    <div class="grille">
+      <div>
+        <table>
+          <thead><tr><th>Chambre</th><th>Salle de bain</th><th class="px">Nuitée, 2 pers.</th></tr></thead>
+          <tbody>
+            <tr><td class="nom">La Châtelaine</td><td class="bain">Douche</td><td class="px">145,00 $</td></tr>
+            <tr><td class="nom">La Suite Charlevoisienne</td><td class="bain">Douche, bain sur pied</td><td class="px">175,00 $</td></tr>
+            <tr><td class="nom">La Suite St-Laurent</td><td class="bain">Douche, bain sur pied</td><td class="px">185,00 $</td></tr>
+            <tr><td class="nom">La Tourelle</td><td class="bain">Bain sur pied</td><td class="px">175,00 $</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Taxe d’hébergement, TPS et TVQ en sus. Nous acceptons Visa et MasterCard.</p>
+      </div>
+      <div class="inclus">
+        <h3>Compris dans le tarif</h3>
+        <ul>
+          <li>Petit déjeuner, différent chaque matin, composé de produits maison et régionaux</li>
+          <li>Salle de bain privée avec douche ou bain</li>
+          <li>Séchoir et robes de chambre</li>
+          <li>Certificats cadeaux disponibles</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc autour" id="autour">
+  <div class="wrap">
+    <div class="entete">
+      <div class="sur">À faire autour</div>
+      <h2>Tout près du village pittoresque de Cap-à-l’Aigle.</h2>
+      <p>Vous êtes à proximité de tous les endroits à visiter dans Charlevoix, et nous aurons le plaisir de vous y référer.</p>
+    </div>
+    <div class="cartes">
+      <div class="carte fort"><h3>Croisières aux baleines</h3><p>Les billets des Croisières AML s’achètent directement sur place, au gîte.</p></div>
+      <div class="carte"><h3>Jardins de Quatre-Vents</h3><p>Les jardins de Cap-à-l’Aigle sont situés à 5 minutes du gîte.</p></div>
+      <div class="carte"><h3>Mont Grand-Fonds</h3><p>À quelques minutes : ski alpin, ski de fond et raquette.</p></div>
+      <div class="carte"><h3>Parcs nationaux</h3><p>Hautes-Gorges-de-la-Rivière-Malbaie et Grands-Jardins.</p></div>
+      <div class="carte"><h3>Casino et golf</h3><p>Parmi les sorties à proximité du gîte.</p></div>
+      <div class="carte"><h3>Randonnées</h3><p>À pied ou en traîneau à chiens, selon la saison.</p></div>
+      <div class="carte"><h3>Pistes cyclables</h3><p>À proximité du gîte, comme les autres activités de la région.</p></div>
+      <div class="carte"><h3>Musées et bonnes tables</h3><p>Les musées et les restaurants gastronomiques de la région.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc resa" id="reservation">
+  <div class="wrap">
+    <div class="grille">
+      <div>
+        <div class="entete" style="margin-bottom:26px">
+          <div class="sur">Réservation</div>
+          <h2>Écrivez-nous, nous répondons en une journée au plus.</h2>
+        </div>
+        <div class="horaires">
+          <div><b>16 h</b><span>Heure d’arrivée</span></div>
+          <div><b>11 h</b><span>Heure de départ</span></div>
+        </div>
+        <details open>
+          <summary>Annulation</summary>
+          <p>Vous pouvez annuler votre réservation jusqu’à 3 jours avant la date d’arrivée ; des frais d’annulation de 25 $ sont alors facturés. Pour un délai de 2 jours ou moins, la totalité du prix du séjour est facturée.</p>
+        </details>
+        <details>
+          <summary>Dépôt et paiement</summary>
+          <p>Un dépôt de 50 $ par nuitée peut être demandé à la réservation. Le paiement du séjour se fait à votre arrivée. Nous acceptons Visa et MasterCard.</p>
+        </details>
+        <details>
+          <summary>Longs week-ends fériés</summary>
+          <p>Séjour minimum de 2 nuitées.</p>
+        </details>
+        <details>
+          <summary>Arrivée tardive, départ hâtif et certificats cadeaux</summary>
+          <p>Aucun remboursement n’est effectué pour une arrivée tardive, un départ précipité ou une portion de forfait non utilisée. Les mêmes conditions s’appliquent aux certificats cadeaux. Merci de votre compréhension : les changements de dernière minute nous affectent énormément.</p>
+        </details>
+      </div>
+      <form onsubmit="event.preventDefault(); document.getElementById('merci').style.display='block';">
+        <h3>Demande de réservation</h3>
+        <p class="aide">Ou par téléphone au <a href="tel:+14186653495">418 665-3495</a>.</p>
+        <div class="champs">
+          <div><label for="f-nom">Nom</label><input id="f-nom" name="nom" autocomplete="name" required></div>
+          <div><label for="f-tel">Téléphone</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+          <div class="plein"><label for="f-mail">Courriel</label><input id="f-mail" name="courriel" type="email" autocomplete="email" required></div>
+          <div><label for="f-arr">Arrivée</label><input id="f-arr" name="arrivee" type="date"></div>
+          <div><label for="f-dep">Départ</label><input id="f-dep" name="depart" type="date"></div>
+          <div><label for="f-ch">Chambre</label>
+            <select id="f-ch" name="chambre">
+              <option>Sans préférence</option>
+              <option>La Châtelaine</option>
+              <option>La Suite Charlevoisienne</option>
+              <option>La Suite St-Laurent</option>
+              <option>La Tourelle</option>
+            </select>
+          </div>
+          <div><label for="f-nb">Personnes</label>
+            <select id="f-nb" name="personnes"><option>1</option><option selected>2</option><option>3</option></select>
+          </div>
+          <div class="plein"><label for="f-msg">Message</label><textarea id="f-msg" name="message"></textarea></div>
+        </div>
+        <button class="btn btn-bord" type="submit">Envoyer la demande</button>
+        <div id="merci" role="status">Merci, maquette de démonstration.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="bloc route" id="route">
+  <div class="wrap">
+    <div class="entete">
+      <div class="sur">S’y rendre</div>
+      <h2>Surveillez notre enseigne, sur la route 138.</h2>
+    </div>
+    <div class="grille">
+      <figure>
+        <img src="images/enseigne.jpg" alt="L’enseigne de fer forgé La Tourelle du Cap B & B, au 1515" width="238" height="278">
+        <figcaption>L’enseigne au bord du boulevard Malcolm-Fraser.</figcaption>
+      </figure>
+      <div>
+        <div class="onglets" role="tablist" aria-label="Votre provenance">
+          <button type="button" role="tab" aria-selected="true" data-t="t1">De Québec</button>
+          <button type="button" role="tab" aria-selected="false" data-t="t2">De Saint-Siméon</button>
+          <button type="button" role="tab" aria-selected="false" data-t="t3">Par la route du Fleuve (362)</button>
+        </div>
+        <div class="trajet actif" id="t1"><p>À La Malbaie, tournez à gauche au premier feu, traversez le pont, puis tournez à droite sur la route 138 (boulevard Malcolm-Fraser), direction Cap-à-l’Aigle. Le gîte est à environ 7 km du pont. Surveillez notre enseigne à votre gauche, devant la rue des Battures. Prenez le petit chemin privé, puis la deuxième entrée à gauche.</p></div>
+        <div class="trajet" id="t2"><p>Environ 10 minutes après le village de Saint-Fidèle, sur la route 138 (boulevard Malcolm-Fraser), vous descendrez la côte des Jâlins, qui mène le long du fleuve. Surveillez notre enseigne à votre droite, en bas de la côte. La maison est cachée derrière les arbres : prenez le petit chemin privé à droite, puis la deuxième entrée à gauche.</p></div>
+        <div class="trajet" id="t3"><p>À La Malbaie, tournez à droite au feu du pont de la rivière Malbaie. Après le pont, tournez à droite sur la route 138 (boulevard Malcolm-Fraser), direction Cap-à-l’Aigle. Le gîte est à environ 7 km du pont. Surveillez notre enseigne à votre gauche, devant la rue des Battures. Prenez le petit chemin privé, puis la deuxième entrée à gauche.</p></div>
+        <div class="adresse">
+          <div>
+            <p><strong>1515, boulevard Malcolm-Fraser (route 138)</strong><br>La Malbaie, secteur Cap-à-l’Aigle, Charlevoix (Québec) G5A 2N1</p>
+            <p class="gps">GPS : N 47° 40′ 53″, O 70° 03′ 37″</p>
+          </div>
+          <a class="btn btn-bord" href="https://www.google.com/maps/dir/?api=1&destination=1515+Boulevard+Malcolm-Fraser+La+Malbaie+QC+G5A+2N1" target="_blank" rel="noopener">Ouvrir l’itinéraire</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="haut">
+      <div>
+        <h2>Deux façons de <em>nous joindre</em>.</h2>
+        <p>Pour toute réservation ou demande d’information.</p>
+        <div class="actions">
+          <a class="btn btn-or" href="tel:+14186653495">Appeler le 418 665-3495</a>
+          <a class="btn btn-ligne" href="mailto:info@tourelleducap.com">info@tourelleducap.com</a>
+        </div>
+      </div>
+      <div>
+        <h3>Adresse</h3>
+        <p>1515, boulevard Malcolm-Fraser (route 138)</p>
+        <p>La Malbaie, secteur Cap-à-l’Aigle</p>
+        <p>Charlevoix (Québec) G5A 2N1</p>
+      </div>
+      <div>
+        <h3>Le gîte</h3>
+        <p>Vos hôtes : Annick Boudreault et André Groleau</p>
+        <p>Classifié 4 soleils</p>
+        <p>Please note that we speak English.</p>
+      </div>
+    </div>
+    <div class="bas">
+      <span>Gîte la Tourelle du Cap · Établissement no 221767</span>
+      <span>Maquette de démonstration préparée par Dimas Studio, aperçu non officiel</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a href="tel:+14186653495">Appeler</a>
+  <a class="p" href="#reservation">Réserver</a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=1515+Boulevard+Malcolm-Fraser+La+Malbaie+QC+G5A+2N1" target="_blank" rel="noopener">Itinéraire</a>
+</div>
+
+<script>
+// vignettes des chambres : la grande photo suit la vignette choisie
+document.querySelectorAll('.fiche').forEach(function(f){
+  var g = f.querySelector('.grande');
+  f.querySelectorAll('.vignettes button').forEach(function(b){
+    b.addEventListener('click', function(){
+      g.src = b.querySelector('img').src;
+      f.querySelectorAll('.vignettes button').forEach(function(x){ x.removeAttribute('aria-current'); });
+      b.setAttribute('aria-current','true');
+    });
+  });
+});
+// le bouton d'une chambre présélectionne cette chambre dans le formulaire
+document.querySelectorAll('[data-chambre]').forEach(function(a){
+  a.addEventListener('click', function(){ document.getElementById('f-ch').value = a.dataset.chambre; });
+});
+// itinéraires par provenance
+document.querySelectorAll('.onglets button').forEach(function(b){
+  b.addEventListener('click', function(){
+    document.querySelectorAll('.onglets button').forEach(function(x){ x.setAttribute('aria-selected','false'); });
+    document.querySelectorAll('.trajet').forEach(function(t){ t.classList.remove('actif'); });
+    b.setAttribute('aria-selected','true');
+    document.getElementById(b.dataset.t).classList.add('actif');
+  });
+});
+</script>
+</body>
+</html>
